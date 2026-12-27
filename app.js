@@ -275,17 +275,23 @@ function applyTheme(theme) {
 /* ================= NAVIGATION ================= */
 function switchView(viewId) {
   state.activeView = viewId;
-  $$(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${viewId}`));
+  $$(".view").forEach((v) => {
+    const isTarget = v.id === `view-${viewId}`;
+    v.classList.toggle("active", isTarget);
+    if (isTarget) v.scrollTop = 0;
+  });
   $$(".nav-item").forEach((b) => b.classList.toggle("active", b.dataset.view === viewId));
   closeMobileSidebar();
+  $("#paris-controls-panel")?.classList.remove("sheet-open");
+  $("#atlas-drawer")?.classList.remove("sheet-open");
 
   if (viewId === "atlas") {
     initEuropeMapIfNeeded();
-    setTimeout(() => state.europeMap?.invalidateSize(), 60);
+    setTimeout(() => state.europeMap?.invalidateSize(), 80);
   }
   if (viewId === "paris") {
     initParisMapIfNeeded();
-    setTimeout(() => state.parisMap?.invalidateSize(), 60);
+    setTimeout(() => state.parisMap?.invalidateSize(), 80);
   }
   if (viewId === "favorites") {
     renderFavoritesView();
@@ -388,6 +394,30 @@ function initEuropeMap() {
   updateEuropeTiles();
   setTimeout(() => state.europeMap?.invalidateSize(), 120);
 
+  state.europeMap.on("click", () => {
+    $("#atlas-drawer")?.classList.remove("sheet-open");
+  });
+
+  $("#mobile-atlas-search-pill")?.addEventListener("click", () => {
+    state.atlasSelectedId = null;
+    renderEuropeDrawerDefault();
+    $("#atlas-drawer")?.classList.add("sheet-open");
+  });
+  $("#close-atlas-sheet-btn")?.addEventListener("click", () => {
+    $("#atlas-drawer")?.classList.remove("sheet-open");
+  });
+  $("#mobile-atlas-france-pill")?.addEventListener("click", () => {
+    const nextZone = state.atlasZone === "France" ? "all" : "France";
+    state.atlasZone = nextZone;
+    state.atlasSelectedId = null;
+    const zObj = state.sacredAtlasData.zones.find((z) => z.id === nextZone);
+    if (zObj) state.europeMap.flyTo(zObj.center, zObj.zoom, { duration: 0.65 });
+    $("#mobile-atlas-france-pill")?.classList.toggle("active", nextZone === "France");
+    renderAtlasFilters();
+    renderAtlasMarkers();
+    renderEuropeDrawerDefault();
+  });
+
   renderAtlasFilters();
   renderAtlasMarkers();
   renderEuropeDrawerDefault();
@@ -459,10 +489,12 @@ function renderAtlasMarkers() {
     marker.bindTooltip(
       `<strong>${tObj.icon} ${esc(site.name)}</strong><br><span style="opacity:.82">${esc(site.region || site.country)} · ${esc(site.era)}</span>`
     );
-    marker.on("click", () => {
+    marker.on("click", (ev) => {
+      L.DomEvent.stopPropagation(ev);
       state.atlasSelectedId = site.id;
       renderAtlasMarkers();
       renderEuropeSiteDrawer(site);
+      $("#atlas-drawer")?.classList.add("sheet-open");
     });
     state.europeMarkers.push({ site, marker });
   });
@@ -500,6 +532,7 @@ function jumpToAtlasSite(siteId) {
     renderAtlasMarkers();
     state.europeMap?.flyTo([site.lat, site.lng], 8, { duration: 0.7 });
     renderEuropeSiteDrawer(site);
+    $("#atlas-drawer")?.classList.add("sheet-open");
   }, 90);
 }
 
@@ -512,7 +545,20 @@ function renderEuropeDrawerDefault() {
   drawer.innerHTML = `
     <div class="drawer-kicker">CARTE DES ABBAYES, MONASTÈRES &amp; CATHÉDRALES</div>
     <h3>${esc(zObj ? zObj.label : "France & Europe")} (${sites.length} lieux)</h3>
-    <p>Cliquez sur un <strong>point de la carte</strong> ou choisissez un monastère, une abbaye ou une cathédrale dans la liste ci-dessous pour découvrir son histoire.</p>
+    <div class="mobile-atlas-filters mobile-only">
+      <div class="route-toggles">
+        ${state.sacredAtlasData.zones
+          .map((z) => `<button class="pill ${state.atlasZone === z.id ? "active" : ""}" data-mzone="${z.id}">${esc(z.label)}</button>`)
+          .join("")}
+      </div>
+      <div class="route-toggles">
+        <button class="pill ${state.atlasType === "all" ? "active" : ""}" data-mtype="all">✦ Tous</button>
+        ${state.sacredAtlasData.types
+          .map((t) => `<button class="pill ${state.atlasType === t.id ? "active" : ""}" data-mtype="${t.id}"><span style="color:${t.color}">●</span> ${esc(t.short)}</button>`)
+          .join("")}
+      </div>
+    </div>
+    <p>Cliquez sur un <strong>point de la carte</strong> ou choisissez un monastère, une abbaye ou une cathédrale ci-dessous pour découvrir son histoire.</p>
     <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px;">
       <button class="btn-accent" id="btn-jump-paris">⛪ Paris Sacré (89 lieux)</button>
       ${state.atlasZone !== "France" ? `<button class="btn-ghost" id="btn-quick-france">🇫🇷 Zoomer sur la France (28)</button>` : ""}
@@ -532,6 +578,25 @@ function renderEuropeDrawerDefault() {
         .join("")}
     </div>
   `;
+  drawer.querySelectorAll("[data-mzone]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.atlasZone = btn.dataset.mzone;
+      const zObj2 = state.sacredAtlasData.zones.find((z) => z.id === state.atlasZone);
+      if (zObj2) state.europeMap?.flyTo(zObj2.center, zObj2.zoom, { duration: 0.6 });
+      $("#mobile-atlas-france-pill")?.classList.toggle("active", state.atlasZone === "France");
+      renderAtlasFilters();
+      renderAtlasMarkers();
+      renderEuropeDrawerDefault();
+    });
+  });
+  drawer.querySelectorAll("[data-mtype]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.atlasType = btn.dataset.mtype;
+      renderAtlasFilters();
+      renderAtlasMarkers();
+      renderEuropeDrawerDefault();
+    });
+  });
   $("#btn-jump-paris")?.addEventListener("click", () => switchView("paris"));
   $("#btn-quick-france")?.addEventListener("click", () => {
     state.atlasZone = "France";
@@ -643,6 +708,22 @@ function setupParisControls() {
     state.parisFilters.arr = e.target.value;
     renderParisView();
   });
+
+  // Mobile floating map controls (Google Maps style)
+  $("#mobile-paris-search-pill")?.addEventListener("click", () => {
+    $("#paris-detail-card")?.classList.add("hidden");
+    $("#paris-controls-panel")?.classList.add("sheet-open");
+  });
+  $("#close-paris-sheet-btn")?.addEventListener("click", () => {
+    $("#paris-controls-panel")?.classList.remove("sheet-open");
+  });
+  $("#mobile-paris-gems-pill")?.addEventListener("click", () => {
+    state.parisFilters.gemsOnly = !state.parisFilters.gemsOnly;
+    if ($("#paris-gems-only")) $("#paris-gems-only").checked = state.parisFilters.gemsOnly;
+    $("#paris-gems-toggle-wrap")?.classList.toggle("active", state.parisFilters.gemsOnly);
+    $("#mobile-paris-gems-pill")?.classList.toggle("active", state.parisFilters.gemsOnly);
+    renderParisView();
+  });
 }
 
 function initParisMapIfNeeded() {
@@ -656,6 +737,9 @@ function initParisMapIfNeeded() {
     wheelDebounceTime: 85,
     zoomSnap: 0.5,
     zoomDelta: 0.5,
+  });
+  state.parisMap.on("click", () => {
+    $("#paris-detail-card")?.classList.add("hidden");
   });
   updateParisTiles();
   renderParisView();
@@ -698,6 +782,9 @@ function renderParisView() {
   const list = getFilteredParisPlaces();
   const gemsCount = list.filter((p) => p.hidden_gem).length;
   $("#paris-count-label").textContent = `${list.length} lieu${list.length > 1 ? "x" : ""} affiché${list.length > 1 ? "s" : ""} (dont ${gemsCount} pépite${gemsCount > 1 ? "s" : ""} discrète${gemsCount > 1 ? "s" : ""}) · Base 100% statique`;
+  const mLabel = $("#mobile-paris-search-label");
+  if (mLabel) mLabel.textContent = state.parisFilters.gemsOnly ? `Pépites (${list.length})` : `Rechercher (${list.length} lieux)`;
+  $("#mobile-paris-gems-pill")?.classList.toggle("active", state.parisFilters.gemsOnly);
 
   const listEl = $("#paris-list");
   if (!list.length) {
@@ -728,7 +815,10 @@ function renderParisView() {
     listEl.querySelectorAll("[data-paris-id]").forEach((el) => {
       el.addEventListener("click", () => {
         const place = state.paris.places.find((x) => x.id === Number(el.dataset.parisId));
-        if (place) selectParisPlace(place, true);
+        if (place) {
+          $("#paris-controls-panel")?.classList.remove("sheet-open");
+          selectParisPlace(place, true);
+        }
       });
     });
   }
@@ -749,7 +839,10 @@ function renderParisView() {
         fillOpacity: 0.9,
       }).addTo(state.parisMap);
       m.bindTooltip(`<strong>${esc(p.name)}</strong><br>★ ${p.rating.toFixed(1)} (${fmtNum(p.reviews)} avis)${p.hidden_gem ? " · 💎 Pépite" : ""}`);
-      m.on("click", () => selectParisPlace(p, false));
+      m.on("click", (ev) => {
+        L.DomEvent.stopPropagation(ev);
+        selectParisPlace(p, false);
+      });
       state.parisMarkers.push(m);
     });
   }
@@ -765,6 +858,7 @@ function selectParisPlace(place, fly) {
   const card = $("#paris-detail-card");
   card.classList.remove("hidden");
   card.innerHTML = `
+    <div class="sheet-handle mobile-only" style="margin:0 auto 10px;"></div>
     <div class="paris-detail-head">
       <div>
         <div class="drawer-kicker">${place.arrondissement === 1 ? "Paris 1er" : "Paris " + place.arrondissement + "e"} · ${esc(place.category)}</div>
@@ -781,10 +875,9 @@ function selectParisPlace(place, fly) {
     <p style="font-size:12px; color:var(--text-dim); margin-top:6px;">📍 ${esc(place.address)}</p>
     <div class="paris-detail-actions">
       <a class="btn-accent" href="${esc(place.maps_url)}" target="_blank" rel="noopener">↗ Google Maps</a>
-      <button class="btn-fav ${saved ? "saved" : ""}" id="btn-fav-paris">${saved ? "★ Enregistré" : "☆ Favori"}</button>
-      <button class="btn-ghost" id="btn-ask-paris-gemini">✨ Poser une question</button>
+      <button class="btn-ghost" id="btn-ask-paris-gemini">✨ Histoire &amp; Gemini</button>
+      <button class="btn-fav ${saved ? "saved" : ""}" id="btn-fav-paris">${saved ? "★" : "☆"} Favori</button>
     </div>
-    <div id="paris-gemini-status" class="deepdive-gemini-status" style="margin-top:6px;"></div>
   `;
   $("#close-paris-detail").addEventListener("click", () => card.classList.add("hidden"));
   $("#btn-fav-paris").addEventListener("click", () => {
@@ -792,8 +885,24 @@ function selectParisPlace(place, fly) {
     selectParisPlace(place, false);
   });
   $("#btn-ask-paris-gemini")?.addEventListener("click", () => {
-    const prompt = `Que faut-il absolument voir, savoir et remarquer si je visite « ${place.name} » (${place.address}, Paris ${place.arrondissement}e) ? Donne-moi ses secrets, œuvres cachées et anecdotes vraies.`;
-    triggerGeminiAsk(prompt, $("#paris-gemini-status"), true);
+    openDeepDive(
+      place.name,
+      `⛪ PARIS SACRÉ · ${place.arrondissement === 1 ? "1er" : place.arrondissement + "e"} ARR. (${place.category})`,
+      {
+        story_paragraphs: [place.description, `Adresse : ${place.address} · Style : ${place.style}.`],
+        mystic_vs_intellect: `Note moyenne : ★ ${place.rating.toFixed(1)} / 5 (${fmtNum(place.reviews)} avis)${place.hidden_gem ? " — Pépite discrète hors foules touristiques !" : ""}`,
+      },
+      place.hidden_gem ? "#4ecdc4" : "#d99b43",
+      {
+        metaTags: [`📍 ${place.address}`, `🏛 ${place.style}`, `★ ${place.rating.toFixed(1)}`],
+        takeawayLabel: "📍 Repère pratique :",
+        sampleQuestions: [
+          `Quels secrets, tableaux ou détails cachés faut-il absolument repérer en visitant ${place.name} ?`,
+          `Raconte-moi l'histoire insolite et les anecdotes vraies de ${place.name} à Paris`,
+          `Qu'y a-t-il de chouette à voir juste à côté de ${place.name} dans le ${place.arrondissement === 1 ? "1er" : place.arrondissement + "e"} arrondissement ?`,
+        ],
+      }
+    );
   });
 }
 
@@ -3710,7 +3819,19 @@ function runGlobalSearch(raw) {
   const q = raw.trim().toLowerCase();
   const resEl = $("#global-search-results");
   if (!q) {
-    resEl.innerHTML = `<p class="muted" style="padding:12px;">Tapez un mot-clé : <em>Socrate, Diogène, Spinoza, Montaigne, Nietzsche, Camus, Énoch, Cathares, Tarot, Saint-Éphrem…</em></p>`;
+    resEl.innerHTML = `
+      <p class="muted" style="padding:10px 4px;">Tapez un mot-clé : <em>Socrate, Diogène, Spinoza, Assise, Blavatsky, Brésil, Énoch, Apocalypse, Cluny, Tarot…</em></p>
+      <div class="search-gemini-cta" id="btn-search-open-gemini">
+        <div>
+          <div class="search-res-title">✨ Poser n'importe quelle question libre à Gemini</div>
+          <div class="search-res-sub">Tapez une question ci-dessus ou ouvrez directement Gemini sur la foi, la philosophie ou l'ésotérisme</div>
+        </div>
+        <span class="tag star">↗ Gemini</span>
+      </div>
+    `;
+    $("#btn-search-open-gemini")?.addEventListener("click", () => {
+      window.open("https://gemini.google.com/app", "_blank", "noopener");
+    });
     return;
   }
 
@@ -3797,25 +3918,43 @@ function runGlobalSearch(raw) {
     }
   });
 
+  const geminiFooter = `
+    <div class="search-gemini-cta" id="btn-search-ask-gemini">
+      <div>
+        <div class="search-res-title">✨ Poser « ${esc(raw)} » à Gemini</div>
+        <div class="search-res-sub">Copie la question et ouvre Gemini pour explorer plus loin</div>
+      </div>
+      <span class="tag star">↗ Gemini</span>
+    </div>
+  `;
+
   if (!hits.length) {
-    resEl.innerHTML = `<p class="muted" style="padding:12px;">Aucun résultat pour « ${esc(raw)} ».</p>`;
+    resEl.innerHTML = `<p class="muted" style="padding:10px 4px;">Aucun résultat local pour « ${esc(raw)} ».</p>${geminiFooter}`;
+    $("#btn-search-ask-gemini")?.addEventListener("click", () => {
+      triggerGeminiAsk(`Explique-moi de façon vivante, claire et avec des anecdotes vraies ce sujet lié à l'histoire européenne, la philosophie, les religions ou l'ésotérisme : ${raw}`, null, true);
+    });
     return;
   }
 
-  resEl.innerHTML = hits
-    .slice(0, 28)
-    .map(
-      (h, idx) => `
-      <div class="search-res-item" data-hit-idx="${idx}">
-        <div>
-          <div class="search-res-title">${esc(h.title)}</div>
-          <div class="search-res-sub">${esc(h.sub)}</div>
+  resEl.innerHTML =
+    hits
+      .slice(0, 24)
+      .map(
+        (h, idx) => `
+        <div class="search-res-item" data-hit-idx="${idx}">
+          <div>
+            <div class="search-res-title">${esc(h.title)}</div>
+            <div class="search-res-sub">${esc(h.sub)}</div>
+          </div>
+          <span class="tag">${esc(h.badge)}</span>
         </div>
-        <span class="tag">${esc(h.badge)}</span>
-      </div>
-    `
-    )
-    .join("");
+      `
+      )
+      .join("") + geminiFooter;
+
+  $("#btn-search-ask-gemini")?.addEventListener("click", () => {
+    triggerGeminiAsk(`À propos de « ${raw} » (histoire européenne, philosophie, religions ou ésotérisme) : raconte-moi l'essentiel, les coulisses et les anecdotes marquantes de façon vivante et sans jargon.`, null, true);
+  });
 
   resEl.querySelectorAll("[data-hit-idx]").forEach((el) => {
     el.addEventListener("click", () => {

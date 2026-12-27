@@ -143,9 +143,20 @@
               </div>
             </div>
             <div id="europe-map"></div>
+            <div class="map-floating-bar mobile-only">
+              <button id="mobile-atlas-search-pill" class="map-float-pill main">
+                <span>⌕</span>
+                <span>Rechercher un lieu, abbaye…</span>
+              </button>
+              <button id="mobile-atlas-france-pill" class="map-float-pill">🇫🇷 France</button>
+            </div>
           </div>
 
           <aside class="atlas-drawer" id="atlas-drawer">
+            <div class="sheet-drag-bar mobile-only">
+              <span class="sheet-handle"></span>
+              <button id="close-atlas-sheet-btn" class="icon-btn" aria-label="Fermer">✕</button>
+            </div>
             <div id="atlas-drawer-content"></div>
           </aside>
         </div>
@@ -154,7 +165,11 @@
       <!-- VIEW 2: PARIS SACRÉ (DEFAULT HOME) -->
       <section id="view-paris" class="view active">
         <div class="paris-layout">
-          <div class="paris-controls-panel">
+          <div class="paris-controls-panel" id="paris-controls-panel">
+            <div class="sheet-drag-bar mobile-only">
+              <span class="sheet-handle"></span>
+              <button id="close-paris-sheet-btn" class="icon-btn" aria-label="Fermer">✕</button>
+            </div>
             <div class="paris-header">
               <div>
                 <h2>Paris Sacré — Lieux de Culte &amp; Pépites</h2>
@@ -201,6 +216,13 @@
 
           <div class="paris-map-stage">
             <div id="paris-map"></div>
+            <div class="map-floating-bar mobile-only">
+              <button id="mobile-paris-search-pill" class="map-float-pill main">
+                <span>⌕</span>
+                <span id="mobile-paris-search-label">Rechercher (89 lieux)</span>
+              </button>
+              <button id="mobile-paris-gems-pill" class="map-float-pill">💎 Pépites</button>
+            </div>
             <div id="paris-detail-card" class="paris-detail-card hidden"></div>
           </div>
         </div>
