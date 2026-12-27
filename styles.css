@@ -1663,6 +1663,8 @@ html, body {
 }
 .philo-tile {
   position: relative;
+  min-width: 0;
+  max-width: 100%;
   background:
     radial-gradient(120% 80% at 100% 0%, color-mix(in srgb, var(--tile-color) 11%, transparent) 0%, transparent 62%),
     var(--bg-panel);
@@ -1691,6 +1693,7 @@ html, body {
   display: flex;
   align-items: center;
   gap: 11px;
+  min-width: 0;
 }
 .philo-monogram {
   width: 40px;
@@ -1735,6 +1738,7 @@ html, body {
   line-height: 1.12;
   color: var(--text);
   margin-top: 2px;
+  overflow-wrap: break-word;
 }
 .philo-tile-school {
   font-size: 11px;
@@ -1742,11 +1746,13 @@ html, body {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--text-dim);
+  overflow-wrap: break-word;
 }
 .philo-tile-tagline {
   font-size: 13px;
   color: var(--text);
   line-height: 1.45;
+  overflow-wrap: break-word;
 }
 .philo-tile-quote {
   font-family: var(--font-reading);
@@ -1756,6 +1762,7 @@ html, body {
   border-left: 2px solid color-mix(in srgb, var(--tile-color) 55%, transparent);
   padding: 3px 0 3px 9px;
   line-height: 1.4;
+  overflow-wrap: break-word;
 }
 .philo-tile-foot {
   margin-top: auto;
@@ -2035,7 +2042,349 @@ html, body {
   line-height: 1.45;
 }
 
-/* Vintage 1701 Tarot de Marseille Cards Gallery & Modal */
+/* Vintage 1701 Tarot de Marseille Cards Gallery, Animated Shuffle & 3D Flip Ritual */
+.tarot-ritual-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+}
+.tarot-mode-group,
+.tarot-action-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+.tarot-ritual-status {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+.tarot-ritual-status strong {
+  color: var(--accent);
+}
+.tarot-shuffle-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: 99px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(217, 155, 67, 0.35);
+  color: var(--accent);
+}
+
+/* Face-Down Interactive Deck Spread */
+.tarot-deck-area {
+  margin-top: 12px;
+  padding: 18px 14px 16px;
+  border-radius: 14px;
+  background:
+    radial-gradient(80% 90% at 50% 0%, rgba(217, 155, 67, 0.10) 0%, transparent 70%),
+    var(--bg-panel);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.tarot-deck-spread {
+  display: grid;
+  grid-template-columns: repeat(11, minmax(0, 1fr));
+  gap: 8px 6px;
+  align-items: center;
+  justify-items: center;
+  perspective: 900px;
+}
+.tarot-deck-card {
+  position: relative;
+  width: 100%;
+  max-width: 72px;
+  aspect-ratio: 3 / 5;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transform: rotate(calc(var(--tilt, 0) * 1deg));
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), filter 0.2s ease;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.tarot-deck-card:hover,
+.tarot-deck-card:focus-visible {
+  transform: translateY(-10px) scale(1.09) rotate(0deg);
+  z-index: 12;
+  filter: drop-shadow(0 10px 18px rgba(217, 155, 67, 0.38));
+}
+.tarot-deck-card:active {
+  transform: translateY(-4px) scale(0.97);
+}
+
+/* Ornate Vintage Marseille Card Back (pure CSS) */
+.tarot-card-back {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(217, 155, 67, 0.24) 0%, rgba(20, 24, 42, 0.92) 66%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(217, 155, 67, 0.08) 0px,
+      rgba(217, 155, 67, 0.08) 2px,
+      transparent 2px,
+      transparent 8px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(217, 155, 67, 0.08) 0px,
+      rgba(217, 155, 67, 0.08) 2px,
+      transparent 2px,
+      transparent 8px
+    ),
+    linear-gradient(155deg, #1b2240 0%, #121629 52%, #24192e 100%);
+  border: 1.5px solid rgba(217, 155, 67, 0.72);
+  box-shadow:
+    0 5px 14px rgba(0, 0, 0, 0.42),
+    inset 0 0 0 3px #121629,
+    inset 0 0 0 4px rgba(217, 155, 67, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.tarot-card-back::before,
+.tarot-card-back::after {
+  content: "✦";
+  position: absolute;
+  font-size: 8px;
+  color: rgba(217, 155, 67, 0.65);
+  line-height: 1;
+}
+.tarot-card-back::before { top: 6px; left: 6px; }
+.tarot-card-back::after { bottom: 6px; right: 6px; }
+.tarot-back-emblem {
+  width: 62%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid rgba(217, 155, 67, 0.55);
+  background: radial-gradient(circle, rgba(217, 155, 67, 0.22), transparent 72%);
+  display: grid;
+  place-items: center;
+  color: #f3c677;
+  font-size: 16px;
+  text-shadow: 0 0 8px rgba(217, 155, 67, 0.65);
+}
+.tarot-card-back.large {
+  border-radius: 11px;
+  border-width: 2px;
+  box-shadow:
+    0 10px 26px rgba(0, 0, 0, 0.48),
+    inset 0 0 0 5px #121629,
+    inset 0 0 0 6.5px rgba(217, 155, 67, 0.52);
+}
+.tarot-card-back.large::before { top: 10px; left: 10px; font-size: 11px; }
+.tarot-card-back.large::after { bottom: 10px; right: 10px; font-size: 11px; }
+.tarot-card-back.large .tarot-back-emblem {
+  width: 54%;
+  font-size: 28px;
+}
+.tarot-back-tap {
+  margin-top: 10px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #f3c677;
+  background: rgba(18, 22, 41, 0.85);
+  border: 1px solid rgba(217, 155, 67, 0.5);
+  padding: 3px 9px;
+  border-radius: 99px;
+  animation: tarotPulseHint 2s ease-in-out infinite;
+}
+@keyframes tarotPulseHint {
+  0%, 100% { transform: scale(1); opacity: 0.88; }
+  50% { transform: scale(1.05); opacity: 1; }
+}
+
+/* Shuffle Riffle Animation */
+.tarot-deck-spread.is-shuffling .tarot-deck-card {
+  animation: tarotRiffle 0.62s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+  animation-delay: calc(var(--stagger, 0) * 16ms);
+  pointer-events: none;
+}
+@keyframes tarotRiffle {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(calc(var(--tilt, 0) * 1deg)) scale(1);
+  }
+  28% {
+    transform: translate3d(calc(var(--dx, 0) * 1px), calc(var(--dy, 0) * 1px), 0) rotate(calc(var(--dir, 1) * 14deg)) scale(0.92);
+  }
+  58% {
+    transform: translate3d(calc(var(--dx, 0) * -0.55px), -8px, 0) rotate(calc(var(--dir, 1) * -10deg)) scale(1.04);
+    filter: drop-shadow(0 6px 14px rgba(217, 155, 67, 0.45));
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(calc(var(--tilt, 0) * 1deg)) scale(1);
+  }
+}
+
+/* Picked Slots & 3D Flip Reveal */
+.tarot-slots-grid {
+  margin-top: 16px;
+  display: grid;
+  gap: 14px;
+  align-items: start;
+}
+.tarot-slots-grid.mode-1 {
+  grid-template-columns: minmax(0, 260px);
+  justify-content: center;
+}
+.tarot-slots-grid.mode-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.tarot-slots-grid.mode-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.tarot-slot-item {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+.tarot-slot-empty {
+  width: 100%;
+  max-width: 178px;
+  aspect-ratio: 3 / 5.2;
+  border-radius: 12px;
+  border: 1.5px dashed rgba(217, 155, 67, 0.38);
+  background: rgba(217, 155, 67, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px;
+  color: var(--text-dim);
+  font-size: 12px;
+}
+.tarot-slot-empty.is-next {
+  border-color: var(--accent);
+  background: rgba(217, 155, 67, 0.09);
+  color: var(--accent);
+}
+.tarot-slot-empty-num {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.tarot-flip-card {
+  width: 100%;
+  max-width: 178px;
+  aspect-ratio: 3 / 5.2;
+  perspective: 1100px;
+  cursor: pointer;
+  animation: tarotCardDeal 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+@keyframes tarotCardDeal {
+  from { opacity: 0; transform: translateY(-22px) scale(0.88); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.tarot-flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.tarot-flip-card.is-flipped .tarot-flip-inner {
+  transform: rotateY(180deg);
+}
+.tarot-flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.tarot-flip-front {
+  transform: rotateY(180deg);
+  background: #1d1a14;
+  border: 2px solid var(--accent);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+.tarot-flip-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.tarot-slot-caption {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+.tarot-slot-caption h4 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 1.12;
+  color: var(--text);
+}
+.tarot-slot-caption p {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+.tarot-slot-mini-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 3px;
+}
+.tarot-mini-btn {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: 99px;
+  border: 1px solid rgba(217, 155, 67, 0.4);
+  background: var(--accent-soft);
+  color: var(--accent);
+  cursor: pointer;
+}
+.tarot-mini-btn.subtle {
+  border-color: var(--border);
+  background: var(--bg-panel);
+  color: var(--text-muted);
+}
+.tarot-reveal-footer {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
 .tarot-draw-stage.tarot-draw-5 {
   grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
 }
@@ -2181,6 +2530,7 @@ html, body {
 
   html, body {
     height: 100dvh;
+    max-width: 100vw;
     overflow: hidden;
   }
 
@@ -2212,11 +2562,18 @@ html, body {
     z-index: 1250;
   }
   .app-shell {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 100vw;
     height: 100dvh;
     padding-top: calc(50px + env(safe-area-inset-top));
+    overflow-x: hidden;
   }
   .main-stage {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
     height: calc(100dvh - 50px - env(safe-area-inset-top));
   }
   .sidebar {
@@ -2426,6 +2783,9 @@ html, body {
   /* ======== 2. FULL-SCREEN SCROLLING TILES FOR ALL CONTENT VIEWS ======== */
   .view:not(#view-paris):not(#view-atlas) {
     overflow-y: auto;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
     -webkit-overflow-scrolling: touch;
     display: none;
   }
@@ -2437,10 +2797,14 @@ html, body {
     gap: 10px;
     background: var(--bg);
     border-bottom: 1px solid var(--border);
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
   }
   .view:not(#view-paris):not(#view-atlas) .view-header h2 {
     font-size: 23px;
     line-height: 1.15;
+    overflow-wrap: break-word;
   }
   .view:not(#view-paris):not(#view-atlas) .view-header p {
     display: none;
@@ -2450,6 +2814,8 @@ html, body {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     width: 100%;
+    max-width: 100%;
+    min-width: 0;
     padding-bottom: 2px;
     scrollbar-width: none;
   }
@@ -2476,21 +2842,36 @@ html, body {
     overflow: visible;
     height: auto;
     flex: none;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
   }
   .scroll-stage,
   .symbols-stage,
   .favorites-stage {
-    overflow: visible;
+    overflow-y: visible;
+    overflow-x: hidden;
     height: auto;
     flex: none;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     padding: 14px 14px calc(36px + env(safe-area-inset-bottom));
   }
-  .philo-tiles-stage {
-    gap: 22px;
+  .philo-tiles-stage,
+  .philo-era-section {
+    gap: 20px;
+    min-width: 0;
+    max-width: 100%;
+  }
+  .philo-era-section {
+    gap: 12px;
   }
   .philo-era-header {
     gap: 10px;
     padding-bottom: 8px;
+    min-width: 0;
+    max-width: 100%;
   }
   .philo-era-num {
     width: 34px;
@@ -2499,35 +2880,140 @@ html, body {
   }
   .philo-era-title-row h3 {
     font-size: 21px;
+    overflow-wrap: break-word;
   }
   .philo-era-sub {
     display: none;
   }
-  .philo-tiles-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
+
+  /* Strict minmax(0, 1fr) on ALL mobile grids so NO card ever overflows iPhone width! */
+  .philo-tiles-grid,
   .epopee-grid,
-  .apo-grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
+  .apo-grid,
+  .cards-grid,
+  .flip-grid,
+  .bio-timeline-strip,
   .compare-row,
-  .duel-row {
-    grid-template-columns: 1fr;
-  }
+  .duel-row,
   .apo-vs,
   .quiz-tf-btns,
-  .quiz-choices {
-    grid-template-columns: 1fr;
+  .quiz-choices,
+  .debate-arena,
+  .deepdive-tarot-hero,
+  .criteria-list,
+  .books-overview-grid,
+  .tarot-draw-stage,
+  .tarot-draw-stage.tarot-draw-5 {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .philo-tile,
+  .epopee-card,
+  .apo-card,
+  .sym-card,
+  .dossier-hero-banner,
+  .bio-step,
+  .interactive-box,
+  .intro-banner,
+  .debate-fighter,
+  .debate-fighter-card,
+  .duel-card {
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+  }
+  .philo-tile {
+    padding: 14px 14px 12px;
+  }
+  .philo-tile-place {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
+  }
+  .philo-tile-name {
+    font-size: 21px;
+  }
+  .philo-tile-foot {
+    gap: 8px;
+    min-width: 0;
+  }
+  .dossier-hero-banner {
+    padding: 15px 14px;
+  }
+  .dossier-hero-banner h3 {
+    font-size: 22px;
+    overflow-wrap: break-word;
+  }
+  .interactive-box {
+    padding: 15px 14px;
+  }
+  .interactive-box h3 {
+    font-size: 21px;
+  }
+  .num-input-row {
+    flex-direction: column;
+    max-width: 100%;
+  }
+
+  /* Mobile Animated Tarot Ritual Layout */
+  .tarot-deck-area {
+    padding: 12px 8px 10px;
+  }
+  .tarot-deck-spread {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 6px 5px;
+  }
+  .tarot-deck-card {
+    max-width: 56px;
+  }
+  .tarot-back-emblem {
+    font-size: 13px;
+  }
+  .tarot-slots-grid.mode-1 {
+    grid-template-columns: minmax(0, 210px);
+  }
+  .tarot-slots-grid.mode-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .tarot-slots-grid.mode-3 .tarot-slot-label {
+    font-size: 9.5px;
+    letter-spacing: 0.02em;
+  }
+  .tarot-slots-grid.mode-3 .tarot-slot-caption h4 {
+    font-size: 15px;
+  }
+  .tarot-slots-grid.mode-3 .tarot-slot-caption p {
+    display: none;
+  }
+  .tarot-slots-grid.mode-3 .tarot-back-tap {
+    font-size: 9px;
+    padding: 2px 5px;
+  }
+  .tarot-slots-grid.mode-3 .tarot-card-back.large .tarot-back-emblem {
+    font-size: 20px;
+  }
+  .tarot-slots-grid.mode-5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .tarot-slots-grid.mode-5 .tarot-slot-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    max-width: 175px;
+    justify-self: center;
+    width: 100%;
+  }
+  .tarot-slots-grid.mode-5 .tarot-slot-caption p {
+    display: none;
   }
   .tarot-gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
   .tarot-gallery-card {
     padding: 9px;
     gap: 7px;
+    min-width: 0;
   }
   .tarot-gallery-info h3 {
     font-size: 17px;
@@ -2535,15 +3021,9 @@ html, body {
   .tarot-gallery-info p {
     display: none;
   }
-  .deepdive-tarot-hero {
-    grid-template-columns: 1fr;
-  }
   .deepdive-tarot-img-wrap {
     max-width: 190px;
     margin: 0 auto;
-  }
-  .debate-arena {
-    grid-template-columns: 1fr;
   }
   .debate-vs-badge {
     margin: 2px auto;

@@ -69,7 +69,10 @@ const state = {
   // Symbols / Tarot / Numerology
   symTab: "tarot",
   tarotDrawMode: 3,
-  tarotDraw: [],
+  tarotDeck: [],
+  tarotPicked: [],
+  tarotShuffleCount: 0,
+  tarotShuffling: false,
   // Quiz
   quizMode: "tf",
   quizIndex: 0,
@@ -2767,15 +2770,347 @@ function setupSymbolsView() {
   renderSymbolsContent();
 }
 
-function drawTarotCards(count) {
-  const pool = [...(state.tarotData?.cards || state.symbols.tarot_marseille)];
-  for (let i = pool.length - 1; i > 0; i--) {
+function shuffleList(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [pool[i], pool[j]] = [pool[j], pool[i]];
+    [copy[i], copy[j]] = [copy[j], copy[i]];
   }
-  state.tarotDrawMode = count;
-  state.tarotDraw = pool.slice(0, count);
-  renderSymbolsContent();
+  return copy;
+}
+
+function getTarotSlotLabels(mode) {
+  if (mode === 1) return ["✨ Éclair du moment"];
+  if (mode === 5) return ["1 · Forces", "2 · Défi", "3 · Conseil", "4 · Résultat", "5 · Synthèse"];
+  return ["⏮ Passé", "🎯 Présent", "🌅 Horizon"];
+}
+
+function ensureTarotDeck() {
+  const allCards = state.tarotData?.cards || state.symbols?.tarot_marseille || [];
+  if (!state.tarotDeck.length && !state.tarotPicked.length && allCards.length) {
+    state.tarotDeck = shuffleList(allCards);
+    state.tarotShuffleCount = 1;
+  }
+}
+
+function resetTarotRitual(newMode, animateShuffle = true) {
+  const allCards = state.tarotData?.cards || state.symbols?.tarot_marseille || [];
+  if (newMode) state.tarotDrawMode = newMode;
+  state.tarotPicked = [];
+  state.tarotDeck = shuffleList(allCards);
+  state.tarotShuffleCount = 1;
+  state.tarotShuffling = false;
+  renderTarotWorkshop();
+  if (animateShuffle) {
+    requestAnimationFrame(() => playTarotShuffleAnimation(false));
+  }
+}
+
+function setTarotMode(newMode) {
+  if (newMode === state.tarotDrawMode && state.tarotPicked.length < newMode) return;
+  if (state.tarotPicked.length > 0 && state.tarotPicked.length < newMode) {
+    state.tarotDrawMode = newMode;
+    renderTarotWorkshop();
+  } else {
+    resetTarotRitual(newMode, true);
+  }
+}
+
+function playTarotShuffleAnimation(reshuffleDeck = true) {
+  const spread = $("#tarot-deck-spread");
+  if (!spread || state.tarotShuffling || !state.tarotDeck.length) return;
+  state.tarotShuffling = true;
+
+  if (reshuffleDeck) {
+    state.tarotDeck = shuffleList(state.tarotDeck);
+    state.tarotShuffleCount += 1;
+  }
+
+  const cards = Array.from(spread.querySelectorAll(".tarot-deck-card"));
+  cards.forEach((c, idx) => {
+    const dir = idx % 2 === 0 ? -1 : 1;
+    const dx = dir * (16 + Math.floor(Math.random() * 24));
+    const dy = (Math.random() > 0.5 ? -1 : 1) * (6 + Math.floor(Math.random() * 14));
+    c.style.setProperty("--dir", String(dir));
+    c.style.setProperty("--dx", String(dx));
+    c.style.setProperty("--dy", String(dy));
+    c.style.setProperty("--stagger", String(idx % 11));
+  });
+
+  spread.classList.remove("is-shuffling");
+  void spread.offsetWidth;
+  spread.classList.add("is-shuffling");
+
+  const badge = $("#tarot-shuffle-badge");
+  if (badge) {
+    badge.textContent = `🔀 Mélangé ${state.tarotShuffleCount}× · ${state.tarotDeck.length} cartes`;
+  }
+
+  setTimeout(() => {
+    spread.classList.remove("is-shuffling");
+    state.tarotShuffling = false;
+  }, 660);
+}
+
+function pickTarotCardAt(deckIdx) {
+  if (state.tarotShuffling) return;
+  if (state.tarotPicked.length >= state.tarotDrawMode) return;
+  if (deckIdx < 0 || deckIdx >= state.tarotDeck.length) return;
+
+  const [card] = state.tarotDeck.splice(deckIdx, 1);
+  state.tarotPicked.push({ card, flipped: false });
+  renderTarotWorkshop();
+}
+
+function quickDrawRemainingTarot() {
+  if (state.tarotShuffling) return;
+  const need = state.tarotDrawMode - state.tarotPicked.length;
+  if (need <= 0) return;
+  state.tarotDeck = shuffleList(state.tarotDeck);
+  for (let i = 0; i < need && state.tarotDeck.length; i++) {
+    const [card] = state.tarotDeck.splice(0, 1);
+    state.tarotPicked.push({ card, flipped: false });
+  }
+  renderTarotWorkshop();
+  setTimeout(() => flipAllPickedTarot(), 180);
+}
+
+function updateTarotSlotCaptionDOM(slotIdx) {
+  const item = state.tarotPicked[slotIdx];
+  const cap = $(`#tarot-slot-cap-${slotIdx}`);
+  if (!item || !cap) return;
+  if (item.flipped) {
+    const c = item.card;
+    cap.innerHTML = `
+      <div class="sym-num">Arcane ${esc(c.num)}</div>
+      <h4>${esc(c.name)}</h4>
+      <p>${esc(c.archetype)}</p>
+      <div class="tarot-slot-mini-actions">
+        <button class="tarot-mini-btn" data-slot-detail="${slotIdx}">👁 Détails</button>
+        <button class="tarot-mini-btn subtle" data-slot-hide="${slotIdx}">↺ Cacher</button>
+      </div>
+    `;
+    cap.querySelector(`[data-slot-detail="${slotIdx}"]`)?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      openTarotCardModal(c);
+    });
+    cap.querySelector(`[data-slot-hide="${slotIdx}"]`)?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleTarotSlotFlip(slotIdx, false);
+    });
+  } else {
+    cap.innerHTML = `<span class="muted" style="font-size:11.5px;">Touchez la carte pour la retourner</span>`;
+  }
+  syncTarotWorkshopButtons();
+}
+
+function toggleTarotSlotFlip(slotIdx, forceState) {
+  const item = state.tarotPicked[slotIdx];
+  if (!item) return;
+  const next = typeof forceState === "boolean" ? forceState : !item.flipped;
+  item.flipped = next;
+  const cardEl = $(`#tarot-flip-${slotIdx}`);
+  if (cardEl) {
+    cardEl.classList.toggle("is-flipped", next);
+  }
+  updateTarotSlotCaptionDOM(slotIdx);
+}
+
+function flipAllPickedTarot() {
+  let delay = 0;
+  state.tarotPicked.forEach((item, idx) => {
+    if (!item.flipped) {
+      setTimeout(() => toggleTarotSlotFlip(idx, true), delay);
+      delay += 170;
+    }
+  });
+}
+
+function syncTarotWorkshopButtons() {
+  const hasUnflipped = state.tarotPicked.some((p) => !p.flipped);
+  const flipAllBtn = $("#btn-tarot-flip-all");
+  if (flipAllBtn) {
+    flipAllBtn.classList.toggle("hidden", !hasUnflipped);
+  }
+  const revealedCount = state.tarotPicked.filter((p) => p.flipped).length;
+  const footer = $("#tarot-reveal-footer");
+  if (footer) {
+    footer.classList.toggle("hidden", revealedCount === 0);
+  }
+}
+
+function renderTarotWorkshop() {
+  const host = $("#tarot-workshop-host");
+  if (!host || !state.tarotData) return;
+  ensureTarotDeck();
+
+  const mode = state.tarotDrawMode;
+  const slotLabels = getTarotSlotLabels(mode);
+  const pickedCount = state.tarotPicked.length;
+  const remainingToPick = Math.max(0, mode - pickedCount);
+  const hasUnflipped = state.tarotPicked.some((p) => !p.flipped);
+  const revealedCount = state.tarotPicked.filter((p) => p.flipped).length;
+
+  let statusMsg = "";
+  if (remainingToPick > 0) {
+    statusMsg =
+      pickedCount === 0
+        ? `Mélangez autant de fois que vous voulez, puis touchez <strong>${mode} carte${mode > 1 ? "s" : ""}</strong> face cachée.`
+        : `Encore <strong>${remainingToPick} carte${remainingToPick > 1 ? "s" : ""}</strong> à tirer — vous pouvez continuer à mélanger avant la suivante ! (${pickedCount}/${mode})`;
+  } else if (hasUnflipped) {
+    statusMsg = `Vos <strong>${mode} carte${mode > 1 ? "s" : ""}</strong> sont en place — touchez chaque dos pour la retourner en 3D !`;
+  } else {
+    statusMsg = `Tirage complet (${mode}/${mode}) · Touchez une carte pour lire ses codes Camoin ou demandez l'analyse à Gemini.`;
+  }
+
+  host.innerHTML = `
+    <div class="interactive-box-head">
+      <div>
+        <div class="drawer-kicker">RITUEL INTERACTIF · TAROT DE MARSEILLE (JEAN DODAL, 1701)</div>
+        <h3>Mélangez, Tirez &amp; Retournez les Arcanes</h3>
+        <p class="muted">Les 22 arcanes sont posés face cachée : mélangez autant de fois que vous voulez, choisissez 1, 3 ou 5 cartes, puis retournez-les !</p>
+      </div>
+    </div>
+
+    <div class="tarot-ritual-bar">
+      <div class="tarot-mode-group">
+        <button class="pill ${mode === 1 ? "active" : ""}" data-tarot-mode="1">🃏 1 carte</button>
+        <button class="pill ${mode === 3 ? "active" : ""}" data-tarot-mode="3">✨ 3 cartes</button>
+        <button class="pill ${mode === 5 ? "active" : ""}" data-tarot-mode="5">✚ Croix (5)</button>
+      </div>
+      <div class="tarot-action-group">
+        ${
+          remainingToPick > 0
+            ? `<button class="btn-accent" id="btn-tarot-shuffle">🔀 Mélanger</button>
+               <button class="btn-ghost" id="btn-tarot-quick">⚡ Tirer le reste</button>`
+            : ""
+        }
+        <button class="btn-accent ${hasUnflipped ? "" : "hidden"}" id="btn-tarot-flip-all">👁 Tout retourner</button>
+        ${
+          pickedCount > 0
+            ? `<button class="btn-ghost" id="btn-tarot-reset">↻ Recommencer</button>`
+            : ""
+        }
+      </div>
+    </div>
+
+    <div class="tarot-ritual-status">
+      <span>${statusMsg}</span>
+      <span class="tarot-shuffle-badge" id="tarot-shuffle-badge">🔀 Mélangé ${state.tarotShuffleCount}× · ${state.tarotDeck.length} cartes</span>
+    </div>
+
+    ${
+      remainingToPick > 0
+        ? `<div class="tarot-deck-area">
+            <div class="tarot-deck-spread" id="tarot-deck-spread">
+              ${state.tarotDeck
+                .map((_, idx) => {
+                  const tilt = ((idx % 5) - 2) * 1.4;
+                  return `
+                  <button class="tarot-deck-card" data-deck-idx="${idx}" style="--tilt:${tilt}" aria-label="Tirer une carte face cachée">
+                    <div class="tarot-card-back">
+                      <div class="tarot-back-emblem">✦</div>
+                    </div>
+                  </button>
+                `;
+                })
+                .join("")}
+            </div>
+          </div>`
+        : ""
+    }
+
+    <div class="tarot-slots-grid mode-${mode}">
+      ${slotLabels
+        .map((label, idx) => {
+          const picked = state.tarotPicked[idx];
+          if (!picked) {
+            const isNext = idx === pickedCount;
+            return `
+              <div class="tarot-slot-item">
+                <div class="tarot-slot-label">${label}</div>
+                <div class="tarot-slot-empty ${isNext ? "is-next" : ""}">
+                  <div class="tarot-slot-empty-num">${idx + 1}</div>
+                  <span>${isNext ? "Touchez un dos ci-dessus" : "En attente"}</span>
+                </div>
+              </div>
+            `;
+          }
+          const c = picked.card;
+          return `
+            <div class="tarot-slot-item">
+              <div class="tarot-slot-label">${label}</div>
+              <div class="tarot-flip-card ${picked.flipped ? "is-flipped" : ""}" id="tarot-flip-${idx}" data-slot-idx="${idx}" tabindex="0" role="button" aria-label="${picked.flipped ? esc(c.name) : "Retourner la carte"}">
+                <div class="tarot-flip-inner">
+                  <div class="tarot-flip-face tarot-card-back large">
+                    <div class="tarot-back-emblem">✦</div>
+                    <div class="tarot-back-tap">Retourner</div>
+                  </div>
+                  <div class="tarot-flip-face tarot-flip-front">
+                    <img src="${esc(c.img)}" alt="${esc(c.name)}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
+                    <div class="tarot-img-fallback hidden">${esc(c.symbol)}</div>
+                  </div>
+                </div>
+              </div>
+              <div class="tarot-slot-caption" id="tarot-slot-cap-${idx}"></div>
+            </div>
+          `;
+        })
+        .join("")}
+    </div>
+
+    <div class="tarot-reveal-footer ${revealedCount === 0 ? "hidden" : ""}" id="tarot-reveal-footer">
+      <button class="btn-accent" id="btn-ask-draw-gemini">✨ Interpréter ce tirage avec Gemini (méthode Camoin) →</button>
+      <button class="btn-ghost" id="btn-tarot-reset-bottom">↻ Nouveau tirage</button>
+      <span id="tarot-draw-status" class="deepdive-gemini-status"></span>
+    </div>
+  `;
+
+  // Populate captions & wire mini buttons for any already-picked slots
+  state.tarotPicked.forEach((_, idx) => updateTarotSlotCaptionDOM(idx));
+
+  host.querySelectorAll("[data-tarot-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => setTarotMode(Number(btn.dataset.tarotMode)));
+  });
+  $("#btn-tarot-shuffle")?.addEventListener("click", () => playTarotShuffleAnimation(true));
+  $("#btn-tarot-quick")?.addEventListener("click", () => quickDrawRemainingTarot());
+  $("#btn-tarot-flip-all")?.addEventListener("click", () => flipAllPickedTarot());
+  $("#btn-tarot-reset")?.addEventListener("click", () => resetTarotRitual(state.tarotDrawMode, true));
+  $("#btn-tarot-reset-bottom")?.addEventListener("click", () => resetTarotRitual(state.tarotDrawMode, true));
+
+  host.querySelectorAll("[data-deck-idx]").forEach((btn) => {
+    btn.addEventListener("click", () => pickTarotCardAt(Number(btn.dataset.deckIdx)));
+  });
+
+  host.querySelectorAll("[data-slot-idx]").forEach((cardEl) => {
+    const idx = Number(cardEl.dataset.slotIdx);
+    const onTap = () => {
+      const item = state.tarotPicked[idx];
+      if (!item) return;
+      if (!item.flipped) {
+        toggleTarotSlotFlip(idx, true);
+      } else {
+        openTarotCardModal(item.card);
+      }
+    };
+    cardEl.addEventListener("click", onTap);
+    cardEl.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        onTap();
+      }
+    });
+  });
+
+  $("#btn-ask-draw-gemini")?.addEventListener("click", () => {
+    const revealed = state.tarotPicked
+      .map((item, i) => ({ item, label: slotLabels[i] || `Carte ${i + 1}` }))
+      .filter((x) => x.item.flipped);
+    if (!revealed.length) return;
+    const names = revealed.map((x) => `${x.label} : ${x.item.card.num} ${x.item.card.name}`).join(" | ");
+    const prompt = `Voici un tirage culturel du Tarot de Marseille : ${names}. Analyse-le selon l'approche psychologique et symbolique de Philippe Camoin & Alejandro Jodorowsky (Loi des Regards, dialogue entre les cartes, couleurs, piste de réflexion concrète — pas de voyance fataliste).`;
+    triggerGeminiAsk(prompt, $("#tarot-draw-status"), true);
+  });
 }
 
 function openTarotCardModal(card) {
@@ -2866,55 +3201,8 @@ function renderSymbolsContent() {
   const tarot = state.tarotData;
 
   if (state.symTab === "tarot" && tarot) {
-    const slotLabels =
-      state.tarotDrawMode === 1
-        ? ["✨ Éclair du moment"]
-        : state.tarotDrawMode === 5
-        ? ["1 · Pour (Forces)", "2 · Contre (Défi)", "3 · Conseil (Clé)", "4 · Résultat", "5 · Synthèse (Cœur)"]
-        : ["⏮ Passé / Racines", "🎯 Présent / Enjeu", "🌅 Horizon / Piste"];
-
     el.innerHTML = `
-      <div class="interactive-box">
-        <div class="interactive-box-head">
-          <div>
-            <div class="drawer-kicker">ATELIER LUDIQUE · TAROT DE MARSEILLE (JEAN DODAL, 1701)</div>
-            <h3>Tirage Découverte avec Vraies Cartes Historiques</h3>
-            <p class="muted">Pas de voyance : tirez 1, 3 ou 5 cartes (Croix) puis <strong>cliquez sur n'importe quelle carte</strong> pour lire ses codes cachés (méthode Camoin/Jodorowsky) et poser vos questions à Gemini !</p>
-          </div>
-          <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button class="btn-accent" id="btn-draw-1">🃏 1 carte</button>
-            <button class="btn-ghost" id="btn-draw-3">✨ 3 cartes</button>
-            <button class="btn-ghost" id="btn-draw-5">✚ Croix (5 cartes)</button>
-          </div>
-        </div>
-        ${
-          state.tarotDraw.length
-            ? `<div class="tarot-draw-stage ${state.tarotDrawMode === 5 ? "tarot-draw-5" : ""}">
-                ${state.tarotDraw
-                  .map(
-                    (c, i) => `
-                  <div class="tarot-drawn-card clickable-card" data-open-tarot="${esc(c.index)}">
-                    <div class="tarot-slot-label">${slotLabels[i] || ""}</div>
-                    <div class="tarot-card-frame drawn">
-                      <img src="${esc(c.img)}" alt="${esc(c.name)}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />
-                      <div class="tarot-img-fallback hidden">${esc(c.symbol)}</div>
-                    </div>
-                    <div class="sym-num">Arcane ${esc(c.num)}</div>
-                    <h4>${esc(c.name)}</h4>
-                    <p>${esc(c.archetype)}</p>
-                    <div class="tarot-card-cta">👁 Détails Camoin &amp; question →</div>
-                  </div>
-                `
-                  )
-                  .join("")}
-              </div>
-              <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
-                <button class="btn-accent" id="btn-ask-draw-gemini">✨ Faire interpréter ce tirage (méthode Camoin / Loi des Regards) par Gemini →</button>
-                <span id="tarot-draw-status" class="deepdive-gemini-status"></span>
-              </div>`
-            : `<div class="tarot-placeholder">Cliquez sur <strong>1 carte</strong>, <strong>3 cartes</strong> ou <strong>✚ Croix (5 cartes)</strong> pour lancer un tirage avec les vraies gravures de 1701.</div>`
-        }
-      </div>
+      <div class="interactive-box" id="tarot-workshop-host"></div>
 
       <div class="intro-banner">
         <strong>Les 22 Arcanes Majeurs — Gravures authentiques de 1701 (Jean Dodal, BnF) :</strong> ${esc(tarot.deck_credit)} <strong>Cliquez sur chaque carte</strong> pour agrandir l'image, décoder ses détails cachés et poser vos questions !
@@ -2943,14 +3231,7 @@ function renderSymbolsContent() {
       </div>
     `;
 
-    $("#btn-draw-1")?.addEventListener("click", () => drawTarotCards(1));
-    $("#btn-draw-3")?.addEventListener("click", () => drawTarotCards(3));
-    $("#btn-draw-5")?.addEventListener("click", () => drawTarotCards(5));
-    $("#btn-ask-draw-gemini")?.addEventListener("click", () => {
-      const names = state.tarotDraw.map((c, i) => `${slotLabels[i]} : ${c.num} ${c.name}`).join(" | ");
-      const prompt = `Voici un tirage culturel du Tarot de Marseille : ${names}. Analyse-le selon l'approche psychologique et symbolique de Philippe Camoin & Alejandro Jodorowsky (Loi des Regards, dialogue entre les cartes, couleurs, piste de réflexion concrète — pas de voyance fataliste).`;
-      triggerGeminiAsk(prompt, $("#tarot-draw-status"), true);
-    });
+    renderTarotWorkshop();
 
     el.querySelectorAll("[data-open-tarot]").forEach((cardEl) => {
       const open = () => {
