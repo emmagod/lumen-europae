@@ -1,0 +1,491 @@
+{
+  "deck_credit": "Cartes authentiques du Tarot de Marseille de Jean Dodal (Lyon, v. 1701–1715 · BnF / Gallica, domaine public) — l'un des jeux historiques majeurs étudiés par Philippe Camoin et Alejandro Jodorowsky.",
+  "history_chapters": [
+    {
+      "id": "tarot-renaissance",
+      "era": "1440 – 1500 · Italie du Nord",
+      "icon": "🏰",
+      "color": "#d99b43",
+      "title": "1. Né dans les palais de Milan & Ferrare (pas en Égypte !)",
+      "tagline": "Les « Trionfi » dorés à la feuille d'or de la famille Visconti-Sforza : un jeu de cartes aristocratique plein d'allégories !",
+      "story_paragraphs": [
+        "Contrairement à une légende tenace, aucun pharaon n'a jamais joué au Tarot ! Les plus anciennes cartes connues apparaissent vers 1440 en Italie du Nord (Milan, Ferrare, Bologne) à la cour des ducs Visconti-Sforza : on les appelait les « Carte da Trionfi » (cartes de triomphes — d'où le mot anglais « trump » !).",
+        "À l'origine, c'est un jeu de société raffiné (l'ancêtre direct du jeu de tarot français qu'on joue encore au café !) auquel on a ajouté 21 atouts illustrés + le Fou : des figures médiévales et humanistes (le Pape, l'Empereur, les 4 Vertus cardinales, la Roue de Fortune, le Jugement dernier).",
+        "Quand les armées françaises descendent en Italie autour de 1500, les soldats et imprimeurs rapportent le jeu à Lyon puis à Marseille, qui devient au XVIIe–XVIIIe siècle la grande capitale européenne de la gravure sur bois de cartes à jouer !"
+      ],
+      "juicy_facts": [
+        "Le jeu Visconti-Sforza (v. 1450) était peint à la main et doré à la feuille d'or véritable — il en reste 74 cartes conservées entre New York et Bergame !",
+        "Les 4 familles mineures (Bâtons, Coupes, Épées, Deniers) viennent directement des jeux de cartes mamelouks d'Égypte arrivés en Europe par Venise au XIVe siècle."
+      ],
+      "sample_questions": [
+        "Comment le jeu de cartes italien des Visconti-Sforza est-il devenu le Tarot de Marseille ?",
+        "Pourquoi y avait-il une « Papesse » sur un jeu de cartes en pleine Italie catholique du XVe siècle ?",
+        "Quel est le lien entre les 4 enseignes du Tarot (Bâtons, Coupes, Épées, Deniers) et nos cœurs/piques/carreaux/trèfles ?"
+      ]
+    },
+    {
+      "id": "tarot-marseille-age",
+      "era": "1701 – 1760 · Lyon & Marseille",
+      "icon": "🪵",
+      "color": "#60a5fa",
+      "title": "2. L'Âge d'or des Maîtres Cartiers : Noblet, Dodal & Nicolas Conver",
+      "tagline": "Gravées sur bois de poirier et coloriées au pochoir : les 4 couleurs primaires qui fixent le « code » du Tarot de Marseille",
+      "story_paragraphs": [
+        "Aux XVIIe et XVIIIe siècles, de grands ateliers de maîtres cartiers français fixent l'esthétique inimitable du Tarot de Marseille : Jean Noblet (Paris, v. 1650), Jean Dodal (Lyon, v. 1701 — les cartes authentiques affichées ici !), puis le mythique Nicolas Conver à Marseille en 1760.",
+        "Leur technique artisanale explique toute la magie visuelle du jeu : on grave les traits noirs sur des planches de bois de poirier, puis on applique les couleurs vives (jaune, rouge, bleu, vert, chair) à la main avec des pochoirs !",
+        "Ces ateliers marseillais (dont la Maison Camoin, héritière directe de la fabrique Conver de 1760 !) exportaient des dizaines de milliers de jeux dans toute la Méditerranée."
+      ],
+      "juicy_facts": [
+        "Les cartes que vous voyez ci-dessous sont les vrais scans haute résolution du jeu de Jean Dodal (1701) conservé à la Bibliothèque nationale de France (BnF) !",
+        "Le nom « Tarot de Marseille » n'a en réalité été popularisé qu'au XIXe–XXe siècle par les occultistes et Paul Marteau (Grimaud, 1930) pour désigner ce style traditionnel français."
+      ],
+      "sample_questions": [
+        "Quelle est la différence entre le Tarot de Jean Noblet (1650), Jean Dodal (1701) et Nicolas Conver (1760) ?",
+        "Comment fabriquait-on concrètement un jeu de Tarot de Marseille au XVIIIe siècle ?",
+        "Pourquoi Marseille et Lyon étaient-elles les capitales du Tarot en Europe ?"
+      ]
+    },
+    {
+      "id": "tarot-esoterisme",
+      "era": "1781 – 1910 · Paris & Londres",
+      "icon": "🔮",
+      "color": "#c084fc",
+      "title": "3. La Révolution Ésotérique : Court de Gébelin, Éliphas Lévi & Papus",
+      "tagline": "Comment un jeu de café est soudain devenu en 1781 le « Livre secret de Thot » et le miroir de la Kabbale !",
+      "story_paragraphs": [
+        "En 1781 à Paris, un érudit protestant nommé Antoine Court de Gébelin assiste chez des amis à une partie de Tarot — et a un choc fulgurant ! Persuadé de reconnaître des hiéroglyphes cachés, il publie un essai affirmant que les 22 atouts sont les dernières pages sauvées du « Livre de Thot » des prêtres de l'Égypte antique ! (C'était historiquement faux… mais génialement fécond !)",
+        "Au XIXe siècle, l'occultiste français Éliphas Lévi (1856) franchit le pas décisif : il relie les 22 Arcanes Majeurs aux 22 lettres de l'alphabet hébraïque et à l'Arbre de Vie de la Kabbale ! Suivent Etteilla (premier « tarologue » pro à Paris), Papus, Oswald Wirth, et à Londres la Golden Dawn (qui crée le célèbre Tarot Rider-Waite en 1909).",
+        "Au XXe siècle, le psychiatre suisse Carl Gustav Jung réconcilie tout le monde : peu importe l'Égypte, les 22 cartes sont des « archétypes universels » de l'inconscient humain !"
+      ],
+      "juicy_facts": [
+        "Le célèbre mot « Arcane » (du latin arcanum = secret) pour parler des cartes du Tarot n'a été inventé qu'en 1863 par Paul Christian !",
+        "Napoléon Bonaparte et Joséphine allaient régulièrement consulter la célèbre cartomancienne parisienne Mademoiselle Lenormand, rue de Tournon (Paris 6e) !"
+      ],
+      "sample_questions": [
+        "Comment Antoine Court de Gébelin a-t-il inventé le mythe égyptien du Tarot en 1781 ?",
+        "Comment Éliphas Lévi a-t-il relié les 22 Arcanes du Tarot aux 22 lettres hébraïques ?",
+        "Que pensait le psychanalyste Carl Gustav Jung du Tarot comme miroir des archétypes ?"
+      ]
+    },
+    {
+      "id": "tarot-camoin",
+      "era": "1997 – Aujourd'hui · Marseille & Paris",
+      "icon": "👁",
+      "color": "#2dd4bf",
+      "title": "4. Philippe Camoin & Alejandro Jodorowsky : la Restauration & les Codes Cachés",
+      "tagline": "Comment l'héritier de la maison Conver (1760) et le cinéaste Jodorowsky ont retrouvé des dizaines de symboles effacés par les réimpressions !",
+      "story_paragraphs": [
+        "Pendant le XXe siècle, les réimpressions industrielles (comme le célèbre Grimaud de 1930) avaient simplifié les dessins, changé les couleurs et gommé plein de petits détails bizarres des gravures anciennes !",
+        "Dans les années 1990, Philippe Camoin — descendant direct de la dernière maison marseillaise héritière de Nicolas Conver (1760) — s'associe au cinéaste et tarologue Alejandro Jodorowsky (La Voie du Tarot). En comparant des dizaines de vieux jeux historiques (Conver, Dodal, Noblet) à la loupe, ils restituent des détails fascinants : l'œuf mystérieux de la Papesse, les 3 pieds de la table du Bateleur, la couleur chair du cœur du Mat, le petit doigt supplémentaire, les regards croisés entre cartes !",
+        "Philippe Camoin développe aussi sa méthode célèbre (les « Lois de Camoin ») : le Tarot ne se lit pas carte par carte comme un dictionnaire figé, mais comme un film vivant où les personnages se regardent, se tournent le dos ou se répondent sur la table !"
+      ],
+      "juicy_facts": [
+        "La « Loi des Regards » : quand vous tirez 3 cartes, regardez vers qui tourne la tête le Bateleur, l'Hermite ou la Papesse — ils pointent littéralement la carte qui les attire ou ce qu'ils fuient !",
+        "La structure secrète chère à Jodorowsky & Camoin : aligner les cartes en 2 rangées de 10 (I à X au-dessus de XI à XX, plus Le Mat et Le Monde) révèle des symétries bluffantes (ex : I Le Bateleur au-dessus de XI La Force — même chapeau en ∞ !)."
+      ],
+      "sample_questions": [
+        "Quels sont les détails cachés les plus étonnants restaurés par Philippe Camoin et Alejandro Jodorowsky ?",
+        "Explique-moi concrètement la « Loi des Regards » et la méthode de lecture Camoin / Jodorowsky",
+        "Que révèle la grille secrète en 2 lignes (I–X au-dessus de XI–XX) dans le Tarot de Marseille ?"
+      ]
+    }
+  ],
+  "reading_keys": [
+    {
+      "icon": "👀",
+      "title": "La Loi des Regards",
+      "desc": "Dans un tirage, observez où regardent les personnages : vers la gauche (le passé, les racines), vers la droite (l'avenir, l'action), ou face à vous (le présent absolu) !"
+    },
+    {
+      "icon": "🎨",
+      "title": "Le Code des Couleurs",
+      "desc": "Bleu = réceptivité, âme, ciel · Rouge = énergie vitale, action · Jaune = conscience, intelligence · Vert = nature, vie · Chair = l'humain concret."
+    },
+    {
+      "icon": "🔢",
+      "title": "3 Septénaires + Le Mat",
+      "desc": "I–VII : construction de l'ego dans le monde · VIII–XIV : épreuves intérieures & mue · XV–XXI : libération & ouverture cosmique · Le Mat : énergie libre qui circule partout."
+    },
+    {
+      "icon": "🔍",
+      "title": "Détails Cachés (Camoin)",
+      "desc": "Pieds de table manquants, mains à 6 doigts, œuf sous la Papesse, animal qui pousse Le Mat : ces « bizarreries » ne sont pas des erreurs de graveur, mais des clins d'œil symboliques !"
+    }
+  ],
+  "cards": [
+    {
+      "index": "00",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M00.jpg?width=460",
+      "num": "Sans nombre",
+      "name": "Le Mat (Le Fou)",
+      "symbol": "🃏",
+      "cycle": "Énergie libre · Hors numérotation",
+      "keywords": ["Liberté pure", "Départ", "Élan vital"],
+      "archetype": "Le pèlerin nomade qui marche hors des cadres, porté par une énergie neuve avant toute étiquette — ni 0 ni 22, il peut se glisser partout dans le jeu.",
+      "camoin_details": "Regardez le petit animal (chien ou chat bleu/chair) qui griffe son pantalon par derrière : dans la lecture Camoin/Jodorowsky, il ne l'attaque pas, il le POUSSE vers l'avant (l'instinct qui nous force à quitter nos zones de confort) ! Son baluchon rouge contient toute son expérience accumulée, qu'il porte légèrement sur l'épaule.",
+      "history": "Issu du fou de cour médiéval (seul autorisé à dire la vérité au roi !). Dans le jeu de tarot traditionnel, c'est « l'Excuse » — la carte joker libre.",
+      "sample_questions": [
+        "Que symbolise le petit chien qui tire le pantalon du Mat dans le Tarot de Marseille ?",
+        "Pourquoi Le Mat n'a-t-il aucun numéro dans le Tarot traditionnel de Marseille ?",
+        "Que signifie tirer Le Mat dans une question sur un changement de vie ?"
+      ]
+    },
+    {
+      "index": "01",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M01.jpg?width=460",
+      "num": "I",
+      "name": "Le Bateleur",
+      "symbol": "✨",
+      "cycle": "1er Cycle (I–VII) · Éveil au monde",
+      "keywords": ["Commencement", "Talents", "Action"],
+      "archetype": "L'artisan-magicien debout devant sa table garnie de tous ses outils : tout est déjà là entre vos mains, il ne reste qu'à oser commencer !",
+      "camoin_details": "Regardez sa table couleur chair : on n'en voit que 3 pieds (le 4e est hors-champ, dans notre réalité à nous !). Son chapeau dessine le signe de l'infini (∞), exactement comme celui de XI La Force. Sur la table reposent les 4 familles du Tarot (coupe/gobelets, deniers, couteau/épée, baguette/bâton) — il regarde vers la gauche (le passé/ses racines) tandis que sa main droite tient la pièce prête à agir.",
+      "history": "Inspiré des jongleurs et joueurs de bonneteau sur les places de marché médiévales (« batel » = baguette d'illusionniste).",
+      "sample_questions": [
+        "Que représentent tous les objets posés sur la table du Bateleur ?",
+        "Pourquoi le Bateleur et La Force portent-ils tous les deux un chapeau en forme d'infini (∞) ?",
+        "Pourquoi la table du Bateleur n'a-t-elle que trois pieds visibles ?"
+      ]
+    },
+    {
+      "index": "02",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M02.jpg?width=460",
+      "num": "II",
+      "name": "La Papesse",
+      "symbol": "📖",
+      "cycle": "1er Cycle (I–VII) · Éveil au monde",
+      "keywords": ["Intuition", "Secret", "Gestation"],
+      "archetype": "La connaissance silencieuse, l'étude patiente, le temps de la gestation secrète avant de parler ou d'agir.",
+      "camoin_details": "Derrière elle pend un grand voile (ce qui est encore caché). Elle tient un livre ouvert sur ses genoux, tourné vers nous — mais elle regarde vers la gauche, en introspection. Dans la restauration Camoin, un détail célèbre se cache près de son trône : un petit œuf (symbole de gestation silencieuse d'un projet ou d'une idée !).",
+      "history": "Écho fascinant de la légende médiévale de la « Papesse Jeanne » (une femme savante qui aurait régné sur Rome au IXe siècle) et de l'allégorie de la Sagesse divine (Sophia).",
+      "sample_questions": [
+        "Quelle est la légende médiévale de la Papesse Jeanne derrière l'Arcane II ?",
+        "Que symbolisent le livre ouvert, le voile et l'œuf caché de La Papesse chez Camoin ?",
+        "Quelle différence entre La Papesse (II) et L'Impératrice (III) ?"
+      ]
+    },
+    {
+      "index": "03",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M03.jpg?width=460",
+      "num": "III",
+      "name": "L'Impératrice",
+      "symbol": "👑",
+      "cycle": "1er Cycle (I–VII) · Éveil au monde",
+      "keywords": ["Créativité", "Abondance", "Expression"],
+      "archetype": "L'explosion créatrice après la gestation silencieuse de la Papesse : parole vivante, beauté, intelligence fertile et plaisir de créer.",
+      "camoin_details": "Regardez son blason à l'aigle (symbole d'altitude d'esprit et de créativité qui s'apprête à prendre son envol — l'aigle est encore « couvé » contre son ventre !). Son sceptre pointe exactement vers sa poitrine/son ventre (pouvoir créateur) et son regard file vers la droite — vers l'Empereur (IV) qui lui fait face !",
+      "history": "Pendant féminin du souverain dans les cours de la Renaissance italienne, héritière des allégories de Vénus et de la Terre fertile.",
+      "sample_questions": [
+        "Que signifie le regard croisé entre L'Impératrice (III) et L'Empereur (IV) ?",
+        "Pourquoi L'Impératrice tient-elle un bouclier avec un aigle jaune ?",
+        "Comment lire L'Impératrice dans un tirage sur un projet créatif ?"
+      ]
+    },
+    {
+      "index": "04",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M04.jpg?width=460",
+      "num": "IV",
+      "name": "L'Empereur",
+      "symbol": "🏛",
+      "cycle": "1er Cycle (I–VII) · Éveil au monde",
+      "keywords": ["Structure", "Stabilité", "Protection"],
+      "archetype": "L'ancrage concret, la solidité, la capacité à bâtir dans la matière (le chiffre 4 : 4 murs, 4 points cardinaux, 4 saisons).",
+      "camoin_details": "Regardez ses jambes croisées : elles forment littéralement le chiffre « 4 » (un geste qu'on retrouve inversé chez XII Le Pendu !). Il est assis de profil, regardant vers la gauche (vers L'Impératrice !), et l'aigle de son blason est posé à terre — preuve que l'idée de l'Impératrice est maintenant solidement ancrée dans la réalité !",
+      "history": "Inspiré de l'Empereur du Saint-Empire romain germanique tenant le sceptre surmonté de l'orbe crucifère.",
+      "sample_questions": [
+        "Pourquoi les jambes de L'Empereur (IV) et du Pendu (XII) forment-elles toutes deux le chiffre 4 ?",
+        "Comment distinguer le côté positif (bâtisseur) et le côté excessif (rigidité) de L'Empereur ?",
+        "Que signifie le collier et le sceptre de L'Empereur dans le Tarot de Marseille ?"
+      ]
+    },
+    {
+      "index": "05",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M05.jpg?width=460",
+      "num": "V",
+      "name": "Le Pape",
+      "symbol": "🔑",
+      "cycle": "1er Cycle (I–VII) · Éveil au monde",
+      "keywords": ["Transmission", "Pont", "Conseil"],
+      "archetype": "Le « pontifex » (faiseur de ponts) : le maître, le médiateur, la transmission bienveillante entre deux mondes ou deux personnes.",
+      "camoin_details": "À ses pieds, deux petits personnages (disciples) écoutent — l'un est plus petit et lève la main, l'autre semble acquiescer : dans la lecture Jodorowsky/Camoin, ils symbolisent aussi le dialogue intérieur entre nos deux parts ! Sa main droite bénit à deux doigts levés tandis que sa main gauche porte un gant (ce qu'on protège ou filtre) tenant la croix à triple traverse.",
+      "history": "Figure majeure de la hiérarchie médiévale (le pouvoir spirituel face au pouvoir temporel de l'Empereur IV).",
+      "sample_questions": [
+        "Que représentent les deux petits personnages aux pieds du Pape dans le Tarot de Marseille ?",
+        "Pourquoi le Pape porte-t-il un gant sur une seule main ?",
+        "Que signifie le passage du IV (Empereur) au V (Pape) dans le voyage du Tarot ?"
+      ]
+    },
+    {
+      "index": "06",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M06.jpg?width=460",
+      "num": "VI",
+      "name": "L'Amoureux",
+      "symbol": "♡",
+      "cycle": "1er Cycle (I–VII) · Éveil au monde",
+      "keywords": ["Choix du cœur", "Libre arbitre", "Désir"],
+      "archetype": "Le grand carrefour affectif ou existentiel : quitter la tutelle familiale (le Pape V) pour choisir librement ce qu'on aime vraiment !",
+      "camoin_details": "Regardez les pieds et les mains ! Le jeune homme est debout entre deux femmes : à gauche une femme plus mûre (la mère, le devoir, la tradition) qui pose la main sur son épaule ; à droite une jeune femme (le désir, la vie nouvelle) qui pose sa main sur son cœur ! Et au-dessus, un petit Cupidon bandant son arc s'apprête à décocher la flèche qui va trancher l'hésitation !",
+      "history": "Héritier direct du célèbre mythe grec d'Hercule à la croisée des chemins (entre la Vertu austère et la Volupté).",
+      "sample_questions": [
+        "Qui sont exactement les trois personnages de la carte L'Amoureux (VI) ?",
+        "Pourquoi dit-on que L'Amoureux parle autant de choix de vie que d'amour ?",
+        "Quel est le lien entre cette carte et le mythe antique d'Hercule à la croisée des chemins ?"
+      ]
+    },
+    {
+      "index": "07",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M07.jpg?width=460",
+      "num": "VII",
+      "name": "Le Chariot",
+      "symbol": "🛞",
+      "cycle": "1er Cycle (I–VII) · Éveil au monde",
+      "keywords": ["Élan", "Victoire", "Maîtrise"],
+      "archetype": "La conquête triomphale ! Après le choix de L'Amoureux (VI), on monte sur son char, on prend son élan et on avance dans le monde.",
+      "camoin_details": "Détail génial repéré par Camoin/Jodorowsky : le conducteur n'a PAS DE RÊNES dans les mains, et les deux chevaux (un bleu, un rouge) regardent et tirent dans des directions opposées ! Pourtant le char avance droit grâce à la force mentale et à l'alignement du conducteur. Et regardez les deux visages (croissants de lune) posés sur ses épaules : ses guides intérieurs (ou ses parents qu'il emmène symboliquement) !",
+      "history": "Rappelle le char ailé de l'âme dans le Phèdre de Platon (tiré par deux chevaux opposés) et les chars triomphaux de la Renaissance italienne.",
+      "sample_questions": [
+        "Pourquoi les deux chevaux du Chariot tirent-ils dans deux directions opposées sans rênes ?",
+        "Que signifient les deux visages sculptés sur les épaules du conducteur du Chariot ?",
+        "Quel lien existe-t-il entre Le Chariot du Tarot et le Phèdre de Platon ?"
+      ]
+    },
+    {
+      "index": "08",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M08.jpg?width=460",
+      "num": "VIII",
+      "name": "La Justice",
+      "symbol": "⚖",
+      "cycle": "2e Cycle (VIII–XIV) · Travail intérieur",
+      "keywords": ["Clarté", "Équilibre", "Vérité"],
+      "archetype": "La lucidité sans complaisance : peser le vrai du faux, trancher ce qui est inutile et trouver la juste mesure intérieure.",
+      "camoin_details": "C'est l'une des rarissimes cartes où le personnage vous regarde DROIT DANS LES YEUX (pas de profil !) — impossible de fuir son regard ! Et observez bien : contrairement à la justice moderne, elle n'a PAS les yeux bandés ! Sa balance est légèrement déséquilibrée ou tenue près du cœur, et son épée dressée vers le ciel coupe net les illusions.",
+      "history": "L'une des 4 Vertus cardinales de Platon et du Moyen Âge (avec la Force XI, la Tempérance XIV et la Prudence/Hermite IX).",
+      "sample_questions": [
+        "Pourquoi La Justice du Tarot de Marseille n'a-t-elle PAS les yeux bandés ?",
+        "Pourquoi le Tarot Rider-Waite a-t-il inversé les numéros de La Justice (VIII) et La Force (XI) ?",
+        "Que signifie tirer La Justice face à une décision difficile ?"
+      ]
+    },
+    {
+      "index": "09",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M09.jpg?width=460",
+      "num": "IX",
+      "name": "L'Hermite",
+      "symbol": "🕯",
+      "cycle": "2e Cycle (VIII–XIV) · Travail intérieur",
+      "keywords": ["Sagesse", "Recul", "Lanterne"],
+      "archetype": "La crise féconde de la maturité : ralentir, prendre du recul loin du bruit et éclairer un seul pas à la fois avec sa propre lanterne.",
+      "camoin_details": "Attention au piège classique ! L'Hermite regarde vers la GAUCHE (le passé) et éclaire son passé avec sa lanterne pour comprendre d'où il vient… mais son corps avance lentement avec son bâton de pèlerin. La lanterne est tenue en avant comme celle de Diogène le Cynique cherchant un homme vrai !",
+      "history": "Fusion médiévale de l'allégorie du Temps (Saturne/Chronos, qui porte un sablier devenu lanterne !), du moine pèlerin et du philosophe Diogène.",
+      "sample_questions": [
+        "Pourquoi L'Hermite éclaire-t-il vers la gauche (le passé) avec sa lanterne ?",
+        "Quel est le lien entre L'Hermite du Tarot et Diogène le Cynique ?",
+        "Pourquoi écrit-on « L'Hermite » avec un H dans le Tarot de Marseille ?"
+      ]
+    },
+    {
+      "index": "10",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M10.jpg?width=460",
+      "num": "X",
+      "name": "La Roue de Fortune",
+      "symbol": "☸",
+      "cycle": "2e Cycle (VIII–XIV) · Travail intérieur",
+      "keywords": ["Cycles", "Tournant", "Opportunité"],
+      "archetype": "La fin d'un premier grand cycle (1 à 10) : tout tourne, ce qui monte redescend, et la vraie sagesse consiste à trouver le moyeu immobile au centre de la roue !",
+      "camoin_details": "Trois créatures hybrides entourent la roue : à droite un animal jaune/rouge qui monte plein d'élan, à gauche un chien bleu qui dégringole, et tout en haut un sphinx couronné tenant une épée — immobile au sommet ! Regardez aussi la petite manivelle sur le côté de la roue : personne ne la tient encore… c'est à VOUS de décider si vous tournez la roue ou subissez le cycle !",
+      "history": "Motif phare des cathédrales médiévales (rosaces !) et du grand livre philosophique de Boèce (Consolation de Philosophie, VIe s.).",
+      "sample_questions": [
+        "Qui sont les trois créatures étranges accrochées à La Roue de Fortune (X) ?",
+        "Que symbolise la petite manivelle vide sur le côté de la roue ?",
+        "Pourquoi la Roue de Fortune était-elle sculptée sur tant de cathédrales médiévales ?"
+      ]
+    },
+    {
+      "index": "11",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M11.jpg?width=460",
+      "num": "XI",
+      "name": "La Force",
+      "symbol": "🦁",
+      "cycle": "2e Cycle (VIII–XIV) · Travail intérieur",
+      "keywords": ["Douceur forte", "Instinct", "Courage"],
+      "archetype": "La vraie puissance ne brutalise pas : elle ouvre calmement la gueule du lion (nos pulsions, peurs ou colères) sans arme ni violence.",
+      "camoin_details": "Comme I Le Bateleur (juste au-dessus d'elle dans la grille 2×10 !), elle porte le chapeau en signe de l'infini (∞) : la Force est le « nouveau commencement » du deuxième cycle ! Observez sa posture détendue : aucun effort crispé, ses mains apprivoisent l'énergie brute du lion qui jaillit littéralement au niveau de son bas-ventre (l'énergie vitale et créatrice).",
+      "history": "Vertu cardinale de Fortitudo (force d'âme), illustrant depuis l'Antiquité la victoire de la maîtrise intérieure sur la force brute.",
+      "sample_questions": [
+        "Que représente le lion dans l'Arcane XI (La Force) ?",
+        "Pourquoi La Force est-elle presque toujours représentée par une femme calme et jamais par un guerrier musclé ?",
+        "Quel lien secret relie Le Bateleur (I) et La Force (XI) ?"
+      ]
+    },
+    {
+      "index": "12",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M12.jpg?width=460",
+      "num": "XII",
+      "name": "Le Pendu",
+      "symbol": "🙃",
+      "cycle": "2e Cycle (VIII–XIV) · Travail intérieur",
+      "keywords": ["Lâcher-prise", "Regard neuf", "Pause"],
+      "archetype": "L'arrêt volontaire qui retourne le monde à l'envers : au lieu de s'agiter en vain, changer complètement d'angle de vue révèle la solution cachée.",
+      "camoin_details": "Regardez son visage : il est parfaitement SEREIN (zéro souffrance !), ses cheveux touchent presque la terre (il puise ses racines dans le sol) et ses jambes forment un « 4 » inversé (exact miroir de IV L'Empereur !). Les deux troncs d'arbres ont chacun 6 branches coupées (total = 12, le numéro de la carte !).",
+      "history": "Au XVe siècle en Italie, on peignait les traîtres pendus par un pied (« il traditore »). Aux XVIIIe–XIXe siècles, les ésotéristes ont renversé le sens en posture d'initiation et de méditation (comme Odin pendu à l'arbre Yggdrasil !).",
+      "sample_questions": [
+        "Comment la carte du « Traître » médiéval est-elle devenue le symbole positif du lâcher-prise ?",
+        "Pourquoi les deux poteaux du Pendu ont-ils exactement 12 branches coupées ?",
+        "Quel parallèle existe-t-il entre Le Pendu du Tarot et le dieu nordique Odin ?"
+      ]
+    },
+    {
+      "index": "13",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M13.jpg?width=460",
+      "num": "XIII",
+      "name": "L'Arcane sans Nom",
+      "symbol": "🌾",
+      "cycle": "2e Cycle (VIII–XIV) · Travail intérieur",
+      "keywords": ["Mue", "Nettoyage", "Renaissance"],
+      "archetype": "La carte qui fait le plus peur aux débutants… alors qu'elle est la plus libératrice ! Elle ne parle pas de mort physique, mais de faucher le vieux pour laisser pousser la vie neuve.",
+      "camoin_details": "Regardez le cartouche en bas : il est VIDE — c'est la seule carte numérotée sans nom (car la transformation radicale échappe aux mots !). Et observez le sol noir (le terreau fertile) : des touffes d'herbe fraîche bleues et jaunes repoussent déjà, et les têtes couronnées fauchées ont un visage paisible — on coupe nos vieux masques d'ego !",
+      "history": "Héritière directe des Danses Macabres médiévales peintes sur les murs des cimetières d'Europe (comme aux Innocents à Paris) pour rappeler que rois et pauvres sont égaux devant le temps.",
+      "sample_questions": [
+        "Pourquoi l'Arcane XIII n'a-t-il pas de nom écrit en bas de la carte ?",
+        "Pourquoi tirer la carte XIII est-il en fait très souvent une bonne nouvelle dans le Tarot ?",
+        "Quel lien avec les « Danses Macabres » du Moyen Âge à Paris ?"
+      ]
+    },
+    {
+      "index": "14",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M14.jpg?width=460",
+      "num": "XIV",
+      "name": "Tempérance",
+      "symbol": "🏺",
+      "cycle": "2e Cycle (VIII–XIV) · Travail intérieur",
+      "keywords": ["Guérison", "Fluidité", "Alchimie"],
+      "archetype": "L'ange guérisseur qui fait circuler l'eau entre deux coupes sans en perdre une goutte : apaisement, patience, mélange juste des contraires.",
+      "camoin_details": "Regardez le liquide qui coule entre les deux cruches (une bleue, une rouge — exactement comme les deux pôles féminin/masculin ou passé/futur) : il semble presque couler à l'horizontale, défiant la gravité ! C'est le symbole alchimique de la circulation parfaite de l'énergie après le grand nettoyage de l'Arcane XIII.",
+      "history": "La 4e Vertu cardinale platonicienne (Sophrosynê) : dans l'Antiquité, « tempérer » signifiait couper le vin avec de l'eau pour garder l'esprit clair !",
+      "sample_questions": [
+        "Que symbolise le liquide qui circule entre les deux vases de Tempérance (XIV) ?",
+        "Pourquoi Tempérance arrive-t-elle juste après L'Arcane sans Nom (XIII) ?",
+        "Quel est le lien entre la carte Tempérance et l'alchimie européenne ?"
+      ]
+    },
+    {
+      "index": "15",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M15.jpg?width=460",
+      "num": "XV",
+      "name": "Le Diable",
+      "symbol": "⛓",
+      "cycle": "3e Cycle (XV–XXI) · Libération & Cosmos",
+      "keywords": ["Désir brut", "Ombre", "Attachements"],
+      "archetype": "La confrontation sans filtre avec nos pulsions, nos addictions, nos obsessions… mais aussi notre feu créatif et notre vitalité sauvage !",
+      "camoin_details": "Détail génial : regardez les cordes autour du cou des deux petits diablotins (un masculin, un féminin) au pied du socle — elles sont LÂCHES et ils ont les mains libres ! S'ils restent attachés, c'est qu'ils acceptent leurs propres chaînes ! Le Diable louche légèrement (humour médiéval !) et porte un flambeau : en psychologie, il montre que nos ombres contiennent une immense énergie dès qu'on arrête d'en être esclave.",
+      "history": "Directement inspiré des diables grotesques et farceurs des pièces de théâtre religieuses (« Mystères ») jouées sur le parvis des cathédrales médiévales.",
+      "sample_questions": [
+        "Pourquoi les deux petits personnages au pied du Diable pourraient-ils enlever leur corde s'ils le voulaient ?",
+        "Comment Jodorowsky et Jung interprètent-ils positivement l'énergie du Diable (XV) ?",
+        "Pourquoi Le Diable fait-il écho à V Le Pape (1+5 = 6, et 15 sous 5) ?"
+      ]
+    },
+    {
+      "index": "16",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M16.jpg?width=460",
+      "num": "XVI",
+      "name": "La Maison Dieu",
+      "symbol": "⚡",
+      "cycle": "3e Cycle (XV–XXI) · Libération & Cosmos",
+      "keywords": ["Déclic", "Libération", "Coup de foudre"],
+      "archetype": "Le toit qui saute ! Quand une prison mentale ou une vieille carapace devient trop étroite, l'éclair de vérité fait sauter le couvercle pour libérer la joie.",
+      "camoin_details": "Dans la lecture Camoin/Jodorowsky, oubliez l'image catastrophe ! Regardez bien la « flamme » qui sort du ciel : elle ouvre la couronne (l'ego rigide) au sommet de la tour comme on débouche une bouteille de champagne ! Les deux personnages ne s'écrasent pas — celui de gauche semble faire la roue ou danser sur les mains au milieu d'une pluie de petites boules colorées (la grâce et la joie libérées !).",
+      "history": "Évoque à la fois la Tour de Babel (l'orgueil humain qui craque) et les « Maisons-Dieu » (anciens hôpitaux médiévaux où l'on soignait les âmes).",
+      "sample_questions": [
+        "Pourquoi Jodorowsky compare-t-il La Maison Dieu à un bouchon de champagne plutôt qu'à une catastrophe ?",
+        "Que représentent les petites boules bleues, jaunes et rouges qui flottent autour de la tour ?",
+        "Pourquoi la carte s'appelle-t-elle « La Maison Dieu » (et non « La Tour ») dans le Tarot de Marseille ?"
+      ]
+    },
+    {
+      "index": "17",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M17.jpg?width=460",
+      "num": "XVII",
+      "name": "L'Étoile",
+      "symbol": "✦",
+      "cycle": "3e Cycle (XV–XXI) · Libération & Cosmos",
+      "keywords": ["Espérance", "Authenticité", "Grâce"],
+      "archetype": "Le calme limpide après l'éclair de la Maison Dieu : se montrer nu, vrai, sans armure, et trouver sa juste place dans le monde.",
+      "camoin_details": "C'est l'une des plus belles cartes du jeu ! La jeune femme est nue (zéro masque !), un genou à terre (ancrage), versant deux cruches d'eau dans une rivière qui ne tarit jamais : elle donne au monde ce qu'elle reçoit du ciel ! Au-dessus brillent 8 étoiles (7 petites + 1 grande étoile à 16 branches — les 7 planètes antiques + le cosmos !), et sur l'arbre derrière elle est perché un petit oiseau noir (l'âme qui chante).",
+      "history": "Allégorie de l'Espérance, de Vénus (Étoile du matin) et de la Source de Vie de la Renaissance.",
+      "sample_questions": [
+        "Que symbolisent les 8 étoiles et le petit oiseau noir dans l'arbre de L'Étoile (XVII) ?",
+        "Pourquoi la femme de L'Étoile verse-t-elle son eau directement dans une rivière déjà pleine ?",
+        "Que signifie tirer L'Étoile dans une période de doute ou de reconstruction ?"
+      ]
+    },
+    {
+      "index": "18",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M18.jpg?width=460",
+      "num": "XVIII",
+      "name": "La Lune",
+      "symbol": "☾",
+      "cycle": "3e Cycle (XV–XXI) · Libération & Cosmos",
+      "keywords": ["Inconscient", "Rêves", "Mystère"],
+      "archetype": "La plongée nocturne dans l'imaginaire, les rêves, les mémoires profondes et l'intuition — un pays mystérieux où tout brille par reflet.",
+      "camoin_details": "Tout un film symbolique en une image ! Au fond du bassin bleu dort une écrevisse (ou crabe) : nos peurs cachées ou trésors engloutis dans l'inconscient. Deux chiens (un sauvage, un domestique — nos deux instincts !) aboient vers la Lune. Et regardez les gouttes colorées : elles ne tombent pas, elles MONTENT vers la Lune comme si elle attirait nos émotions (les marées intérieures !).",
+      "history": "Héritière de l'iconographie astrologique médiévale (la Lune gouverne le signe du Cancer — d'où l'écrevisse !).",
+      "sample_questions": [
+        "Que fait une écrevisse au fond de l'eau dans la carte de La Lune (XVIII) ?",
+        "Que représentent les deux chiens et les deux tours sur la carte de La Lune ?",
+        "Pourquoi dit-on que les gouttes colorées de La Lune montent au lieu de tomber ?"
+      ]
+    },
+    {
+      "index": "19",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M19.jpg?width=460",
+      "num": "XIX",
+      "name": "Le Soleil",
+      "symbol": "☀",
+      "cycle": "3e Cycle (XV–XXI) · Libération & Cosmos",
+      "keywords": ["Joie", "Fraternité", "Clarté"],
+      "archetype": "La fin de la nuit lunaire : lumière franche, chaleur humaine, réconciliation, amour partagé et réussite lumineuse !",
+      "camoin_details": "Deux enfants jumeaux presque nus s'entraident devant un petit mur de briques colorées (le passé dépassé, ou la maison qu'on bâtit ensemble !). L'un touche la nuque ou le cœur de l'autre avec tendresse — l'entraide fraternelle. Et cette fois, les gouttes dorées du Soleil DESCENDENT généreusement sur eux (contrairement à La Lune qui attirait vers le haut !).",
+      "history": "Symbole platonicien du Bien suprême et des gémeaux fraternels (Castor et Pollux) sous la lumière solaire.",
+      "sample_questions": [
+        "Que représentent les deux enfants et le petit mur dans la carte du Soleil (XIX) ?",
+        "Quelle est la complémentarité entre La Lune (XVIII) et Le Soleil (XIX) ?",
+        "Pourquoi les rayons du Soleil alternent-ils des rayons droits et des rayons ondulés ?"
+      ]
+    },
+    {
+      "index": "20",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M20.jpg?width=460",
+      "num": "XX",
+      "name": "Le Jugement",
+      "symbol": "🎺",
+      "cycle": "3e Cycle (XV–XXI) · Libération & Cosmos",
+      "keywords": ["Éveil", "Vocation", "Renaissance"],
+      "archetype": "L'appel irrésistible d'une vie plus vaste : se réveiller d'un long sommeil, entendre sa vraie vocation et renaître à soi-même !",
+      "camoin_details": "Un ange dans les nuages sonne de la trompette (l'appel de la conscience !). En bas, un homme âgé (le père/passé) et une femme (la mère/sensibilité) prient face à un jeune être couleur bleue ou chair qui jaillit tout neuf d'un cercueil ouvert : dans la lecture Jodorowsky, c'est la naissance de la conscience nouvelle qui réconcilie le père et la mère intérieurs !",
+      "history": "Directement inspiré des tympans de cathédrales gothiques montrant la Résurrection des morts au son de la trompette de l'archange Gabriel.",
+      "sample_questions": [
+        "Pourquoi Le Jugement (XX) n'est-il pas une carte de punition, mais d'éveil et de vocation ?",
+        "Comment Jodorowsky interprète-t-il les trois personnages qui sortent du tombeau ?",
+        "Quelle est la différence entre la renaissance de XIII (Arcane sans Nom) et celle de XX (Le Jugement) ?"
+      ]
+    },
+    {
+      "index": "21",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Dodal_M21.jpg?width=460",
+      "num": "XXI",
+      "name": "Le Monde",
+      "symbol": "🌍",
+      "cycle": "3e Cycle (XV–XXI) · Libération & Cosmos",
+      "keywords": ["Accomplissement", "Unité", "Plénitude"],
+      "archetype": "Le bouquet final absolu du Tarot ! La réalisation complète, la danse libre au centre d'un monde harmonieux où les 4 éléments sont réconciliés.",
+      "camoin_details": "Au centre d'une grande couronne végétale (une mandorle en forme d'œuf cosmique !), un être nu danse légèrement avec une baguette — symbole de liberté totale. Dans les 4 coins veillent les 4 Vivants du Tétramorphe (l'Ange = Air/Intellect, l'Aigle = Eau/Émotions, le Lion = Feu/Désir, le Taureau = Terre/Matière) : quand les 4 centres de l'être sont en harmonie, on danse au cœur du Monde !",
+      "history": "Directement calqué sur le Christ en gloire entouré des 4 Évangélistes (Tétramorphe d'Ézéchiel) sculpté au portail royal de la cathédrale de Chartres !",
+      "sample_questions": [
+        "Que représentent les 4 figures dans les coins de la carte Le Monde (Ange, Aigle, Lion, Taureau) ?",
+        "Quel lien direct existe-t-il entre la carte Le Monde et le portail de la cathédrale de Chartres ?",
+        "Comment Le Mat et Le Monde (XXI) se répondent-ils pour former un cycle infini ?"
+      ]
+    }
+  ]
+}

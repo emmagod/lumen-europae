@@ -1,0 +1,1404 @@
+{
+  "types": [
+    { "id": "abbey", "label": "Abbayes, Monastères & Couvents", "short": "Abbayes & Monastères", "icon": "🏰", "color": "#d99b43" },
+    { "id": "cathedral", "label": "Cathédrales Majeures", "short": "Cathédrales", "icon": "⛪", "color": "#60a5fa" },
+    { "id": "sanctuary", "label": "Sanctuaires & Lieux de Foi", "short": "Sanctuaires", "icon": "✨", "color": "#f472b6" },
+    { "id": "historic", "label": "Hauts Lieux & Dates de l'Histoire", "short": "Histoire & Idées", "icon": "🏛", "color": "#2dd4bf" }
+  ],
+  "zones": [
+    { "id": "all", "label": "🇪🇺 Toute l'Europe", "center": [46.5, 8.5], "zoom": 5 },
+    { "id": "France", "label": "🇫🇷 France (28)", "center": [46.6, 2.5], "zoom": 6 },
+    { "id": "Italie", "label": "🇮🇹 Italie", "center": [43.2, 12.6], "zoom": 6 },
+    { "id": "Espagne", "label": "🇪🇸 Espagne", "center": [40.7, -3.5], "zoom": 6 },
+    { "id": "Europe", "label": "🌍 Nord, Est & Grèce", "center": [47.5, 14.5], "zoom": 5 }
+  ],
+  "sites": [
+    {
+      "id": "cluny",
+      "name": "Abbaye de Cluny",
+      "country": "France",
+      "region": "Bourgogne (Saône-et-Loire)",
+      "lat": 46.4347,
+      "lng": 4.6594,
+      "type": "abbey",
+      "era": "910 – 1798",
+      "key_date": "910 · Plus grande église de la chrétienté pendant 500 ans",
+      "tagline": "L'empire bénédictin de 1 400 monastères, dynamité à la poudre après la Révolution !",
+      "story_paragraphs": [
+        "Fondée en 910 par le duc d'Aquitaine avec un privilège juridique génial (elle ne dépendait d'aucun seigneur ni évêque local, seulement du Pape à Rome !), Cluny devient en deux siècles la véritable capitale spirituelle de l'Europe médiévale, à la tête d'un réseau de plus de 1 400 monastères.",
+        "Son abbatiale Cluny III mesurait 187 mètres de long — personne n'a bâti plus grand avant la reconstruction de Saint-Pierre de Rome au XVIe siècle ! Les moines chantaient jusqu'à 8 heures de liturgie somptueuse par jour… ce luxe déclenchera la révolte minimaliste des Cisterciens.",
+        "En 1798, l'abbaye est vendue à un marchand de matériaux qui utilise de la poudre à canon pour la démolir et vendre les pierres au détail : il ne reste aujourd'hui qu'un bras de transept, déjà colossal."
+      ],
+      "juicy_facts": [
+        "Pour respecter le silence à table, les moines de Cluny ont inventé une vraie langue des signes de plus de 100 gestes (dont un pour le vin et le poisson !).",
+        "C'est Cluny qui a créé la « Fête des Morts » (le 2 novembre), toujours célébrée partout en Europe.",
+        "Le roi de France, l'empereur et le pape traitaient l'abbé de Cluny d'égal à égal !"
+      ],
+      "sample_questions": [
+        "Comment l'abbaye de Cluny est-elle devenue un empire de 1 400 monastères en Europe ?",
+        "Pourquoi a-t-on dynamité Cluny après la Révolution française ?",
+        "Que reste-t-il à voir aujourd'hui si je visite Cluny en Bourgogne ?"
+      ]
+    },
+    {
+      "id": "citeaux",
+      "name": "Abbaye de Cîteaux",
+      "country": "France",
+      "region": "Bourgogne (Côte-d'Or)",
+      "lat": 47.1286,
+      "lng": 5.0933,
+      "type": "abbey",
+      "era": "1098 – Aujourd'hui",
+      "key_date": "1098 · Révolte cistercienne & naissance du Clos de Vougeot",
+      "tagline": "Le marais bourguignon où des rebelles ont inventé le minimalisme de pierre nue… et les grands crus !",
+      "story_paragraphs": [
+        "En 1098, Robert de Molesme et une poignée de moines écœurés par l'or de Cluny claquent la porte pour s'installer dans un marais sauvage rempli de roseaux (les « cistels », d'où Cîteaux). Leur programme : robe blanche en laine brute, zéro vitrail coloré, zéro gargouille, silence et travail agricole !",
+        "Avec l'arrivée du charismatique saint Bernard de Clairvaux en 1112, l'ordre explose : 700 abbayes cisterciennes jaillissent en Europe en un siècle.",
+        "À force de défricher les terres et de goûter littéralement les sols de Bourgogne, ces apôtres de la pauvreté ont créé le mythique vignoble du Clos de Vougeot (et les moines trappistes d'aujourd'hui y fabriquent un fromage réputé !)."
+      ],
+      "juicy_facts": [
+        "Les Cisterciens ont littéralement inventé la notion bourguignonne de « terroir » et de « climats » !",
+        "Les moines de Cîteaux vendent encore aujourd'hui leur célèbre fromage d'Abbaye de Cîteaux fabriqué sur place."
+      ],
+      "sample_questions": [
+        "Comment les moines de Cîteaux ont-ils créé le Clos de Vougeot et la notion de terroir ?",
+        "Pourquoi saint Bernard interdisait-il les statues et les vitraux colorés dans les abbayes cisterciennes ?"
+      ]
+    },
+    {
+      "id": "fontenay",
+      "name": "Abbaye de Fontenay",
+      "country": "France",
+      "region": "Bourgogne (Côte-d'Or · UNESCO)",
+      "lat": 47.6394,
+      "lng": 4.3892,
+      "type": "abbey",
+      "era": "1118 – Aujourd'hui",
+      "key_date": "1118 · Plus vieille abbaye cistercienne conservée intacte au monde",
+      "tagline": "Fondée par saint Bernard — avec sa forge hydraulique médiévale intacte qui a sauvé le site à la Révolution !",
+      "story_paragraphs": [
+        "Nichée dans un vallon boisé parcouru de sources, Fontenay fut fondée en 1118 par saint Bernard de Clairvaux lui-même. C'est le joyau absolu pour comprendre comment vivait une abbaye cistercienne : église romane d'une pureté géométrique folle, cloître lumineux, dortoir commun à charpente de bois en coque de bateau !",
+        "Pourquoi Fontenay a-t-elle échappé aux démolisseurs de 1791 contrairement à Cluny ? Parce que la famille Montgolfier (les inventeurs de la montgolfière !) l'a rachetée pour la transformer en papeterie industrielle !",
+        "Elle conserve encore sa stupéfiante « Forge » du XIIe siècle — la toute première usine métallurgique hydraulique médiévale d'Europe, où les moines travaillaient le fer grâce à la rivière !"
+      ],
+      "juicy_facts": [
+        "La famille Montgolfier a utilisé l'abbaye comme papeterie pendant tout le XIXe siècle avant que la famille Aynard ne la restaure à l'identique dès 1906 !",
+        "Classée au patrimoine mondial de l'UNESCO dès 1981 (parmi les tout premiers sites français !)."
+      ],
+      "sample_questions": [
+        "Comment fonctionnait la forge hydraulique médiévale des moines de Fontenay ?",
+        "Comment la famille des frères Montgolfier a-t-elle sauvé l'abbaye de Fontenay ?"
+      ]
+    },
+    {
+      "id": "mont-saint-michel",
+      "name": "Abbaye du Mont-Saint-Michel",
+      "country": "France",
+      "region": "Normandie (Manche)",
+      "lat": 48.6361,
+      "lng": -1.5115,
+      "type": "abbey",
+      "era": "708 – Aujourd'hui",
+      "key_date": "708 (Aubert) · 1228 (La Merveille) · 1793–1863 (Prison)",
+      "tagline": "Un doigt d'archange dans le crâne, un haut lieu de traduction d'Aristote, une forteresse imprenable et une prison !",
+      "story_paragraphs": [
+        "En 708, l'évêque Aubert d'Avranches rêve trois fois que l'archange saint Michel lui ordonne de bâtir un sanctuaire sur ce rocher battu par les marées — à la troisième fois, l'archange agacé lui enfonce le doigt dans le crâne (le crâne troué d'Aubert est encore conservé à Avranches !).",
+        "Chef-d'œuvre d'ingénierie médiévale (« La Merveille », empilement vertigineux de salles gothiques sur un piton de granit !), l'abbaye fut au XIIe siècle l'un des tout premiers centres de traduction d'Aristote en Occident, avant de résister à tous les sièges anglais pendant la Guerre de Cent Ans.",
+        "De 1793 à 1863, rebaptisé « Mont-Libre », le rocher est transformé en prison d'État sinistre (« la Bastille des mers ») — sauvée grâce à la campagne furieuse de Victor Hugo !"
+      ],
+      "juicy_facts": [
+        "Une grande roue en bois actionnée par les prisonniers marchant à l'intérieur comme des hamsters servait à hisser le ravitaillement depuis la mer — on la voit encore dans l'abbaye !",
+        "Le Mont se trouve sur la célèbre « ligne droite de saint Michel » reliant l'Irlande (Skellig Michael) jusqu'à l'Italie (Monte Sant'Angelo) et Israël."
+      ],
+      "sample_questions": [
+        "Raconte-moi l'histoire du crâne troué de saint Aubert et de la prison du Mont-Saint-Michel",
+        "C'est quoi cette fameuse « ligne sacrée de saint Michel » à travers l'Europe ?"
+      ]
+    },
+    {
+      "id": "fontevraud",
+      "name": "Abbaye Royale de Fontevraud",
+      "country": "France",
+      "region": "Vallée de la Loire (Maine-et-Loire)",
+      "lat": 47.1812,
+      "lng": 0.0517,
+      "type": "abbey",
+      "era": "1101 – 1792 (Prison jusqu'en 1963)",
+      "key_date": "1101 · Cité monastique mixte dirigée par une femme !",
+      "tagline": "L'abbaye royale où une abbesse commandait aux moines hommes, nécropole d'Aliénor d'Aquitaine et prison de Jean Genet !",
+      "story_paragraphs": [
+        "En 1101, le prédicateur rebelle Robert d'Arbrissel fonde une cité monastique mixte accueillant nobles, lépreux, anciennes prostituées et moines hommes… avec une règle révolutionnaire en plein Moyen Âge féodal : c'est une FEMME (l'abbesse) qui commande à tout le monde, y compris aux prêtres !",
+        "Devenue la nécropole royale des Plantagenêts, son abbatiale abrite les gisants polychromes saisissants d'Aliénor d'Aquitaine (un livre ouvert entre les mains !) et de son fils Richard Cœur de Lion.",
+        "En 1804, Napoléon transforme la plus vaste cité monastique d'Europe en l'une des prisons centrales les plus dures de France — elle ne fermera qu'en 1963 !"
+      ],
+      "juicy_facts": [
+        "36 abbesses (souvent princesses royales !) ont dirigé Fontevraud pendant 700 ans.",
+        "Ses cuisines romanes octogonales du XIIe siècle aux 20 cheminées en cône sont uniques en Europe.",
+        "L'écrivain Jean Genet a tiré son roman « Miracle de la rose » de sa détention dans la prison de Fontevraud."
+      ],
+      "sample_questions": [
+        "Comment Robert d'Arbrissel a-t-il justifié devant les évêques qu'une femme commande aux moines à Fontevraud ?",
+        "Pourquoi Aliénor d'Aquitaine et Richard Cœur de Lion sont-ils enterrés à Fontevraud ?"
+      ]
+    },
+    {
+      "id": "grande-chartreuse",
+      "name": "Monastère de la Grande Chartreuse",
+      "country": "France",
+      "region": "Alpes (Isère)",
+      "lat": 45.3632,
+      "lng": 5.7936,
+      "type": "abbey",
+      "era": "1084 – Aujourd'hui",
+      "key_date": "1084 · Fondation par saint Bruno · 1605 (Élixir aux 130 plantes)",
+      "tagline": "Silence absolu depuis 940 ans dans les gorges alpines — et la recette secrète de la liqueur Chartreuse",
+      "story_paragraphs": [
+        "En 1084, saint Bruno de Cologne et six compagnons s'enfoncent dans le désert glacé du massif de la Chartreuse pour vivre en ermites regroupés autour d'un grand cloître silencieux. L'ordre est si fidèle à sa règle qu'il n'a jamais eu besoin d'être réformé en neuf siècles.",
+        "En 1605, le maréchal d'Estrées confie aux moines un vieux grimoire d'« Élixir de longue vie » à base de 130 plantes alpines : après plus d'un siècle de recherches botaniques, la célèbre Chartreuse verte et jaune voit le jour !",
+        "Encore aujourd'hui, le monastère est strictement fermé au public (le musée de la Correrie juste en contrebas se visite) et seuls deux moines connaissent toute la formule."
+      ],
+      "juicy_facts": [
+        "Malgré la pénurie mondiale de Chartreuse en 2023, les moines ont refusé d'augmenter la production pour protéger leur silence !",
+        "Immortalité au cinéma grâce au documentaire culte « Le Grand Silence » (2005)."
+      ],
+      "sample_questions": [
+        "Comment vivent les moines de la Grande Chartreuse aujourd'hui au XXIe siècle ?",
+        "Quelle est l'histoire du manuscrit alchimique de 1605 à l'origine de la Chartreuse ?"
+      ]
+    },
+    {
+      "id": "port-royal",
+      "name": "Abbaye de Port-Royal des Champs",
+      "country": "France",
+      "region": "Vallée de Chevreuse (Yvelines · près de Paris)",
+      "lat": 48.7444,
+      "lng": 2.0169,
+      "type": "abbey",
+      "era": "1204 – 1711",
+      "key_date": "1654 (Nuit de Feu de Pascal) · 1710 (Rasée par Louis XIV)",
+      "tagline": "Le bastion des Jansénistes, de Blaise Pascal et de Racine — tellement redouté par Louis XIV qu'il l'a fait raser pierre par pierre !",
+      "story_paragraphs": [
+        "À 30 km de Versailles, Port-Royal des Champs devient au XVIIe siècle le cœur intellectuel le plus indépendant de France : religieuses intransigeantes (Mère Angélique Arnauld), « Solitaires » brillants inventant les « Petites Écoles » en français, et Blaise Pascal écrivant ses Provinciales mordantes contre les Jésuites.",
+        "Louis XIV ne supporte pas ce nid de liberté de conscience aux portes de son palais. En 1709, il fait expulser les 22 dernières vieilles religieuses par la police, puis en 1710–1711 fait démolir l'abbaye et même labourer le cimetière !",
+        "Les ruines émouvantes et le musée national de Port-Royal se visitent aujourd'hui dans un vallon superbe de la vallée de Chevreuse."
+      ],
+      "juicy_facts": [
+        "Blaise Pascal y a vécu sa célèbre « Nuit de Feu » (23 novembre 1654), cousue secrètement dans la doublure de son manteau !",
+        "Jean Racine a grandi aux Petites Écoles de Port-Royal et y a demandé à être enterré."
+      ],
+      "sample_questions": [
+        "Pourquoi Louis XIV détestait-il Port-Royal des Champs au point de faire labourer le cimetière ?",
+        "Que peut-on visiter aujourd'hui sur le site de Port-Royal des Champs près de Paris ?"
+      ]
+    },
+    {
+      "id": "saint-denis",
+      "name": "Abbaye Royale de Saint-Denis",
+      "country": "France",
+      "region": "Île-de-France (Seine-Saint-Denis)",
+      "lat": 48.9355,
+      "lng": 2.3598,
+      "type": "abbey",
+      "era": "VIIe – XVIIIe siècle",
+      "key_date": "1140 · Naissance de l'architecture gothique & nécropole des Rois",
+      "tagline": "Le laboratoire où l'abbé Suger inventa le gothique en 1140 — et le panthéon de 43 rois et 32 reines de France !",
+      "story_paragraphs": [
+        "Construite sur le tombeau présumé de saint Denis (premier évêque de Paris décapité à Montmartre), l'abbaye royale devient le lieu de sépulture de presque tous les souverains de France, de Dagobert à Louis XVI et Marie-Antoinette !",
+        "En 1140, l'abbé Suger (ami et conseiller du roi) s'inspire de la théologie de la Lumière du Pseudo-Denys et ose une révolution technique : abattre les murs épais romans, inventer la croisée d'ogives et remplacer la pierre par d'immenses murs de vitraux. L'art gothique vient de naître ici, avant Chartres et Notre-Dame !",
+        "En 1793, les révolutionnaires ouvrent les tombeaux royaux pour fondre le plomb des cercueils en balles de fusil."
+      ],
+      "juicy_facts": [
+        "Accessible directement en métro depuis Paris (ligne 13, Basilique de Saint-Denis) — une collection unique au monde de plus de 70 gisants sculptés !",
+        "L'abbé Suger a dû affronter les critiques furieuses de saint Bernard de Clairvaux qui jugeait son goût pour l'or et les vitraux scandaleux !"
+      ],
+      "sample_questions": [
+        "Comment l'abbé Suger a-t-il inventé l'architecture gothique à Saint-Denis en 1140 ?",
+        "Que s'est-il passé lors de la profanation des tombeaux royaux de Saint-Denis en 1793 ?"
+      ]
+    },
+    {
+      "id": "conques",
+      "name": "Abbaye Sainte-Foy de Conques",
+      "country": "France",
+      "region": "Aveyron (Occitanie)",
+      "lat": 44.5993,
+      "lng": 2.3976,
+      "type": "abbey",
+      "era": "IXe – XIIe siècle",
+      "key_date": "866 · Le « pieux cambriolage » de la relique d'or de Sainte Foy",
+      "tagline": "Des moines envoient un espion 10 ans dans un monastère rival pour voler une relique… et créent un chef-d'œuvre roman !",
+      "story_paragraphs": [
+        "C'est le plus beau polar monastique du Moyen Âge ! Au IXe siècle, la petite abbaye perdue de Conques dans l'Aveyron rêve d'attirer les pèlerins vers Compostelle, mais n'a pas de relique célèbre. Qu'à cela ne tienne : ils envoient le moine Arinisde s'infiltrer pendant DIX ANS comme moine modèle à Agen, jusqu'à ce qu'on lui confie les clés du trésor — une nuit de 866, il casse la châsse de la jeune martyre sainte Foy et s'enfuit à travers les montagnes jusqu'à Conques !",
+        "Le « furta sacra » (vol sacré !) marche au-delà de tout espoir : les miracles pleuvent, les dons affluent et Conques bâtit une abbatiale romane époustouflante avec son fameux tympan du Jugement Dernier (124 personnages sculptés !) et sa statue-reliquaire en or massif sertie d'un camée romain antique.",
+        "Bonus contemporain sublime : dans les années 1990, le grand peintre Pierre Soulages a créé les 104 vitraux blancs translucides d'une beauté hypnotique qui baignent aujourd'hui toute l'abbatiale !"
+      ],
+      "juicy_facts": [
+        "Les moines d'Agen ont réclamé leur relique en vain : ceux de Conques ont répondu que si sainte Foy s'était laissé voler, c'est qu'elle préférait habiter à Conques !",
+        "La tête en or de la Majesté de Sainte Foy (IXe s.) est en fait un masque funéraire d'un empereur romain du IVe siècle recyclé !",
+        "Le mariage entre les pierres romanes du XIe siècle et les vitraux blancs de Pierre Soulages est l'un des plus beaux chocs esthétiques de France."
+      ],
+      "sample_questions": [
+        "Raconte-moi le « pieux cambriolage » de 866 qui a fait la fortune de l'abbaye de Conques",
+        "Pourquoi les vitraux blancs de Pierre Soulages à Conques sont-ils si célèbres ?"
+      ]
+    },
+    {
+      "id": "senanque",
+      "name": "Abbaye Notre-Dame de Sénanque",
+      "country": "France",
+      "region": "Provence (Luberon · Vaucluse)",
+      "lat": 43.9283,
+      "lng": 5.1872,
+      "type": "abbey",
+      "era": "1148 – Aujourd'hui",
+      "key_date": "1148 · Joyau cistercien au cœur des champs de lavande",
+      "tagline": "L'une des « Trois Sœurs Provençales » cisterciennes — toujours habitée par des moines cultivateurs de lavande !",
+      "story_paragraphs": [
+        "Avec Le Thoronet et Silvacane, Sénanque forme le trio magique des « Trois Sœurs Provençales » cisterciennes du XIIe siècle. Blottie dans un vallon encaissé près de Gordes, son architecture en calcaire blond sans aucune sculpture superflue respire la paix pure.",
+        "Incendiée lors des guerres de religion au XVIe siècle, vendue à la Révolution, elle a été sauvée et rachetée par les moines de l'abbaye de Lérins qui y mènent toujours aujourd'hui une vie silencieuse, financée par la culture de la lavande et du miel.",
+        "En juin-juillet, le contraste entre la pierre grise dépouillée et le violet vibrant de la lavande en fait l'une des images les plus célèbres de Provence."
+      ],
+      "juicy_facts": [
+        "L'église de Sénanque n'est pas orientée vers l'Est comme presque toutes les autres églises de France, mais vers le Nord — à cause de l'étroitesse du vallon !",
+        "On peut même y faire une retraite silencieuse de quelques jours à l'hôtellerie des moines."
+      ],
+      "sample_questions": [
+        "Quelles sont les « Trois Sœurs Provençales » cisterciennes (Sénanque, Le Thoronet, Silvacane) ?",
+        "Pourquoi l'église de Sénanque est-elle orientée au Nord plutôt qu'à l'Est ?"
+      ]
+    },
+    {
+      "id": "thoronet",
+      "name": "Abbaye du Thoronet",
+      "country": "France",
+      "region": "Provence (Var)",
+      "lat": 43.4606,
+      "lng": 6.2638,
+      "type": "abbey",
+      "era": "1160 – 1791",
+      "key_date": "1160 · Pierre nue, acoustique de 12 secondes & choc de Le Corbusier",
+      "tagline": "L'abbaye romane si pure qu'elle a inspiré toute l'architecture moderne de Le Corbusier et Fernand Pouillon !",
+      "story_paragraphs": [
+        "Perdue dans une forêt de chênes et d'oliviers du Var, l'abbaye cistercienne du Thoronet est un miracle de géométrie : pas un seul ornement, pas un vitrail peint, juste des blocs de pierre ajustés à sec avec une précision millimétrique qui font jouer la lumière du soleil du matin au soir.",
+        "Son acoustique est stupéfiante : une seule note chantée dans la nef résonne pendant plus de 12 secondes, forçant les moines à chanter très lentement à l'unisson !",
+        "En 1953, l'architecte Le Corbusier visite Le Thoronet et a un tel choc esthétique qu'il en tire directement l'inspiration pour son célèbre couvent brutaliste de La Tourette près de Lyon !"
+      ],
+      "juicy_facts": [
+        "Le romancier et architecte Fernand Pouillon a raconté la construction du Thoronet dans un roman sublime devenu culte : « Les Pierres sauvages » (1964).",
+        "Son lavabo monastique hexagonal dans le cloître, entouré de fontaines, est l'un des plus beaux coins de silence de France."
+      ],
+      "sample_questions": [
+        "Comment l'abbaye médiévale du Thoronet a-t-elle inspiré l'architecture moderne de Le Corbusier ?",
+        "Pourquoi l'acoustique de l'église du Thoronet est-elle si extraordinaire ?"
+      ]
+    },
+    {
+      "id": "lerins",
+      "name": "Abbaye de Lérins (Île Saint-Honorat)",
+      "country": "France",
+      "region": "Côte d'Azur (face à Cannes)",
+      "lat": 43.5067,
+      "lng": 7.0472,
+      "type": "abbey",
+      "era": "v. 410 – Aujourd'hui (1 600 ans !)",
+      "key_date": "v. 410 · Un des plus vieux monastères d'Occident · St Patrick y aurait étudié !",
+      "tagline": "1 600 ans de moines sur une île paradisiaque face à Cannes — avec un monastère-forteresse anti-pirates et des grands vins !",
+      "story_paragraphs": [
+        "À 15 minutes de bateau de la Croisette et du Festival de Cannes existe un autre monde : l'île Saint-Honorat abrite une communauté monastique fondée vers l'an 410 — plus d'un siècle avant saint Benoît ! C'est l'un des berceaux absolus du christianisme en Gaule.",
+        "Pépinière d'évêques et de savants dès le Ve siècle (selon la tradition, saint Patrick d'Irlande s'y est formé !), l'île a dû bâtir en 1073 un incroyable monastère-château fort les pieds dans l'eau pour résister aux raids de pirates sarrasins et génois !",
+        "Aujourd'hui encore, une vingtaine de moines cisterciens cultivent leurs vignes sur l'île et produisent des vins réputés et la liqueur Lérina."
+      ],
+      "juicy_facts": [
+        "L'île voisine (Sainte-Marguerite) abritait la prison du mystérieux « Homme au Masque de Fer » !",
+        "Les vins des moines de Lérins sont servis lors des dîners officiels du G20 et de grands restaurants étoilés."
+      ],
+      "sample_questions": [
+        "Saint Patrick d'Irlande a-t-il vraiment été formé à l'abbaye de Lérins face à Cannes ?",
+        "Quelle est l'histoire du monastère-forteresse médiéval de l'île Saint-Honorat ?"
+      ]
+    },
+    {
+      "id": "solesmes",
+      "name": "Abbaye Saint-Pierre de Solesmes",
+      "country": "France",
+      "region": "Pays de la Loire (Sarthe)",
+      "lat": 47.8517,
+      "lng": -0.3036,
+      "type": "abbey",
+      "era": "1010 · Refondée en 1833",
+      "key_date": "1833 · Dom Guéranger ressuscite le chant grégorien mondial",
+      "tagline": "La citadelle bénédictine sur la Sarthe qui a sauvé et ressuscité tout le chant grégorien médiéval !",
+      "story_paragraphs": [
+        "Fondée en 1010 puis vidée à la Révolution, Solesmes renaît en 1833 grâce à un jeune prêtre passionné, Dom Prosper Guéranger, qui relance l'ordre bénédictin en France et se lance dans une enquête musicale folle : retrouver les manuscrits médiévaux originaux (neumes du IXe–Xe siècle) dans toutes les bibliothèques d'Europe pour redécouvrir comment sonnait vraiment le chant grégorien !",
+        "Leur travail de musicologie est si magistral que le Vatican leur confie l'édition officielle mondiale du chant grégorien. Aujourd'hui encore, venir écouter les offices chantés par les moines de Solesmes est un voyage sonore hors du temps.",
+        "Sa silhouette impressionnante d'abbaye-château dominant la rivière Sarthe abrite aussi de sublimes sculptures Renaissance (« les Saints de Solesmes »)."
+      ],
+      "juicy_facts": [
+        "La philosophe Simone Weil est venue à Solesmes à Pâques 1938 écouter les chants grégoriens — c'est là qu'elle a vécu l'un des chocs mystiques les plus profonds de sa vie !",
+        "Les moines de Solesmes ont inventé la paléographie musicale moderne (en photographiant des milliers de parchemins dès 1889 !)."
+      ],
+      "sample_questions": [
+        "Comment les moines de Solesmes ont-ils réussi à redécouvrir le vrai chant grégorien médiéval ?",
+        "Que s'est-il passé pour la philosophe Simone Weil lors de son séjour à Solesmes en 1938 ?"
+      ]
+    },
+    {
+      "id": "jumieges",
+      "name": "Abbaye de Jumièges",
+      "country": "France",
+      "region": "Normandie (Seine-Maritime)",
+      "lat": 49.4321,
+      "lng": 0.8192,
+      "type": "abbey",
+      "era": "654 – 1790",
+      "key_date": "654 · 1067 (Consacrée devant Guillaume le Conquérant)",
+      "tagline": "« La plus belle ruine de France » (Victor Hugo) : deux tours romanes géantes dressées vers le ciel dans une boucle de la Seine",
+      "story_paragraphs": [
+        "Fondée dès 654 par saint Philibert, pillée et incendiée par les Vikings en 841, puis rebâtie avec une audace incroyable par les ducs de Normandie : sa gigantesque église romane fut consacrée en 1067 en présence de Guillaume le Conquérant, tout juste rentré de sa conquête de l'Angleterre (1066) !",
+        "Au XVe siècle, c'est l'abbé de Jumièges qui participa hélas au procès de Jeanne d'Arc à Rouen, et Agnès Sorel (la célèbre favorite du roi Charles VII, morte mystérieusement empoisonnée au mercure !) y a laissé son cœur !",
+        "Vendue comme carrière de pierres en 1795 et dynamitée, elle a été sauvée de la disparition complète par les écrivains romantiques du XIXe siècle (Victor Hugo en tête) qui l'ont baptisée « la plus belle ruine de France »."
+      ],
+      "juicy_facts": [
+        "Agnès Sorel, première favorite officielle d'un roi de France (Charles VII), est morte tout près en 1450 : l'analyse scientifique de ses os en 2004 a confirmé un empoisonnement massif au mercure !",
+        "Ses deux tours-façades de 46 mètres à ciel ouvert offrent une des silhouettes les plus poétiques de Normandie."
+      ],
+      "sample_questions": [
+        "Pourquoi Victor Hugo appelait-il Jumièges « la plus belle ruine de France » ?",
+        "Quel est le lien entre l'abbaye de Jumièges, Guillaume le Conquérant et Agnès Sorel ?"
+      ]
+    },
+    {
+      "id": "moissac",
+      "name": "Abbaye Saint-Pierre de Moissac",
+      "country": "France",
+      "region": "Occitanie (Tarn-et-Garonne)",
+      "lat": 44.1053,
+      "lng": 1.0846,
+      "type": "abbey",
+      "era": "VIIe – XIIe siècle",
+      "key_date": "1100 · Le plus beau cloître sculpté roman d'Europe (76 chapiteaux !)",
+      "tagline": "76 chapiteaux racontant toute la Bible en pierre et un portail de l'Apocalypse vertigineux — sauvé de justesse du chemin de fer !",
+      "story_paragraphs": [
+        "Rattachée au grand réseau de Cluny en 1047, Moissac devient l'un des foyers artistiques majeurs du Moyen Âge. Son cloître achevé en 1100 est un chef-d'œuvre absolu : 76 chapiteaux sculptés comme une bande dessinée géante (Adam & Ève, Daniel dans la fosse aux lions, Noces de Cana, monstres fantastiques).",
+        "Son portail sud (vers 1120) représente la vision hallucinante de l'Apocalypse de Jean (le Christ entouré des 4 Vivants et des 24 Vieillards tenant des instruments de musique), avec des prophètes étirés et dansants d'une expressivité incroyable.",
+        "Anecdote folle : en 1853, les ingénieurs du chemin de fer Bordeaux–Toulouse voulaient raser le cloître pour faire passer la ligne de train tout droit ! Prosper Mérimée a dû faire un scandale national pour dévier les rails de quelques mètres (le train passe toujours juste à côté !)."
+      ],
+      "juicy_facts": [
+        "La voie ferrée passe encore aujourd'hui à quelques mètres de l'abbaye — preuve du sauvetage héroïque de Mérimée en 1853 !",
+        "L'historien de l'art Meyer Schapiro et André Malraux considéraient le portail de Moissac comme l'un des sommets de la sculpture mondiale."
+      ],
+      "sample_questions": [
+        "Comment Prosper Mérimée a-t-il sauvé le cloître de Moissac face aux trains en 1853 ?",
+        "Que représente exactement le célèbre tympan de l'Apocalypse à Moissac ?"
+      ]
+    },
+    {
+      "id": "la-tourette",
+      "name": "Couvent Sainte-Marie de La Tourette",
+      "country": "France",
+      "region": "Auvergne-Rhône-Alpes (près de Lyon)",
+      "lat": 45.8192,
+      "lng": 4.6223,
+      "type": "abbey",
+      "era": "1956 – 1960 (Le Corbusier)",
+      "key_date": "1960 · Le chef-d'œuvre brutaliste de Le Corbusier pour les Dominicains !",
+      "tagline": "Des moines dominicains demandent à un architecte athée génial (Le Corbusier) de bâtir leur couvent en béton brut — résultat : chef-d'œuvre UNESCO !",
+      "story_paragraphs": [
+        "Preuve éclatante que l'histoire des monastères de France ne s'est pas arrêtée au Moyen Âge ! En 1953, le père dominicain Alain Couturier convainc son ordre de commander leur nouveau couvent près de Lyon au plus grand architecte moderne de l'époque — pourtant non croyant : Le Corbusier (aidé du compositeur Iannis Xenakis !).",
+        "Inspiré par sa visite bouleversante à l'abbaye médiévale du Thoronet, Le Corbusier invente un monastère suspendu sur pilotis en béton brut, traversé de « canons à lumière » colorés (rouge, bleu, jaune, noir) qui transforment l'église en boîte à lumière vibrante !",
+        "Encore habité par les frères dominicains, le couvent accueille des visiteurs, des expos d'art contemporain et même des nuitées dans les petites cellules signées Le Corbusier !"
+      ],
+      "juicy_facts": [
+        "Les célèbres vitres aux espacements musicaux des couloirs ont été calculées par le compositeur d'avant-garde Iannis Xenakis selon la suite de Fibonacci !",
+        "On peut dormir dans une vraie cellule de moine dessinée par Le Corbusier pour un tarif très accessible."
+      ],
+      "sample_questions": [
+        "Pourquoi des moines dominicains ont-ils choisi Le Corbusier (athée) pour bâtir La Tourette ?",
+        "Comment le compositeur Iannis Xenakis a-t-il conçu les façades musicales du couvent de La Tourette ?"
+      ]
+    },
+    {
+      "id": "paris-notre-dame",
+      "name": "Cathédrale Notre-Dame de Paris",
+      "country": "France",
+      "region": "Île-de-France (Paris 4e)",
+      "lat": 48.853,
+      "lng": 2.3499,
+      "type": "cathedral",
+      "era": "1163 – 1345 · Rouverte en 2024",
+      "key_date": "1163 · 1804 (Sacre de Napoléon) · 2019–2024 (Incendie & Renaissance)",
+      "tagline": "Le point zéro des routes de France, sauvée par Victor Hugo au XIXe siècle et ressuscitée en 5 ans après l'incendie de 2019",
+      "story_paragraphs": [
+        "Bâtie sur l'île de la Cité à l'emplacement d'un temple gallo-romain dédié à Jupiter, Notre-Dame est pendant huit siècles le théâtre de l'histoire de France : mariage d'Henri IV, procès de réhabilitation de Jeanne d'Arc, sacre de Napoléon Ier (1804), Te Deum de la Libération de Paris (1944).",
+        "À la Révolution, transformée en « Temple de la Raison » puis entrepôt de tonneaux de vin, elle menaçait d'être rasée — c'est l'immense succès du roman Notre-Dame de Paris de Victor Hugo (1831) qui déclenche sa restauration spectaculaire par Viollet-le-Duc (l'inventeur des fameuses chimères et de la flèche !).",
+        "Après le terrible incendie du 15 avril 2019, plus de 2 000 artisans compagnons (charpentiers, tailleurs de pierre, maîtres verriers) l'ont rendue resplendissante en décembre 2024."
+      ],
+      "juicy_facts": [
+        "Les célèbres chimères (dont le Stryge pensif) qui surplombent Paris ne datent pas du Moyen Âge : elles ont été inventées par Viollet-le-Duc dans les années 1850 !",
+        "Juste à côté sur le parvis se trouve l'étoile de bronze du « Point Zéro » d'où sont calculées toutes les distances routières de France."
+      ],
+      "sample_questions": [
+        "Comment le roman de Victor Hugo en 1831 a-t-il littéralement sauvé Notre-Dame de la démolition ?",
+        "Quelle est la différence entre les vraies sculptures médiévales et les ajouts de Viollet-le-Duc ?"
+      ]
+    },
+    {
+      "id": "chartres",
+      "name": "Cathédrale Notre-Dame de Chartres",
+      "country": "France",
+      "region": "Centre-Val de Loire (Eure-et-Loir)",
+      "lat": 48.4478,
+      "lng": 1.4878,
+      "type": "cathedral",
+      "era": "1194 – 1220",
+      "key_date": "1194 · 176 vitraux d'origine (« Bleu de Chartres ») & Labyrinthe de 261 m",
+      "tagline": "Le joyau intact du gothique, célèbre pour son bleu de cobalt, son labyrinthe de pierre et son école philosophique platonicienne",
+      "story_paragraphs": [
+        "Reconstruite en un temps record de 26 ans après l'incendie de 1194 (parce que la relique de la tunique de la Vierge avait survécu intacte dans la crypte !), Chartres est la seule grande cathédrale de France ayant conservé presque tous ses 176 vitraux médiévaux d'origine !",
+        "Au XIIe siècle, avant même l'essor de la Sorbonne, l'« École de Chartres » (Bernard de Chartres, Thierry de Chartres) était l'université philosophique la plus brillante d'Europe — c'est là qu'a été formulée la fameuse phrase : « Nous sommes des nains juchés sur les épaules de géants » !",
+        "Sur le sol de la nef s'étend son célèbre labyrinthe circulaire de 261 mètres de parcours sans impasse — un « chemin de Jérusalem » symbolique parcouru à pied."
+      ],
+      "juicy_facts": [
+        "Les deux flèches de Chartres sont totalement asymétriques : l'une romane et sobre (XIIe s.), l'autre gothique flamboyante en dentelle de pierre (XVIe s.).",
+        "Les artisans (boulangers, bouchers, cordonniers) ont financé les vitraux et se sont fait représenter en train de travailler au bas des scènes bibliques !"
+      ],
+      "sample_questions": [
+        "Comment fabriquait-on le mystérieux « bleu de Chartres » au XIIe siècle ?",
+        "C'était quoi la célèbre École philosophique platonicienne de Chartres ?"
+      ]
+    },
+    {
+      "id": "reims",
+      "name": "Cathédrale Notre-Dame de Reims",
+      "country": "France",
+      "region": "Champagne (Marne)",
+      "lat": 49.2539,
+      "lng": 4.034,
+      "type": "cathedral",
+      "era": "1211 – XIIIe siècle",
+      "key_date": "496 (Baptême de Clovis) · 1429 (Sacre de Charles VII avec Jeanne d'Arc)",
+      "tagline": "La cathédrale des sacres de 33 rois de France, aux 2 303 statues, à l'Ange au Sourire et aux vitraux bleus de Chagall",
+      "story_paragraphs": [
+        "C'est ici que l'évêque saint Remi baptisa le roi franc Clovis (vers 496) avec l'huile de la « Sainte Ampoule » — faisant de Reims pendant plus de 1 000 ans la cathédrale officielle du sacre des rois de France, dont le sacre historique de Charles VII amené par Jeanne d'Arc en 1429 !",
+        "Reims est un musée de sculpture à ciel ouvert avec 2 303 statues (dont le célèbre « Ange au Sourire » qui fait fondre le style médiéval en humanité joyeuse).",
+        "Martyrisée par 4 ans de bombardements allemands en 1914–1918 (qui incendièrent la charpente), elle a été sauvée grâce aux dons mondiaux (dont Rockefeller) et illuminée en 1974 par les vitraux bleus poétiques de Marc Chagall."
+      ],
+      "juicy_facts": [
+        "En 1962, Charles de Gaulle et Konrad Adenauer se sont assis côte à côte dans la cathédrale de Reims — jadis bombardée en 1914 — pour sceller la réconciliation franco-allemande !",
+        "La tête de l'Ange au Sourire a été brisée par un obus en 1914 puis retrouvée dans les gravats et recollée avec amour."
+      ],
+      "sample_questions": [
+        "Pourquoi presque tous les rois de France devaient-ils absolument être sacrés à Reims ?",
+        "Quelle est l'histoire symbolique de l'Ange au Sourire de Reims pendant la guerre de 1914 ?"
+      ]
+    },
+    {
+      "id": "strasbourg",
+      "name": "Cathédrale Notre-Dame de Strasbourg",
+      "country": "France",
+      "region": "Alsace (Bas-Rhin)",
+      "lat": 48.5818,
+      "lng": 7.7509,
+      "type": "cathedral",
+      "era": "1176 – 1439",
+      "key_date": "1439 · Plus haut monument du monde pendant 227 ans (142 m !)",
+      "tagline": "Un prodige de dentelle en grès rose des Vosges, une horloge astronomique géniale — et disputée entre Catholiques et Protestants !",
+      "story_paragraphs": [
+        "« Prodige du gigantesque et du délicat » (Victor Hugo) : avec son unique flèche vertigineuse culminant à 142 mètres, la cathédrale en grès rose de Strasbourg a été pendant plus de deux siècles (1647–1874) le plus haut édifice construit par l'homme sur Terre !",
+        "Témoin fascinant de la frontière religieuse européenne : en 1524, Strasbourg passe à la Réforme protestante et la cathédrale devient un temple luthérien pendant 157 ans, avant que Louis XIV ne la rende au culte catholique en 1681 !",
+        "À l'intérieur brille l'incroyable Horloge astronomique (remaniée au XIXe siècle par Jean-Baptiste Schwilgué) qui calcule les éclipses, le calendrier perpétuel de Pâques et défile ses automates chaque jour à 12h30."
+      ],
+      "juicy_facts": [
+        "Le jeune Goethe (alors étudiant à Strasbourg en 1770) escaladait régulièrement la flèche pour guérir son vertige — et a relancé la mode mondiale du gothique dans toute l'Europe !",
+        "Pendant la Révolution, un citoyen astucieux a sauvé la flèche de la destruction en coiffant son sommet d'un gigantesque bonnet phrygien en tôle rouge !"
+      ],
+      "sample_questions": [
+        "Comment fonctionne l'horloge astronomique incroyable de la cathédrale de Strasbourg ?",
+        "Pourquoi la cathédrale de Strasbourg n'a-t-elle qu'une seule flèche ?"
+      ]
+    },
+    {
+      "id": "albi",
+      "name": "Cathédrale Sainte-Cécile d'Albi",
+      "country": "France",
+      "region": "Occitanie (Tarn)",
+      "lat": 43.9284,
+      "lng": 2.1426,
+      "type": "cathedral",
+      "era": "1282 – 1480",
+      "key_date": "1282 · La plus grande cathédrale en brique du monde (réponse aux Cathares !)",
+      "tagline": "Une forteresse de brique rouge austère à l'extérieur… qui cache le plus grand plafond peint Renaissance de France à l'intérieur !",
+      "story_paragraphs": [
+        "Au premier coup d'œil, Sainte-Cécile d'Albi ressemble à un château fort imprenable plutôt qu'à une église — et c'est 100 % voulu ! Bâtie juste après l'écrasement des Cathares (« les Albigeois »), cette forteresse de brique rouge devait montrer la puissance inébranlable de l'Église romaine en Languedoc.",
+        "Mais dès qu'on franchit la porte : choc visuel total ! Tout l'intérieur est recouvert de 18 500 m² de fresques flamboyantes peintes par des artistes italiens de la Renaissance (bleus profonds, ors, et un Jugement Dernier géant ultra-détaillé !).",
+        "Son jubé en dentelle de pierre sculptée et ses 200 statues polychromes sont l'un des rares en France à avoir échappé aux destructions."
+      ],
+      "juicy_facts": [
+        "C'est la plus grande cathédrale en brique cuite du monde entier (113 m de long, tour de 78 m) !",
+        "Son grand orgue du XVIIIe siècle est l'un des plus monumentaux et spectaculaires d'Europe."
+      ],
+      "sample_questions": [
+        "Pourquoi la cathédrale d'Albi a-t-elle été construite comme une forteresse militaire après les Cathares ?",
+        "Que raconte la gigantesque fresque médiévale du Jugement Dernier à l'intérieur d'Albi ?"
+      ]
+    },
+    {
+      "id": "avignon",
+      "name": "Palais des Papes d'Avignon",
+      "country": "France",
+      "region": "Provence (Vaucluse)",
+      "lat": 43.9508,
+      "lng": 4.8075,
+      "type": "historic",
+      "era": "1309 – 1377 (et Grand Schisme jusqu'en 1417)",
+      "key_date": "1309–1377 · Quand le siège de la Papauté était en France !",
+      "tagline": "Pendant presque un siècle, Rome était vide et la capitale de la chrétienté était… en Provence !",
+      "story_paragraphs": [
+        "Peu de gens se souviennent à quel point Avignon a bouleversé l'Europe : en 1309, pour échapper aux guerres entre familles romaines (et sous influence du roi de France), le pape français Clément V s'installe en Avignon ! Sept papes français s'y succèdent jusqu'en 1377 et construisent le plus grand palais gothique d'Europe (15 000 m²).",
+        "C'est sainte Catherine de Sienne qui finit par secouer le pape Grégoire XI pour le ramener à Rome… ce qui déclenche aussitôt le « Grand Schisme d'Occident » (1378–1417) où la chrétienté se retrouve avec DEUX, puis TROIS papes rivaux en même temps qui s'excommunient mutuellement !",
+        "Autre trace savoureuse des papes d'Avignon : leur résidence d'été juste au nord de la ville s'appelait… Châteauneuf-du-Pape, où ils ont lancé l'un des plus célèbres vins du monde !"
+      ],
+      "juicy_facts": [
+        "Le poète italien Pétrarque, qui vivait près d'Avignon, détestait cette cour luxueuse qu'il surnommait « la nouvelle Babylone » !",
+        "Le célèbre vin Châteauneuf-du-Pape doit littéralement son nom et son vignoble aux papes français d'Avignon (Jean XXII) !"
+      ],
+      "sample_questions": [
+        "Pourquoi y a-t-il eu des papes en Avignon au XIVe siècle — puis jusqu'à 3 papes en même temps ?",
+        "Quel est le lien entre les papes d'Avignon et le vin Châteauneuf-du-Pape ?"
+      ]
+    },
+    {
+      "id": "vezelay",
+      "name": "Basilique de Vézelay",
+      "country": "France",
+      "region": "Bourgogne (Yonne)",
+      "lat": 47.4664,
+      "lng": 3.7486,
+      "type": "sanctuary",
+      "era": "XIIe siècle",
+      "key_date": "1146 (Saint Bernard y prêche la 2e Croisade) · Reliques de Marie-Madeleine",
+      "tagline": "La « colline éternelle » de Bourgogne : jeux de lumière au solstice d'été, départ vers Compostelle et prêche des Croisades",
+      "story_paragraphs": [
+        "Perchée sur une colline magique du Morvan, la basilique romane de Vézelay abritait au Moyen Âge les reliques vénérées de sainte Marie-Madeleine, attirant des dizaines de milliers de pèlerins en route vers Saint-Jacques-de-Compostelle.",
+        "C'est sur ses flancs que saint Bernard de Clairvaux prêcha la 2e Croisade en 1146 devant une foule immense (on dut déchirer des habits en bandes pour fabriquer assez de croix !), puis Philippe Auguste et Richard Cœur de Lion s'y retrouvèrent en 1190 pour la 3e Croisade.",
+        "Prodige astronomique des bâtisseurs romans : chaque 21 juin à midi (solstice d'été), les rayons du soleil traversent les fenêtres hautes pour dessiner exactement 9 flaques de lumière parfaitement alignées au milieu de la nef !"
+      ],
+      "juicy_facts": [
+        "En 1840, la basilique tombait en ruines : c'est ici que le tout jeune Eugène Viollet-le-Duc (26 ans !) a réussi sa toute première grande restauration avant Notre-Dame de Paris !",
+        "Ses chapiteaux sculptés (dont le fameux « Moulin mystique » et le pendu Judas) sont parmi les plus vivants d'Europe."
+      ],
+      "sample_questions": [
+        "Explique-moi le phénomène astronomique des 9 flaques de lumière au solstice d'été à Vézelay",
+        "Pourquoi saint Bernard, Philippe Auguste et Richard Cœur de Lion se sont-ils tous retrouvés à Vézelay ?"
+      ]
+    },
+    {
+      "id": "rocamadour",
+      "name": "Sanctuaire de Rocamadour",
+      "country": "France",
+      "region": "Occitanie (Lot · Quercy)",
+      "lat": 44.7995,
+      "lng": 1.6177,
+      "type": "sanctuary",
+      "era": "XIIe siècle",
+      "key_date": "1166 · Découverte d'un corps intact, Vierge Noire & 216 marches",
+      "tagline": "Sept sanctuaires accrochés à pic dans une falaise vertigineuse, une Vierge Noire mystérieuse et l'épée Durandal plantée dans le roc !",
+      "story_paragraphs": [
+        "En 1166, en creusant une tombe au pied de la falaise, on découvre le corps miraculeusement conservé d'un vieil ermite (identifié comme « saint Amadour »). La nouvelle court toute l'Europe : rois d'Angleterre, saint Louis, chevaliers et pèlerins grimpent les 216 marches à genoux vers les 7 chapelles empilées dans le rocher !",
+        "Au cœur du sanctuaire veille la célèbre Vierge Noire en bois de noyer du XIIe siècle — et dans la roche au-dessus de la chapelle était plantée depuis des siècles une vieille épée que la légende disait être « Durandal », l'épée mythique du chevalier Roland !",
+        "Une petite cloche en fer forgé du IXe siècle pendue au plafond de la chapelle sonnait jadis toute seule, disait-on, quand un marin était sauvé en mer !"
+      ],
+      "juicy_facts": [
+        "En juillet 2024, la légendaire épée « Durandal » plantée à 10 mètres de hauteur dans la falaise a été volée mystérieusement — créant une affaire policière digne d'Arsène Lupin !",
+        "La spécialité locale (le petit fromage de chèvre Rocamadour) était déjà célèbre auprès des pèlerins médiévaux."
+      ],
+      "sample_questions": [
+        "Qui était le mystérieux « saint Amadour » et d'où vient la Vierge Noire de Rocamadour ?",
+        "Raconte-moi la légende de l'épée Durandal plantée dans la falaise de Rocamadour"
+      ]
+    },
+    {
+      "id": "lourdes",
+      "name": "Sanctuaire de Lourdes",
+      "country": "France",
+      "region": "Pyrénées (Hautes-Pyrénées)",
+      "lat": 43.0975,
+      "lng": -0.0584,
+      "type": "sanctuary",
+      "era": "1858 – Aujourd'hui",
+      "key_date": "1858 · 18 apparitions à Bernadette Soubirous & 70 guérisons reconnues",
+      "tagline": "D'une grotte sale servant de décharge en 1858 à l'un des plus grands sanctuaires et laboratoires médicaux de la planète",
+      "story_paragraphs": [
+        "En février 1858, Bernadette Soubirous, 14 ans, fille d'un meunier ruiné vivant dans un ancien cachot, affirme voir 18 fois une « dame en blanc » à la grotte de Massabielle et met au jour une source en creusant la boue à mains nues.",
+        "L'arrivée du chemin de fer et la presse transforment en dix ans ce petit bourg pyrénéen en métropole spirituelle mondiale (jusqu'à 5–6 millions de visiteurs par an, notamment des malades accueillis par des milliers de bénévoles).",
+        "Fait unique au monde : Lourdes possède depuis 1883 un Bureau des Constatations Médicales indépendant (ouvert aux médecins de toutes convictions) qui n'a reconnu que 70 guérisons comme « médicalement inexpliquées » sur plus de 7 000 dossiers."
+      ],
+      "juicy_facts": [
+        "Lourdes est la deuxième ville hôtelière de France après Paris !",
+        "Émile Zola est venu enquêter sur place en 1892 et en a tiré son grand roman « Lourdes »."
+      ],
+      "sample_questions": [
+        "Comment Lourdes est-il passé d'un petit village pyrénéen à un sanctuaire mondial en 20 ans ?",
+        "Comment fonctionne le Bureau médical de Lourdes ?"
+      ]
+    },
+    {
+      "id": "montsegur",
+      "name": "Château de Montségur (Cathares)",
+      "country": "France",
+      "region": "Occitanie (Ariège · Pyrénées)",
+      "lat": 42.8756,
+      "lng": 1.8325,
+      "type": "historic",
+      "era": "1204 – 1244",
+      "key_date": "16 mars 1244 · Chute de la dernière citadelle cathare (200+ sur le bûcher)",
+      "tagline": "Le nid d'aigle vertigineux à 1 207 m où se joua l'ultime tragédie des Cathares en 1244",
+      "story_paragraphs": [
+        "Perché sur un pain de sucre vertigineux dans les Pyrénées ariégeoises, le château de Montségur fut le dernier refuge et le QG des « Bons Hommes » cathares traqués par la Croisade des Albigeois et l'Inquisition.",
+        "Assiégés pendant dix mois par l'armée royale (qui réussit à hisser un trébuchet géant sur un piton voisin !), les défenseurs capitulent en mars 1244. Les chevaliers ont la vie sauve, mais plus de 200 Parfaits et Parfaites cathares refusent d'abjurer leur foi et descendent librement vers l'immense bûcher dressé dans le « Prat dels Cremats » (le Pré des Brûlés) au pied du rocher.",
+        "La nuit avant la reddition, quatre Cathares se seraient laissé glisser en rappel dans le précipice pour mettre à l'abri les livres sacrés (et l'argent) de la communauté — donnant naissance à toutes les légendes modernes du « trésor de Montségur »."
+      ],
+      "juicy_facts": [
+        "Attention : les ruines actuelles qu'on visite en haut du pog datent surtout de la forteresse royale rebâtie APRÈS 1244, sur les fondations du château cathare !",
+        "Un écrivain allemand fasciné par le Graal (Otto Rahn) a inspiré dans les années 1930 la légende mêlant Montségur et le Saint Graal."
+      ],
+      "sample_questions": [
+        "Que s'est-il vraiment passé la nuit avant la reddition de Montségur en mars 1244 ?",
+        "Qui étaient les Cathares et pourquoi le château de Montségur est-il si mythique ?"
+      ]
+    },
+    {
+      "id": "lisieux",
+      "name": "Carmel & Basilique de Lisieux",
+      "country": "France",
+      "region": "Normandie (Calvados)",
+      "lat": 49.1394,
+      "lng": 0.2362,
+      "type": "sanctuary",
+      "era": "1888 – 1954",
+      "key_date": "1897 (Mort de Thérèse à 24 ans) · 2e lieu de pèlerinage de France",
+      "tagline": "D'un petit carmel normand anonyme à la gigantesque basilique en mosaïques dorées dédiée à la « Petite Voie »",
+      "story_paragraphs": [
+        "Rien ne prédestinait la tranquille ville normande de Lisieux à devenir le deuxième lieu de pèlerinage de France après Lourdes ! C'est ici que Thérèse Martin (1873–1897) vécut neuf ans cachée au Carmel avant de mourir à 24 ans.",
+        "La publication posthume de ses petits cahiers (« Histoire d'une âme ») déclenche un raz-de-marée planétaire, notamment chez les poilus de la guerre de 1914–1918 ! Pour accueillir les foules venues du monde entier, on bâtit entre 1929 et 1954 une immense basilique néo-byzantine tapissée de mosaïques d'or."
+      ],
+      "juicy_facts": [
+        "La basilique de Lisieux est l'une des plus grandes églises construites au XXe siècle (elle peut accueillir 4 000 personnes).",
+        "À quelques minutes à pied, on visite toujours le petit Carmel sobre où Thérèse a vécu et la maison familiale des Buissonnets."
+      ],
+      "sample_questions": [
+        "Pourquoi la petite ville de Lisieux est-elle devenue un sanctuaire mondial au XXe siècle ?",
+        "Que faut-il visiter à Lisieux sur les traces de Thérèse ?"
+      ]
+    },
+    {
+      "id": "amiens",
+      "name": "Cathédrale Notre-Dame d'Amiens",
+      "country": "France",
+      "region": "Hauts-de-France (Somme)",
+      "lat": 49.8946,
+      "lng": 2.3022,
+      "type": "cathedral",
+      "era": "1220 – 1269",
+      "key_date": "1220 · Plus vaste cathédrale gothique de France (200 000 m³ !)",
+      "tagline": "Deux fois plus vaste que Notre-Dame de Paris — et illuminée en couleurs médiévales grâce aux lasers !",
+      "story_paragraphs": [
+        "Si vous voulez sentir le vertige pur de l'art gothique, entrez dans Amiens : ses voûtes montent à 42,30 mètres (un immeuble de 14 étages !), pouvant contenir deux fois le volume de Notre-Dame de Paris !",
+        "Elle fut bâtie en un temps record à partir de 1220 pour abriter la relique ramenée de Constantinople en 1206 : le chef (crâne) supposé de saint Jean-Baptiste !",
+        "Sa grande révélation moderne ? En nettoyant la façade au laser dans les années 1990, les restaurateurs ont découvert des traces de pigments prouvant que les cathédrales médiévales n'étaient PAS grises mais peintes de couleurs vives (rouge, bleu, or) — recréées chaque soir d'été par un spectacle son et lumière époustouflant !"
+      ],
+      "juicy_facts": [
+        "Le sol d'Amiens conserve aussi un grand labyrinthe octogonal médiéval (234 m de parcours) !",
+        "Jules Verne (qui a vécu 34 ans à Amiens) adorait la cathédrale et y a même trouvé l'inspiration de certains décors."
+      ],
+      "sample_questions": [
+        "Les cathédrales gothiques comme Amiens étaient-elles vraiment peintes en couleurs vives au Moyen Âge ?",
+        "Quelle est l'histoire de la relique de saint Jean-Baptiste ramenée de Constantinople à Amiens ?"
+      ]
+    },
+    {
+      "id": "rome-vatican",
+      "name": "Rome · Basilique Saint-Pierre & Vatican",
+      "country": "Italie",
+      "region": "Latium (Rome)",
+      "lat": 41.9022,
+      "lng": 12.4539,
+      "type": "cathedral",
+      "era": "IVe s. · Reconstruite 1506–1626",
+      "key_date": "324 (Constantin) · 1506 (Michel-Ange & Bernin) · Siège de la Papauté",
+      "tagline": "Bâtie sur la tombe de saint Pierre, son chantier géant de 1506 a coûté si cher… qu'il a déclenché la Réforme de Luther !",
+      "story_paragraphs": [
+        "Édifiée par l'empereur Constantin au IVe siècle sur la colline du Vatican où la tradition place la tombe de saint Pierre (fouilles archéologiques des années 1940), l'immense basilique actuelle est le chef-d'œuvre absolu de la Renaissance et du Baroque : coupole de Michel-Ange, colonnade en bras ouverts du Bernin, chapelle Sixtine juste à côté.",
+        "Ironie gigantesque de l'histoire : pour financer ce chantier pharaonique de 120 ans, le pape Léon X a lancé la grande campagne de vente des « indulgences » en Allemagne… provoquant la colère de Martin Luther en 1517 et la scission protestante de toute l'Europe !"
+      ],
+      "juicy_facts": [
+        "Sur le sol de la nef centrale, des petites marques en bronze indiquent la longueur des autres grandes cathédrales du monde (Notre-Dame, Saint-Paul de Londres) — qui tiennent toutes à l'intérieur !",
+        "Sous la basilique, on peut visiter sur réservation la « nécropole romaine » du Ier siècle intacte, avec ses rues et mausolées païens et chrétiens."
+      ],
+      "sample_questions": [
+        "Comment le financement de la basilique Saint-Pierre de Rome a-t-il déclenché la Réforme protestante ?",
+        "Qu'a-t-on réellement trouvé lors des fouilles sous la basilique Saint-Pierre ?"
+      ]
+    },
+    {
+      "id": "mont-cassin",
+      "name": "Abbaye du Mont-Cassin",
+      "country": "Italie",
+      "region": "Latium (entre Rome et Naples)",
+      "lat": 41.49,
+      "lng": 13.8139,
+      "type": "abbey",
+      "era": "529 – Aujourd'hui",
+      "key_date": "529 (St Benoît) · 1944 (Détruite par les bombes & rebâtie à l'identique)",
+      "tagline": "Le berceau de tous les monastères d'Occident — rasé 4 fois dans l'histoire (Lombards, séisme, 1944) et 4 fois ressuscité !",
+      "story_paragraphs": [
+        "En 529, saint Benoît grimpe au sommet de cette montagne escarpée, renverse un vieil autel païen d'Apollon et fonde la maison-mère des Bénédictins où il rédige sa célèbre Règle (« Ora et Labora »). Pendant des siècles, son scriptorium est l'une des plus riches bibliothèques de la planète (c'est ici qu'a survécu l'unique manuscrit antique de Tacite !).",
+        "En février 1944, lors de la terrible bataille de Monte Cassino, les Alliés — croyant à tort que les Allemands s'y cachaient — larguent 1 400 tonnes de bombes qui réduisent le monastère millénaire en poussière (heureusement, les moines avaient évacué les manuscrits précieux au Vatican quelques semaines avant !).",
+        "Fidèle à sa devise « Succisa virescit » (« Coupé, il reverdit »), le Mont-Cassin a été intégralement reconstruit à l'identique après la guerre."
+      ],
+      "juicy_facts": [
+        "Sans les moines copistes du Mont-Cassin, nous n'aurions jamais connu les Annales de Tacite ni L'Âne d'or d'Apulée !",
+        "La bataille de Monte Cassino (1944) a vu s'illustrer notamment le corps expéditionnaire français et les soldats polonais (dont le fameux ours-soldat Wojtek qui portait des caisses d'obus !)."
+      ],
+      "sample_questions": [
+        "Comment les trésors et manuscrits du Mont-Cassin ont-ils été sauvés avant le bombardement de 1944 ?",
+        "Pourquoi le Mont-Cassin est-il appelé le berceau du monachisme occidental ?"
+      ]
+    },
+    {
+      "id": "assise",
+      "name": "Assise · Basilique Saint-François",
+      "country": "Italie",
+      "region": "Ombrie",
+      "lat": 43.0747,
+      "lng": 12.6056,
+      "type": "sanctuary",
+      "era": "XIIIe siècle",
+      "key_date": "1228 · Fresques révolutionnaires de Giotto & rencontres interreligieuses",
+      "tagline": "La ville rose d'Ombrie où François épousa la pauvreté… et où le peintre Giotto a inventé la peinture moderne !",
+      "story_paragraphs": [
+        "Cité médiévale de pierre rose accrochée au mont Subasio, Assise est le berceau de saint François et de sainte Claire. Paradoxe délicieux : dès deux ans après la mort de l'amoureux de Dame Pauvreté, on bâtit sur sa tombe une immense double basilique somptueuse !",
+        "C'est sur ses murs que Giotto (vers 1295) peint les 28 scènes de la vie de François (le sermon aux oiseaux, la rencontre avec le Sultan) en introduisant pour la première fois la profondeur, la nature réelle et les émotions humaines : la peinture moderne occidentale vient de naître !",
+        "En 1986, Jean-Paul II y a inauguré les « Rencontres d'Assise » réunissant bouddhistes, musulmans, juifs, hindous et chrétiens pour la paix."
+      ],
+      "juicy_facts": [
+        "En 1997, un violent séisme a fait s'effondrer une partie de la voûte de la basilique — les restaurateurs ont patiemment rassemblé plus de 300 000 fragments de fresques comme un puzzle géant !",
+        "Dans la plaine en contrebas, une gigantesque église baroque englobe littéralement la toute petite chapelle en pierre brute de la Portioncule où François a fondé son ordre."
+      ],
+      "sample_questions": [
+        "En quoi les fresques de Giotto à Assise ont-elles révolutionné toute la peinture européenne ?",
+        "Pourquoi y a-t-il un contraste si frappant entre la pauvreté de François et la splendeur de la basilique d'Assise ?"
+      ]
+    },
+    {
+      "id": "san-giovanni-rotondo",
+      "name": "San Giovanni Rotondo (Padre Pio)",
+      "country": "Italie",
+      "region": "Pouilles (Gargano)",
+      "lat": 41.7069,
+      "lng": 15.7277,
+      "type": "sanctuary",
+      "era": "XXe siècle (1916–1968)",
+      "key_date": "1918 · 50 ans de stigmates & l'hôpital ultramoderne de Padre Pio",
+      "tagline": "Le couvent capucin isolé du Sud italien devenu l'un des plus grands sanctuaires modernes d'Europe (avec une église de Renzo Piano !)",
+      "story_paragraphs": [
+        "C'est dans ce petit couvent de montagne des Pouilles que le frère capucin Padre Pio a vécu 52 ans (1916–1968), recevant les stigmates en 1918 et attirant des millions de visiteurs malgré les longues périodes d'interdiction imposées par le Vatican.",
+        "Juste à côté du vieux couvent sobre se dressent deux réalisations stupéfiantes : la « Casa Sollievo della Sofferenza » (un immense hôpital de pointe bâti grâce aux dons des pèlerins !) et la spectaculaire église moderne en pierre et arches géantes dessinée en 2004 par le grand architecte Renzo Piano (co-créateur du Centre Pompidou à Paris !)."
+      ],
+      "juicy_facts": [
+        "Juste à 20 km se trouve le sanctuaire millénaire de Monte Sant'Angelo (la grotte de l'archange Saint-Michel, sur la même ligne droite que le Mont-Saint-Michel en France !).",
+        "L'église signée Renzo Piano possède l'une des plus grandes arches en pierre porteuse jamais construites."
+      ],
+      "sample_questions": [
+        "Pourquoi San Giovanni Rotondo attire-t-il autant de millions de visiteurs chaque année ?",
+        "Quel est le lien entre le sanctuaire de Padre Pio et la grotte de Monte Sant'Angelo juste à côté ?"
+      ]
+    },
+    {
+      "id": "florence",
+      "name": "Florence · Duomo & Académie Platonicienne",
+      "country": "Italie",
+      "region": "Toscane",
+      "lat": 43.7731,
+      "lng": 11.256,
+      "type": "historic",
+      "era": "XVe – XVIe siècle",
+      "key_date": "1436 (Coupole de Brunelleschi) · 1460 (Corpus Hermeticum & Médicis)",
+      "tagline": "Là où la Renaissance a explosé : la coupole impossible, Platon, l'Hermétisme, Machiavel et le bûcher de Savonarole !",
+      "story_paragraphs": [
+        "Florence est le cœur battant de la Renaissance européenne : en 1436, Filippo Brunelleschi achève l'impossible coupole en briques autoportante du Duomo (sans échafaudage au sol !). Quelques années plus tard, Cosme de Médicis charge Marsile Ficin de traduire Platon et le Corpus Hermeticum arrivé de Byzance — déclenchant tout l'humanisme et l'ésotérisme moderne !",
+        "Mais Florence a aussi connu sa face sombre : dans les années 1490, le frère dominicain fanatique Girolamo Savonarole prend le pouvoir moral de la ville et organise le fameux « Bûcher des Vanités » (brûlant tableaux de Botticelli, miroirs et livres jugés immoraux)… avant de finir lui-même brûlé sur la Piazza della Signoria en 1498 !"
+      ],
+      "juicy_facts": [
+        "Le couvent dominicain de San Marco à Florence abrite les fresques célestes peintes par Fra Angelico dans chaque petite cellule de moine… et la cellule où vécut Savonarole !",
+        "L'église Santa Croce est le « Panthéon » de Florence : Michel-Ange, Galilée et Machiavel y reposent côte à côte !"
+      ],
+      "sample_questions": [
+        "Comment la redécouverte du Corpus Hermeticum chez les Médicis à Florence en 1460 a-t-elle lancé l'ésotérisme occidental ?",
+        "Raconte-moi la folle histoire du moine Savonarole et du Bûcher des Vanités à Florence"
+      ]
+    },
+    {
+      "id": "venise-saint-marc",
+      "name": "Basilique Saint-Marc de Venise",
+      "country": "Italie",
+      "region": "Vénétie",
+      "lat": 45.4345,
+      "lng": 12.3397,
+      "type": "cathedral",
+      "era": "XIe – XIIIe siècle",
+      "key_date": "828 (Vol de St Marc en Égypte) · 1204 (Butin de Constantinople)",
+      "tagline": "La « cathédrale d'or » byzantine née d'un vol de relique caché sous du porc… et décorée avec le butin de la 4e Croisade !",
+      "story_paragraphs": [
+        "L'histoire de Saint-Marc commence par un braquage légendaire en 828 : deux marchands vénitiens volent le corps de l'évangéliste saint Marc à Alexandrie (Égypte) et le planquent au fond d'un tonneau recouvert de viande de porc pour passer la douane musulmane sans être fouillés !",
+        "Sa splendeur dorée (plus de 8 000 m² de mosaïques d'or !) vient aussi du pillage tristement célèbre de Constantinople en 1204 par les Croisés alliés à Venise : les 4 chevaux de bronze sur la façade, les colonnes de porphyre et le trésor byzantin viennent tout droit de Byzance !",
+        "Prouesse unique : Saint-Marc n'était même pas la cathédrale officielle de Venise jusqu'en 1807, mais la chapelle privée du Doge — symbole de l'indépendance insolente de Venise face au Pape !"
+      ],
+      "juicy_facts": [
+        "Le lion ailé (symbole de l'évangéliste Marc) est devenu grâce à ce vol de 828 l'emblème éternel de Venise (et le Lion d'Or de la Mostra !).",
+        "En 1797, Napoléon Bonaparte a volé à son tour les 4 chevaux de bronze de Saint-Marc pour les poser sur l'Arc du Carrousel à Paris — avant qu'ils ne retournent à Venise en 1815 !"
+      ],
+      "sample_questions": [
+        "Raconte-moi le vol rocambolesque des reliques de saint Marc à Alexandrie en 828",
+        "Comment les chevaux de bronze de Constantinople ont-ils fini à Venise puis brièvement à Paris ?"
+      ]
+    },
+    {
+      "id": "milan",
+      "name": "Milan · Édit de 313 & Duomo",
+      "country": "Italie",
+      "region": "Lombardie",
+      "lat": 45.4642,
+      "lng": 9.1919,
+      "type": "cathedral",
+      "era": "313 (Édit) · 1386–1965 (Duomo)",
+      "key_date": "313 · L'Édit de Milan qui légalise le christianisme dans tout l'Empire romain !",
+      "tagline": "La ville où Constantin a basculé l'histoire en 313, où saint Augustin s'est converti, et où le Duomo a mis 579 ans à être achevé",
+      "story_paragraphs": [
+        "C'est ici à Milan en 313 que l'empereur Constantin proclame l'Édit de Milan accordant la liberté de culte aux chrétiens : en quelques décennies, une secte persécutée devient la religion de l'Empire romain ! C'est aussi à Milan que le grand évêque saint Ambroise convertit et baptise saint Augustin en 387.",
+        "Commencé en 1386 et achevé officiellement seulement en 1965 (!), l'hallucinant Duomo de Milan en marbre blanc-rose compte 135 flèches et plus de 3 400 statues — on peut même se promener librement sur son toit au milieu de la forêt de flèches !",
+        "Et à 15 minutes à pied, dans le réfectoire du couvent dominicain de Santa Maria delle Grazie, Léonard de Vinci a peint sa mythique « Cène »."
+      ],
+      "juicy_facts": [
+        "On dit en italien « lunga come la fabbrica del Duomo » (« long comme le chantier du Duomo ») pour parler d'un projet qui n'en finit jamais — 579 ans de travaux !",
+        "Napoléon Ier s'y est fait couronner roi d'Italie en 1805."
+      ],
+      "sample_questions": [
+        "Qu'a exactement changé l'Édit de Milan de 313 dans l'histoire de l'Europe ?",
+        "Pourquoi la construction du Duomo de Milan a-t-elle duré près de six siècles ?"
+      ]
+    },
+    {
+      "id": "compostelle",
+      "name": "Cathédrale de Saint-Jacques-de-Compostelle",
+      "country": "Espagne",
+      "region": "Galice",
+      "lat": 42.8806,
+      "lng": -8.5446,
+      "type": "sanctuary",
+      "era": "IXe – XVIIIe siècle",
+      "key_date": "v. 813 · Découverte du tombeau & plus grand pèlerinage piéton d'Europe",
+      "tagline": "Le bout du monde européen où des millions de marcheurs convergent depuis 1 200 ans — sous le gigantesque encensoir Botafumeiro !",
+      "story_paragraphs": [
+        "Vers 813, un ermite galicien raconte avoir vu des pluies d'étoiles désigner un champ (« Campus Stellae » → Compostelle ?) abritant un vieux mausolée romain attribué à l'apôtre saint Jacques le Majeur. En pleine Reconquista, le lieu devient l'un des trois plus grands pèlerinages du monde chrétien avec Jérusalem et Rome !",
+        "Le grand choc de la cathédrale ? Son célèbre Botafumeiro, un encensoir d'argent géant de 53 kg balancé à 68 km/h par 8 hommes jusqu'aux voûtes du transept (à l'origine autant pour le sacré que pour couvrir l'odeur de milliers de pèlerins qui dormaient dans l'église sans s'être lavés depuis des mois !).",
+        "Aujourd'hui, plus de 450 000 marcheurs par an y arrivent à pied — croyants, athées, sportifs ou en quête de sens."
+      ],
+      "juicy_facts": [
+        "Le Botafumeiro a déjà cassé sa corde au moins deux fois dans l'histoire (dont en 1499 devant la princesse Catherine d'Aragon !), passant à travers la fenêtre sans blesser personne !",
+        "La façade baroque spectaculaire cache à l'intérieur le splendide Portique de la Gloire roman du XIIe siècle."
+      ],
+      "sample_questions": [
+        "Comment est née la légende du tombeau de saint Jacques au bout de l'Espagne au IXe siècle ?",
+        "À quoi servait vraiment l'immense encensoir Botafumeiro de Compostelle ?"
+      ]
+    },
+    {
+      "id": "montserrat",
+      "name": "Abbaye de Montserrat",
+      "country": "Espagne",
+      "region": "Catalogne (près de Barcelone)",
+      "lat": 41.5933,
+      "lng": 1.8377,
+      "type": "abbey",
+      "era": "1025 – Aujourd'hui",
+      "key_date": "1025 · Monastère bénédictin suspendu dans une montagne dentelée",
+      "tagline": "Un monastère de 1 000 ans accroché dans une montagne surréaliste, célèbre pour sa Vierge Noire, sa chorale d'enfants et le mythe du Graal !",
+      "story_paragraphs": [
+        "Accrochée à 720 mètres d'altitude au milieu d'une chaîne de pics rocheux en dents de scie spectaculaires, l'abbaye bénédictine de Montserrat est le cœur spirituel et culturel de la Catalogne depuis 1025.",
+        "On y vénère « La Moreneta » (une célèbre Vierge Noire romane du XIIe siècle), on y écoute l'Escolania (l'une des plus anciennes chorales d'enfants d'Europe, fondée au XIIIe siècle !), et le jeune Ignace de Loyola y a déposé son épée de chevalier en 1522 pour changer de vie !",
+        "Sa silhouette fantastique a tellement frappé les imaginations qu'elle a inspiré le « Montsalvat » du Saint Graal dans l'opéra Parsifal de Richard Wagner… et même une visite hallucinante d'Heinrich Himmler en 1940 venu y chercher le Graal !"
+      ],
+      "juicy_facts": [
+        "En octobre 1940, le chef SS Heinrich Himmler a réellement fait un voyage officiel à l'abbaye de Montserrat pour interroger les moines stupéfaits sur le Saint Graal — ils l'ont éconduit poliment !",
+        "L'architecte Antoni Gaudí a directement puisé dans les formes organiques des rochers de Montserrat pour imaginer la Sagrada Família !"
+      ],
+      "sample_questions": [
+        "C'est vrai qu'Heinrich Himmler est venu chercher le Saint Graal à l'abbaye de Montserrat en 1940 ?",
+        "Quel lien unit Ignace de Loyola, Gaudí et l'abbaye de Montserrat ?"
+      ]
+    },
+    {
+      "id": "avila",
+      "name": "Ávila · Couvents de Sainte Thérèse",
+      "country": "Espagne",
+      "region": "Castille-et-León",
+      "lat": 40.6567,
+      "lng": -4.6812,
+      "type": "abbey",
+      "era": "XVIe siècle (1562)",
+      "key_date": "1562 · Couvent Saint-Joseph & réforme du Carmel",
+      "tagline": "La ville fortifiée aux 88 tours médiévales où Thérèse d'Avila et Jean de la Croix ont réinventé la mystique européenne",
+      "story_paragraphs": [
+        "Entourée de remparts intacts du XIe siècle (2,5 km de murailles et 88 tours !), Ávila est le décor saisissant de toute l'aventure de sainte Thérèse : le grand couvent de l'Incarnation (où vivaient 180 sœurs dans le brouhaha) et le tout petit couvent Saint-Joseph qu'elle fonda secrètement en 1562 pour lancer sa réforme des Carmélites déchaussées.",
+        "À quelques dizaines de kilomètres (Ségovie et Tolède), son complice saint Jean de la Croix a vécu son cachot et son évasion nocturne."
+      ],
+      "juicy_facts": [
+        "La spécialité sucrée d'Ávila, les « Yemas de Santa Teresa » (jaunes d'œufs confits au sucre), vient directement des recettes des couvents espagnols !"
+      ],
+      "sample_questions": [
+        "Que peut-on visiter aujourd'hui à Ávila sur les traces de Thérèse d'Avila ?"
+      ]
+    },
+    {
+      "id": "tolede",
+      "name": "Tolède · Cathédrale & École des Traducteurs",
+      "country": "Espagne",
+      "region": "Castille-La Manche",
+      "lat": 39.8571,
+      "lng": -4.0235,
+      "type": "historic",
+      "era": "XIIe – XIIIe siècle",
+      "key_date": "XIIe s. · La « Ville des Trois Cultures » qui a rendu Aristote à l'Europe",
+      "tagline": "Là où savants chrétiens, juifs et musulmans ont traduit ensemble Aristote, la médecine et l'astronomie de l'arabe au latin !",
+      "story_paragraphs": [
+        "Après sa reconquête en 1085, Tolède devient pendant deux siècles le laboratoire intellectuel le plus prodigieux d'Europe : sous l'impulsion d'archevêques ouverts et du roi Alphonse X le Sage, des équipes mixtes de savants chrétiens, juifs et musulmans traduisent de l'arabe au latin les œuvres perdues d'Aristote, d'Avicenne, d'Euclide, d'algèbre et d'astronomie !",
+        "Sans Tolède, il n'y aurait eu ni Thomas d'Aquin, ni la Sorbonne médiévale, ni la révolution scientifique européenne ! Sa cathédrale gothique géante abrite aussi des chefs-d'œuvre hallucinants du Greco (qui vécut toute sa vie à Tolède)."
+      ],
+      "juicy_facts": [
+        "À Tolède, on peut visiter dans le même quartier une ancienne mosquée (Cristo de la Luz), deux synagogues médiévales sublimes (El Tránsito & Santa María la Blanca) et la cathédrale gothique !",
+        "Au Moyen Âge, Tolède avait la réputation sulfureuse dans toute l'Europe d'être la capitale secrète de la magie savante et de l'astrologie !"
+      ],
+      "sample_questions": [
+        "Comment fonctionnait l'École des Traducteurs de Tolède entre chrétiens, juifs et musulmans ?",
+        "Pourquoi Tolède avait-elle la réputation d'être la capitale européenne de la magie au Moyen Âge ?"
+      ]
+    },
+    {
+      "id": "cordoue",
+      "name": "Mosquée-Cathédrale de Cordoue",
+      "country": "Espagne",
+      "region": "Andalousie",
+      "lat": 37.8789,
+      "lng": -4.7794,
+      "type": "cathedral",
+      "era": "VIIIe – XVIe siècle",
+      "key_date": "785 (Grande Mosquée) · 1236 (Cathédrale) · Patrie de Sénèque, Averroès & Maïmonide",
+      "tagline": "Une cathédrale Renaissance posée AU MILIEU d'une forêt hypnotique de 856 colonnes d'une mosquée millénaire !",
+      "story_paragraphs": [
+        "C'est l'un des monuments les plus stupéfiants de la planète : bâtie dès 785 comme la grande mosquée d'Al-Andalus avec sa forêt infinie d'arches rayées rouge et blanc, elle fut convertie en cathédrale en 1236 — et au XVIe siècle, on a carrément encastré une cathédrale gothique-Renaissance au cœur même de la mosquée !",
+        "Lorsque l'empereur Charles Quint (qui avait signé l'autorisation sans avoir vu les lieux !) vint visiter en 1526, il gronda les chanoines d'une phrase restée célèbre : « Vous avez construit ce qu'on peut voir partout, et détruit ce qui était unique au monde ! »",
+        "Cordoue est aussi la ville natale hallucinante de trois géants de la pensée européenne : le stoïcien romain Sénèque, le philosophe musulman Averroès et le grand sage juif Maïmonide !"
+      ],
+      "juicy_facts": [
+        "Trois statues célèbres dans la vieille ville de Cordoue rendent hommage à ses trois génies : Sénèque, Averroès et Maïmonide !",
+        "Les arches bicolores de Cordoue réutilisent des centaines de colonnes romaines et wisigothes recyclées."
+      ],
+      "sample_questions": [
+        "Comment la Mosquée de Cordoue est-elle devenue une Mosquée-Cathédrale unique au monde ?",
+        "Comment Cordoue a-t-elle pu voir naître Sénèque, Averroès et Maïmonide ?"
+      ]
+    },
+    {
+      "id": "sagrada-familia",
+      "name": "Sagrada Família (Barcelone)",
+      "country": "Espagne",
+      "region": "Catalogne (Barcelone)",
+      "lat": 41.4036,
+      "lng": 2.1744,
+      "type": "cathedral",
+      "era": "1882 – En cours (centenaire Gaudí 2026 !)",
+      "key_date": "1882 · La « dernière cathédrale gothique » en forêt de pierre organique",
+      "tagline": "Le rêve fou d'Antoni Gaudí : une forêt d'arbres en pierre et de vitraux arc-en-ciel bâtie depuis 144 ans !",
+      "story_paragraphs": [
+        "Quand Antoni Gaudí reprend ce chantier en 1883, il sait qu'il ne le verra jamais fini — il disait en souriant : « Mon client n'est pas pressé ! » Génie mystique et géomètre fou de la nature, il remplace les arcs-boutants gothiques par des colonnes inclinées comme des troncs d'arbres qui s'ouvrent en canopée au plafond.",
+        "Complètement absorbé par sa cathédrale, Gaudí finit par vivre dans son atelier sur le chantier ; renversé par un tramway en 1926, il était habillé si modestement que personne ne l'a reconnu et les taxis ont refusé de le prendre !",
+        "Sa tour centrale de Jésus-Christ (172,5 m) en fait la plus haute église du monde."
+      ],
+      "juicy_facts": [
+        "Sur la façade de la Passion figure un « carré magique » de 16 chiffres dont chaque ligne, colonne et diagonale additionnées donne exactement 33 (l'âge du Christ) !",
+        "Les vitraux changent radicalement d'ambiance selon l'heure : bleus et verts frais à l'Est (matin), rouges et orangés flamboyants à l'Ouest (coucher du soleil) !"
+      ],
+      "sample_questions": [
+        "Que cache le « carré magique » de la façade de la Passion de la Sagrada Família ?",
+        "Comment Gaudí a-t-il utilisé la géométrie de la nature (chaînettes suspendues, arbres) pour bâtir la Sagrada Família ?"
+      ]
+    },
+    {
+      "id": "mont-athos",
+      "name": "République Monastique du Mont Athos",
+      "country": "Grèce",
+      "region": "Macédoine (Chalcidique)",
+      "lat": 40.1572,
+      "lng": 24.3264,
+      "type": "abbey",
+      "era": "963 – Aujourd'hui (1 060 ans !)",
+      "key_date": "963 · 20 monastères orthodoxes autonomes vivant à l'heure byzantine",
+      "tagline": "Une péninsule autonome de 20 monastères millénaires, un permis spécial pour entrer… et une interdiction aux femmes depuis l'an 1046 !",
+      "story_paragraphs": [
+        "Surnommée la « Sainte Montagne », cette presqu'île sauvage dominée par un pic de marbre de 2 033 m est le cœur spirituel de tout le monde orthodoxe : 20 grands monastères fortifiés (grecs, russe, serbe, bulgare, roumain) y vivent en territoire autonome au sein de la Grèce.",
+        "Le temps y fonctionne littéralement autrement : les horloges suivent l'heure byzantine (0h00 au coucher du soleil !) et le vieux calendrier julien (13 jours d'écart avec le nôtre).",
+        "Depuis un décret impérial de 1046 (l'Avaton), l'entrée de la péninsule reste strictement interdite aux femmes (et même aux animaux femelles, sauf les chattes pour chasser les souris !), et les visiteurs hommes doivent obtenir un visa spécial (diamonitirion)."
+      ],
+      "juicy_facts": [
+        "Ses bibliothèques monastiques millénaires conservent plus de 15 000 manuscrits médiévaux inestimables (dont des textes antiques grecs uniques).",
+        "Les moines y pratiquent l'hésychasme : la « Prière du cœur » répétée au rythme de la respiration."
+      ],
+      "sample_questions": [
+        "Comment se déroule la vie quotidienne dans les 20 monastères du Mont Athos ?",
+        "Pourquoi l'accès au Mont Athos est-il interdit aux femmes depuis 1046 (la loi de l'Avaton) ?"
+      ]
+    },
+    {
+      "id": "meteores",
+      "name": "Monastères des Météores",
+      "country": "Grèce",
+      "region": "Thessalie",
+      "lat": 39.7217,
+      "lng": 21.6306,
+      "type": "abbey",
+      "era": "XIVe siècle – Aujourd'hui",
+      "key_date": "XIVe s. · Des monastères « suspendus dans le ciel » sur des pitons de 400 m",
+      "tagline": "Comment hisser des moines dans des filets au sommet de tours de roche vertigineuses pour fuir les invasions !",
+      "story_paragraphs": [
+        "« Météora » signifie littéralement « suspendus dans les airs » ! Au XIVe siècle, pour échapper aux invasions ottomanes et trouver un silence absolu, des moines orthodoxes ont escaladé des piliers de grès géants verticaux pour y construire 24 monastères accrochés au vide (6 sont encore actifs aujourd'hui).",
+        "Jusqu'aux années 1920, il n'existait AUCUN escalier : pour monter ou descendre, moines et visiteurs s'asseyaient dans un grand filet hissé par un treuil en bois sur 300 mètres de vide ! Quand on demandait au moine quand ils changeaient la corde, il répondait en souriant : « Quand le Seigneur la laisse casser ! »"
+      ],
+      "juicy_facts": [
+        "Le monastère de la Sainte-Trinité aux Météores a servi de décor spectaculaire à la scène finale d'escalade du James Bond « Rien que pour vos yeux » (1981) !",
+        "Les Météores comptent aujourd'hui des monastères d'hommes ET des monastères de religieuses orthodoxes."
+      ],
+      "sample_questions": [
+        "Comment les moines du XIVe siècle ont-ils réussi à bâtir les monastères des Météores en haut de ces falaises ?",
+        "Quels sont les 6 monastères des Météores encore habités et visitables aujourd'hui ?"
+      ]
+    },
+    {
+      "id": "sainte-sophie",
+      "name": "Sainte-Sophie (Constantinople / Istanbul)",
+      "country": "Turquie",
+      "region": "Istanbul (ex-Constantinople)",
+      "lat": 41.0086,
+      "lng": 28.9802,
+      "type": "historic",
+      "era": "537 – Aujourd'hui",
+      "key_date": "537 (Justinien) · 1054 (Grand Schisme) · 1453 (Mosquée)",
+      "tagline": "Coupole vertigineuse de 537, théâtre du Grand Schisme de 1054, puis mosquée impériale ottomane — le carrefour de 1 500 ans d'histoire !",
+      "story_paragraphs": [
+        "Construite en seulement 5 ans par l'empereur byzantin Justinien (532–537) avec deux mathématiciens géniaux, Sainte-Sophie (« Sagesse Divine ») reste pendant près de 1 000 ans la plus grande coupole de la chrétienté — Justinien aurait murmuré en entrant : « Salomon, je t'ai surpassé ! »",
+        "C'est sur son maître-autel qu'en juillet 1054 le cardinal Humbert claque la bulle d'excommunication déclenchant le Grand Schisme entre Catholiques et Orthodoxes ! En 1453, le sultan Mehmed II conquiert Constantinople et transforme Sainte-Sophie en grande mosquée (inspirant toutes les mosquées de l'architecte Sinan), devenue musée en 1934 sous Atatürk puis à nouveau mosquée en 2020."
+      ],
+      "juicy_facts": [
+        "Dans une galerie supérieure, on peut encore voir un graffiti runique gravé au IXe siècle par un garde viking varègue de l'empereur qui s'ennuyait pendant la messe : « Halvdan était ici » !",
+        "Ses mosaïques d'or byzantines ont été protégées pendant des siècles sous le plâtre ottoman avant d'être redécouvertes au XIXe–XXe siècle."
+      ],
+      "sample_questions": [
+        "Raconte-moi le graffiti viking caché dans Sainte-Sophie à Istanbul !",
+        "Comment Sainte-Sophie a-t-elle marqué à la fois les Orthodoxes, les Catholiques (1054) et l'architecture ottomane ?"
+      ]
+    },
+    {
+      "id": "wittenberg",
+      "name": "Wittenberg · Église des 95 Thèses (Luther)",
+      "country": "Allemagne",
+      "region": "Saxe-Anhalt",
+      "lat": 51.8663,
+      "lng": 12.6382,
+      "type": "historic",
+      "era": "1517",
+      "key_date": "31 octobre 1517 · L'étincelle de la Réforme protestante",
+      "tagline": "La petite ville universitaire où un moine augustin a fait basculer l'Europe grâce à 95 thèses et à l'imprimerie",
+      "story_paragraphs": [
+        "Le 31 octobre 1517, le professeur et moine augustin Martin Luther diffuse ses 95 Thèses contre le commerce des indulgences — la tradition dit qu'il les a clouées sur la grande porte en bois de l'église du château de Wittenberg (qui servait de tableau d'affichage universitaire !).",
+        "En 15 jours, imprimées en allemand, elles font le tour de tout l'Empire ! C'est aussi dans l'ancien couvent des Augustins de Wittenberg que Luther, après avoir épousé l'ex-religieuse Katharina von Bora, a vécu, traduit toute la Bible et reçu étudiants et amis autour de sa célèbre table."
+      ],
+      "juicy_facts": [
+        "Aujourd'hui, les 95 Thèses sont littéralement coulées en lettres de bronze géantes sur les portes de l'église du château de Wittenberg !",
+        "Les historiens débattent encore avec humour de savoir si Luther a vraiment utilisé un marteau sur la porte ou simplement envoyé ses thèses par courrier à son évêque !"
+      ],
+      "sample_questions": [
+        "Martin Luther a-t-il vraiment cloué ses 95 thèses sur la porte de Wittenberg en 1517 ?",
+        "Comment vivaient Martin Luther et son épouse Katharina dans l'ancien couvent de Wittenberg ?"
+      ]
+    },
+    {
+      "id": "cologne",
+      "name": "Cathédrale de Cologne (Kölner Dom)",
+      "country": "Allemagne",
+      "region": "Rhénanie",
+      "lat": 50.9413,
+      "lng": 6.9583,
+      "type": "cathedral",
+      "era": "1248 – 1880 (632 ans de chantier !)",
+      "key_date": "1164 (Reliques des Rois Mages) · 1880 (Achèvement à 157 m)",
+      "tagline": "Bâtie pour les reliques des Rois Mages, une grue en bois restée bloquée 300 ans sur la tour… et un vitrail pixelisé de Gerhard Richter !",
+      "story_paragraphs": [
+        "En 1164, l'empereur Frédéric Barberousse rapporte de Milan à Cologne un trésor fabuleux : les reliques attribuées aux Trois Rois Mages (Gaspard, Melchior, Balthazar), enchâssées dans le plus grand reliquaire en or du Moyen Âge ! Pour les abriter, on lance en 1248 une cathédrale gothique démesurée inspirée d'Amiens.",
+        "En 1560, faute d'argent, le chantier s'arrête net pendant 300 ans — la vieille grue médiévale en bois reste plantée au sommet de la tour inachevée comme symbole de la ville ! On retrouve les plans médiévaux originaux en 1814 et on achève les deux flèches de 157 m en 1880.",
+        "En 2007, le grand peintre contemporain Gerhard Richter a offert un vitrail abstrait fou composé de 11 500 petits carrés de verre colorés aléatoirement par ordinateur !"
+      ],
+      "juicy_facts": [
+        "Cologne fut aussi la ville de deux géants de la pensée : Albert le Grand, Thomas d'Aquin et Maître Eckhart y ont tous enseigné !",
+        "En 1945, alors que 90 % du centre de Cologne était rasé par les bombes, les deux flèches géantes de la cathédrale tenaient toujours debout (les pilotes alliés s'en servaient de point de repère !)."
+      ],
+      "sample_questions": [
+        "Comment les reliques supposées des Rois Mages sont-elles arrivées à Cologne en 1164 ?",
+        "Pourquoi la cathédrale de Cologne est-elle restée inachevée avec une grue en bois pendant 300 ans ?"
+      ]
+    },
+    {
+      "id": "bingen",
+      "name": "Bingen & Abbaye de Rupertsberg (Hildegarde)",
+      "country": "Allemagne",
+      "region": "Vallée du Rhin (Rhénanie)",
+      "lat": 49.9669,
+      "lng": 7.895,
+      "type": "abbey",
+      "era": "1150 · Eibingen (refondée 1904)",
+      "key_date": "1150 · Hildegarde fonde son propre monastère indépendant sur le Rhin",
+      "tagline": "Les rives du Rhin où la visionnaire Hildegarde de Bingen composa ses symphonies, sa médecine des plantes et sa langue secrète",
+      "story_paragraphs": [
+        "En 1150, contre l'avis des moines hommes qui ne voulaient pas perdre leur célèbre abbesse (et les dons des pèlerins !), Hildegarde de Bingen quitte Disibodenberg avec 18 sœurs pour fonder son propre monastère libre au confluent de la Nahe et du Rhin (Rupertsberg), puis une seconde abbaye en face, à Eibingen (toujours active aujourd'hui !).",
+        "C'est dans ce paysage superbe de vignobles rhénans qu'elle rédigea ses traités de médecine, ses visions cosmiques (Scivias) et ses chants célestes."
+      ],
+      "juicy_facts": [
+        "L'abbaye Sainte-Hildegarde d'Eibingen (juste en face de Bingen, au-dessus de Rüdesheim) abrite toujours une communauté dynamique de sœurs bénédictines qui cultivent leur propre vin !"
+      ],
+      "sample_questions": [
+        "Comment Hildegarde de Bingen a-t-elle réussi à fonder son propre monastère indépendant à Rupertsberg en 1150 ?"
+      ]
+    },
+    {
+      "id": "melk",
+      "name": "Abbaye de Melk (Danube)",
+      "country": "Autriche",
+      "region": "Basse-Autriche (Vallée de la Wachau)",
+      "lat": 48.2281,
+      "lng": 15.3314,
+      "type": "abbey",
+      "era": "1089 – Aujourd'hui (Palais baroque 1702–1736)",
+      "key_date": "1089 · Joyau baroque doré sur le Danube & « Le Nom de la Rose »",
+      "tagline": "Un palais bénédictin jaune d'or perché sur une falaise au-dessus du Danube — le vrai monastère du héros du « Nom de la Rose » !",
+      "story_paragraphs": [
+        "Si vous avez lu ou vu « Le Nom de la Rose » d'Umberto Eco, le jeune narrateur bénédictin s'appelle « Adso de Melk » — en hommage direct à cette abbaye époustouflante qui surplombe le Danube depuis 1089 !",
+        "Reconstruite au XVIIIe siècle en chef-d'œuvre absolu du baroque autrichien, elle possède une bibliothèque féerique de plus de 100 000 livres anciens et 1 800 manuscrits médiévaux sous des plafonds peints en trompe-l'œil, et un lycée réputé toujours dirigé par les moines !"
+      ],
+      "juicy_facts": [
+        "Marie-Antoinette y a dormi en 1770 lors de son voyage de Vienne à Versailles pour épouser le futur Louis XVI !",
+        "Sa bibliothèque baroque à deux étages reliés par un escalier en colimaçon est l'une des plus photographiées d'Europe."
+      ],
+      "sample_questions": [
+        "Quel est le lien entre l'abbaye de Melk et le roman « Le Nom de la Rose » d'Umberto Eco ?",
+        "Que renferme la célèbre bibliothèque baroque de l'abbaye de Melk ?"
+      ]
+    },
+    {
+      "id": "saint-gall",
+      "name": "Abbaye de Saint-Gall (St. Gallen)",
+      "country": "Suisse",
+      "region": "Suisse orientale (UNESCO)",
+      "lat": 47.4231,
+      "lng": 9.3766,
+      "type": "abbey",
+      "era": "612 · Bibliothèque baroque 1758",
+      "key_date": "v. 820 · Le « Plan de Saint-Gall » (plan idéal d'un monastère) & Pharmacie de l'Âme",
+      "tagline": "La plus belle bibliothèque rococo du monde (« Pharmacie de l'âme ») — qui garde le plan médiéval parfait d'une cité monastique !",
+      "story_paragraphs": [
+        "Fondée autour de l'ermitage du moine irlandais saint Gall en 612, cette abbaye suisse fut au IXe–Xe siècle le « Harvard » de l'Empire carolingien !",
+        "Sa bibliothèque abbatiale (sur la porte de laquelle est gravée en grec l'inscription « Psychês Iatreion » — « Pharmacie de l'âme » !) conserve le trésor le plus précieux de l'architecture médiévale : le « Plan de Saint-Gall » (v. 820), un immense parchemin dessinant l'abbaye idéale avec église, scriptorium, hôpital, brasserie de bière, boulangerie et jardins de plantes médicinales !"
+      ],
+      "juicy_facts": [
+        "Pour entrer dans la salle rococo de la bibliothèque de Saint-Gall, tous les visiteurs doivent enfiler d'énormes chaussons en feutre par-dessus leurs chaussures pour protéger le parquet en bois précieux de 1758 !",
+        "Elle conserve aussi une vraie momie égyptienne offerte au XIXe siècle — juste à côté de manuscrits carolingiens vieux de 1 200 ans !"
+      ],
+      "sample_questions": [
+        "Que montre exactement le célèbre « Plan de Saint-Gall » de l'an 820 ?",
+        "Pourquoi appelle-t-on la bibliothèque de l'abbaye de Saint-Gall la « Pharmacie de l'âme » ?"
+      ]
+    },
+    {
+      "id": "orval",
+      "name": "Abbaye d'Orval (Trappistes)",
+      "country": "Belgique",
+      "region": "Gaume (Luxembourg belge · frontière française)",
+      "lat": 49.6398,
+      "lng": 5.349,
+      "type": "abbey",
+      "era": "1070 · Reconstruite en Art Déco 1926 !",
+      "key_date": "1070 · Légende de la truite & l'anneau d'or · Bière trappiste mythique",
+      "tagline": "Une truite qui rend une alliance en or, des ruines romantiques, une abbaye Art Déco… et la bière trappiste la plus culte !",
+      "story_paragraphs": [
+        "Juste à la frontière française, la légende raconte qu'en 1076 la comtesse Mathilde de Toscane laissa tomber son alliance en or dans la source : une truite surgit aussitôt avec l'anneau dans la bouche ! Émerveillée, elle s'écria : « C'est un vrai Val d'Or ! » (Orval) — d'où la truite à l'anneau sur chaque bouteille d'Orval !",
+        "Détruite par les troupes révolutionnaires françaises en 1793, l'abbaye a été superbement reconstruite dans les années 1926–1948 dans un style Art Déco monumental juste à côté des ruines médiévales romantiques.",
+        "La vente de la célèbre bière d'Orval (brassée depuis 1931 avec un houblonnage à cru unique au monde !) finance l'entretien du monastère et de nombreuses œuvres sociales."
+      ],
+      "juicy_facts": [
+        "Au XVIe siècle, le célèbre astrologue Nostradamus a séjourné plusieurs fois à Orval — et un apocryphe célèbre du XIXe siècle (« Les Prophéties d'Orval ») prétendait y avoir été découvert !",
+        "Les moines trappistes d'Orval limitent volontairement la production de leur bière pour rester fidèles à leur vie monastique."
+      ],
+      "sample_questions": [
+        "Quelle est la vraie histoire derrière la légende de la truite d'Orval et de sa bière trappiste ?",
+        "Nostradamus a-t-il vraiment séjourné à l'abbaye d'Orval ?"
+      ]
+    },
+    {
+      "id": "canterbury",
+      "name": "Cathédrale de Canterbury",
+      "country": "Royaume-Uni",
+      "region": "Kent (Angleterre)",
+      "lat": 51.2798,
+      "lng": 1.0828,
+      "type": "cathedral",
+      "era": "597 – Aujourd'hui",
+      "key_date": "597 (Évangélisation de l'Angleterre) · 1170 (Meurtre de Thomas Becket !)",
+      "tagline": "Le siège de l'Église anglicane — théâtre de l'assassinat choc de l'archevêque Thomas Becket devant l'autel en 1170 !",
+      "story_paragraphs": [
+        "Fondée en 597 par Augustin de Canterbury envoyé de Rome, la cathédrale de Canterbury est la maison-mère de l'Église d'Angleterre (et de la Communion anglicane mondiale).",
+        "Sa date la plus dramatique ? Le 29 décembre 1170 ! Le roi Henri II (mari d'Aliénor d'Aquitaine), fou de rage contre son ancien meilleur ami devenu archevêque indocile Thomas Becket, lâche une colère : « Qui me débarrassera de ce prêtre turbulent ? » Quatre chevaliers le prennent au mot, galopent jusqu'à Canterbury et massacrent Becket à coups d'épée en pleine cathédrale !",
+        "Le scandale est tel que le roi doit venir faire pénitence pieds nus, et Canterbury devient le grand pèlerinage anglais immortalisé par les « Contes de Canterbury » de Geoffrey Chaucer !"
+      ],
+      "juicy_facts": [
+        "À l'endroit exact du meurtre de 1170 est posé aujourd'hui un autel moderne surmonté de quatre épées entrecroisées en métal.",
+        "En 1538, le roi Henri VIII (en pleine rupture avec Rome !) fit détruire le tombeau en or de Thomas Becket et le déclara « traître » trois siècles après sa mort !"
+      ],
+      "sample_questions": [
+        "Raconte-moi le meurtre dramatique de Thomas Becket dans la cathédrale de Canterbury en 1170",
+        "Pourquoi Henri VIII a-t-il fait détruire le tombeau de Thomas Becket en 1538 ?"
+      ]
+    },
+    {
+      "id": "westminster",
+      "name": "Abbaye de Westminster (Londres)",
+      "country": "Royaume-Uni",
+      "region": "Londres",
+      "lat": 51.4993,
+      "lng": -0.1273,
+      "type": "abbey",
+      "era": "Xe s. · Gothique 1245",
+      "key_date": "1066 · Couronnement de TOUS les rois britanniques & tombes de Newton, Darwin, Hawking !",
+      "tagline": "Ancienne abbaye bénédictine inspirée de Reims — où reposent ensemble rois, Isaac Newton, Charles Darwin et Stephen Hawking !",
+      "story_paragraphs": [
+        "Fondée comme abbaye bénédictine, puis rebâtie au XIIIe siècle sur le modèle des grandes cathédrales françaises (Reims et Amiens !), l'Abbaye de Westminster a accueilli le couronnement de TOUS les monarques d'Angleterre depuis Guillaume le Conquérant le jour de Noël 1066 (jusqu'à Charles III en 2023) !",
+        "Au-delà de la monarchie, c'est le véritable Panthéon de l'esprit scientifique et littéraire britannique : Isaac Newton, Charles Darwin, Stephen Hawking, Charles Dickens et Geoffrey Chaucer y reposent côte à côte !",
+        "Dans la chapelle d'Henri VII, sa voûte en éventail sculptée en dentelle de pierre suspendue est l'un des plus beaux plafonds du monde."
+      ],
+      "juicy_facts": [
+        "Ironie merveilleuse : Charles Darwin (qui a bouleversé la vision biblique de la création !) repose à quelques mètres seulement d'Isaac Newton… en pleine abbaye !",
+        "Le vieux trône du couronnement (1300) porte toujours de vieux graffitis gravés au couteau par des écoliers anglais des XVIIIe–XIXe siècles !"
+      ],
+      "sample_questions": [
+        "Comment Charles Darwin et Stephen Hawking ont-ils fini enterrés dans l'abbaye religieuse de Westminster ?",
+        "Pourquoi l'architecture de Westminster ressemble-t-elle tant à la cathédrale de Reims ?"
+      ]
+    },
+    {
+      "id": "athenes-delphes",
+      "name": "Athènes & Oracle de Delphes",
+      "country": "Grèce",
+      "region": "Attique & Phocide",
+      "lat": 38.4824,
+      "lng": 22.501,
+      "type": "historic",
+      "era": "VIe – IVe siècle av. J.-C.",
+      "key_date": "« Connais-toi toi-même » · Naissance de la philosophie occidentale",
+      "tagline": "De la Pythie de Delphes à l'Académie de Platon et au Jardin d'Épicure : la source antique de toute la pensée européenne",
+      "story_paragraphs": [
+        "Accroché aux flancs du mont Parnasse, le sanctuaire d'Apollon à Delphes était considéré comme le « nombril du monde » (Omphalos). C'est sur son fronton qu'était gravée la formule qui a tout déclenché : « Gnôthi seauton » — « Connais-toi toi-même » !",
+        "À deux heures de route, Athènes a vu naître dans le même siècle Socrate sur l'Agora, l'Académie de Platon, le Lycée d'Aristote, le Jardin d'Épicure et le Portique (Stoa) des Stoïciens — les cinq écoles qui irriguent encore nos vies 2 400 ans plus tard."
+      ],
+      "juicy_facts": [
+        "Les géologues modernes ont découvert deux failles tectoniques exactement sous le temple de Delphes d'où pouvaient s'échapper jadis de légers gaz (éthylène) expliquant peut-être les transes de la Pythie !",
+        "C'est l'oracle de Delphes qui proclama Socrate « l'homme le plus sage de Grèce »."
+      ],
+      "sample_questions": [
+        "Les géologues ont-ils vraiment expliqué les transes de la Pythie de Delphes par des gaz souterrains ?",
+        "Où se trouvaient exactement l'Académie de Platon et le Lycée d'Aristote à Athènes ?"
+      ]
+    },
+    {
+      "id": "prague",
+      "name": "Prague · Cathédrale Saint-Guy & Prague Alchimique",
+      "country": "Tchéquie",
+      "region": "Bohême (Prague)",
+      "lat": 50.0909,
+      "lng": 14.4005,
+      "type": "historic",
+      "era": "XIVe – XVIIe siècle",
+      "key_date": "1583–1612 · Capitale européenne de l'alchimie (Rodolphe II) & légende du Golem",
+      "tagline": "La ville magique aux 100 clochers où l'empereur Rodolphe II réunissait astronomes (Kepler, Tycho Brahe), alchimistes et le rabbin Loew !",
+      "story_paragraphs": [
+        "Dominée par la cathédrale gothique Saint-Guy (dont les vitraux Art Nouveau de Mucha sont somptueux), Prague a vécu autour de 1600 un âge d'or unique en Europe : l'empereur excentrique Rodolphe II y invite simultanément les plus grands astronomes (Johannes Kepler, Tycho Brahe), des magiciens-alchimistes (John Dee, Edward Kelley) et le célèbre rabbin Loew !",
+        "C'est dans la Vieille-Nouvelle Synagogue (XIIIe s., la plus vieille synagogue active d'Europe !) que la légende situe la création du Golem d'argile par le rabbin Loew pour protéger le quartier juif — ancêtre direct de Frankenstein et de nos robots modernes !",
+        "Prague fut aussi le théâtre de la révolte pré-protestante de Jan Hus (brûlé en 1415) et de la célèbre Défenestration de 1618 qui déclencha la Guerre de Trente Ans."
+      ],
+      "juicy_facts": [
+        "La petite « Ruelle d'Or » adossée au château de Prague (où Kafka écrira aussi !) reste associée dans la légende populaire aux alchimistes cherchant la pierre philosophale.",
+        "La Vieille-Nouvelle Synagogue de Prague (1270) aurait son grenier interdit d'accès où dormiraient les restes d'argile du Golem !"
+      ],
+      "sample_questions": [
+        "Raconte-moi la Prague alchimique et astronomique de l'empereur Rodolphe II autour de 1600",
+        "Quelle est la vraie légende du Golem de Prague et du rabbin Loew ?"
+      ]
+    },
+    {
+      "id": "fatima",
+      "name": "Sanctuaire de Fátima",
+      "country": "Portugal",
+      "region": "Centre (Estremadura)",
+      "lat": 39.6319,
+      "lng": -8.673,
+      "type": "sanctuary",
+      "era": "1917 – Aujourd'hui",
+      "key_date": "13 octobre 1917 · Le « Miracle du Soleil » devant 70 000 témoins & les 3 Secrets",
+      "tagline": "En pleine guerre de 1917, trois petits bergers portugais annoncent un signe… et 70 000 personnes (dont des journalistes athées) voient le soleil danser !",
+      "story_paragraphs": [
+        "De mai à octobre 1917, trois jeunes bergers illettrés (Lucie, François et Jacinthe) affirment rencontrer une dame lumineuse dans un champ près de Fátima. Le 13 octobre 1917, malgré une pluie battante, 50 000 à 70 000 personnes — dont des journalistes anticléricaux venus se moquer — se rassemblent.",
+        "Soudain les nuages s'écartent et des milliers de témoins racontent voir le disque solaire pâlir, tourner sur lui-même en projetant des couleurs d'arc-en-ciel et sembler plonger vers la terre (« le Miracle du Soleil » — les sceptiques évoquent un phénomène d'optique atmosphérique / parhélie combiné à l'éblouissement rétinien collectif).",
+        "Les fameux « Trois Secrets de Fátima » (dont le 3e gardé sous clé par le Vatican jusqu'en 2000 et relié à l'attentat contre Jean-Paul II en 1981 !) ont alimenté pendant 80 ans tous les mystères du XXe siècle."
+      ],
+      "juicy_facts": [
+        "Une balle de l'attentat du 13 mai 1981 contre le pape Jean-Paul II (date anniversaire exacte de Fátima !) est aujourd'hui sertie dans la couronne de la statue de Notre-Dame de Fátima !",
+        "Le nom même de la ville, « Fátima », vient de l'époque musulmane du Portugal (en hommage à Fatima, la fille du prophète Mahomet) !"
+      ],
+      "sample_questions": [
+        "Que s'est-il vraiment passé le 13 octobre 1917 lors du « Miracle du Soleil » à Fátima ?",
+        "Que contenaient exactement les fameux 3 Secrets de Fátima dévoilés en 2000 ?"
+      ]
+    },
+    {
+      "id": "skellig-michael",
+      "name": "Monastère de Skellig Michael",
+      "country": "Irlande",
+      "region": "Comté de Kerry (Atlantique)",
+      "lat": 51.7711,
+      "lng": -10.5403,
+      "type": "abbey",
+      "era": "VIe – XIIe siècle",
+      "key_date": "VIe s. · 600 marches taillées sur un piton en plein Atlantique (décor de Star Wars !)",
+      "tagline": "Des cabanes de pierre en ruche accrochées au bout du monde en plein océan — qui ont sauvé la culture latine et servi de refuge à Luke Skywalker !",
+      "story_paragraphs": [
+        "Imaginez un piton rocheux battu par les tempêtes de l'Atlantique à 12 km au large de l'Irlande : au VIe siècle, des moines celtiques y gravissent 600 marches taillées dans la falaise pour construire des cabanes en pierre sèche en forme de ruches d'abeilles (clochán) et copier des manuscrits au milieu des macareux !",
+        "Comme l'a raconté Thomas Cahill dans son best-seller « Comment les Irlandais ont sauvé la civilisation », ces monastères irlandais isolés (Skellig Michael, Kells, Clonmacnoise) ont sauvegardé la culture antique pendant les siècles les plus sombres du continent, avant que les moines irlandais (Colomban, Gall) ne reviennent fonder des abbayes en France et en Suisse !",
+        "Aujourd'hui, le site UNESCO est mondialement célèbre pour avoir servi de refuge insulaire à Luke Skywalker dans Star Wars !"
+      ],
+      "juicy_facts": [
+        "Skellig Michael est l'extrémité ouest de la fameuse « ligne droite de saint Michel » qui traverse le Mont-Saint-Michel (France) jusqu'en Italie !",
+        "Les moines y ont tenu pendant 600 ans malgré les tempêtes glaciales et les raids vikings !"
+      ],
+      "sample_questions": [
+        "Comment les moines de Skellig Michael arrivaient-ils à survivre 600 ans sur ce rocher perdu en plein Atlantique ?",
+        "Comment les moines irlandais du Haut Moyen Âge ont-ils aidé à sauver les livres de l'Europe ?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "blavatsky_hero": {
+    "title": "Helena Petrovna Blavatsky (1831–1891) — La « Grand-Mère » Rock'n'Roll de tout le New Age",
+    "subtitle": "Aristocrate russe rebelle, fumeuse de cigarettes à la chaîne, globe-trotteuse géniale et mystificatrice flamboyante : voici ENFIN ce qu'elle a vraiment écrit dans vos 9 livres !",
+    "bio_highlights": [
+      "1831 : Naît en Ukraine dans une famille noble ; fuit son mariage arrangé à 17 ans en sautant sur un cargo vers Istanbul.",
+      "1848–1873 : 25 ans d'aventures folles (Égypte, Paris, Londres, Inde, Amérique…) — elle affirme avoir étudié au Tibet auprès de « Maîtres cachés ».",
+      "1875 : Fonde à New York la Société Théosophique avec le colonel Henry Olcott, puis déménage son QG à Adyar (Madras, Inde).",
+      "1885 : Scandale mondial du Rapport Hodgson (l'armoire à panneau coulissant d'Adyar !) — elle s'installe à Londres et écrit son monument : La Doctrine Secrète (1888)."
+    ]
+  },
+  "blavatsky_theories": [
+    {
+      "id": "root-races",
+      "monogram": "VII",
+      "icon": "🌋",
+      "color": "#c084fc",
+      "badge": "La Doctrine Secrète (1888)",
+      "name": "Les 7 Races-Racines : Lémurie, Atlantide & Géants à 3e Œil !",
+      "tagline": "Sa cosmologie la plus dingue : l'humanité descendrait de 7 cycles géants — des êtres éthérés aux géants de Lémurie et aux magiciens d'Atlantide !",
+      "quote": "« L'Atlantide n'est pas un mythe : sa chute sous les flots a laissé des survivants jusqu'en Égypte. »",
+      "story_paragraphs": [
+        "Si vous ouvrez La Doctrine Secrète (1888), préparez-vous à un voyage de science-fiction cosmique qui a bluffé tout le XIXe siècle ! Blavatsky affirme commenter un manuscrit tibétain ultra-secret (les « Stances de Dzyan ») décrivant l'évolution spirituelle de l'humanité en 7 grands cycles appelés « Races-Racines » — attention, pas des races biologiques modernes, mais des stades évolutifs de l'espèce humaine sur des millions d'années !",
+        "1) Les Polaires (êtres éthérés sans os, se reproduisant par bourgeonnement !) · 2) Les Hyperboréens · 3) Les Lémuriens (des géants de 5 mètres vivant sur un continent englouti dans l'océan Indien, dotés d'un « 3e œil » physique à l'arrière du crâne, devenu aujourd'hui notre glande pinéale !) · 4) Les Atlantes (bâtisseurs surdoués de l'Atlantide, détruits par leur orgueil et la magie noire !).",
+        "Selon elle, nous serions actuellement dans la 5e Race-Racine (qu'elle appelle « Aryenne », un mot linguistique courant au XIXe s. — qui sera hélas détourné de façon hideuse par des occultistes racistes allemands après sa mort !), en route vers une 6e et une 7e humanité purement spirituelles."
+      ],
+      "key_ideas": [
+        { "title": "Les 7 Rondes & 7 Races", "desc": "L'esprit descend d'abord dans la matière la plus dense (Lémurie/Atlantide), puis remonte lentement vers la conscience pure." },
+        { "title": "Le 3e Œil & la Glande Pinéale", "desc": "Tout le mythe New Age moderne du « 3e œil = glande pinéale » vient tout droit de Blavatsky en 1888 !" },
+        { "title": "Anti-Darwin spirituel", "desc": "Blavatsky acceptait l'évolution… mais soutenait que les singes descendaient d'anciens humains déchus (Lémuriens), et non l'inverse !" }
+      ],
+      "juicy_facts": [
+        "La théorie des « continents perdus » (Lémurie / Mu et Atlantide) dans les romans, mangas, jeux vidéo (Assassin's Creed, Final Fantasy) et la pop-culture vient presque entièrement de Blavatsky !",
+        "H. P. Lovecraft a lu Blavatsky et a directement repris l'ambiance des « Stances de Dzyan » et des civilisations pré-humaines pour inventer Cthulhu !",
+        "Les historiens soulignent que si Blavatsky a utilisé le terme « Aryen » (courant en philologie indienne au XIXe s.), elle prônait explicitement la « fraternité universelle sans distinction de race » — à l'opposé du nazisme qui a pillé son vocabulaire."
+      ],
+      "source_book": "Blavatsky on the Secret Doctrine (1888)",
+      "sample_questions": [
+        "Résume-moi les 7 Races-Racines de Blavatsky (Lémurie, Atlantide, 3e œil) de façon vivante",
+        "D'où vient le texte mystérieux des « Stances de Dzyan » cité par Blavatsky ?",
+        "Comment le vocabulaire de Blavatsky a-t-il été récupéré puis déformé au XXe siècle ?"
+      ]
+    },
+    {
+      "id": "mahatmas-scandal",
+      "monogram": "✉️",
+      "icon": "🏔",
+      "color": "#f472b6",
+      "badge": "Adyar · Le Scandale de 1885",
+      "name": "Les Maîtres Cachés (Mahatmas) & les Lettres Tombées du Plafond !",
+      "tagline": "Morya, Koot Hoomi, le Tibet mythique… et l'enquête façon Sherlock Holmes sur l'armoire à double fond !",
+      "quote": "« Les Mahatmas ne sont ni des dieux ni des fantômes, mais des hommes vivants au savoir millénaire. »",
+      "story_paragraphs": [
+        "Pour expliquer d'où elle tenait son savoir encyclopédique, Blavatsky affirmait être en lien télépathique avec une fraternité secrète de grands sages vivant cachés dans l'Himalaya (la Grande Loge Blanche) : notamment les Maîtres Morya (un prince rajput majestueux) et Koot Hoomi !",
+        "Dans son QG d'Adyar (Inde), des lettres manuscrites signées par ces Mahatmas se mettaient soudain à « tomber du plafond » ou apparaissaient mystérieusement dans une petite armoire sacrée (« le Sanctuaire »), et des tasses de thé perdues se matérialisaient sous les racines d'un arbre pendant un pique-nique !",
+        "En 1884–1885, coup de tonnerre : un couple d'anciens domestiques fâchés (les époux Coulomb) vend des lettres compromettantes à des missionnaires, et la Society for Psychical Research de Londres envoie un jeune enquêteur australien, Richard Hodgson. Son rapport conclut que l'armoire avait un panneau coulissant relié à la chambre de Blavatsky — et la qualifie de « l'une des fraudeuses les plus géniales et intéressantes de l'histoire » !"
+      ],
+      "key_ideas": [
+        { "title": "Les Lettres des Mahatmas", "desc": "Plus de 140 lettres (aujourd'hui conservées à la British Library de Londres !) qui ont fixé toute la doctrine théosophique." },
+        { "title": "Le Rapport Hodgson (1885)", "desc": "Une contre-enquête célèbre qui a failli détruire la Société Théosophique — avant que la SPR elle-même ne nuance en 1986 les méthodes parfois hâtives de Hodgson !" },
+        { "title": "Le mythe du Tibet magique", "desc": "C'est Blavatsky qui a créé dans l'imaginaire occidental le mythe du Tibet mystérieux et de Shambhala !" }
+      ],
+      "juicy_facts": [
+        "Malgré le scandale de 1885, Blavatsky était d'un culot irrésistible : elle est revenue à Londres, a réuni autour d'elle des poètes (Yeats), des savants et le jeune avocat Mohandas Gandhi, et a écrit son plus gros succès juste après !",
+        "En 1986, un siècle après le scandale, un expert en écriture de la Society for Psychical Research (Vernon Harrison) a réexaminé le Rapport Hodgson et admis que Hodgson avait bâclé l'analyse graphologique — relançant le mystère !",
+        "Toutes les idées modernes de « Maîtres ascensionnés » et de « channeling » sont des petites-filles directes des Mahatmas de Blavatsky."
+      ],
+      "source_book": "Blavatsky on the Secret Doctrine & Studies in Occultism",
+      "sample_questions": [
+        "Raconte-moi toute l'affaire de l'armoire à panneau coulissant d'Adyar et du Rapport Hodgson (1885)",
+        "Qui étaient exactement les Maîtres Morya et Koot Hoomi selon Blavatsky ?",
+        "Comment Blavatsky a-t-elle inventé le mythe occidental du Tibet secret et de Shambhala ?"
+      ]
+    },
+    {
+      "id": "vibrations-art",
+      "monogram": "🎵",
+      "icon": "🎨",
+      "color": "#38bdf8",
+      "badge": "Blavatsky on Occult Vibrations",
+      "name": "Les Vibrations Occultes : le Son crée la Couleur… et l'Art Abstrait !",
+      "tagline": "Dans votre livre « Occult Vibrations », Blavatsky dit que tout atome est un son et une couleur — et ça a déclenché Kandinsky et Mondrian !",
+      "quote": "« En occultisme, les atomes sont appelés vibrations — et c'est le son qui produit la couleur ! »",
+      "story_paragraphs": [
+        "Dans le texte court fascinant présent dans votre dossier (Blavatsky on Occult Vibrations, entretien de 1888), Blavatsky expose une de ses intuitions les plus poétiques et influentes : la matière solide n'est qu'une apparence ; en réalité, chaque atome est une vibration, chaque son génère une couleur et chaque émotion humaine émet une « aura » colorée dans l'espace !",
+        "C'est drôle : pendant que les physiciens du XIXe siècle se moquaient un peu d'elle, les ARTISTES d'avant-garde ont eu un choc électrique en lisant ses livres (et ceux de ses disciples Annie Besant et Leadbeater sur les « Formes-Pensées ») !",
+        "Vassily Kandinsky (qui cite nommément Blavatsky dans Du spirituel dans l'art !), Piet Mondrian (membre officiel de la Société Théosophique qui accrochait le portrait de Blavatsky dans son atelier !), Hilma af Klint et le compositeur Scriabine ont littéralement inventé la peinture abstraite moderne pour peindre les « vibrations spirituelles » de Blavatsky !"
+      ],
+      "key_ideas": [
+        { "title": "Son = Couleur = Nombre", "desc": "Les 7 notes de musique, les 7 couleurs de l'arc-en-ciel et les 7 plans de conscience vibrent à l'unisson (écho direct de Pythagore !)." },
+        { "title": "Les Formes-Pensées", "desc": "Nos pensées et émotions ne restent pas dans notre crâne : elles créent des formes géométriques et lumineuses visibles dans l'invisible." },
+        { "title": "Matrice de l'Art Abstrait", "desc": "Sans Blavatsky et la théosophie, Kandinsky, Mondrian et Hilma af Klint n'auraient jamais peint comme ils l'ont fait !" }
+      ],
+      "juicy_facts": [
+        "La peintre suédoise Hilma af Klint (aujourd'hui exposée au Guggenheim et au Centre Pompidou !) a peint les tout premiers tableaux abstraits de l'histoire dès 1906 — cinq ans avant Kandinsky — en s'inspirant directement de la théosophie et du spiritisme !",
+        "Le mot « vibrations » (« bonnes vibes / mauvaises vibes ») qu'on utilise tous les jours au XXIe siècle vient en droite ligne de ce texte de Blavatsky et du vocabulaire théosophique de 1888 !",
+        "Le grand compositeur russe Alexandre Scriabine a même conçu un « clavier à lumières » pour projeter les couleurs théosophiques pendant ses symphonies."
+      ],
+      "source_book": "Blavatsky on Occult Vibrations (1888)",
+      "sample_questions": [
+        "Comment les idées de Blavatsky sur les vibrations ont-elles directement inspiré Kandinsky et Mondrian ?",
+        "Que dit exactement Blavatsky dans « Occult Vibrations » sur le lien entre son, couleur et atomes ?",
+        "Qui était Hilma af Klint, la pionnière oubliée de l'art abstrait inspirée par la théosophie ?"
+      ]
+    },
+    {
+      "id": "karma-newage",
+      "monogram": "☸",
+      "icon": "🪷",
+      "color": "#d99b43",
+      "badge": "Pont Orient–Occident · 7 Corps",
+      "name": "Karma, Chakras, Aura & les 7 Corps : la Boîte à Outils du New Age",
+      "tagline": "C'est elle qui a mis « karma », « chakra », « aura » et « réincarnation » dans toutes les bouches d'Europe !",
+      "quote": "« Il n'y a pas de religion supérieure à la Vérité. » (Devise de la Société Théosophique)",
+      "story_paragraphs": [
+        "Si vous demandez à n'importe qui aujourd'hui ce que veulent dire « karma », « aura », « plan astral », « chakras » ou « réincarnation », tout le monde connaît ces mots. Or en 1870, presque personne en Europe ne les utilisait ! C'est Helena Blavatsky qui a réalisé le premier grand mash-up mondial entre l'ésotérisme européen (hermétisme, Kabbale) et les philosophies de l'Inde et du Tibet.",
+        "Dans sa vision, l'être humain n'est pas juste un corps + une âme, mais un oignon à 7 couches (constitution septénaire, détaillée dans votre livre Studies in Occultism) : corps physique, double éthérique, énergie vitale (Prana), corps astral/désirs (Kama), mental (Manas), intuition spirituelle (Buddhi) et étincelle divine (Atma).",
+        "Son coup de maître politique inattendu ? En valorisant l'hindouisme et le bouddhisme face au mépris colonial britannique, elle a redonné fierté à toute une génération d'Indiens et de Sri-Lankais : le jeune Gandhi a découvert la Bhagavad-Gita à Londres grâce à deux frères théosophes !"
+      ],
+      "key_ideas": [
+        { "title": "Constitution en 7 corps", "desc": "De la matière physique jusqu'au corps astral (émotions), mental et spirituel." },
+        { "title": "Loi du Karma", "desc": "Non pas une punition d'un dieu fâché, mais une loi impersonnelle d'équilibre : chaque action produit son écho." },
+        { "title": "Influence sur Gandhi & l'Inde", "desc": "Le colonel Olcott est toujours célébré comme un héros national au Sri Lanka pour avoir sauvé les écoles bouddhistes face aux colons !" }
+      ],
+      "juicy_facts": [
+        "Dans son autobiographie, le Mahatma Gandhi raconte que c'est en rencontrant des théosophes à Londres (et Madame Blavatsky elle-même !) qu'il a eu honte de ne pas connaître ses propres textes sacrés et s'est mis à lire la Bhagavad-Gita !",
+        "Sa successeure Annie Besant a voulu faire du jeune Indien Jiddu Krishnamurti le nouvel « Instructeur du Monde »… jusqu'au jour de 1929 où Krishnamurti est monté sur scène devant 3 000 fans et a dissous son propre ordre en déclarant : « La vérité est un pays sans chemin ! »",
+        "Rudolf Steiner (écoles Waldorf & agriculture biodynamique) était le chef de la Société Théosophique en Allemagne avant de claquer la porte en 1913 pour fonder l'Anthroposophie !"
+      ],
+      "source_book": "Studies in Occultism & La Clef de la Théosophie",
+      "sample_questions": [
+        "Comment Blavatsky a-t-elle influencé le jeune Gandhi à Londres ?",
+        "Explique-moi les 7 corps subtils de l'être humain selon Blavatsky",
+        "Raconte-moi le coup de théâtre de 1929 quand Krishnamurti a dissous son propre ordre théosophique !"
+      ]
+    },
+    {
+      "id": "dreams-astral",
+      "monogram": "☾",
+      "icon": "💤",
+      "color": "#60a5fa",
+      "badge": "Dreams & Studies in Occultism",
+      "name": "Les 7 Sortes de Rêves, l'Astral & les Doubles (Doppelgängers)",
+      "tagline": "Dans vos livres « Dreams » et « Studies in Occultism », Blavatsky classe 7 types de rêves et se méfie de l'hypnose comme de la peste !",
+      "quote": "« Pendant le sommeil, le cerveau physique dort mais la conscience supérieure continue d'agir sur d'autres plans. »",
+      "story_paragraphs": [
+        "Dans votre opuscule Dreams (Blavatsky & W. Q. Judge), elle propose une véritable cartographie des nuits humaines en 7 catégories : 1) Rêves prophétiques · 2) Rêves allégoriques (en symboles) · 3) Rêves d'avertissement · 4) Rêves rétrospectifs (souvenirs anciens) · 5) Rêves chaotiques (indigestion ou bruits physiques !) · 6) Rêves inspirés · 7) Rêves d'illusions du cerveau.",
+        "Contrairement aux spirites qui croyaient que les fantômes étaient toujours les âmes des morts, Blavatsky défendait une théorie beaucoup plus étrange dans Studies in Occultism (chapitre Astral Bodies / Doppelgangers) : beaucoup d'apparitions ne seraient que des « coques astrales » vides laissées après la mort, ou le « double astral » projeté involontairement par un vivant !",
+        "Autre surprise de vos livres (chapitre Hypnotism & Black Magic in Science) : Blavatsky mettait violemment en garde contre l'hypnose médicale du XIXe siècle (Charcot !), qu'elle accusait d'être une forme dangereuse de magie noire prenant le contrôle de la volonté d'autrui !"
+      ],
+      "key_ideas": [
+        { "title": "7 types de rêves", "desc": "Elle distingue clairement les rêves bêtement digestifs/chaotiques des rêves symboliques ou intuitifs." },
+        { "title": "Coques astrales vs Âmes", "desc": "Sa grande dispute avec les spirites : elle disait aux médiums qu'ils ne parlaient souvent qu'à des « manteaux vides » laissés par les morts !" },
+        { "title": "Occultisme vs Arts Occultes", "desc": "Dans Studies in Occultism, elle oppose la vraie sagesse désintéressée (altruiste) aux simples « trucs magiques » égoïstes." }
+      ],
+      "juicy_facts": [
+        "Blavatsky détestait qu'on confonde la théosophie avec les tables tournantes : elle trouvait le spiritisme trop passif et dangereux pour le système nerveux des médiums !",
+        "Dans Studies in Occultism, elle écrivait déjà en 1888 des pages incroyablement modernes sur le risque de la science sans conscience (« Black Magic in Science »).",
+        "Ses analyses sur les rêves précèdent de dix ans L'Interprétation du rêve de Sigmund Freud (1899) !"
+      ],
+      "source_book": "Dreams & Studies in Occultism (vos PDF)",
+      "sample_questions": [
+        "Quelles sont exactement les 7 sortes de rêves classées par Blavatsky ?",
+        "Pourquoi Blavatsky était-elle si critique envers les spirites et l'hypnose au XIXe siècle ?",
+        "Quelle différence fait-elle entre « l'Occultisme » et « les Arts Occultes » ?"
+      ]
+    },
+    {
+      "id": "egypt-qabbalah",
+      "monogram": "☥",
+      "icon": "🔺",
+      "color": "#2dd4bf",
+      "badge": "Egyptian Magic & Qabbalah",
+      "name": "Magie Égyptienne (Blanche vs Noire) & Kabbale Secrète",
+      "tagline": "Dans vos deux livres sur l'Égypte et la Kabbale, elle affirme que la « magie noire » a fait tomber les pharaons et que le Zohar vient d'Orient !",
+      "quote": "« La vraie Magie était une Science Divine ; c'est la Magie Noire égoïste qui a détruit les Mystères d'Égypte. »",
+      "story_paragraphs": [
+        "Dans votre livre Blavatsky on Egyptian Magic, Good and Bad (24 pages), elle raconte sa version épique de l'Égypte ancienne : pour elle, les grands prêtres-initiés possédaient une « Magie Blanche » (science des lois cachées de la nature, guérison, astronomie) transmise dans les temples des Mystères.",
+        "Mais selon elle, l'Égypte s'est effondrée quand des prêtres corrompus ont dévoyé ces savoirs en « Magie Noire » (pouvoir personnel, domination, rites de sang) — ce qui l'amène à tracer une ligne rouge absolue : tout pouvoir utilisé pour son ego devient immédiatement destructeur !",
+        "Dans votre autre livre Blavatsky on the Qabbalah (commentant le Zohar et Isaac Myer), elle tente un pont vertigineux : prouver que les 10 Sephiroth de la Kabbale juive, l'Hermétisme d'Alexandrie et la philosophie védantique de l'Inde sont trois dialectes d'une seule et même sagesse primordiale."
+      ],
+      "key_ideas": [
+        { "title": "Magie Blanche vs Magie Noire", "desc": "La frontière n'est pas le rituel, mais l'intention : altruisme universel = blanc ; ego / pouvoir sur autrui = noir." },
+        { "title": "L'Égypte des Mystères", "desc": "Elle s'appuie sur Jamblique et Plutarque pour lire les temples égyptiens comme des universités d'initiation." },
+        { "title": "Zohar & Orient", "desc": "Elle relie l'Arbre de Vie kabbalistique (Ain Soph) à l'Absolu indien (Parabrahman)." }
+      ],
+      "juicy_facts": [
+        "En 1871 au Caire, avant même New York, la jeune Blavatsky avait tenté de fonder une « Société Spirite » qui a fait faillite en deux semaines dans un scandale mémorable — elle n'en a jamais eu honte !",
+        "Les vrais égyptologues de son époque s'arrachaient les cheveux devant sa chronologie (elle datait les pyramides de dizaines de milliers d'années, héritées des Atlantes !).",
+        "C'est pourtant sa fascination pour la Kabbale et l'Égypte qui a inspiré les fondateurs de la Golden Dawn (et donc le Tarot moderne Rider-Waite !)."
+      ],
+      "source_book": "Blavatsky on Egyptian Magic & Blavatsky on the Qabbalah (vos PDF)",
+      "sample_questions": [
+        "Comment Blavatsky distingue-t-elle la magie blanche de la magie noire dans son texte sur l'Égypte ?",
+        "Quel lien Blavatsky fait-elle entre la Kabbale (Zohar) et les philosophies de l'Inde ?",
+        "Que pensent les vrais égyptologues des théories de Blavatsky sur les pyramides ?"
+      ]
+    },
+    {
+      "id": "blavatsky-enoch",
+      "monogram": "🪽",
+      "icon": "📜",
+      "color": "#a78bfa",
+      "badge": "Blavatsky on the Book of Enoch",
+      "name": "Le Livre d'Énoch & Lucifer vus par Blavatsky (100 % Provoc !)",
+      "tagline": "Dans votre livre sur Énoch, elle lâche une bombe : les « Anges déchus » ne seraient pas des démons, mais l'éveil de l'intelligence humaine !",
+      "quote": "« Le Livre d'Énoch est la véritable origine cachée du christianisme ! »",
+      "story_paragraphs": [
+        "Dans votre fichier Blavatsky on the Book of Enoch, on voit tout son génie de provocatrice victorienne ! Alors que l'Église considérait le Livre d'Énoch comme un apocryphe marginal parlant d'anges rebelles punis par Dieu, Blavatsky retourne le mythe comme une crêpe.",
+        "Pour elle, « Énoch » n'est pas un individu mais le symbole collectif de tous les grands initiés antiques qui ont transmis l'écriture, l'astronomie et les sciences. Et les fameux « Anges déchus » (ou Prométhée volant le feu aux dieux !) ne sont pas des monstres diaboliques : ce sont les « Porteurs de Lumière » (Lucifer signifie littéralement « porteur de lumière » en latin !) qui ont réveillé l'intellect et le libre arbitre dans une humanité encore endormie !",
+        "C'est d'ailleurs pour provoquer les bigots londoniens qu'elle a baptisé son propre magazine londonien… « Lucifer » (1887) ! Scandale assuré dans les salons anglais !"
+      ],
+      "key_ideas": [
+        { "title": "Énoch = L'Initié primordial", "desc": "Un pont symbolique entre Babylone, l'Égypte (Thot/Hermès), le judaïsme et le christianisme." },
+        { "title": "Réhabilitation de Prométhée / Lucifer", "desc": "Elle joue sur le sens latin originel (« étoile du matin / porteur de lumière ») pour défendre l'esprit critique contre le dogme." },
+        { "title": "Lecture allégorique de la Bible", "desc": "Lire la Genèse et Énoch comme des poèmes cosmiques chiffrés, jamais au premier degré littéral." }
+      ],
+      "juicy_facts": [
+        "Quand l'archevêque de Canterbury a fait un scandale à cause du titre de sa revue « Lucifer », Blavatsky lui a répondu par une lettre ouverte brillante rappelant que même l'Apocalypse et d'anciens hymnes chrétiens appelaient le Christ « l'Étoile du matin » (Lucifer) !",
+        "Ses commentaires sur le Livre d'Énoch s'appuyaient sur la traduction anglaise toute récente du manuscrit rapporté d'Éthiopie par l'explorateur James Bruce.",
+        "Ce livre de votre dossier fait directement écho à notre onglet « Apocryphes & Oubliés » !"
+      ],
+      "source_book": "Blavatsky on the Book of Enoch (votre PDF)",
+      "sample_questions": [
+        "Pourquoi Blavatsky a-t-elle appelé sa revue londonienne « Lucifer » en 1887 ?",
+        "Comment Blavatsky réinterprète-t-elle les anges déchus du Livre d'Énoch ?",
+        "En quoi sa lecture d'Énoch diffère-t-elle de celle des historiens bibliques ?"
+      ]
+    },
+    {
+      "id": "blavatsky-heroes",
+      "monogram": "🎭",
+      "icon": "💎",
+      "color": "#fbbf24",
+      "badge": "Saint-Germain & Cagliostro",
+      "name": "Ses Héros Européens : Saint-Germain & Cagliostro réhabilités !",
+      "tagline": "Dans vos deux livres sur eux, Blavatsky défend avec rage le Comte de Saint-Germain (« le plus grand adepte d'Europe ») et Cagliostro !",
+      "quote": "« Le Comte de Saint-Germain fut certainement le plus grand adepte oriental que l'Europe ait vu. »",
+      "story_paragraphs": [
+        "Pourquoi Blavatsky a-t-elle écrit des essais enflammés (présents dans votre dossier !) sur ces deux aventuriers sulfureux du XVIIIe siècle ? Parce qu'elle se reconnaissait en eux ! Tous deux étaient accusés d'être des charlatans par les autorités — exactement comme elle !",
+        "Dans Blavatsky on the Count de Saint-Germain, elle fait de l'énigmatique courtisan de Louis XV (qui parlait 12 langues, jouait du violon en virtuose et prétendait effacer les défauts des diamants) un véritable envoyé des Maîtres d'Orient venu tenter en vain d'éviter le bain de sang de la Révolution française !",
+        "Dans Blavatsky on Cagliostro (« Was Cagliostro a charlatan? », 1890), elle prend feu pour défendre le fondateur de la « Maçonnerie Égyptienne » : selon elle, s'il a fini dans les cachots de l'Inquisition romaine en 1795, ce n'est pas parce qu'il était escroc, mais parce qu'il soignait les pauvres gratuitement et dérangeait l'Église et la monarchie !"
+      ],
+      "key_ideas": [
+        { "title": "Saint-Germain « immortel »", "desc": "Blavatsky a propulsé Saint-Germain au rang de superstar éternelle de l'ésotérisme (devenu ensuite le « Maître de la Flamme Violette » dans le New Age !)." },
+        { "title": "Plaidoyer pour Cagliostro", "desc": "Elle dénonce les dossiers falsifiés par l'Inquisition et rappelle sa popularité immense auprès du petit peuple de Strasbourg et Paris." },
+        { "title": "Miroir d'elle-même", "desc": "En les défendant contre l'étiquette de « charlatans », Blavatsky répondait directement à ses propres accusateurs londoniens !" }
+      ],
+      "juicy_facts": [
+        "C'est à cause de cet essai de Blavatsky que le Comte de Saint-Germain apparaît aujourd'hui dans des dizaines de romans (Umberto Eco, Le Pendule de Foucault), séries (Outlander) et jeux vidéo (Castlevania, Fate) !",
+        "Selon la légende rapportée avec délice par Blavatsky, Saint-Germain ne mangeait jamais rien aux dîners royaux sauf un mystérieux gruau d'avoine, et prétendait avoir connu la reine de Saba !",
+        "Cagliostro a réellement été impliqué malgré lui dans la célèbre « Affaire du Collier de la Reine » (1785) — où il fut acquitté et acclamé par la foule parisienne en sortant de la Bastille !"
+      ],
+      "source_book": "Blavatsky on Saint-Germain & Blavatsky on Cagliostro (vos PDF)",
+      "sample_questions": [
+        "Qui était historiquement le vrai Comte de Saint-Germain face à la légende de Blavatsky ?",
+        "Pourquoi Blavatsky défendait-elle Cagliostro alors que tout le monde le traitait d'escroc ?",
+        "Comment Saint-Germain est-il devenu le « Maître de la Flamme Violette » dans le New Age moderne ?"
+      ]
+    }
+  ],
+  "spiritism_hero": {
+    "title": "Spiritisme : des Tables Tournantes de Paris… au Phénomène Géant du Brésil !",
+    "subtitle": "Né en 1848 d'un canular d'ados aux États-Unis, codifié en France par Allan Kardec en 1857, oublié chez nous… mais devenu au Brésil une force culturelle, médicale et spirituelle de plusieurs millions d'adeptes !"
+  },
+  "spiritism_dossiers": [
+    {
+      "id": "soeurs-fox",
+      "monogram": "1848",
+      "icon": "👻",
+      "color": "#f472b6",
+      "badge": "Hydesville (New York) · L'Étincelle",
+      "name": "Les Sœurs Fox & le « Craquement d'Orteils » qui a enflammé la Planète !",
+      "tagline": "Deux sœurs de 11 et 14 ans font claquer des coups dans leur maison en 1848… 5 ans plus tard, toute l'Europe fait tourner les tables !",
+      "quote": "« Tout a commencé par un jeu d'enfants pour faire peur à notre mère… » — Maggie Fox (1888)",
+      "story_paragraphs": [
+        "Mars 1848, dans une modeste ferme en bois d'Hydesville (État de New York). Deux jeunes sœurs, Maggie (14 ans) et Kate Fox (11 ans), affirment entendre des coups mystérieux (« toc, toc, toc ! ») dans les murs. Kate claque des doigts : les coups répondent ! Elles inventent un code alphabétique (1 coup = A, 2 coups = B…) et prétendent dialoguer avec le fantôme d'un colporteur assassiné dans la cave.",
+        "En quelques mois, c'est le premier buzz viral transatlantique du XIXe siècle (en plein essor du télégraphe électrique — le « télégraphe de l'au-delà » !). Les sœurs Fox font salle comble à New York, des milliers de médiums surgissent, et en 1853 la fièvre des « tables tournantes » débarque à Paris !",
+        "Plot twist incroyable 40 ans plus tard (1888) : ruinée et rongée par le remords, Maggie Fox monte sur la scène de l'Académie de Musique de New York devant 2 000 personnes, retire sa chaussure et fait la démonstration en direct… qu'elle produisait les célèbres coups des esprits en faisant craquer l'articulation de son gros orteil sur le parquet en bois ! (Un an plus tard, poussée par la pauvreté, elle se rétractera — le mythe était trop gros pour mourir !)"
+      ],
+      "key_ideas": [
+        { "title": "Le « Télégraphe spirituel »", "desc": "Au moment où Morse invente le télégraphe, l'idée de « télégraphier aux défunts » semblait presque scientifique !" },
+        { "title": "Effet boule de neige", "desc": "Même après les aveux de Maggie Fox en 1888, le spiritisme avait déjà conquis des millions de gens dans le monde." },
+        { "title": "De l'Amérique à Paris", "desc": "En 1853, les tables tournantes remplacent les parties de whist dans tous les salons bourgeois de France !" }
+      ],
+      "juicy_facts": [
+        "Les médecins présents dans la salle à New York en 1888 ont posé la main sur le pied nu de Maggie Fox pour confirmer que les « coups d'outre-tombe » sortaient bien de son gros orteil !",
+        "Pourtant, en 1904, un vieux mur de la cave d'Hydesville s'est effondré et on a retrouvé des ossements… qui se sont révélés être un mélange d'os humains anciens et d'os de poulet, sans doute une farce de voisins !",
+        "Sans ce craquement d'orteils de 1848, il n'y aurait eu ni Allan Kardec, ni planche Ouija, ni les 12 000 centres spirites du Brésil !"
+      ],
+      "sample_questions": [
+        "Raconte-moi en détail la confession choc de Maggie Fox sur scène en 1888",
+        "Pourquoi les tables tournantes ont-elles eu un succès aussi fou au XIXe siècle alors que la science triomphait ?",
+        "Comment est née la fameuse planche Ouija à partir du spiritisme ?"
+      ]
+    },
+    {
+      "id": "allan-kardec",
+      "monogram": "AK",
+      "icon": "📖",
+      "color": "#c084fc",
+      "badge": "Paris · 1804–1869",
+      "name": "Allan Kardec : l'Enquêteur Rationnel qui a inventé le mot « Spiritisme »",
+      "tagline": "Un prof de sciences lyonnais ultra-sceptique qui enquête sur les tables… et écrit le best-seller spirituel de 1857 !",
+      "quote": "« Naître, mourir, renaître encore et progresser sans cesse, telle est la loi. »",
+      "story_paragraphs": [
+        "Son vrai nom était Hippolyte Léon Denizard Rivail (né à Lyon en 1804), un pédagogue sérieux, auteur de manuels d'arithmétique et de grammaire, disciple du grand éducateur suisse Pestalozzi. En 1854, quand un ami lui parle des tables qui tournent et répondent aux questions, il hausse les épaules : « Une table n'a pas de cerveau, je ne croirai que quand j'aurai vu ! »",
+        "Il finit par assister à des séances chez des familles parisiennes, et change complètement d'avis : au lieu de prendre ça comme un jeu de salon, il applique une méthode d'enquête systématique ! Il pose plus de 1 000 questions philosophiques à une dizaine de médiums différents qui ne se connaissent pas, compare les réponses, trie et synthétise le tout dans Le Livre des Esprits (18 avril 1857) — signé du pseudonyme « Allan Kardec » (un nom breton-celte qu'un esprit lui aurait soufflé comme une de ses vies antérieures de druide !).",
+        "Succès foudroyant : il fonde la Revue Spirite, la Société Parisienne d'Études Spirites, publie Le Livre des Médiums et L'Évangile selon le Spiritisme… et devient malgré lui le « pape » d'une nouvelle philosophie spirituelle mondiale."
+      ],
+      "key_ideas": [
+        { "title": "Foi raisonnée", "desc": "Sa devise : « Foi inébranlable n'est que celle qui peut regarder la raison face à face à toutes les époques de l'humanité. »" },
+        { "title": "Le Pentateuque Spirite", "desc": "Ses 5 livres clés (1857–1868), traduits partout et toujours lus comme une bible par des millions de Brésiliens !" },
+        { "title": "Zéro argent, zéro clergé", "desc": "Kardec interdit absolument aux médiums de se faire payer (« Donnez gratuitement ce que vous avez reçu gratuitement ») — une règle encore sacrée au Brésil !" }
+      ],
+      "juicy_facts": [
+        "Sa tombe au cimetière du Père-Lachaise à Paris (un vrai dolmen breton surmonté de son buste en bronze, division 44) est encore aujourd'hui LA tombe la plus fleurie du cimetière — avec des bus entiers de touristes brésiliens venant toucher son buste !",
+        "En 1861 à Barcelone, l'évêque catholique a organisé un véritable autodafé public en brûlant 300 livres d'Allan Kardec sur une place — ce qui a fait une pub gratuite gigantesque au spiritisme dans tout le monde hispanique et brésilien !",
+        "Camille Flammarion, le célèbre astronome français, a prononcé l'éloge funèbre sur sa tombe en 1869."
+      ],
+      "sample_questions": [
+        "Comment Allan Kardec (Hippolyte Rivail) a-t-il composé Le Livre des Esprits en 1857 ?",
+        "Pourquoi la tombe d'Allan Kardec au Père-Lachaise est-elle un dolmen breton toujours couvert de fleurs ?",
+        "Que s'est-il passé lors de l'autodafé des livres de Kardec à Barcelone en 1861 ?"
+      ]
+    },
+    {
+      "id": "kardec-theories",
+      "monogram": "🌀",
+      "icon": "🌌",
+      "color": "#60a5fa",
+      "badge": "La Doctrine Spirite en clair",
+      "name": "Réincarnation, Périsprit & Planètes Habitées : que croient vraiment les Spirites ?",
+      "tagline": "Ni enfer éternel, ni diable : un cocktail optimiste XIXe mêlant réincarnation, science, charité et vie extraterrestre !",
+      "quote": "« Hors la charité, point de salut ! » — Maxime centrale du kardécisme",
+      "story_paragraphs": [
+        "Contrairement au cliché des films d'horreur avec des esprits vengeurs, la théorie d'Allan Kardec est d'un optimisme solaire très XIXe siècle — un véritable christianisme progressiste et « scientifique » ! Voici ses 5 piliers concrets :",
+        "1) Zéro enfer éternel et zéro démon : aucun esprit n'est condamné pour toujours ; même le pire criminel finit par évoluer au fil de multiples réincarnations (jamais en animal, toujours en humain ou sur d'autres mondes plus avancés !). 2) La Pluralité des mondes habités : la Terre n'est qu'une petite « école primaire » un peu agitée parmi des milliards de planètes habitées plus ou moins évoluées !",
+        "3) Le « Périsprit » : une enveloppe semi-matérielle qui relie l'esprit au corps physique (et permet aux médiums de percevoir les esprits). 4) La Loi de Cause à Effet (proche du karma) et 5) La Charité active comme unique critère de progrès — pas les dogmes ni les rituels !"
+      ],
+      "key_ideas": [
+        { "title": "Le Périsprit", "desc": "Le « corps intermédiaire » fluidique qui survit à la mort et explique apparitions et sensations des médiums." },
+        { "title": "L'Obsession spirituelle", "desc": "Ce que l'Église appelle « possession démoniaque », Kardec l'explique par un esprit humain souffrant ou rancunier qu'il faut apaiser et aider à évoluer !" },
+        { "title": "Pluralité des mondes", "desc": "L'univers entier regorge de civilisations spirituelles plus ou moins avancées ; la Terre est un « monde d'expiation et d'épreuves »." }
+      ],
+      "juicy_facts": [
+        "Pour Kardec, la Terre est classée au niveau 2 sur 5 seulement (juste au-dessus des mondes primitifs) — d'où nos guerres et nos égos, mais en transition lente vers un « monde de régénération » !",
+        "Il a écrit que si la science prouvait un jour que le spiritisme avait tort sur un point, le spiritisme devait aussitôt se corriger et suivre la science !",
+        "Sa vision sans enfer et centrée sur la seconde chance (réincarnation) + la solidarité explique en grande partie pourquoi elle séduit autant les sociétés modernes."
+      ],
+      "sample_questions": [
+        "Quelle est la différence entre la réincarnation selon Allan Kardec et celle de l'hindouisme / bouddhisme ?",
+        "C'est quoi exactement le « périsprit » et la « pluralité des mondes habités » chez Kardec ?",
+        "Comment les spirites expliquent-ils ce que l'Église appelle la possession démoniaque ?"
+      ]
+    },
+    {
+      "id": "hugo-jersey",
+      "monogram": "VH",
+      "icon": "🪑",
+      "color": "#d99b43",
+      "badge": "Jersey · 1853–1855",
+      "name": "Victor Hugo à Jersey : 2 Ans de Tables Tournantes avec Shakespeare & Molière !",
+      "tagline": "Brisé par la mort de sa fille Léopoldine, le plus grand écrivain français a noirci 4 cahiers de conversations avec l'au-delà !",
+      "quote": "« La mort n'est pas le silence — la table parle ! »",
+      "story_paragraphs": [
+        "En septembre 1853, Victor Hugo vit en exil politique sur l'île de Jersey (après le coup d'État de Napoléon III), toujours inconsolable de la noyade de sa fille adorée Léopoldine dix ans plus tôt. Son amie Delphine de Girardin débarque de Paris avec la grande mode du moment : un petit guéridon à trois pieds !",
+        "Au début, Hugo ricane… jusqu'au soir où la table épelle « LÉOPOLDINE » et répond avec tendresse à ses questions. C'est le déclic : pendant deux ans (1853–1855), presque tous les soirs face à la tempête de l'Atlantique, la famille Hugo et ses amis font tourner la table et notent religieusement chaque lettre frappée (1 coup = A, etc. — parfois jusqu'à 3h du matin !).",
+        "Le casting des « invités » qui parlent à travers la table de Hugo est génialissime : Dante, Shakespeare, Molière, Socrate, Galilée, Jésus-Christ, la Mort, l'Océan… et même le Lion d'Androclès ! Détail hilarant repéré par les critiques littéraires : tous ces esprits, même Shakespeare et le Lion, parlent en superbes alexandrins… exactement dans le style génial de Victor Hugo !"
+      ],
+      "key_ideas": [
+        { "title": "L'inconscient poétique", "desc": "Les textes dictés par la table sont parfois d'une beauté stupéfiante — preuve géniale de la créativité inconsciente de Hugo (son fils Charles tenait la table !)." },
+        { "title": "Les Contemplations", "desc": "Cette période spirite a directement nourri son plus beau recueil de poèmes (Les Contemplations, 1856)." },
+        { "title": "Arrêt brutal en 1855", "desc": "Quand un ami présent aux séances a fait une grave crise de délire psychiatrique, Hugo pris de peur a arrêté net les tables tournantes !" }
+      ],
+      "juicy_facts": [
+        "Un soir, « Shakespeare » reproche à la table de le faire parler en français ; Hugo lui répond que la langue française est universelle — et Shakespeare s'incline en vers hugoliens !",
+        "Le poète surréaliste André Breton adorait les « Tables tournantes de Jersey » de Victor Hugo, qu'il considérait comme le premier chef-d'œuvre d'écriture automatique inconsciente !",
+        "On peut encore lire l'intégralité des procès-verbaux publiés en livre (« Les Tables tournantes de Jersey ») : c'est drôle, vertigineux et fascinant."
+      ],
+      "sample_questions": [
+        "Quelles sont les conversations les plus folles que Victor Hugo a eues avec la table tournante à Jersey ?",
+        "Pourquoi Victor Hugo a-t-il brusquement arrêté les séances spirites en 1855 ?",
+        "Comment les surréalistes (André Breton) ont-ils relu les séances de Victor Hugo ?"
+      ]
+    },
+    {
+      "id": "doyle-houdini",
+      "monogram": "🔍",
+      "icon": "🎩",
+      "color": "#fb923c",
+      "badge": "1920–1926 · Le Duel Mythique",
+      "name": "Arthur Conan Doyle vs Harry Houdini : le Créateur de Sherlock Holmes Piégé par les Esprits !",
+      "tagline": "Paradoxe absolu : le papa du détective le plus rationnel du monde croyait aux fées et aux fantômes, pendant que le magicien Houdini traquait les tricheurs !",
+      "quote": "« Si quelqu'un veut parler avec les morts, qu'il fasse appel à un illusionniste pour vérifier qu'il n'y a pas de fil ! » — Houdini",
+      "story_paragraphs": [
+        "C'est l'une des amitiés brisées les plus savoureuses du XXe siècle ! D'un côté, Sir Arthur Conan Doyle (inventeur du ultra-logique Sherlock Holmes !), brisé par la mort de son fils à la guerre de 14–18, devient un croisé passionné du spiritisme — allant jusqu'à publier un livre entier défendant les célèbres fausses photos des « Fées de Cottingley » (des découpages en carton faits par deux fillettes anglaises !).",
+        "De l'autre, son grand ami Harry Houdini, le plus grand magicien-illusionniste du monde ! Houdini rêvait lui aussi de parler à sa mère adorée disparue, mais son œil de professionnel repérait en 10 secondes chaque trappe, fil invisible, gaz lumineux et complice caché des médiums !",
+        "Le drame éclate en 1922 lors d'une séance où la femme de Conan Doyle prétend transmettre en écriture automatique un message de la mère de Houdini… en parfait anglais (alors qu'elle ne parlait que yiddish et hongrois !) et avec une croix chrétienne en haut de la page (alors qu'elle était femme de rabbin !). C'est la rupture totale : Houdini passe le reste de sa vie à démasquer les faux médiums !"
+      ],
+      "key_ideas": [
+        { "title": "Le biais du deuil", "desc": "L'hécatombe de la Première Guerre mondiale (10 millions de jeunes morts) a déclenché une immense vague spirite en Europe et en Amérique." },
+        { "title": "L'œil du prestidigitateur", "desc": "Houdini prouvait que les scientifiques se font rouler plus facilement que les magiciens parce qu'ils ne connaissent pas les trucs de scène !" },
+        { "title": "Le code secret de Houdini", "desc": "Avant de mourir en 1926, Houdini a convenu d'un code secret de 10 mots avec sa femme Bess : pendant 10 ans, à chaque Halloween, elle a attendu un signe — rien n'est jamais venu." }
+      ],
+      "juicy_facts": [
+        "Conan Doyle était tellement persuadé que Houdini avait de vrais pouvoirs surnaturels qu'il refusait de le croire quand Houdini lui jurait que ses évasions de chaînes n'étaient que des tours d'adresse !",
+        "Les deux petites cousines des « Fées de Cottingley » (1917) n'ont avoué leur blague aux journaux qu'en 1983, à plus de 80 ans, mortes de rire d'avoir trompé le créateur de Sherlock Holmes !",
+        "Houdini a même témoigné devant le Congrès américain en 1926 pour tenter de faire interdire les faux médiums escrocs."
+      ],
+      "sample_questions": [
+        "Raconte-moi toute l'histoire de la brouille légendaire entre Arthur Conan Doyle et Harry Houdini",
+        "Comment deux fillettes ont-elles piégé Conan Doyle avec les « Fées de Cottingley » ?",
+        "C'était quoi le code secret de 10 mots laissé par Houdini à sa femme avant sa mort ?"
+      ]
+    },
+    {
+      "id": "curie-science",
+      "monogram": "🔬",
+      "icon": "⚛️",
+      "color": "#38bdf8",
+      "badge": "Paris · 1905–1908",
+      "name": "Pierre & Marie Curie au Labo face à la Médium Eusapia Palladino !",
+      "tagline": "Oui, même les Prix Nobel de physique ont assisté dans le noir à des séances de lévitation de tables à Paris !",
+      "quote": "« Il y a là un domaine de faits nouveaux… mais il faut les observer avec la rigueur impitoyable du laboratoire. » — Pierre Curie",
+      "story_paragraphs": [
+        "On l'oublie souvent, mais autour de 1900 — juste après la découverte invisible des rayons X, de la radioactivité et des ondes radio — les plus grands physiciens d'Europe se sont demandé très sérieusement : et si le cerveau humain émettait aussi des « rayons » inconnus capables de déplacer des objets ?",
+        "À Paris, entre 1905 et 1908, Pierre et Marie Curie (juste après leur prix Nobel !), le physicien Paul Langevin, le biologiste Charles Richet (futur prix Nobel de médecine !) et l'astronome Camille Flammarion ont mené plus de 40 séances expérimentales dans un laboratoire instrumenté avec la célèbre médium italienne Eusapia Palladino.",
+        "Résultat passionnant : les savants constatent à la fois des tours de triche grossiers (Eusapia adorait libérer subtilement un pied ou une main dans le noir pour soulever la table !) ET quelques phénomènes de mouvements déconcertants qui ont poussé la science à découvrir l'effet idéomoteur (micro-mouvements inconscients des participants) et à fonder la psychologie expérimentale !"
+      ],
+      "key_ideas": [
+        { "title": "L'Effet Idéomoteur", "desc": "Démontré par le chimiste Michel-Eugène Chevreul dès 1854 : nos mains poussent inconsciemment la table ou le verre vers la lettre que notre cerveau attend !" },
+        { "title": "Rayons X & Invisible", "desc": "Quand on venait de découvrir la radioactivité invisible, tester scientifiquement les médiums semblait totalement rationnel." },
+        { "title": "Naissance de la Zététique", "desc": "Ces enquêtes ont forgé les protocoles en double aveugle et l'esprit critique scientifique moderne." }
+      ],
+      "juicy_facts": [
+        "Pierre Curie a écrit une lettre enthousiaste à son ami Georges Gouy sur une séance avec Eusapia… cinq jours seulement avant d'être renversé mortellement par une voiture à cheval rue Dauphine à Paris (19 avril 1906) !",
+        "En 1909 à New York, des magiciens cachés sous la table en combinaison noire ont attrapé en flagrant délit le pied nu d'Eusapia Palladino en train de soulever le pied du guéridon !",
+        "Le chimiste français Chevreul (qui a vécu 102 ans !) a démonté le mystère du pendule et des tables tournantes avec une expérience ultra-simple qu'on peut encore refaire chez soi !"
+      ],
+      "sample_questions": [
+        "Qu'est-ce que Pierre et Marie Curie ont vraiment observé lors des séances avec Eusapia Palladino ?",
+        "Explique-moi « l'effet idéomoteur » découvert par Chevreul qui fait bouger les tables et les verres Ouija",
+        "Pourquoi tant de Prix Nobel (Curie, Richet, Crookes) se sont-ils intéressés aux médiums vers 1900 ?"
+      ]
+    },
+    {
+      "id": "bresil-boom",
+      "monogram": "🇧🇷",
+      "icon": "🌴",
+      "color": "#34d399",
+      "badge": "Phénomène Mondial · Brésil Aujourd'hui",
+      "name": "Pourquoi le Spiritisme d'Allan Kardec fait Fureur au Brésil aujourd'hui !",
+      "tagline": "Presque oublié en France, le kardécisme est devenu au Brésil un géant culturel : 12 000 centres, blockbusters au cinéma, novelas et hôpitaux !",
+      "quote": "« La France a vu naître le Spiritisme ; le Brésil en est devenu le cœur battant ! »",
+      "story_paragraphs": [
+        "C'est l'un des destins culturels les plus dingues de l'histoire ! Alors qu'en France presque plus personne ne lit Allan Kardec, au Brésil il est une véritable superstar nationale : le pays compte officiellement plus de 3 à 4 millions de spirites déclarés (et près de 20 à 30 millions de sympathisants qui fréquentent occasionnellement un « Centro Espírita » tout en se disant aussi catholiques !).",
+        "Pourquoi ça a pris comme une traînée de poudre au Brésil dès les années 1860 ? 1) Les élites brésiliennes de l'époque (médecins, ingénieurs, avocats) parlaient français et adoraient la culture parisienne : Kardec leur offrait une spiritualité moderne, rationnelle, anti-esclavagiste et sans dogmes rigides ! 2) Surtout, le Brésil vivait déjà un immense métissage spirituel entre catholicisme, traditions africaines (Candomblé, transe de possession) et traditions indigènes — la réincarnation et le dialogue avec les esprits y semblaient 100 % naturels (et ont même contribué à faire naître l'Umbanda en 1908 !).",
+        "Aujourd'hui au Brésil, le spiritisme est partout dans la vie quotidienne : 12 000+ centres spirites gratuits offrant des « passes » (imposition des mains), de l'eau fluidifiée, des crèches et des hôpitaux psychiatriques spirites, des telenovelas cultes sur TV Globo (A Viagem, Alma Gêmea) et des films grand public qui battent des records au box-office comme Nosso Lar (Notre Demeure, 2010 — plus de 4 millions d'entrées, suite en 2024 !)."
+      ],
+      "key_ideas": [
+        { "title": "100 % gratuit & caritatif", "desc": "Au Brésil, les Centros Espíritas sont financés par la vente de livres et les dons : ils gèrent des milliers d'écoles, d'orphelinats, de soupes populaires et d'hôpitaux gratuits !" },
+        { "title": "Syncrétisme brésilien", "desc": "On peut parfaitement aller à la messe le dimanche, recevoir un « passe » au centre spirite le mardi et célébrer Iemanjá sur la plage le 31 décembre !" },
+        { "title": "Pop-culture & Cinéma", "desc": "Le film Nosso Lar (adapté d'un livre psychographié par Chico Xavier) a eu un budget hollywoodien et des musiques de Philip Glass !" }
+      ],
+      "juicy_facts": [
+        "En 2004, la Poste brésilienne a émis un timbre officiel national à l'effigie du Français Allan Kardec pour les 200 ans de sa naissance — alors que presque aucun Français ne le connaît !",
+        "Au Brésil, la justice a même déjà accepté à plusieurs reprises (à titre d'indice complémentaire !) des lettres « psychographiées » attribuées à des victimes de meurtre, déclenchant d'immenses débats juridiques !",
+        "La Fédération Spirite Brésilienne (FEB) possède un siège monumental à Brasília et des millions de Brésiliens en voyage à Paris passent obligatoirement fleurir la tombe de Kardec au Père-Lachaise."
+      ],
+      "sample_questions": [
+        "Comment le spiritisme français d'Allan Kardec est-il devenu aussi populaire au Brésil ?",
+        "Comment se déroule concrètement une séance (passes, eau fluidifiée) dans un Centro Espírita au Brésil ?",
+        "Quel est le lien entre le spiritisme de Kardec et l'Umbanda au Brésil ?"
+      ]
+    },
+    {
+      "id": "chico-xavier",
+      "monogram": "CX",
+      "icon": "✍️",
+      "color": "#fbbf24",
+      "badge": "Brésil · 1910–2002",
+      "name": "Chico Xavier, Divaldo Franco & les « Chirurgiens Spirites » du Brésil",
+      "tagline": "450 livres « psychographiés », 50 millions d'exemplaires, 0 centime gardé pour lui… élu « Plus Grand Brésilien de tous les temps » !",
+      "quote": "« Bien que personne ne puisse revenir en arrière et faire un nouveau départ, n'importe qui peut commencer maintenant et faire une nouvelle fin. »",
+      "story_paragraphs": [
+        "Pour comprendre la passion brésilienne pour le spiritisme, il faut connaître un seul nom : Chico Xavier (1910–2002). Modeste employé du ministère de l'Agriculture vivant dans une petite maison simple du Minas Gerais, Chico a publié plus de 450 livres (romans, poésie, science, lettres consolant des familles en deuil) qu'il affirmait écrire en « psychographie » (écriture automatique dictée par des esprits, notamment son guide « Emmanuel » et le médecin « André Luiz »).",
+        "Ce qui a forcé le respect même des athées et des journalistes sceptiques au Brésil ? Chico Xavier n'a JAMAIS gardé un seul centime des 50 millions de livres vendus ! Il a cédé 100 % des droits d'auteur à des associations caritatives, a distribué de la nourriture aux pauvres jusqu'à 92 ans et a été proposé deux fois au Prix Nobel de la Paix (avec 10 millions de signatures !).",
+        "À côté de ce versant ultra-respecté (poursuivi par Divaldo Franco et son immense cité d'enfants Mansão do Caminho à Salvador), le Brésil a aussi connu le phénomène plus controversé des « chirurgiens spirites » comme Zé Arigó (qui opérait avec un couteau de cuisine sans anesthésie en prétendant canaliser un médecin allemand mort, le « Dr Fritz ») — étudié par des médecins américains stupéfaits, puis suivi hélas de dérives graves comme le scandale criminel de « João de Deus » en 2018 (qui n'était d'ailleurs pas reconnu par la Fédération Spirite)."
+      ],
+      "key_ideas": [
+        { "title": "Chico Xavier (1910–2002)", "desc": "En 2012, lors d'un grand vote télévisé national au Brésil, il a été élu « Plus grand Brésilien de tous les temps » devant Pelé et Ayrton Senna !" },
+        { "title": "Nosso Lar (Notre Demeure)", "desc": "Son best-seller (1944) qui décrit l'au-delà comme une immense cité lumineuse organisée avec hôpitaux, parcs et écoles où les âmes se reposent entre deux vies." },
+        { "title": "Vigilance & Dérives", "desc": "La Fédération Spirite rappelle strictement les règles de Kardec (gratuité totale, pas de gourou, complémentarité avec la vraie médecine) pour éviter les charlatans." }
+      ],
+      "juicy_facts": [
+        "En 1971, Chico Xavier a participé en direct à l'émission TV la plus regardée du Brésil (Pinga-Fogo) : l'émission a duré 3h30 avec une audience record historique de 75 % des téléviseurs du pays !",
+        "Il avait demandé à mourir un jour où le Brésil serait très heureux afin que personne ne soit triste pour lui… Il est mort exactement le 30 juin 2002, le jour où le Brésil gagnait la Coupe du monde de football 2002 !",
+        "Le film biographique « Chico Xavier » (2010) et « Nosso Lar » sont devenus des classiques absolus du cinéma brésilien."
+      ],
+      "sample_questions": [
+        "Raconte-moi l'histoire incroyable de Chico Xavier et de ses 450 livres psychographiés au Brésil",
+        "Que raconte le best-seller et film brésilien « Nosso Lar » (Notre Demeure) ?",
+        "C'était quoi le phénomène des « chirurgiens spirites » (Zé Arigó / Dr Fritz) au Brésil ?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# OS & local files
+.DS_Store
+*.swp
+.vercel
+
+# Full extracted local book texts (not used by the web app)
+data/books/
+data/books_index.json
+scripts/
+Lancer_Lumen_Europae.command

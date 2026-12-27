@@ -1,0 +1,1736 @@
+{
+  "eras": [
+    {
+      "id": "antiquite",
+      "num": "I",
+      "label": "Antiquité",
+      "range": "VIe s. av. J.-C. – Ve s.",
+      "color": "#60a5fa",
+      "subtitle": "La philosophie comme art de vivre, exercices spirituels et courage intérieur"
+    },
+    {
+      "id": "moyen_age",
+      "num": "II",
+      "label": "Moyen Âge",
+      "range": "IVe – XIVe siècle",
+      "color": "#d99b43",
+      "subtitle": "Dialogue explosif entre la foi, Aristote, la logique et la mystique"
+    },
+    {
+      "id": "renaissance",
+      "num": "III",
+      "label": "Renaissance",
+      "range": "XVe – XVIe siècle",
+      "color": "#f472b6",
+      "subtitle": "Humanisme, doute joyeux, réalisme politique et univers infini"
+    },
+    {
+      "id": "xvii",
+      "num": "IV",
+      "label": "XVIIe · Grand Siècle",
+      "range": "1600 – 1700",
+      "color": "#38bdf8",
+      "subtitle": "Doute méthodique, logique du cœur et naissance de la science moderne"
+    },
+    {
+      "id": "lumieres",
+      "num": "V",
+      "label": "XVIIIe · Les Lumières",
+      "range": "1700 – 1800",
+      "color": "#2dd4bf",
+      "subtitle": "« Ose savoir ! » — Liberté de penser, tolérance et droits humains"
+    },
+    {
+      "id": "xix",
+      "num": "VI",
+      "label": "XIXe · Volonté & Ruptures",
+      "range": "1800 – 1900",
+      "color": "#c084fc",
+      "subtitle": "Dialectique, désillusion, révolte sociale et coups de marteau"
+    },
+    {
+      "id": "xx",
+      "num": "VII",
+      "label": "XXe · Liberté & Sens",
+      "range": "1900 – 2010",
+      "color": "#fb923c",
+      "subtitle": "L'absurde, la liberté radicale, le pouvoir et le retour de la sagesse pratique"
+    }
+  ],
+  "debate_themes": [
+    { "id": "bonheur", "label": "Le vrai bonheur", "prompt": "qu'est-ce qu'une vie vraiment heureuse et réussie ?" },
+    { "id": "liberte", "label": "La liberté", "prompt": "sommes-nous vraiment libres ou prisonniers de nos illusions et du destin ?" },
+    { "id": "dieu", "label": "Dieu & le Sacré", "prompt": "faut-il croire en Dieu, en la Nature ou en l'être humain seul ?" },
+    { "id": "souffrance", "label": "La souffrance & le destin", "prompt": "comment affronter l'épreuve, l'absurde et la peur de la mort ?" },
+    { "id": "pouvoir", "label": "Pouvoir & Société", "prompt": "comment organiser une société juste sans devenir tyran ni mouton ?" },
+    { "id": "amour", "label": "L'amour & le désir", "prompt": "l'amour et le désir nous élèvent-ils ou nous rendent-ils aveugles ?" },
+    { "id": "ia", "label": "Notre époque & l'IA", "prompt": "que penseraient-ils de notre monde hyperconnecté, des réseaux sociaux et de l'IA ?" }
+  ],
+  "philosophers": [
+    {
+      "id": "pythagore",
+      "name": "Pythagore",
+      "monogram": "Π",
+      "icon": "📐",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "v. 580 – v. 495 av. J.-C.",
+      "year_num": -530,
+      "place": "Samos & Crotone",
+      "school": "Pythagorisme",
+      "tagline": "Le gourou mathématicien qui entendait la musique secrète des planètes",
+      "quote": "« Tout est nombre. »",
+      "story_paragraphs": [
+        "On le connaît surtout pour son fameux théorème de collège, mais Pythagore était en réalité bien plus proche d'un maître spirituel mystérieux que d'un prof de géométrie ! Après avoir voyagé en Égypte et à Babylone, il fonde à Crotone (en Italie du Sud) une véritable communauté initiatique mixte — rare à l'époque — avec vœu de silence de cinq ans, végétarisme et partage des biens.",
+        "Pour lui, l'univers n'est pas un chaos : les accords musicaux obéissent à des fractions simples (1/2, 2/3, 3/4), et les planètes elles-mêmes produisent en tournant une « harmonie des sphères » que nos oreilles ne remarquent plus à force de l'entendre depuis la naissance.",
+        "Les pythagoriciens furent aussi les premiers à inventer le mot « philosophe » : ni sage prétentieux, ni ignorant, mais « amoureux de la sagesse »."
+      ],
+      "key_ideas": [
+        { "title": "Tout est nombre", "desc": "Sous l'apparence mouvante du monde se cache une architecture mathématique et musicale." },
+        { "title": "Harmonie des sphères", "desc": "Le cosmos est un ordre (« kosmos » = parure, beauté) réglé comme une partition." },
+        { "title": "Réincarnation (Métempsycose)", "desc": "L'âme voyage de corps en corps — humains et animaux — et se purifie par la connaissance." }
+      ],
+      "juicy_facts": [
+        "Pythagore interdisait formellement à ses disciples de manger des fèves — on ignore encore si c'était par croyance mystique, allergie génétique (favisme) ou symbole politique !",
+        "La légende raconte qu'un disciple ayant révélé le secret des nombres irrationnels (√2) fut noyé en mer pour avoir brisé l'harmonie parfaite des fractions.",
+        "Il aurait reconnu la voix d'un vieil ami défunt dans les aboiements d'un chien battu dans la rue."
+      ],
+      "works": ["Enseignement oral (transmis par Philolaos, Platon et Jamblique)", "Les Vers d'or (attribués à l'école pythagoricienne)"],
+      "related": ["platon", "heraclite", "plotin"],
+      "takeaway": "L'ancêtre commun de la physique mathématique, de la théorie musicale… et de l'ésotérisme occidental.",
+      "sample_questions": [
+        "Pourquoi Pythagore interdisait-il vraiment les fèves à ses disciples ?",
+        "Comment fonctionnait concrètement la secte de Pythagore à Crotone ?",
+        "C'est quoi l'harmonie des sphères expliquée simplement ?"
+      ]
+    },
+    {
+      "id": "heraclite",
+      "name": "Héraclite",
+      "monogram": "🔥",
+      "icon": "🌊",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "v. 540 – v. 480 av. J.-C.",
+      "year_num": -500,
+      "place": "Éphèse (Grèce d'Asie)",
+      "school": "Présocratique · Flux",
+      "tagline": "L'« Obscur » solitaire qui a compris que tout coule et que rien ne reste fixe",
+      "quote": "« On ne se baigne jamais deux fois dans le même fleuve. »",
+      "story_paragraphs": [
+        "Aristocrate misanthrope qui refuse de gouverner sa ville pour aller jouer aux osselets avec les enfants près du temple d'Artémis, Héraclite écrivait volontairement par éclairs énigmatiques pour décourager les paresseux — d'où son surnom d'« Héraclite l'Obscur ».",
+        "Son intuition géniale ? La stabilité est une illusion. Tout change en permanence, comme une flamme ou un fleuve dont l'eau se renouvelle à chaque seconde. Et les contraires (jour/nuit, vie/mort, conflit/paix) ne sont pas ennemis : ils forment la tension même qui fait vibrer le monde, comme la corde tendue d'un arc ou d'une lyre.",
+        "Deux mille cinq cents ans avant Hegel et Nietzsche, Héraclite mettait déjà le mouvement, le feu et la tension créatrice au cœur de la réalité."
+      ],
+      "key_ideas": [
+        { "title": "Panta Rhei (Tout coule)", "desc": "Rien n'est figé : toi-même et le monde changez à chaque instant." },
+        { "title": "L'harmonie des contraires", "desc": "Sans maladie, la santé n'aurait aucun goût ; la tension produit l'équilibre." },
+        { "title": "Le Logos", "desc": "Sous le changement perpétuel circule une loi cachée, une intelligence du monde." }
+      ],
+      "juicy_facts": [
+        "On raconte que Socrate, après avoir lu le livre d'Héraclite, aurait dit : « Ce que j'ai compris est splendide ; ce que je n'ai pas compris doit l'être aussi — mais il faudrait être plongeur de Délos pour ne pas s'y noyer ! »",
+        "Héraclite a déposé son unique rouleau dans le temple d'Artémis pour qu'il ne tombe pas entre les mains de la foule.",
+        "Il a inspiré directement le stoïcisme (le feu divin), Hegel (la dialectique) et Nietzsche (son héros absolu)."
+      ],
+      "works": ["Fragments (environ 130 aphorismes parvenus jusqu'à nous)"],
+      "related": ["pythagore", "marc-aurele", "nietzsche"],
+      "takeaway": "Le penseur idéal quand la vie bascule : le changement n'est pas un bug, c'est la nature même du réel.",
+      "sample_questions": [
+        "Que veut vraiment dire « On ne se baigne jamais deux fois dans le même fleuve » ?",
+        "Pourquoi Nietzsche adorait-il autant Héraclite ?",
+        "Comment l'idée de Logos d'Héraclite a-t-elle influencé le christianisme ?"
+      ]
+    },
+    {
+      "id": "socrate",
+      "name": "Socrate",
+      "monogram": "Σ",
+      "icon": "💬",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "v. 470 – 399 av. J.-C.",
+      "year_num": -430,
+      "place": "Athènes",
+      "school": "Maïeutique · Art du dialogue",
+      "tagline": "Le taon pieds nus d'Athènes qui n'a rien écrit mais a réveillé l'Occident",
+      "quote": "« Tout ce que je sais, c'est que je ne sais rien. »",
+      "story_paragraphs": [
+        "Pieds nus hiver comme été, le nez camus, vêtu du même manteau élimé, Socrate passait ses journées sur l'agora d'Athènes à accoster les généraux, les politiciens et les notables pour leur poser une question en apparence enfantine : « Au fait, c'est quoi le courage ? C'est quoi la justice ? » Au bout de cinq minutes, les grands experts se contredisaient tout seuls.",
+        "Fils de sage-femme, Socrate appelait sa méthode la « maïeutique » : l'art d'accoucher les esprits. Il ne distribuait jamais de vérité toute faite — il fissurait les certitudes paresseuses pour obliger chacun à penser par lui-même.",
+        "Accusé de « corrompre la jeunesse » et de ne pas croire aux dieux de la cité, il est condamné à boire la ciguë en 399 av. J.-C. Ses amis lui proposent une évasion facile : il refuse, préférant mourir fidèle à sa conscience plutôt que de trahir ses principes."
+      ],
+      "key_ideas": [
+        { "title": "La Maïeutique", "desc": "Poser les bonnes questions pour faire émerger la lucidité chez l'interlocuteur." },
+        { "title": "L'ironie socratique", "desc": "Feindre l'ignorance pour révéler que ceux qui croient tout savoir n'ont rien examiné." },
+        { "title": "Le souci de soi", "desc": "« Une vie sans examen ne vaut pas la peine d'être vécue. »" }
+      ],
+      "juicy_facts": [
+        "L'oracle de Delphes avait proclamé Socrate « l'homme le plus sage de Grèce » — Socrate en fut si choqué qu'il mena une enquête pour prouver que l'oracle avait tort… avant de comprendre que sa seule supériorité était de savoir qu'il ne savait pas !",
+        "Il était d'une endurance physique hallucinante : pendant la campagne militaire de Potidée, il resta debout immobile 24 heures d'affilée dans la neige, absorbé par une pensée.",
+        "Lors de son procès, invité à proposer sa propre peine alternative à la mort, il demanda avec un culot monstre d'être nourri gratuitement à vie aux frais de l'État comme un champion olympique !"
+      ],
+      "works": ["N'a rien écrit lui-même — connu via Platon (Apologie, Phédon, Banquet) et Xénophon"],
+      "related": ["platon", "diogene", "epictete", "pierre-hadot"],
+      "takeaway": "Le patron universel de l'esprit critique : le doute honnête vaut mille certitudes arrogantes.",
+      "sample_questions": [
+        "Raconte-moi le procès de Socrate et pourquoi il a refusé de s'évader",
+        "Comment appliquer la méthode socratique dans une discussion aujourd'hui ?",
+        "C'était quoi ce fameux « daïmôn » (petite voix intérieure) dont parlait Socrate ?"
+      ]
+    },
+    {
+      "id": "platon",
+      "name": "Platon",
+      "monogram": "Πλ",
+      "icon": "☀️",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "v. 428 – 348 av. J.-C.",
+      "year_num": -387,
+      "place": "Athènes (L'Académie)",
+      "school": "Idéalisme · Académie",
+      "tagline": "L'inventeur de la Caverne, de l'Atlantide et de la première université d'Europe",
+      "quote": "« L'étonnement est le commencement de la philosophie. »",
+      "story_paragraphs": [
+        "Né dans une famille aristocratique et d'abord champion de lutte (« Platon » était son surnom, qui signifie « aux larges épaules » !), il brûle ses pièces de théâtre après avoir rencontré Socrate. La condamnation à mort de son maître le marque à vie : comment une démocratie a-t-elle pu tuer l'homme le plus juste de la cité ?",
+        "Il fonde à Athènes l'Académie — qui durera plus de 900 ans — et écrit des dialogues qui ressemblent à des pièces de théâtre philosophiques. Dans son célèbre mythe de la Caverne, il imagine des prisonniers enchaînés depuis l'enfance qui prennent des ombres projetées sur un mur pour la réalité entière : le travail du philosophe est de se retourner vers la lumière.",
+        "Il a littéralement posé les grandes questions que toute l'Europe (chrétienne, mystique et scientifique) débat encore deux millénaires plus tard."
+      ],
+      "key_ideas": [
+        { "title": "L'Allégorie de la Caverne", "desc": "Nos sens et nos habitudes nous montrent des ombres ; la pensée critique nous libère." },
+        { "title": "Le Monde des Idées", "desc": "Derrière chaque belle chose passagère existe une Forme éternelle : le Beau, le Juste, le Vrai." },
+        { "title": "Éros (Le Banquet)", "desc": "Le désir amoureux est un escalier qui peut mener de l'attirance physique jusqu'à la quête du Beau." }
+      ],
+      "juicy_facts": [
+        "Son vrai prénom était Aristoclès ; « Platon » était son surnom de lutteur (« le baraqué ») !",
+        "Il a essayé par trois fois de transformer le tyran de Syracuse (en Sicile) en « roi-philosophe » — résultat catastrophique : il a failli finir vendu comme esclave sur un marché !",
+        "C'est lui qui a inventé le mythe de l'Atlantide dans deux de ses dialogues (le Timée et le Critias) comme fable politique — des milliers de chercheurs la cherchent encore !"
+      ],
+      "works": ["La République", "Le Banquet", "Phédon", "Apologie de Socrate"],
+      "related": ["socrate", "aristote", "plotin", "augustin"],
+      "takeaway": "Comme l'a dit Whitehead, toute la philosophie occidentale n'est qu'une longue série de notes de bas de page à Platon.",
+      "sample_questions": [
+        "Explique-moi le mythe de la Caverne avec un parallèle moderne (écrans, algorithmes)",
+        "C'est quoi exactement « l'amour platonique » dans Le Banquet ?",
+        "L'Atlantide de Platon : pure invention philosophique ou vraie légende ?"
+      ]
+    },
+    {
+      "id": "diogene",
+      "name": "Diogène de Sinope",
+      "monogram": "Δ",
+      "icon": "🏮",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "v. 412 – 323 av. J.-C.",
+      "year_num": -350,
+      "place": "Athènes & Corinthe",
+      "school": "Cynisme",
+      "tagline": "Le punk de l'Antiquité qui vivait dans une jarre et remettait Alexandre le Grand à sa place",
+      "quote": "« Ôte-toi de mon soleil ! »",
+      "story_paragraphs": [
+        "Exilé de sa ville natale pour avoir falsifié la monnaie avec son père, Diogène décide de « falsifier la monnaie des conventions sociales » ! Il abandonne tout, s'installe dans une grande jarre en terre cuite sur la place publique d'Athènes et devient le plus célèbre représentant des Cyniques (de « kuôn », le chien — parce qu'il vivait libre, sans honte ni chichis).",
+        "Sa philosophie ne tient pas dans des traités mais dans des performances provocatrices dignes d'un artiste contemporain : il se promène en plein midi avec une lanterne allumée en criant « Je cherche un homme ! » pour dénoncer l'hypocrisie de ses contemporains.",
+        "Il fut aussi le premier homme de l'histoire à se déclarer « cosmopolite » (« citoyen du monde ») quand on lui demandait d'où il venait."
+      ],
+      "key_ideas": [
+        { "title": "Autarcie radicale", "desc": "Moins tu as besoin de choses, moins les puissants ont prise sur toi." },
+        { "title": "Parrhêsia (Franc-parler)", "desc": "Dire la vérité nue en face, même aux empereurs, sans flatterie." },
+        { "title": "Cosmopolitisme", "desc": "Ne pas s'enfermer dans un drapeau ou un statut : appartenir au monde entier." }
+      ],
+      "juicy_facts": [
+        "Quand Alexandre le Grand, conquérant du monde, vient le voir et lui propose de lui accorder n'importe quel vœu, Diogène qui bronze devant sa jarre lui répond simplement : « Ôte-toi de mon soleil ! » Alexandre aurait murmuré : « Si je n'étais pas Alexandre, je voudrais être Diogène. »",
+        "Pour ridiculiser Platon qui avait défini l'homme comme un « bipède sans plumes », Diogène a plumé un poulet vivant et l'a lâché en plein cours de l'Académie en criant : « Voici l'homme de Platon ! »",
+        "Voyant un enfant boire l'eau d'une fontaine dans le creux de sa main, il jeta sa dernière écuelle en bois : « Un enfant vient de me battre en simplicité ! »"
+      ],
+      "works": ["Anecdotes et sentences rapportées par Diogène Laërce"],
+      "related": ["socrate", "platon", "epictete", "nietzsche"],
+      "takeaway": "L'antidote ultime au consumérisme, au statut social et au besoin de plaire.",
+      "sample_questions": [
+        "Raconte-moi les 5 meilleures provocations de Diogène",
+        "Quelle différence entre le cynisme antique de Diogène et le sens moderne du mot ?",
+        "Si Diogène vivait à Paris aujourd'hui, que ferait-il ?"
+      ]
+    },
+    {
+      "id": "aristote",
+      "name": "Aristote",
+      "monogram": "Α",
+      "icon": "🦉",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "384 – 322 av. J.-C.",
+      "year_num": -335,
+      "place": "Athènes (Le Lycée)",
+      "school": "Péripatétisme · Éthique de la vertu",
+      "tagline": "L'encyclopédiste génial qui a tout classé — des pieuvres jusqu'au bonheur",
+      "quote": "« Nous sommes ce que nous faisons de manière répétée. »",
+      "story_paragraphs": [
+        "Élève de Platon pendant 20 ans, précepteur du jeune Alexandre le Grand, puis fondateur de sa propre école à Athènes (le Lycée, où l'on réfléchissait en marchant — d'où le mot « péripatéticien »), Aristote est le cerveau le plus curieux de l'Antiquité. Là où Platon pointait le doigt vers le ciel des Idées, Aristote pointe vers la terre : il observe, dissèque, classe et enquête.",
+        "Il invente la logique formelle, fonde la biologie marine, théorise le théâtre (la catharsis), la politique (« l'homme est un animal politique ») et une éthique incroyablement concrète : le bonheur (eudaimonia) n'est pas un coup de chance, c'est une habitude qui s'entraîne comme un instrument de musique.",
+        "Redécouvert en Europe au XIIe siècle grâce aux traducteurs arabes (comme Averroès), il deviendra « le Philosophe » par excellence de tout le Moyen Âge."
+      ],
+      "key_ideas": [
+        { "title": "Le Juste Milieu", "desc": "Chaque vertu est un équilibre entre deux excès : le courage se situe entre la lâcheté et la témérité." },
+        { "title": "Eudaimonia", "desc": "Le bonheur n'est pas le plaisir fugace, mais l'épanouissement d'une vie accomplie et active." },
+        { "title": "L'amitié (Philia)", "desc": "Aristote consacre deux livres entiers de son Éthique à l'amitié : sans amis, personne ne voudrait vivre." }
+      ],
+      "juicy_facts": [
+        "Sur le célèbre tableau « L'École d'Athènes » de Raphaël, Platon lève le doigt vers le ciel et Aristote tend la paume vers le sol : deux mille ans de philosophie résumés en deux gestes !",
+        "Les livres d'Aristote que nous lisons ne sont même pas ses ouvrages publiés (perdus !), mais ses notes de cours brouillonnes pour ses étudiants.",
+        "Il a décrit avec une précision stupéfiante la reproduction du poulpe et le système digestif des requins — des observations confirmées seulement au XIXe siècle !"
+      ],
+      "works": ["Éthique à Nicomaque", "La Politique", "Métaphysique", "Poétique"],
+      "related": ["platon", "averroes", "thomas-daquin"],
+      "takeaway": "Le maître du concret : tu ne deviens pas courageux en théorisant le courage, mais en posant des actes courageux.",
+      "sample_questions": [
+        "Explique-moi les 3 types d'amitié selon Aristote",
+        "Quelle est la grande différence entre Platon et Aristote en 1 minute ?",
+        "Comment utiliser le « juste milieu » d'Aristote dans la vie quotidienne ?"
+      ]
+    },
+    {
+      "id": "epicure",
+      "name": "Épicure",
+      "monogram": "🌿",
+      "icon": "🍇",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "341 – 270 av. J.-C.",
+      "year_num": -306,
+      "place": "Athènes (Le Jardin)",
+      "school": "Épicurisme",
+      "tagline": "Le philosophe le plus caricaturé de l'histoire : un apôtre du pain, de l'eau et des amis",
+      "quote": "« Quand nous sommes là, la mort n'est pas ; quand la mort est là, nous ne sommes plus. »",
+      "story_paragraphs": [
+        "Aujourd'hui on dit « bon épicurien » pour quelqu'un qui adore les banquets et le grand champagne… alors qu'Épicure aurait souri devant ce contresens ! Dans son « Jardin » à Athènes — une école ouverte aux femmes, aux esclaves et aux courtisanes, scandale total à l'époque — on vivait sobrement de pain, d'eau, d'un petit morceau de fromage pour les jours de fête et d'amitié profonde.",
+        "Pour Épicure, la philosophie est une médecine de l'âme destinée à guérir nos quatre grandes angoisses : la peur des dieux punisseurs, la peur de la mort, la peur de manquer, et la peur de souffrir.",
+        "Il reprend aussi la théorie atomiste : tout est fait d'atomes et de vide, donc rien de surnaturel ne nous menace après la mort — autant savourer pleinement la douceur d'exister ici et maintenant !"
+      ],
+      "key_ideas": [
+        { "title": "Le Quadruple Remède", "desc": "Les dieux ne sont pas à craindre · La mort n'est rien · Le bien est facile à obtenir · Le mal est facile à supporter." },
+        { "title": "Ataraxie", "desc": "Le vrai plaisir n'est pas l'excès qui donne mal au crâne, mais l'absence de trouble et d'anxiété." },
+        { "title": "Vivre caché", "desc": "Fuir la course épuisante aux honneurs et au pouvoir pour cultiver la paix avec quelques vrais amis." }
+      ],
+      "juicy_facts": [
+        "Sur la porte du Jardin était gravée une invitation mythique : « Étranger, ici tu seras bien ; ici le souverain bien est le plaisir. » Et on t'offrait… de la galette d'orge et de l'eau fraîche !",
+        "Atteint de calculs rénaux atroces le dernier jour de sa vie, Épicure écrit à son ami Idoménée que le souvenir de leurs conversations passées suffit à faire de ce jour un jour heureux.",
+        "Le poète romain Lucrèce a mis toute sa physique atomiste en vers splendides — un manuscrit oublié, redécouvert en 1417 dans un monastère allemand, qui a déclenché la Renaissance scientifique !"
+      ],
+      "works": ["Lettre à Ménécée", "Maximes capitales", "Sentences vaticanes"],
+      "related": ["socrate", "seneque", "montaigne", "spinoza"],
+      "takeaway": "Le maître de la sobriété heureuse : le luxe fatigue, la gratitude pour les plaisirs simples libère.",
+      "sample_questions": [
+        "Pourquoi a-t-on totalement inversé le sens du mot « épicurien » ?",
+        "Explique-moi le tri des désirs d'Épicure (naturels, nécessaires, vains)",
+        "Que répond Épicure à quelqu'un qui a peur de la mort ?"
+      ]
+    },
+    {
+      "id": "seneque",
+      "name": "Sénèque",
+      "monogram": "Se",
+      "icon": "⏳",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "v. 4 av. J.-C. – 65",
+      "year_num": 55,
+      "place": "Cordoue & Rome",
+      "school": "Stoïcisme romain",
+      "tagline": "Le multimillionnaire stoïcien qui conseillait Néron… et écrivait sur la brièveté de la vie",
+      "quote": "« Ce n'est pas que nous disposions de peu de temps, c'est que nous en perdons beaucoup. »",
+      "story_paragraphs": [
+        "Né à Cordoue (en Espagne romaine), Sénèque est l'un des écrivains les plus percutants de tous les temps. Son destin est un thriller politique : exilé en Corse par l'empereur Claude, rappelé à Rome pour devenir le précepteur et ministre du jeune Néron, il tente pendant cinq ans de contenir la folie grandissante de son élève… avant que Néron ne lui ordonne de se suicider en 65.",
+        "On lui a souvent reproché ses contradictions — prôner le détachement tout en étant l'un des hommes les plus riches de Rome. Mais Sénèque ne prétend jamais être un saint : « Je ne suis pas un sage, je suis à l'hôpital avec vous, en train de chercher des remèdes ! »",
+        "Ses Lettres à Lucilius et son traité De la brièveté de la vie se lisent aujourd'hui comme des lettres d'un ami lucide sur le temps qui file, la colère, l'anxiété et l'art de ne pas gaspiller son existence."
+      ],
+      "key_ideas": [
+        { "title": "La brièveté de la vie", "desc": "Nous gardons jalousement notre argent mais distribuons notre temps précieux à n'importe qui." },
+        { "title": "Apprivoiser l'anxiété", "desc": "« Nous souffrons plus souvent en imagination qu'en réalité. »" },
+        { "title": "S'exercer à la simplicité", "desc": "Vivre quelques jours au pain sec et en habit grossier pour vérifier qu'on n'a pas peur de tout perdre." }
+      ],
+      "juicy_facts": [
+        "Sénèque habitait au-dessus d'un établissement de bains publics romains et a écrit une lettre hilarante décrivant les grognements des culturistes, les cris des épileurs d'aisselles et les vendeurs de gâteaux sous sa fenêtre — pour s'entraîner au calme intérieur !",
+        "Son texte De la colère est un véritable manuel de gestion émotionnelle moderne : il conseille de se regarder dans un miroir quand on est furieux pour voir à quel point la rage nous déforme.",
+        "Au Moyen Âge, on aimait tellement sa morale qu'on a fabriqué une fausse correspondance entre Sénèque et saint Paul !"
+      ],
+      "works": ["Lettres à Lucilius", "De la brièveté de la vie", "De la tranquillité de l'âme", "De la colère"],
+      "related": ["epictete", "marc-aurele", "epicure", "montaigne"],
+      "takeaway": "Un coach d'une modernité bluffante sur le temps, le stress et les contradictions d'une vie bien réelle.",
+      "sample_questions": [
+        "Comment Sénèque gérait-il le paradoxe d'être stoïcien et multimillionnaire ?",
+        "Quels sont les meilleurs conseils de Sénèque contre la procrastination et le temps perdu ?",
+        "Raconte-moi sa relation dramatique avec l'empereur Néron"
+      ]
+    },
+    {
+      "id": "epictete",
+      "name": "Épictète",
+      "monogram": "Επ",
+      "icon": "⛓️",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "v. 50 – v. 125",
+      "year_num": 90,
+      "place": "Hiérapolis, Rome & Nicopolis",
+      "school": "Stoïcisme pratique",
+      "tagline": "L'ancien esclave boiteux qui a inspiré un empereur et inventé la psychologie cognitive",
+      "quote": "« Ce qui trouble les hommes, ce ne sont pas les choses, mais les jugements qu'ils portent sur les choses. »",
+      "story_paragraphs": [
+        "« Épictète » n'est même pas un vrai prénom : en grec, cela signifie littéralement « l'acheté ». Né esclave en Phrygie, vendu à Rome, il boitait d'une jambe — selon la légende, son maître cruel la lui aurait tordue jusqu'à la briser tandis qu'Épictète le prévenait calmement : « Tu vas la casser… Voilà, je te l'avais dit. »",
+        "Une fois affranchi, il ouvre une école de philosophie en Grèce où viennent l'écouter des sénateurs et des futurs empereurs. Son enseignement tient sur une lame de rasoir : sépare radicalement ce qui dépend de toi (tes jugements, tes choix, tes valeurs) de ce qui n'en dépend pas (la météo, le passé, ce que les gens pensent de toi).",
+        "Des siècles plus tard, ses idées serviront de fondation directe aux thérapies cognitivo-comportementales (TCC) modernes."
+      ],
+      "key_ideas": [
+        { "title": "Dichotomie du contrôle", "desc": "Mettre 100 % de son énergie sur ce qui dépend de nous, et lâcher prise sur le reste." },
+        { "title": "La liberté intérieure", "desc": "On peut enchaîner ma jambe, jamais ma capacité de choix." },
+        { "title": "Le Manuel (Enchiridion)", "desc": "En grec, un « poignard » qu'on garde à portée de main : la philosophie sert dans l'urgence, pas en vitrine." }
+      ],
+      "juicy_facts": [
+        "Épictète n'a jamais rien écrit : c'est l'un de ses élèves, Arrien, qui a pris des notes en sténographie pendant ses cours explosifs et pleins d'humour !",
+        "Le pilote américain James Stockdale, prisonnier de guerre au Vietnam pendant 7 ans, attribue sa survie mentale au Manuel d'Épictète qu'il connaissait par cœur.",
+        "Il conseillait à ses élèves : « Ne dis pas ce que tu es philosophe, prouve-le par ta digestion ! Les moutons ne recrachent pas l'herbe pour montrer combien ils ont mangé, ils font de la laine. »"
+      ],
+      "works": ["Entretiens (transcrits par Arrien)", "Le Manuel (Enchiridion)"],
+      "related": ["marc-aurele", "seneque", "socrate", "pierre-hadot"],
+      "takeaway": "La preuve vivante que la vraie souveraineté ne dépend pas des circonstances extérieures.",
+      "sample_questions": [
+        "Comment appliquer la dichotomie du contrôle d'Épictète face au stress moderne ?",
+        "En quoi Épictète est-il l'ancêtre des thérapies cognitives (TCC) ?",
+        "Quelles sont les phrases les plus cash et drôles d'Épictète ?"
+      ]
+    },
+    {
+      "id": "marc-aurele",
+      "name": "Marc Aurèle",
+      "monogram": "MA",
+      "icon": "🛡",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "121 – 180",
+      "year_num": 170,
+      "place": "Rome & Front du Danube",
+      "school": "Stoïcisme impérial",
+      "tagline": "L'homme le plus puissant du monde qui écrivait la nuit sous sa tente pour rester humain",
+      "quote": "« L'obstacle à l'action fait avancer l'action. Ce qui se tient sur le chemin devient le chemin. »",
+      "story_paragraphs": [
+        "Empereur romain pendant 19 ans, Marc Aurèle aurait pu avoir la folie des grandeurs comme Caligula ou Néron. Au lieu de ça, il traverse guerres sur le Danube, peste dévastatrice, trahison de son meilleur général et perte de plusieurs de ses enfants en tenant un carnet secret en grec : « Pour moi-même » (nos fameuses Pensées).",
+        "Ce livre n'était pas destiné à être publié ! On y surprend l'empereur se grondant le matin quand il n'a pas envie de sortir de sous sa couverture chaude, ou se rappelant qu'il va croiser aujourd'hui des ingrats, des arrogants et des jaloux — mais qu'ils sont humains comme lui.",
+        "Comme l'a magnifiquement montré Pierre Hadot, ces notes sont des exercices spirituels quotidiens pour bâtir une « citadelle intérieure » indestructible."
+      ],
+      "key_ideas": [
+        { "title": "La Citadelle intérieure", "desc": "Pas besoin de retraite à la montagne : tu peux te retirer en toi-même à n'importe quelle seconde." },
+        { "title": "Le regard d'en haut", "desc": "Prendre de l'altitude cosmique pour relativiser nos petits drames d'ego." },
+        { "title": "Présence & Devoir", "desc": "Faire chaque geste comme si c'était le dernier, au service du bien commun." }
+      ],
+      "juicy_facts": [
+        "Dans le Livre V, Marc Aurèle se fait un vrai discours de motivation anti-grasse-matinée : « As-tu été créé pour rester bien au chaud sous tes couvertures ? Regarde les plantes, les moineaux, les fourmis qui font leur travail ! »",
+        "Il a failli détruire son manuscrit avant de mourir — on ignore encore par quel miracle une copie unique a survécu jusqu'à la Renaissance !",
+        "Contrairement au film Gladiator, Marc Aurèle n'a pas été assassiné par son fils Commode : il est mort de maladie (probablement la peste antonine) dans son camp militaire près de Vienne."
+      ],
+      "works": ["Pensées pour moi-même (Méditations)"],
+      "related": ["epictete", "seneque", "pierre-hadot", "spinoza"],
+      "takeaway": "Le journal intime le plus lucide jamais écrit par un dirigeant — un antidote éternel à l'orgueil et à la panique.",
+      "sample_questions": [
+        "Quels sont les 3 exercices spirituels les plus efficaces de Marc Aurèle ?",
+        "Que dit Pierre Hadot dans « La Citadelle intérieure » sur Marc Aurèle ?",
+        "Marc Aurèle face à son fils Commode : pourquoi le philosophe n'a-t-il pas réussi à éviter ce désastre ?"
+      ]
+    },
+    {
+      "id": "plotin",
+      "name": "Plotin",
+      "monogram": "Ω",
+      "icon": "🌌",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "205 – 270",
+      "year_num": 250,
+      "place": "Alexandrie & Rome",
+      "school": "Néoplatonisme",
+      "tagline": "Le mystique lumineux qui invitait chacun à « sculpter sa propre statue »",
+      "quote": "« Ne cesse de sculpter ta propre statue jusqu'à ce que resplendisse la lumière. »",
+      "story_paragraphs": [
+        "Né en Égypte, Plotin s'est même engagé dans une expédition militaire romaine en Perse dans l'espoir de rencontrer les sages de l'Inde ! Revenu sain et sauf, il s'installe à Rome où sa maison devient un refuge ouvert aux orphelins, aux sénateurs, aux femmes philosophes et même à l'empereur Gallien.",
+        "Il réinvente Platon en une grandiose vision mystique : toute la réalité « rayonne » comme la lumière d'un soleil à partir d'une source ineffable appelée l'Un. L'âme humaine n'est pas coupée du cosmos ; en retirant ce qui l'encombre (comme un sculpteur qui enlève l'excès de marbre), elle retrouve son unité originelle.",
+        "Plotin a laissé une empreinte colossale sur saint Augustin, la mystique chrétienne, la philosophie islamique, la Renaissance florentine et même le romantisme."
+      ],
+      "key_ideas": [
+        { "title": "L'Un, l'Intellect, l'Âme", "desc": "Trois niveaux d'émanation du réel, de la source silencieuse jusqu'au monde vivant." },
+        { "title": "Sculpter sa statue", "desc": "La sagesse n'est pas d'accumuler des savoirs, mais d'enlever ce qui masque notre clarté." },
+        { "title": "Beauté & Contemplation", "desc": "La beauté sensible est un reflet qui éveille l'âme au souvenir de sa source." }
+      ],
+      "juicy_facts": [
+        "Plotin refusait qu'un peintre fasse son portrait : « Ne suffit-il pas de porter cette image qu'est mon corps ? Faut-il encore laisser l'image d'une image ? » Un élève a dû cacher un peintre dans le public pour le croquer en douce !",
+        "Il a sérieusement tenté de fonder une cité philosophique en Campanie appelée « Platonopolis » — le projet a capoté à cause des intrigues de cour.",
+        "Son disciple Porphyre rapporte que Plotin avait une vue si mauvaise qu'il ne relisait jamais ses brouillons… qui sont devenus les 54 traités des Ennéades."
+      ],
+      "works": ["Les Ennéades (6 groupes de 9 traités, édités par Porphyre)"],
+      "related": ["platon", "hypatie", "augustin", "maitre-eckhart"],
+      "takeaway": "Le grand pont secret entre la Grèce antique, les mystiques chrétiens et la spiritualité de l'Orient.",
+      "sample_questions": [
+        "Explique-moi la philosophie de l'Un chez Plotin sans jargon",
+        "Comment Plotin a-t-il influencé saint Augustin et le christianisme ?",
+        "Y a-t-il un vrai lien entre Plotin et la philosophie indienne (Advaita) ?"
+      ]
+    },
+    {
+      "id": "hypatie",
+      "name": "Hypatie d'Alexandrie",
+      "monogram": "Hy",
+      "icon": "🔭",
+      "era_id": "antiquite",
+      "era_label": "Antiquité",
+      "years": "v. 355 – 415",
+      "year_num": 400,
+      "place": "Alexandrie (Égypte)",
+      "school": "Néoplatonisme & Sciences",
+      "tagline": "Mathématicienne, astronome et philosophe devenue le symbole tragique de la liberté d'esprit",
+      "quote": "« Préserve ton droit de penser, car même penser faux vaut mieux que de ne pas penser du tout. »",
+      "story_paragraphs": [
+        "À la croisée de l'Antiquité païenne et du nouvel Empire chrétien, Hypatie brille à Alexandrie comme la plus célèbre professeure de mathématiques, d'astronomie et de philosophie néoplatonicienne de son temps. Chrétiens, païens et juifs se pressent à ses cours, et même le préfet impérial Oreste vient lui demander conseil.",
+        "Elle perfectionne des instruments scientifiques (astrolabe, hydromètre), commente les grands traités de géométrie et d'algèbre, et incarne un idéal d'indépendance intellectuelle rare.",
+        "Prise dans une guerre de pouvoir féroce entre le préfet Oreste et le patriarche Cyrille d'Alexandrie, elle est lynchée en 415 par une foule fanatique. Sa mort marque symboliquement la fin du monde antique libre."
+      ],
+      "key_ideas": [
+        { "title": "Union des sciences et de la sagesse", "desc": "Astronomie, géométrie et élévation philosophique forment un seul chemin." },
+        { "title": "Tolérance intellectuelle", "desc": "Son école accueillait païens et chrétiens — l'un de ses élèves préférés, Synésios, devint évêque !" },
+        { "title": "Liberté de la femme savante", "desc": "Elle portait le manteau des philosophes (tribon) et débattait librement sur la place publique." }
+      ],
+      "juicy_facts": [
+        "Pour décourager un élève éperdument amoureux d'elle, une anecdote célèbre raconte qu'elle lui aurait jeté un linge taché de sang menstruel en lui disant : « Voilà ce que tu aimes, jeune homme, et ce n'est pas beau — élève ton désir vers la beauté de l'esprit ! »",
+        "Aucun de ses écrits originaux n'a survécu, mais les lettres admiratives de son élève chrétien Synésios témoignent de sa gentillesse et de son génie.",
+        "Le film Agora (2009) d'Alejandro Amenábar a remis son destin bouleversant en pleine lumière."
+      ],
+      "works": ["Commentaires sur Diophante et Apollonios (perdus)", "Lettres de son disciple Synésios de Cyrène"],
+      "related": ["plotin", "platon", "giordano-bruno", "simone-weil"],
+      "takeaway": "Une étoile lumineuse qui rappelle combien le savoir libre et la tolérance sont toujours fragiles.",
+      "sample_questions": [
+        "Que s'est-il vraiment passé lors de la mort d'Hypatie en 415 ?",
+        "Le film Agora est-il fidèle à la vraie histoire d'Hypatie ?",
+        "Quelles étaient les découvertes scientifiques et astronomiques d'Hypatie ?"
+      ]
+    },
+    {
+      "id": "augustin",
+      "name": "Saint Augustin",
+      "monogram": "Au",
+      "icon": "🕯",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge",
+      "years": "354 – 430",
+      "year_num": 397,
+      "place": "Hippone (Algérie) & Milan",
+      "school": "Patristique · Néoplatonisme chrétien",
+      "tagline": "L'ancien fêtard nord-africain qui a inventé l'autobiographie et la psychologie intérieure",
+      "quote": "« Seigneur, donne-moi la chasteté et la continence… mais pas tout de suite ! »",
+      "story_paragraphs": [
+        "Oubliez l'image d'un vieux saint poussiéreux : Augustin était un jeune prof de rhétorique brillant, ambitieux, amoureux des femmes, du théâtre et des poires volées entre copains, qui a passé dix ans dans une secte dualiste (les manichéens) avant de lire Plotin et de se convertir au christianisme à 32 ans dans un jardin de Milan !",
+        "Dans ses Confessions — le tout premier grand livre d'introspection de l'histoire humaine — il analyse avec une honnêteté brûlante la mémoire, le désir, la jalousie des bébés et le mystère du temps.",
+        "Quand Rome est saccagée par les Wisigoths en 410 et que tout le monde croit à la fin du monde, il écrit La Cité de Dieu : une fresque grandiose qui va structurer la pensée européenne pendant mille ans."
+      ],
+      "key_ideas": [
+        { "title": "Le voyage intérieur", "desc": "« Ne va pas dehors, rentre en toi-même : c'est à l'intérieur qu'habite la vérité. »" },
+        { "title": "Le mystère du temps", "desc": "« Si personne ne me le demande, je sais ce qu'est le temps ; si je veux l'expliquer, je ne sais plus ! »" },
+        { "title": "Amour et volonté", "desc": "« Aime, et fais ce que tu veux » — c'est l'orientation profonde du cœur qui juge nos actes." }
+      ],
+      "juicy_facts": [
+        "Dans Les Confessions, il consacre plusieurs pages vertigineuses à analyser pourquoi, ado, il a volé des poires immangeables chez un voisin juste pour le frisson de transgresser un interdit !",
+        "Sa prière ultra-honnête de jeunesse (« Donne-moi la chasteté… mais pas tout de suite ! ») est l'une des phrases les plus humaines de toute l'histoire de la philosophie.",
+        "Il a anticipé Descartes de 1 200 ans avec son « Si je me trompe, j'existe » (Si fallor, sum) !"
+      ],
+      "works": ["Les Confessions", "La Cité de Dieu", "De la Trinité"],
+      "related": ["plotin", "thomas-daquin", "descartes", "pascal"],
+      "takeaway": "L'inventeur du « moi » intérieur en Occident — bien avant Rousseau et Freud.",
+      "sample_questions": [
+        "Explique-moi la réflexion géniale de saint Augustin sur le temps",
+        "Comment saint Augustin a-t-il mélangé Platon/Plotin avec le christianisme ?",
+        "Pourquoi « Les Confessions » est considéré comme le premier livre moderne sur le moi ?"
+      ]
+    },
+    {
+      "id": "abelard",
+      "name": "Pierre Abélard",
+      "monogram": "Ab",
+      "icon": "🪶",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge",
+      "years": "1079 – 1142",
+      "year_num": 1120,
+      "place": "Paris (Île de la Cité)",
+      "school": "Logique · Scolastique naissante",
+      "tagline": "La rockstar rebelle du Quartier Latin, amoureux d'Héloïse et pionnier de l'esprit critique",
+      "quote": "« C'est en doutant que nous arrivons à chercher, et en cherchant que nous atteignons la vérité. »",
+      "story_paragraphs": [
+        "Au XIIe siècle, bien avant la création officielle de la Sorbonne, des milliers d'étudiants accourent de toute l'Europe sur la montagne Sainte-Geneviève à Paris pour écouter un seul homme : Pierre Abélard. Arrogant, drôle, redoutable en débat, il pulvérise ses vieux professeurs en public et pose une révolution : on ne croit pas aveuglément, on examine par la raison !",
+        "Dans son livre provocateur Sic et Non (« Oui et Non »), il met côte à côte 158 questions où les grands Pères de l'Église se contredisent carrément — pour forcer ses élèves à réfléchir par eux-mêmes. Son ennemi juré, saint Bernard de Clairvaux, fera condamner ses livres au feu !",
+        "Son histoire d'amour passionnée et tragique avec sa brillante élève Héloïse — elle-même philosophe d'exception — reste l'une des plus célèbres de Paris : ils reposent aujourd'hui ensemble au cimetière du Père-Lachaise."
+      ],
+      "key_ideas": [
+        { "title": "La méthode du doute", "desc": "Confronter le pour et le contre (Sic et Non) est le moteur de toute intelligence." },
+        { "title": "L'éthique de l'intention", "desc": "Un acte n'est pas bon ou mauvais en soi : c'est l'intention intérieure qui compte." },
+        { "title": "Dialogue des religions", "desc": "Il a imaginé un débat respectueux entre un Philosophe, un Juif et un Chrétien en plein XIIe siècle." }
+      ],
+      "juicy_facts": [
+        "L'oncle furieux d'Héloïse, le chanoine Fulbert, a envoyé des hommes de main émasculer Abélard en pleine nuit à Paris — un scandale qui a secoué tout le Moyen Âge !",
+        "Dans leurs lettres célèbres, Héloïse se révèle intellectuellement l'égale (et souvent plus audacieuse !) d'Abélard sur l'amour libre et le mariage.",
+        "On peut visiter leur superbe tombeau néogothique au cimetière du Père-Lachaise à Paris (division 7)."
+      ],
+      "works": ["Sic et Non (Oui et Non)", "Histoire de mes malheurs", "Correspondance avec Héloïse"],
+      "related": ["aristote", "thomas-daquin", "descartes"],
+      "takeaway": "Le fondateur de l'esprit universitaire parisien — preuve que le Moyen Âge bouillonnait de débats libres !",
+      "sample_questions": [
+        "Raconte-moi la vraie histoire d'amour et de philosophie entre Abélard et Héloïse",
+        "Pourquoi saint Bernard de Clairvaux détestait-il autant Pierre Abélard ?",
+        "Comment Abélard a-t-il aidé à faire naître le Quartier Latin à Paris ?"
+      ]
+    },
+    {
+      "id": "averroes",
+      "name": "Averroès (Ibn Rushd)",
+      "monogram": "Av",
+      "icon": "🌙",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge",
+      "years": "1126 – 1198",
+      "year_num": 1170,
+      "place": "Cordoue (Andalousie) & Marrakech",
+      "school": "Aristotélisme · Rationalisme",
+      "tagline": "Le génie andalou qui a rendu Aristote à l'Europe et défendu la raison face au fanatisme",
+      "quote": "« La vérité ne peut contredire la vérité. »",
+      "story_paragraphs": [
+        "Médecin du calife, juge suprême de Cordoue et astronome, Averroès (Ibn Rushd) est l'un des géants sans qui l'Europe médiévale n'aurait jamais connu sa renaissance intellectuelle. Alors que l'Europe chrétienne avait perdu presque tous les textes d'Aristote, Averroès rédige d'immenses commentaires si clairs qu'on l'appelle simplement en latin « Le Commentateur ».",
+        "Son grand combat ? Montrer que la raison scientifique et la foi ne peuvent pas se contredire : quand un texte sacré semble aller contre une vérité démontrée par la science, c'est qu'il faut le lire de façon allégorique, pas littérale !",
+        "Paradoxe fascinant : brûlé et exilé à la fin de sa vie par des intégristes en Andalousie, il déclenche en revanche un raz-de-marée dans les universités de Paris, Padoue et Bologne."
+      ],
+      "key_ideas": [
+        { "title": "Harmonie Raison & Foi", "desc": "Quand la lettre d'un texte heurte la raison, il faut l'interpréter symboliquement." },
+        { "title": "L'Intellect universel", "desc": "Une idée audacieuse qui a rendu fous les théologiens de Paris : tous les humains participent d'une même raison universelle." },
+        { "title": "Pont des civilisations", "desc": "Grèce antique → monde arabo-andalou → universités européennes." }
+      ],
+      "juicy_facts": [
+        "Raphaël l'a placé en bonne place, coiffé d'un turban blanc, au milieu des plus grands penseurs grecs dans « L'École d'Athènes »… au cœur même du Vatican !",
+        "Averroès a aussi écrit des pages étonnamment féministes pour le XIIe siècle, regrettant que la société confine les femmes aux tâches domestiques et se prive ainsi de la moitié de ses talents !",
+        "Ses commentaires ont obligé Thomas d'Aquin à bâtir toute sa Somme théologique pour lui répondre."
+      ],
+      "works": ["Discours décisif", "Grand Commentaire sur Aristote", "L'Incohérence de l'Incohérence"],
+      "related": ["aristote", "thomas-daquin", "spinoza"],
+      "takeaway": "La preuve historique que l'esprit critique européen est né d'un dialogue méditerranéen entre Athènes, Cordoue et Paris.",
+      "sample_questions": [
+        "Comment Averroès a-t-il concrètement fait revenir Aristote en Europe ?",
+        "C'était quoi le grand débat entre Averroès et Thomas d'Aquin à Paris ?",
+        "Pourquoi Averroès a-t-il fini persécuté en Andalousie ?"
+      ]
+    },
+    {
+      "id": "thomas-daquin",
+      "name": "Saint Thomas d'Aquin",
+      "monogram": "TA",
+      "icon": "⚖️",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge",
+      "years": "1225 – 1274",
+      "year_num": 1265,
+      "place": "Naples, Cologne & Paris",
+      "school": "Scolastique",
+      "tagline": "Le « bœuf muet » devenu l'architecte cathédrale de la Foi et de la Raison",
+      "quote": "« Tout ce que j'ai écrit me paraît de la paille comparé à ce que j'ai vu. »",
+      "story_paragraphs": [
+        "Dans sa jeunesse, il était si grand, massif et silencieux en classe que ses camarades de Cologne le surnommaient « le bœuf muet de Sicile ». Son maître Albert le Grand les a alors prévenus : « Ce bœuf poussera un jour un mugissement qui retentira dans le monde entier ! »",
+        "Thomas d'Aquin accomplit un tour de force titanesque à l'université de Paris : marier la logique scientifique d'Aristote (pourtant païen !) avec la foi chrétienne. Sa méthode est d'une loyauté rare : avant de défendre sa propre thèse, il expose toujours d'abord les meilleurs arguments possibles de ses adversaires !",
+        "Et puis, coup de théâtre final : quelques mois avant sa mort, après une expérience mystique silencieuse, cet auteur de plus de 8 millions de mots pose sa plume définitivement en disant que toute son œuvre n'est que « de la paille »."
+      ],
+      "key_ideas": [
+        { "title": "Foi et Raison alliées", "desc": "La nature et la science ne sont pas ennemies du sacré : la grâce perfectionne la nature." },
+        { "title": "Les 5 Voies", "desc": "Cinq raisonnements logiques célèbres partant du mouvement et des causes pour penser une source première." },
+        { "title": "L'art de la disputation", "desc": "Toujours écouter et reformuler loyalement les objections avant de répondre." }
+      ],
+      "juicy_facts": [
+        "Sa riche famille noble était si furieuse qu'il veuille devenir moine mendiant dominicain qu'elle l'a enlevé et enfermé un an dans un château — ses frères ont même fait entrer une prostituée dans sa chambre pour le tenter (il l'a chassée avec un tison enflammé !).",
+        "Il dictait souvent trois livres différents en même temps à trois secrétaires simultanément.",
+        "L'invention de la dissertation française (thèse / objections / réponse) vient tout droit de la méthode de Thomas d'Aquin à Paris !"
+      ],
+      "works": ["Somme théologique", "Somme contre les Gentils"],
+      "related": ["aristote", "averroes", "augustin", "maitre-eckhart"],
+      "takeaway": "Un modèle de rigueur intellectuelle qui n'a jamais eu peur des objections — et qui savait aussi se taire devant le mystère.",
+      "sample_questions": [
+        "Explique-moi les 5 preuves de l'existence de Dieu selon Thomas d'Aquin",
+        "Pourquoi Thomas d'Aquin a-t-il tout arrêté en disant que son œuvre était « de la paille » ?",
+        "Comment Thomas d'Aquin a-t-il réagi aux thèses d'Averroès à Paris ?"
+      ]
+    },
+    {
+      "id": "maitre-eckhart",
+      "name": "Maître Eckhart",
+      "monogram": "ME",
+      "icon": "✨",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge",
+      "years": "v. 1260 – 1328",
+      "year_num": 1310,
+      "place": "Erfurt, Strasbourg & Cologne",
+      "school": "Mystique rhénane",
+      "tagline": "Le dominicain vertigineux qui priait « Dieu de le libérer de Dieu »",
+      "quote": "« La rose est sans pourquoi ; elle fleurit parce qu'elle fleurit. »",
+      "story_paragraphs": [
+        "Professeur brillant à Paris puis prédicateur adulé à Strasbourg et Cologne, Maître Eckhart est peut-être le penseur le plus étonnant du Moyen Âge — celui que les maîtres zen japonais du XXe siècle ont lu avec stupéfaction en le reconnaissant presque comme un frère !",
+        "Au lieu de vendre la religion comme un commerce (« je prie pour avoir le paradis »), Eckhart propose le lâcher-prise radical (Gelassenheit) : se dépouiller de ses images mentales, de son ego et même de ses idées trop petites sur Dieu pour entrer dans un silence vivant, « sans pourquoi ».",
+        "Ses formules étaient tellement audacieuses (« Je prie Dieu qu'il me rende quitte de Dieu ») que l'Inquisition lui a fait un procès en fin de vie — il est mort avant la condamnation de 28 de ses phrases."
+      ],
+      "key_ideas": [
+        { "title": "Gelassenheit (Lâcher-prise)", "desc": "Arrêter de vouloir tout posséder ou contrôler pour laisser être la réalité." },
+        { "title": "Vivre « sans pourquoi »", "desc": "Aimer la vie, la justice et la beauté pour elles-mêmes, sans calcul de récompense." },
+        { "title": "L'étincelle de l'âme", "desc": "Au fond de chaque être existe un espace silencieux qu'aucun tumulte ne peut atteindre." }
+      ],
+      "juicy_facts": [
+        "Des philosophes bouddhistes zen comme D.T. Suzuki ont comparé Maître Eckhart aux plus grands maîtres du zen et du taoïsme.",
+        "Eckhart prêchait souvent devant les « Béguines » — des communautés médiévales de femmes libres vivant de leur travail sans dépendre ni d'un mari ni d'un couvent.",
+        "Il disait avec humour : « Si quelqu'un croit trouver Dieu davantage dans l'extase que dans la soupe qu'il sert à un malade, il se trompe lourdement ! »"
+      ],
+      "works": ["Sermons allemands", "Traités (Du détachement, Le Livre de la consolation divine)"],
+      "related": ["plotin", "thomas-daquin", "spinoza", "simone-weil"],
+      "takeaway": "L'un des plus profonds maîtres européens du lâcher-prise — vertigineux, libre et zéro moralisateur.",
+      "sample_questions": [
+        "Que voulait dire Maître Eckhart par « Je prie Dieu de me libérer de Dieu » ?",
+        "Pourquoi compare-t-on si souvent Maître Eckhart au bouddhisme zen ?",
+        "C'est quoi la Gelassenheit (le lâcher-prise) chez Eckhart ?"
+      ]
+    },
+    {
+      "id": "pic-mirandole",
+      "name": "Pic de la Mirandole",
+      "monogram": "PM",
+      "icon": "🌟",
+      "era_id": "renaissance",
+      "era_label": "Renaissance",
+      "years": "1463 – 1494",
+      "year_num": 1486,
+      "place": "Florence (Médicis)",
+      "school": "Humanisme & Hermétisme",
+      "tagline": "Le prodige de 23 ans qui voulait unifier toutes les sagesses du monde à Rome",
+      "quote": "« Tu seras le propre sculpteur de toi-même. »",
+      "story_paragraphs": [
+        "Doué d'une mémoire photographique légendaire, parlant latin, grec, hébreu, araméen et arabe, le jeune comte Giovanni Pico della Mirandola débarque à Rome à seulement 23 ans avec un projet fou : publier 900 thèses mêlant Platon, Aristote, Kabbale juive, Hermès Trismégiste, sagesse arabe et théologie chrétienne — et payer de sa poche le voyage de tous les savants d'Europe pour en débattre !",
+        "Le pape Innocent VIII prend peur, annule le congrès et condamne plusieurs thèses. Mais son introduction — le Discours sur la dignité de l'homme — devient le manifeste absolu de la Renaissance : contrairement aux animaux figés dans leur instinct, l'être humain n'a pas de nature fixe ; il est libre de se sculpter lui-même.",
+        "Mort mystérieusement à 31 ans (l'analyse de son squelette en 2008 a révélé un empoisonnement à l'arsenic !), il reste l'icône flamboyante de la curiosité sans frontières."
+      ],
+      "key_ideas": [
+        { "title": "La dignité humaine", "desc": "L'humain est un être libre, caméléon créateur, capable du pire comme du sublime." },
+        { "title": "Sagesse universelle", "desc": "Aucune tradition n'a le monopole de la vérité : chaque culture en porte une étincelle." },
+        { "title": "Kabbale chrétienne", "desc": "Avec Marsile Ficin, il lance tout l'ésotérisme érudit de la Renaissance." }
+      ],
+      "juicy_facts": [
+        "En 2008, des médecins légistes italiens ont exhumé ses os à Florence et découvert des doses mortelles d'arsenic : le jeune prodige a bel et bien été assassiné !",
+        "Avant de se plonger dans la Kabbale, ce jeune rebelle avait tenté d'enlever à cheval la femme d'un cousin des Médicis — il avait fini blessé et brièvement emprisonné.",
+        "Son ami Marsile Ficin traduisait Platon et le Corpus Hermeticum dans la villa que Laurent de Médicis leur avait offerte sur les collines de Florence."
+      ],
+      "works": ["Discours sur la dignité de l'homme (1486)", "900 Conclusions philosophiques, kabbalistiques et théologiques"],
+      "related": ["platon", "erasme", "giordano-bruno", "sartre"],
+      "takeaway": "Cinq siècles avant l'existentialisme, il affirmait déjà que nous sommes nos propres sculpteurs.",
+      "sample_questions": [
+        "Qui a probablement empoisonné Pic de la Mirandole à l'arsenic ?",
+        "Comment Pic de la Mirandole et Marsile Ficin ont-ils lancé l'hermétisme de la Renaissance ?",
+        "En quoi son « Discours sur la dignité de l'homme » annonce-t-il les temps modernes ?"
+      ]
+    },
+    {
+      "id": "erasme",
+      "name": "Érasme",
+      "monogram": "Er",
+      "icon": "🃏",
+      "era_id": "renaissance",
+      "era_label": "Renaissance",
+      "years": "1466 – 1536",
+      "year_num": 1511,
+      "place": "Rotterdam, Paris, Londres & Bâle",
+      "school": "Humanisme critique",
+      "tagline": "Le premier « Européen » sans frontières qui a ri des fanatiques dans l'Éloge de la Folie",
+      "quote": "« On ne naît pas homme, on le devient. »",
+      "story_paragraphs": [
+        "Fils illégitime d'un prêtre hollandais, grand voyageur qui a donné son nom au programme européen Erasmus, Érasme était la plus grande star intellectuelle de la Renaissance : rois, papes et universités se l'arrachaient !",
+        "En chemin entre l'Italie et l'Angleterre, il rédige en une semaine un chef-d'œuvre d'ironie décapante : l'Éloge de la Folie. Il y fait parler Dame Folie qui se moque tendrement des rois prétentieux, des moines hypocrites, des théologiens coupeurs de cheveux en quatre et des amoureux aveugles.",
+        "Quand la guerre entre Catholiques et Protestants (Luther) déchire l'Europe, Érasme refuse de choisir un camp fanatique : il défend le libre arbitre, la paix et l'humour — et se fait insulter par les deux côtés !"
+      ],
+      "key_ideas": [
+        { "title": "L'humour contre le fanatisme", "desc": "Rire de nos propres folies empêche de brûler ceux qui pensent autrement." },
+        { "title": "L'éducation libératrice", "desc": "« On ne naît pas homme, on le devient » par la culture, les langues et le dialogue." },
+        { "title": "Pacifisme européen", "desc": "Il dénonce l'absurdité des guerres entre peuples européens qui se massacrent au nom du même Dieu." }
+      ],
+      "juicy_facts": [
+        "On disait à l'époque : « Érasme a pondu l'œuf, et Luther l'a couvé ! » Érasme répondait en riant : « J'avais pondu un œuf de poule, Luther a fait éclore un tout autre oiseau ! »",
+        "Il a écrit son Éloge de la Folie en latin (« Moriae Encomium ») comme un clin d'œil jeu de mots à son meilleur ami anglais, Thomas More !",
+        "Il avait horreur des poissons, des poêles allemands surchauffés et du vin aigre — ses lettres sont pleines de coups de gueule savoureux de grand voyageur."
+      ],
+      "works": ["Éloge de la Folie (1511)", "Essai sur le libre arbitre", "Adages"],
+      "related": ["montaigne", "pic-mirandole", "voltaire"],
+      "takeaway": "Le patron des esprits libres qui refusent les camps fanatiques et préfèrent l'ironie lucide à la haine.",
+      "sample_questions": [
+        "Raconte-moi le célèbre duel intellectuel entre Érasme et Martin Luther",
+        "Pourquoi l'Éloge de la Folie reste-t-il si drôle et actuel ?",
+        "Pourquoi a-t-on appelé le programme d'échange européen « Erasmus » ?"
+      ]
+    },
+    {
+      "id": "machiavel",
+      "name": "Nicolas Machiavel",
+      "monogram": "NM",
+      "icon": "🦊",
+      "era_id": "renaissance",
+      "era_label": "Renaissance",
+      "years": "1469 – 1527",
+      "year_num": 1513,
+      "place": "Florence",
+      "school": "Réalisme politique",
+      "tagline": "Le diplomate lucide qui a retiré le masque de la politique (et qu'on a pris pour le diable)",
+      "quote": "« Il faut être renard pour connaître les pièges, et lion pour effrayer les loups. »",
+      "story_paragraphs": [
+        "Haut fonctionnaire et diplomate de la République de Florence pendant 14 ans, Machiavel a observé de près les rois de France, les papes guerriers et le redoutable César Borgia. Quand les Médicis reviennent au pouvoir en 1512, il est arrêté, torturé à l'estrapade puis exilé dans sa petite ferme de Toscane.",
+        "Là-bas, le jour il joue aux cartes et boit du vin avec le boucher du village ; le soir, il met ses beaux habits de cour pour dialoguer avec les grands auteurs antiques et rédiger un petit livre explosif : Le Prince (1513).",
+        "Ce qui a choqué toute l'Europe ? Machiavel ne décrit pas la politique « comme elle devrait être » dans un conte de fées, mais « telle qu'elle est réellement ». Pour survivre, un dirigeant doit composer avec la Fortune (le hasard) grâce à la Virtù (audace, sang-froid, adaptation)."
+      ],
+      "key_ideas": [
+        { "title": "Réalisme politique", "desc": "Séparer l'analyse froide du pouvoir des sermons moraux naïfs." },
+        { "title": "Lion et Renard", "desc": "La force seule ne suffit jamais, la ruse seule non plus : il faut savoir lire les rapports de force." },
+        { "title": "Virtù vs Fortuna", "desc": "Le destin contrôle la moitié de nos affaires ; notre énergie et notre lucidité contrôlent l'autre moitié." }
+      ],
+      "juicy_facts": [
+        "Machiavel n'a JAMAIS écrit la phrase « La fin justifie les moyens » ! Et dans son autre grand livre (Les Discours), il se montre en réalité un fervent républicain anti-tyrannie !",
+        "Jean-Jacques Rousseau soutenait même que Le Prince était un livre piégé : « En feignant de donner des leçons aux rois, il en a donné de grandes aux peuples » en révélant les ficelles du pouvoir !",
+        "Il a écrit une pièce de théâtre comique et coquine, La Mandragore, qui fut l'un des plus grands succès populaires de la Renaissance."
+      ],
+      "works": ["Le Prince (1513)", "Discours sur la première décade de Tite-Live", "La Mandragore"],
+      "related": ["montesquieu", "rousseau", "nietzsche", "foucault"],
+      "takeaway": "L'inventeur de la science politique moderne : comprendre les mécanismes du pouvoir, ce n'est pas être cynique, c'est cesser d'être naïf.",
+      "sample_questions": [
+        "Machiavel était-il vraiment « machiavélique » ou un républicain lucide ?",
+        "Explique-moi le duo Virtù / Fortuna dans Le Prince",
+        "Comment lire Machiavel aujourd'hui face à la politique moderne et aux médias ?"
+      ]
+    },
+    {
+      "id": "montaigne",
+      "name": "Michel de Montaigne",
+      "monogram": "M",
+      "icon": "⚖️",
+      "era_id": "renaissance",
+      "era_label": "Renaissance",
+      "years": "1533 – 1592",
+      "year_num": 1580,
+      "place": "Château de Montaigne (Périgord) & Bordeaux",
+      "school": "Humanisme & Scepticisme",
+      "tagline": "L'ami de tous les curieux qui s'est retiré dans sa tour pour s'observer vivre sans filtre",
+      "quote": "« Que sais-je ? »",
+      "story_paragraphs": [
+        "En plein cauchemar des guerres de religion où catholiques et protestants s'entre-égorgent au nom de leurs certitudes absolues, Michel de Montaigne se retire à 38 ans dans la tour ronde de son château du Périgord — avec 57 citations grecques et latines peintes au plafond — pour écrire un livre d'un genre totalement inédit : les Essais.",
+        "Il y parle de tout avec une liberté folle : la peur, l'amitié (« Parce que c'était lui, parce que c'était moi »), les cannibales du Brésil (qu'il juge moins barbares que les Européens torturant leurs voisins !), ses calculs rénaux, la paresse, le corps, la mort et l'art de bien vivre.",
+        "Sa médaille portait une balance en équilibre avec sa devise : « Que sais-je ? ». Le doute chez Montaigne n'est pas triste : c'est un vaccin contre le fanatisme et un oreiller pour savourer la vie."
+      ],
+      "key_ideas": [
+        { "title": "« Que sais-je ? »", "desc": "Suspendre son jugement quand on n'est pas sûr : c'est ainsi qu'on évite les bûchers." },
+        { "title": "L'humaine condition", "desc": "« Chaque homme porte la forme entière de l'humaine condition. » Se connaître, c'est comprendre l'humanité." },
+        { "title": "Tête bien faite vs bien pleine", "desc": "Mieux vaut un esprit souple et curieux qu'un perroquet savant." }
+      ],
+      "juicy_facts": [
+        "Son père l'a fait élever exclusivement en latin dès le berceau (même les domestiques devaient parler latin !) et le faisait réveiller chaque matin au son d'un instrument de musique pour ne pas brusquer son âme !",
+        "Il a tenu à être maire de Bordeaux (élu deux fois) et servit de médiateur secret entre Henri III et le futur Henri IV.",
+        "C'est lui qui a inventé le mot « essai » — qui a traversé toutes les langues (essay en anglais !)."
+      ],
+      "works": ["Les Essais (Livres I, II et III, 1580–1588)", "Journal de voyage en Italie"],
+      "related": ["erasme", "seneque", "pascal", "voltaire"],
+      "takeaway": "Le meilleur compagnon de table de nuit de toute la philosophie française : humain, drôle, tolérant et incroyablement libre.",
+      "sample_questions": [
+        "Raconte-moi l'amitié légendaire entre Montaigne et La Boétie",
+        "Pourquoi le chapitre de Montaigne « Des cannibales » était-il révolutionnaire au XVIe siècle ?",
+        "Comment Montaigne parlait-il de la mort et de l'art de profiter de la vie ?"
+      ]
+    },
+    {
+      "id": "giordano-bruno",
+      "name": "Giordano Bruno",
+      "monogram": "GB",
+      "icon": "🪐",
+      "era_id": "renaissance",
+      "era_label": "Renaissance",
+      "years": "1548 – 1600",
+      "year_num": 1584,
+      "place": "Nola, Paris, Londres & Rome",
+      "school": "Cosmologie infinie & Hermétisme",
+      "tagline": "Le moine rebelle qui a rêvé des milliards d'exoplanètes habitées… 400 ans trop tôt",
+      "quote": "« Peut-être éprouvez-vous plus de crainte à prononcer cette sentence que moi à la recevoir. »",
+      "story_paragraphs": [
+        "Ancien dominicain napolitain au tempérament de feu, Giordano Bruno a sillonné toute l'Europe — Genève, Paris (où le roi Henri III l'admirait pour son art de la mémoire !), Oxford, Prague, Francfort — en se mettant à dos aussi bien les catholiques que les protestants et les professeurs coincés.",
+        "Bien au-delà de Copernic, Bruno a une vision vertigineuse : l'univers n'a ni centre ni limite ! Chaque étoile dans la nuit est un autre soleil entouré de ses propres planètes, peut-être habitées par d'autres êtres vivants. Et Dieu n'est pas un roi extérieur assis au-dessus des nuages, mais la vie infinie présente partout dans le cosmos.",
+        "Piégé et dénoncé à Venise, emprisonné 8 ans par l'Inquisition romaine, il refuse de renier ses idées et est brûlé vif sur le Campo de' Fiori à Rome le 17 février 1600 — où sa statue défie toujours le Vatican."
+      ],
+      "key_ideas": [
+        { "title": "Univers infini & pluralité des mondes", "desc": "Des soleils et des terres innombrables dans un espace sans centre ni bord." },
+        { "title": "Art de la mémoire", "desc": "Des palais mentaux magico-hermétiques pour organiser toute la connaissance humaine." },
+        { "title": "Liberté héroïque", "desc": "Refuser d'abjurer sa vision du cosmos même face au bûcher." }
+      ],
+      "juicy_facts": [
+        "Beaucoup confondent Bruno et Galilée : Galilée a abjuré en 1633 et fini dans sa villa ; c'est bien Giordano Bruno qui a été brûlé sur le bûcher en 1600 !",
+        "Le 17 février 1600, on lui avait cloué une barre de bois sur la langue pour l'empêcher de parler à la foule sur le Campo de' Fiori.",
+        "Il a fasciné à la fois les astrophysiciens modernes (exoplanètes) et toute la tradition ésotérique européenne."
+      ],
+      "works": ["De l'infini, de l'univers et des mondes (1584)", "Le Banquet des cendres", "Des fureurs héroïques"],
+      "related": ["pic-mirandole", "spinoza", "hypatie"],
+      "takeaway": "Le visionnaire flamboyant qui a fait exploser la cloche fermée du ciel médiéval pour nous ouvrir l'infini.",
+      "sample_questions": [
+        "Pourquoi l'Inquisition a-t-elle condamné Giordano Bruno alors que Galilée a survécu ?",
+        "C'était quoi ce fameux « Art de la mémoire » qui fascinait le roi de France ?",
+        "Comment Giordano Bruno a-t-il deviné l'existence des exoplanètes dès 1584 ?"
+      ]
+    },
+    {
+      "id": "descartes",
+      "name": "René Descartes",
+      "monogram": "RD",
+      "icon": "🧭",
+      "era_id": "xvii",
+      "era_label": "XVIIe · Grand Siècle",
+      "years": "1596 – 1650",
+      "year_num": 1637,
+      "place": "Touraine, Pays-Bas & Stockholm",
+      "school": "Rationalisme moderne",
+      "tagline": "L'ancien soldat qui a fait table rase de tout dans une chambre chauffée par un poêle",
+      "quote": "« Je pense, donc je suis. »",
+      "story_paragraphs": [
+        "On imagine Descartes en vieux savant sérieux, mais jeune homme il s'est engagé comme volontaire dans des armées européennes pour « lire dans le grand livre du monde » ! Le 10 novembre 1619, bloqué par l'hiver en Bavière dans une pièce chauffée au poêle, il fait trois rêves fulgurants qui lui révèlent sa mission : reconstruire tout le savoir sur des bases aussi solides que les mathématiques.",
+        "Sa technique radicale ? Le doute hyperbolique : je décide de douter de tout — mes sens, mes professeurs, même de savoir si je ne suis pas en train de rêver ou manipulé par un « malin génie » (l'ancêtre direct de Matrix !). Une seule chose résiste au doute : puisque je doute, je pense ; puisque je pense, j'existe !",
+        "Génie des maths (les coordonnées cartésiennes !) et de l'optique, il choisit d'écrire son Discours de la méthode en français plutôt qu'en latin pour que même les femmes et les non-universitaires puissent le lire."
+      ],
+      "key_ideas": [
+        { "title": "Le Cogito", "desc": "Même si tout est illusion, le fait même de penser prouve l'existence du sujet qui pense." },
+        { "title": "La Méthode", "desc": "Ne rien accepter sans évidence, diviser les problèmes complexes en morceaux simples, vérifier sans rien omettre." },
+        { "title": "Maître de ses passions", "desc": "Dans sa correspondance avec la princesse Élisabeth, il explore comment l'âme et le corps dialoguent." }
+      ],
+      "juicy_facts": [
+        "Descartes adorait faire la grasse matinée et réfléchissait au lit jusqu'à 11h… Quand la reine Christine de Suède l'a invité à Stockholm, elle lui a imposé des cours de philo à 5h du matin en plein hiver glacial : il a attrapé une pneumonie et en est mort !",
+        "Il a eu une fille chérie, Francine (née hors mariage aux Pays-Bas), morte à 5 ans — le plus grand chagrin de sa vie.",
+        "Son crâne est aujourd'hui exposé au Musée de l'Homme à Paris (après avoir été volé en Suède et vendu aux enchères !)."
+      ],
+      "works": ["Discours de la méthode (1637)", "Méditations métaphysiques (1641)", "Les Passions de l'âme"],
+      "related": ["pascal", "spinoza", "augustin", "kant"],
+      "takeaway": "L'inventeur de l'autonomie moderne : ne crois rien sur simple autorité, vérifie par ta propre raison.",
+      "sample_questions": [
+        "En quoi le « malin génie » de Descartes est-il l'ancêtre du film Matrix ?",
+        "Raconte-moi l'histoire hallucinante de la mort de Descartes en Suède et de son crâne",
+        "Descartes était-il vraiment froid et « purement cartésien », ou bien plus nuancé ?"
+      ]
+    },
+    {
+      "id": "pascal",
+      "name": "Blaise Pascal",
+      "monogram": "BP",
+      "icon": "🔥",
+      "era_id": "xvii",
+      "era_label": "XVIIe · Grand Siècle",
+      "years": "1623 – 1662",
+      "year_num": 1654,
+      "place": "Clermont, Paris & Port-Royal",
+      "school": "Science & Philosophie du cœur",
+      "tagline": "Le prodige qui a inventé la calculatrice, les transports en commun… et la logique du cœur",
+      "quote": "« Le cœur a ses raisons que la raison ne connaît point. »",
+      "story_paragraphs": [
+        "À 12 ans, il redémontre seul les théorèmes d'Euclide sur le carrelage ; à 19 ans, il invente la Pascaline (la première calculatrice mécanique) pour aider son père percepteur d'impôts ; il fonde ensuite le calcul des probabilités, prouve l'existence du vide et crée même la toute première ligne de bus à Paris !",
+        "Mais le 23 novembre 1654, pendant deux heures la nuit, ce génie scientifique vit une extase bouleversante (« Feu. Joie, joie, joie, pleurs de joie ») qu'il note sur un parchemin et coud dans la doublure de sa veste jusqu'à sa mort.",
+        "Ses Pensées — des fragments fulgurants retrouvés en liasses après sa mort à 39 ans — explorent notre condition vertigineuse : coincés entre l'infiniment grand et l'infiniment petit, nous inventons mille « divertissements » pour éviter de rester seuls dans une chambre face à nous-mêmes."
+      ],
+      "key_ideas": [
+        { "title": "Le Divertissement", "desc": "« Tout le malheur des hommes vient de ne pas savoir demeurer en repos dans une chambre » — d'une actualité folle à l'ère du smartphone !" },
+        { "title": "Le Roseau pensant", "desc": "L'univers peut nous écraser en une seconde, mais nous savons que nous mourons — et l'univers n'en sait rien." },
+        { "title": "Le Pari de Pascal", "desc": "Une application audacieuse de la théorie des probabilités au choix de la foi." }
+      ],
+      "juicy_facts": [
+        "C'est bien Blaise Pascal qui a lancé à Paris en 1662 les « carrosses à cinq sols » : les tout premiers transports en commun à horaire fixe de l'histoire mondiale !",
+        "Il ne s'entendait pas du tout avec Descartes, qu'il trouvait trop sûr de sa mécanique : « Descartes inutile et incertain ».",
+        "Le « cœur » chez Pascal ne signifie pas la mièvrerie sentimentale, mais l'intuition fine et immédiate qui saisit les principes premiers."
+      ],
+      "works": ["Pensées (posthume)", "Les Provinciales"],
+      "related": ["descartes", "montaigne", "kierkegaard", "simone-weil"],
+      "takeaway": "Le penseur qui marie le génie scientifique absolu avec la lucidité la plus vive sur notre besoin de fuir le silence.",
+      "sample_questions": [
+        "Explique-moi le « divertissement » chez Pascal comparé à notre scrolling sur téléphone",
+        "Comment fonctionne vraiment le fameux « Pari de Pascal » ?",
+        "C'était quoi la « Nuit de Feu » cousue dans le manteau de Blaise Pascal ?"
+      ]
+    },
+    {
+      "id": "spinoza",
+      "name": "Baruch Spinoza",
+      "monogram": "BS",
+      "icon": "💎",
+      "era_id": "xvii",
+      "era_label": "XVIIe · Grand Siècle",
+      "years": "1632 – 1677",
+      "year_num": 1677,
+      "place": "Amsterdam & La Haye",
+      "school": "Panthéisme · Philosophie de la joie",
+      "tagline": "Le polisseur de lentilles excommunié qui a osé dire : Dieu, c'est la Nature !",
+      "quote": "« Ne pas rire, ne pas pleurer, ne pas haïr, mais comprendre. »",
+      "story_paragraphs": [
+        "À 23 ans, Baruch Spinoza est frappé de l'excommunication la plus violente de l'histoire de la communauté juive d'Amsterdam : maudit de jour et de nuit, interdiction à quiconque de lui parler ou d'approcher à moins de deux mètres. Son crime ? Des idées trop libres sur la Bible, l'âme et Dieu.",
+        "Loin de devenir amer, Spinoza choisit une liberté totale : il refuse même une chaire de professeur à l'université pour ne dépendre d'aucun prince, et gagne modestement sa vie en polissant des verres de lunettes et de microscopes (la poussière de verre abîmera ses poumons).",
+        "Son chef-d'œuvre, l'Éthique, est une bombe lumineuse : il n'y a pas de Dieu barbu hors du monde qui distribue punitions et récompenses — « Deus sive Natura » (Dieu, c'est-à-dire la Nature). Et la morale ne consiste pas à se culpabiliser, mais à passer des passions tristes (peur, haine, envie) à la joie active qui augmente notre puissance de vivre."
+      ],
+      "key_ideas": [
+        { "title": "Deus sive Natura", "desc": "Dieu et la Nature ne font qu'une seule réalité vivante et infinie — le dieu qu'admirait Albert Einstein !" },
+        { "title": "Le Conatus", "desc": "Chaque être tend naturellement à persévérer dans son être ; le désir est l'essence même de l'homme." },
+        { "title": "Joie vs Passions tristes", "desc": "Les tyrans gouvernent par la peur et la tristesse ; la sagesse est une méditation de la vie, pas de la mort." }
+      ],
+      "juicy_facts": [
+        "Quand on demanda à Albert Einstein s'il croyait en Dieu, il répondit textuellement : « Je crois au Dieu de Spinoza, qui se révèle dans l'harmonie de tout ce qui existe ! »",
+        "Un fanatique a tenté de le poignarder en pleine rue à Amsterdam — Spinoza a gardé son manteau troué toute sa vie pour se rappeler que le fanatisme n'est jamais loin.",
+        "Il a rédigé toute son Éthique comme un livre de géométrie (définitions, axiomes, démonstrations, CQFD) pour parler des émotions humaines sans drame !"
+      ],
+      "works": ["Éthique (1677)", "Traité théologico-politique (1670)"],
+      "related": ["descartes", "giordano-bruno", "nietzsche", "marc-aurele"],
+      "takeaway": "Le philosophe le plus solaire de l'époque moderne : comprendre au lieu de haïr, choisir la joie qui rend plus vivant.",
+      "sample_questions": [
+        "Explique-moi « Dieu = la Nature » chez Spinoza avec un exemple très simple",
+        "Pourquoi Spinoza s'est-il fait excommunier à 23 ans à Amsterdam ?",
+        "C'est quoi la différence entre les passions tristes et la joie active chez Spinoza ?"
+      ]
+    },
+    {
+      "id": "locke",
+      "name": "John Locke",
+      "monogram": "JL",
+      "icon": "🗝",
+      "era_id": "xvii",
+      "era_label": "XVIIe · Grand Siècle",
+      "years": "1632 – 1704",
+      "year_num": 1689,
+      "place": "Oxford, Londres & Pays-Bas",
+      "school": "Empirisme & Libéralisme",
+      "tagline": "Le médecin anglais qui a inventé les droits naturels et l'esprit « page blanche »",
+      "quote": "« Nulle connaissance humaine ne peut aller au-delà de son expérience. »",
+      "story_paragraphs": [
+        "Médecin, diplomate et exilé politique en Hollande pendant des années, John Locke prend le contrepied de Descartes : non, nous ne naissons pas avec des idées déjà gravées dans le cerveau ! À la naissance, notre esprit est une « table rase » (tabula rasa) — une feuille blanche que l'expérience, nos sens et nos rencontres vont remplir.",
+        "En politique, sa révolution est tout aussi immense : les rois ne règnent pas par droit divin ! Les citoyens naissent avec des droits naturels (vie, liberté, propriété) et ne prêtent le pouvoir au gouvernement que sous contrat — si un dirigeant devient tyran, le peuple a le droit de le renvoyer.",
+        "Sa Lettre sur la tolérance (1689) pose le principe fondateur de la liberté de conscience moderne : l'État s'occupe des lois civiles, jamais de forcer les croyances intimes."
+      ],
+      "key_ideas": [
+        { "title": "Tabula Rasa (Page blanche)", "desc": "Toutes nos connaissances viennent de l'expérience vécue — d'où le pouvoir immense de l'éducation." },
+        { "title": "Droits naturels", "desc": "Vie, liberté, poursuite du bonheur : Jefferson a recopié Locke presque mot pour mot dans la Déclaration d'indépendance américaine !" },
+        { "title": "Séparation Église / État", "desc": "On ne peut pas forcer quelqu'un à croire par la police ; la tolérance garantit la paix civile." }
+      ],
+      "juicy_facts": [
+        "Médecin avant d'être philosophe, Locke a sauvé la vie de son protecteur Lord Shaftesbury en réalisant une opération chirurgicale audacieuse du foie avec un petit robinet en argent !",
+        "Il a écrit ses plus grands chefs-d'œuvre (sur la tolérance et la démocratie) en exil secret aux Pays-Bas, sous un faux nom.",
+        "Voltaire l'admirait tellement après son séjour en Angleterre qu'il l'appelait « le sage Locke » — bien au-dessus de Descartes !"
+      ],
+      "works": ["Traité du gouvernement civil (1689)", "Lettre sur la tolérance (1689)", "Essai sur l'entendement humain"],
+      "related": ["descartes", "hume", "montesquieu", "voltaire"],
+      "takeaway": "L'un des grands architectes discrets de la liberté de conscience, des droits humains et de l'esprit scientifique empirique.",
+      "sample_questions": [
+        "Comment John Locke a-t-il inspiré la Déclaration d'indépendance américaine ?",
+        "C'est quoi la différence entre l'empirisme de Locke et le rationalisme de Descartes ?",
+        "Que dit la « Lettre sur la tolérance » de John Locke sur la liberté religieuse ?"
+      ]
+    },
+    {
+      "id": "montesquieu",
+      "name": "Montesquieu",
+      "monogram": "Mo",
+      "icon": "🏛",
+      "era_id": "lumieres",
+      "era_label": "XVIIIe · Les Lumières",
+      "years": "1689 – 1755",
+      "year_num": 1748,
+      "place": "Bordeaux & Paris",
+      "school": "Lumières · Philosophie politique",
+      "tagline": "Le vigneron bordelais qui a inventé le mode d'emploi des démocraties modernes",
+      "quote": "« Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. »",
+      "story_paragraphs": [
+        "Baron et propriétaire de vignobles près de Bordeaux, Montesquieu se fait d'abord connaître en 1721 par un best-seller ultra-drôle : les Lettres persanes. Il imagine deux voyageurs persans visitant Paris et s'étonnant naïvement des bizarreries absurdes des Français, du roi, du pape et de la mode — une façon géniale de contourner la censure !",
+        "Mais son grand chef-d'œuvre lui prend 20 ans d'enquête à travers toute l'Europe : De l'esprit des lois (1748). Son idée clé est d'une clarté chirurgicale : tout homme qui a du pouvoir est tenté d'en abuser. Seule solution ? Diviser le pouvoir en trois branches indépendantes — faire la loi (législatif), l'appliquer (exécutif), juger (judiciaire).",
+        "Les Pères fondateurs américains (Constitution de 1787) et les révolutionnaires français (1789) copieront directement ses plans !"
+      ],
+      "key_ideas": [
+        { "title": "Séparation des pouvoirs", "desc": "Si un seul chef fait la loi, l'exécute et juge, la liberté est morte sur-le-champ." },
+        { "title": "Regard décentré", "desc": "« Comment peut-on être Persan ? » — regarder sa propre culture avec les yeux d'un étranger." },
+        { "title": "Critique de l'esclavage", "desc": "Un texte d'ironie féroce (« De l'esclavage des nègres ») où il feint de défendre l'esclavage pour en montrer toute la monstruosité." }
+      ],
+      "juicy_facts": [
+        "Au XVIIIe siècle, les Lettres persanes se vendaient tellement bien sous le manteau que les libraires suppliaient leurs auteurs : « Faites-moi des Lettres persanes ! »",
+        "Montesquieu avouait sans honte : « Je n'ai jamais eu de chagrin qu'une heure de lecture n'ait dissipé. »",
+        "Il a inspiré le système de « checks and balances » de la Constitution des États-Unis."
+      ],
+      "works": ["De l'esprit des lois (1748)", "Lettres persanes (1721)"],
+      "related": ["voltaire", "rousseau", "machiavel", "arendt"],
+      "takeaway": "L'architecte discret de l'État de droit : la liberté ne repose pas sur la bonté des chefs, mais sur l'équilibre des contre-pouvoirs.",
+      "sample_questions": [
+        "Comment Montesquieu a-t-il influencé la Constitution américaine et la Révolution française ?",
+        "Explique-moi le trait d'ironie de Montesquieu dans son texte contre l'esclavage",
+        "Pourquoi « Les Lettres persanes » ont-elles fait un carton à Paris en 1721 ?"
+      ]
+    },
+    {
+      "id": "voltaire",
+      "name": "Voltaire",
+      "monogram": "V",
+      "icon": "⚡",
+      "era_id": "lumieres",
+      "era_label": "XVIIIe · Les Lumières",
+      "years": "1694 – 1778",
+      "year_num": 1759,
+      "place": "Paris, Londres & Ferney",
+      "school": "Lumières · Tolérance & Déisme",
+      "tagline": "L'influenceur le plus redouté du XVIIIe siècle, armé d'humour acide et de 50 cafés par jour",
+      "quote": "« Il faut cultiver notre jardin. »",
+      "story_paragraphs": [
+        "Emprisonné deux fois à la Bastille, exilé en Angleterre, ami puis ennemi juré du roi de Prusse Frédéric II, riche à millions grâce à un coup de génie financier sur une loterie d'État, Voltaire n'était pas un philosophe en pantoufles : c'était le premier grand intellectuel engagé d'Europe !",
+        "Sa grande arme ? Le rire décapant. Dans Candide, il dynamite l'optimisme béat qui répète que « tout est pour le mieux dans le meilleur des mondes » malgré les guerres et les tremblements de terre. Et dans l'affaire Calas, il mène une campagne européenne acharnée pour réhabiliter un protestant innocent roué vif par fanatisme.",
+        "Contrairement au cliché, Voltaire n'était pas athée mais « déiste » : il croyait en un « Grand Horloger » de l'univers, tout en combattant sans relâche l'intolérance et le fanatisme."
+      ],
+      "key_ideas": [
+        { "title": "Tolérance radicale", "desc": "« La discorde est le grand mal du genre humain, et la tolérance en est le seul remède. »" },
+        { "title": "Cultiver son jardin", "desc": "Plutôt que de se perdre en disputes métaphysiques stériles, agir concrètement là où on peut." },
+        { "title": "L'arme de l'ironie", "desc": "Un bon trait d'esprit démonte mieux un tyran qu'un gros traité ennuyeux." }
+      ],
+      "juicy_facts": [
+        "Voltaire buvait jusqu'à 40 à 50 tasses de café (souvent mélangé à du chocolat !) par jour — quand son médecin l'a prévenu que le café était un poison lent, Voltaire de 80 ans a ri : « Très lent, en effet, j'en bois depuis soixante ans ! »",
+        "Il n'a jamais écrit exactement la phrase « Je ne suis pas d'accord avec ce que vous dites, mais je me battrai pour que vous puissiez le dire » — c'est une biographe anglaise de 1906 qui a résumé sa pensée ainsi !",
+        "Il a fait fortune jeune en repérant avec un mathématicien une faille mathématique dans la loterie officielle du gouvernement français !"
+      ],
+      "works": ["Candide (1759)", "Traité sur la tolérance (1763)", "Dictionnaire philosophique"],
+      "related": ["rousseau", "diderot", "montesquieu", "erasme"],
+      "takeaway": "Le maître de la liberté d'expression et du rire qui désarme les fanatiques.",
+      "sample_questions": [
+        "Raconte-moi la rivalité légendaire entre Voltaire et Jean-Jacques Rousseau",
+        "Comment Voltaire a-t-il truqué légalement la loterie royale pour devenir millionnaire ?",
+        "Voltaire était-il vraiment athée ou déiste ? Quelle différence ?"
+      ]
+    },
+    {
+      "id": "rousseau",
+      "name": "Jean-Jacques Rousseau",
+      "monogram": "JR",
+      "icon": "🌲",
+      "era_id": "lumieres",
+      "era_label": "XVIIIe · Les Lumières",
+      "years": "1712 – 1778",
+      "year_num": 1762,
+      "place": "Genève, Paris & Ermenonville",
+      "school": "Lumières · Contrat social & Nature",
+      "tagline": "Le promeneur solitaire et rebelle qui a inventé l'écologie sensible et la souveraineté du peuple",
+      "quote": "« L'homme est né libre, et partout il est dans les fers. »",
+      "story_paragraphs": [
+        "Orphelin de mère à la naissance, ancien vagabond, musicien, copiste de partitions, autodidacte hypersensible, Jean-Jacques Rousseau explose dans le Tout-Paris des salons en prenant le contrepied de tous ses amis des Lumières : non, le progrès matériel et le luxe ne nous rendent pas meilleurs — ils nous corrompent et nous rendent jaloux !",
+        "En une seule année (1762), il publie deux livres qui bouleversent l'histoire : Du contrat social (le peuple est le seul souverain légitime) et Émile (révolution de l'éducation basée sur la liberté de l'enfant). Les deux sont immédiatement brûlés à Paris et à Genève, et Rousseau doit fuir sous les pierres.",
+        "Il invente en chemin le goût moderne pour la marche en montagne, les forêts, les émotions sincères et l'authenticité intérieure — préfigurant tout le romantisme."
+      ],
+      "key_ideas": [
+        { "title": "Le Contrat Social", "desc": "La vraie liberté, c'est d'obéir aux lois qu'on s'est collectivement données." },
+        { "title": "Bonté originelle & Société", "desc": "Ce sont la propriété jalouse et la comparaison sociale (« paraître ») qui fabriquent l'inégalité." },
+        { "title": "La voix de la conscience", "desc": "Écouter le sentiment intérieur et la nature plutôt que les modes artificielles." }
+      ],
+      "juicy_facts": [
+        "Grand paradoxe qui a fait hurler Voltaire : l'auteur du livre le plus célèbre sur l'éducation des enfants (Émile) a lui-même confié ses 5 propres enfants aux Enfants-Trouvés !",
+        "En 1749, sur la route de Vincennes où il allait rendre visite à son ami Diderot emprisonné, Rousseau a eu une telle illumination philosophique en lisant une question de concours qu'il s'est effondré en pleurs sous un arbre !",
+        "Il a écrit un opéra à succès joué devant le roi Louis XV (Le Devin du village) et inventé un système de notation musicale par chiffres."
+      ],
+      "works": ["Du contrat social (1762)", "Discours sur l'origine de l'inégalité", "Les Confessions", "Les Rêveries du promeneur solitaire"],
+      "related": ["voltaire", "diderot", "montesquieu", "kant"],
+      "takeaway": "L'éternel contestataire de la société du « paraître » — à la fois père de la démocratie moderne et de la sensibilité écologique.",
+      "sample_questions": [
+        "Pourquoi Rousseau et Voltaire se détestaient-ils autant ?",
+        "C'est quoi exactement « la volonté générale » dans Du contrat social ?",
+        "Pourquoi Rousseau a-t-il abandonné ses 5 enfants tout en écrivant le livre culte sur l'éducation ?"
+      ]
+    },
+    {
+      "id": "diderot",
+      "name": "Denis Diderot",
+      "monogram": "DD",
+      "icon": "📚",
+      "era_id": "lumieres",
+      "era_label": "XVIIIe · Les Lumières",
+      "years": "1713 – 1784",
+      "year_num": 1751,
+      "place": "Langres, Paris & Saint-Pétersbourg",
+      "school": "Encyclopédisme · Matérialisme",
+      "tagline": "Le créateur du « Wikipédia » du XVIIIe siècle — joyeux, curieux de tout et libre-penseur",
+      "quote": "« On doit exiger de moi que je cherche la vérité, mais non que je la trouve. »",
+      "story_paragraphs": [
+        "Fils de coutelier, bavard irrésistible, amoureux de la vie et des ateliers d'artisans, Denis Diderot est le chef d'orchestre héroïque de l'Encyclopédie (1751–1772) : 28 volumes rassemblant tout le savoir humain — de la philosophie à la fabrication du pain, des montres et des métiers à tisser — pour rendre le savoir accessible à tous.",
+        "Censuré, espionné, un temps emprisonné au donjon de Vincennes, abandonné par ses collaborateurs effrayés, Diderot tient bon pendant 20 ans et réussit ce projet fou, ancêtre direct d'Internet et de Wikipédia.",
+        "Dans ses dialogues brillants (Le Neveu de Rameau, Jacques le Fataliste, Le Rêve de d'Alembert), il anticipe même l'évolution biologique, les neurosciences et le roman moderne !"
+      ],
+      "key_ideas": [
+        { "title": "Partager tous les savoirs", "desc": "Un métier d'artisan mérite autant de respect et de planches illustrées qu'un traité de théologie." },
+        { "title": "La matière vivante", "desc": "Bien avant Darwin, il imagine une nature en perpétuelle transformation et expérimentation." },
+        { "title": "L'esprit d'escalier", "desc": "C'est lui qui a inventé l'expression « avoir l'esprit d'escalier » (trouver la bonne répartie trop tard en partant) !" }
+      ],
+      "juicy_facts": [
+        "Pour pouvoir doter sa fille, Diderot voulut vendre sa bibliothèque : l'impératrice Catherine II de Russie la lui acheta à prix d'or… et la lui laissa à vie en le payant comme « bibliothécaire » !",
+        "Il a décrit « l'effet Diderot » (toujours étudié en psychologie de la consommation !) : on lui offre une belle robe de chambre écarlate, et soudain son vieux bureau et ses tapis lui paraissent moches, alors il s'endette pour tout racheter autour !",
+        "Ses derniers mots avant de mourir ? Alors qu'il mangeait un abricot et que sa femme lui disait que cela allait lui faire mal : « Mais que diable veux-tu que ça me fasse ? »"
+      ],
+      "works": ["L'Encyclopédie (dir.)", "Jacques le Fataliste", "Le Neveu de Rameau", "Lettre sur les aveugles"],
+      "related": ["voltaire", "rousseau", "spinoza", "montesquieu"],
+      "takeaway": "Le philosophe le plus chaleureux et curieux des Lumières : l'intelligence est une fête qui se partage.",
+      "sample_questions": [
+        "C'est quoi « l'effet Diderot » qui explique pourquoi on surconsomme aujourd'hui ?",
+        "Comment Diderot a-t-il réussi à publier l'Encyclopédie malgré la censure royale ?",
+        "En quoi Diderot a-t-il anticipé Darwin et les neurosciences dans Le Rêve de d'Alembert ?"
+      ]
+    },
+    {
+      "id": "hume",
+      "name": "David Hume",
+      "monogram": "DH",
+      "icon": "🎱",
+      "era_id": "lumieres",
+      "era_label": "XVIIIe · Les Lumières",
+      "years": "1711 – 1776",
+      "year_num": 1748,
+      "place": "Édimbourg (Écosse) & Paris",
+      "school": "Empirisme sceptique · Lumières",
+      "tagline": "Le bon vivant écossais qui a réveillé Kant en prouvant que la raison est l'esclave des passions",
+      "quote": "« La raison est, et ne doit être, que l'esclave des passions. »",
+      "story_paragraphs": [
+        "Surnommé « le bon David » dans les salons parisiens où tout le monde l'adorait pour sa gentillesse et son humour ravageur, David Hume a pourtant posé les questions les plus déstabilisantes de la philosophie moderne !",
+        "Prenez un exemple simple : vous voyez une boule de billard en frapper une autre, qui se met à rouler. Vous pensez voir une « cause » nécessaire ? Non, répond Hume : vous voyez juste un événement suivi d'un autre, et c'est l'habitude qui vous fait parier que le soleil se lèvera encore demain !",
+        "Même audace sur l'identité : cherchez votre « moi » fixe en vous-même, vous ne trouverez qu'un défilé permanent de sensations, d'émotions et de pensées — une intuition bluffante qui rejoint… le bouddhisme !"
+      ],
+      "key_ideas": [
+        { "title": "La causalité par habitude", "desc": "Ce n'est pas la logique pure qui nous fait croire aux lois de la nature, mais l'expérience répétée." },
+        { "title": "Raison & Passions", "desc": "La raison calcule les moyens, mais ce sont nos émotions et notre empathie qui nous donnent envie d'agir." },
+        { "title": "Scepticisme joyeux", "desc": "Quand le doute philosophique donne le vertige, Hume conseille d'aller dîner et jouer au trictrac avec ses amis !" }
+      ],
+      "juicy_facts": [
+        "Emmanuel Kant a avoué que c'est la lecture de David Hume qui l'a « réveillé de son sommeil dogmatique » et poussé à écrire toute son œuvre !",
+        "Hume a accueilli Jean-Jacques Rousseau réfugié en Angleterre… avant que Rousseau, devenu paranoïaque, ne l'accuse d'un complot international contre lui, déclenchant le plus célèbre clash people du XVIIIe siècle !",
+        "Quand des religieux inquiets sont venus voir si Hume athée paniquait sur son lit de mort, il les a accueillis en plaisantant sereinement avec le passeur Charon."
+      ],
+      "works": ["Enquête sur l'entendement humain (1748)", "Traité de la nature humaine", "Dialogues sur la religion naturelle"],
+      "related": ["locke", "kant", "rousseau", "diderot"],
+      "takeaway": "La preuve qu'on peut être le sceptique le plus redoutable d'Europe tout en restant le meilleur compagnon de dîner.",
+      "sample_questions": [
+        "Comment David Hume a-t-il « réveillé Emmanuel Kant de son sommeil dogmatique » ?",
+        "Explique-moi le célèbre exemple des boules de billard de David Hume",
+        "Pourquoi compare-t-on souvent la vision du « moi » chez Hume au bouddhisme ?"
+      ]
+    },
+    {
+      "id": "kant",
+      "name": "Emmanuel Kant",
+      "monogram": "EK",
+      "icon": "🌌",
+      "era_id": "lumieres",
+      "era_label": "XVIIIe · Les Lumières",
+      "years": "1724 – 1804",
+      "year_num": 1784,
+      "place": "Königsberg (Prusse)",
+      "school": "Criticisme · Lumières",
+      "tagline": "Le casanier ultra-ponctuel qui n'a jamais quitté sa ville… mais a retourné tout l'univers mental",
+      "quote": "« Sapere aude ! Aie le courage de te servir de ton propre entendement. »",
+      "story_paragraphs": [
+        "Emmanuel Kant n'a jamais voyagé à plus de 100 km de sa ville natale de Königsberg, et sa promenade quotidienne de 15h30 était si régulière que les habitants réglaient leur montre dessus ! Pourtant, dans sa tête, il a déclenché une « révolution copernicienne » : ce n'est pas notre esprit qui copie passivement le monde, ce sont nos lunettes mentales (espace, temps, causalité) qui mettent en forme ce que nous percevons.",
+        "Dans son court texte culte Qu'est-ce que les Lumières ? (1784), il résume le courage intellectuel : sortir de l'état d'enfant assisté où un livre, un gourou ou un chef pense à notre place.",
+        "En morale, il pose un principe d'or qui fonde encore nos droits humains : ne traite JAMAIS un être humain uniquement comme un moyen ou un outil, mais toujours aussi comme une fin en soi."
+      ],
+      "key_ideas": [
+        { "title": "Sapere aude !", "desc": "Ose savoir ! La paresse et la lâcheté nous gardent sous tutelle." },
+        { "title": "L'Impératif catégorique", "desc": "Avant d'agir, demande-toi : « Et si tout le monde faisait pareil, le monde tiendrait-il debout ? »" },
+        { "title": "Dignité humaine", "desc": "Les choses ont un prix ; une personne humaine a une dignité, elle n'est pas à vendre." }
+      ],
+      "juicy_facts": [
+        "La seule fois où Kant a raté sa célèbre promenade de 15h30 ? Le jour où il était tellement absorbé par sa lecture de l'Émile de Jean-Jacques Rousseau !",
+        "En fait, avant 50 ans, Kant n'était pas du tout un ermite austère : c'était un brillant invité de dîners, joueur de billard et passionné de récits de voyages et d'astronomie (il a même deviné l'existence d'autres galaxies !).",
+        "Sur sa tombe est gravée l'une des plus belles phrases de la philosophie : « Le ciel étoilé au-dessus de moi et la loi morale en moi. »"
+      ],
+      "works": ["Qu'est-ce que les Lumières ? (1784)", "Critique de la raison pure", "Fondements de la métaphysique des mœurs", "Projet de paix perpétuelle"],
+      "related": ["descartes", "rousseau", "hegel", "schopenhauer"],
+      "takeaway": "Le pilier de l'autonomie morale et du droit international (son Projet de paix perpétuelle annonçait l'ONU et l'Union européenne !).",
+      "sample_questions": [
+        "Explique-moi l'impératif catégorique de Kant avec des exemples concrets de tous les jours",
+        "En quoi la « révolution copernicienne » de Kant a-t-elle changé notre vision de la réalité ?",
+        "Kant pensait-il qu'il est interdit de mentir même pour sauver un ami d'un assassin ?"
+      ]
+    },
+    {
+      "id": "hegel",
+      "name": "Georg W. F. Hegel",
+      "monogram": "He",
+      "icon": "🌀",
+      "era_id": "xix",
+      "era_label": "XIXe · Volonté & Ruptures",
+      "years": "1770 – 1831",
+      "year_num": 1807,
+      "place": "Iéna & Berlin",
+      "school": "Idéalisme allemand · Dialectique",
+      "tagline": "Le penseur des crises et de l'Histoire qui voyait la liberté grandir à travers les conflits",
+      "quote": "« Rien de grand dans le monde ne s'est accompli sans passion. »",
+      "story_paragraphs": [
+        "En octobre 1806, alors que les canons de Napoléon tonnent sous sa fenêtre à Iéna, Hegel termine fiévreusement les dernières pages de son livre-monument, la Phénoménologie de l'Esprit, et voit passer l'Empereur à cheval — « l'âme du monde à cheval ! ».",
+        "Sa grande révolution ? La vérité n'est pas une statue immobile : elle a une Histoire ! Les idées, les civilisations et nos propres vies avancent par « dialectique » : une situation se heurte à sa contradiction, entre en crise, puis se dépasse dans une forme plus riche qui garde le meilleur des deux.",
+        "Sa célèbre parabole du Maître et de l'Esclave montre que celui qui domine finit dépendant, tandis que celui qui travaille et transforme le monde gagne la vraie liberté — une idée qui électrisera Marx, Sartre et Simone de Beauvoir."
+      ],
+      "key_ideas": [
+        { "title": "La Dialectique", "desc": "Les contradictions et les échecs ne sont pas des impasses : c'est le moteur qui fait grandir." },
+        { "title": "Maître et Esclave", "desc": "Chacun cherche la reconnaissance d'autrui, mais la domination enferme autant le maître que le serviteur." },
+        { "title": "La ruse de la Raison", "desc": "Les passions individuelles des humains fabriquent sans le savoir de grandes bascules historiques." }
+      ],
+      "juicy_facts": [
+        "Étudiant à Tübingen, Hegel partageait sa chambre avec deux autres futurs géants : le poète Hölderlin et le philosophe Schelling — la coloc la plus folle de l'histoire !",
+        "Il a rendu Arthur Schopenhauer fou de rage : Schopenhauer avait programmé ses cours à Berlin exactement à la même heure que Hegel pour lui voler ses élèves… résultat : salle comble chez Hegel, zéro élève chez Schopenhauer !",
+        "Sa phrase célèbre « La chouette de Minerve ne prend son envol qu'au crépuscule » signifie qu'on ne comprend vraiment une époque qu'au moment où elle est en train de finir."
+      ],
+      "works": ["Phénoménologie de l'Esprit (1807)", "Leçons sur la philosophie de l'histoire"],
+      "related": ["kant", "marx", "schopenhauer", "kierkegaard"],
+      "takeaway": "Le penseur qui nous apprend à voir les crises, les contradictions et l'Histoire comme un processus vivant.",
+      "sample_questions": [
+        "Explique-moi simplement la dialectique du Maître et de l'Esclave chez Hegel",
+        "C'est quoi « la ruse de la Raison » avec un exemple historique concret ?",
+        "Pourquoi Schopenhauer et Kierkegaard détestaient-ils autant Hegel ?"
+      ]
+    },
+    {
+      "id": "schopenhauer",
+      "name": "Arthur Schopenhauer",
+      "monogram": "Sc",
+      "icon": "🎻",
+      "era_id": "xix",
+      "era_label": "XIXe · Volonté & Ruptures",
+      "years": "1788 – 1860",
+      "year_num": 1819,
+      "place": "Dantzig, Berlin & Francfort",
+      "school": "Volonté · Pont Orient-Occident",
+      "tagline": "Le grincheux génial au caniche blanc qui a ouvert l'Europe au bouddhisme et à la musique",
+      "quote": "« La vie oscille, comme un pendule, de droite à gauche, de la souffrance à l'ennui. »",
+      "story_paragraphs": [
+        "Boudé pendant 30 ans par les universités, dînant seul tous les midis à l'hôtel avec son caniche blanc nommé « Atman » (Âme du monde en sanskrit !), Arthur Schopenhauer est devenu célèbre sur le tard — et a influencé Nietzsche, Freud, Einstein, Proust, Tolstoï et Wagner !",
+        "Son diagnostic sans fard ? Ce qui mène le monde n'est pas la raison pure, mais une force aveugle et insatiable : la « Volonté de vivre ». À peine un désir est-il satisfait que l'ennui arrive ou qu'un nouveau manque surgit.",
+        "Heureusement, Schopenhauer propose trois portes de sortie sublimes : l'art (surtout la musique, qui calme le vacarme de nos désirs), la compassion universelle (y compris envers les animaux !), et le détachement inspiré des Upanishads indiennes et du bouddhisme."
+      ],
+      "key_ideas": [
+        { "title": "Le Dilemme du Hérisson", "desc": "S'ils se serrent trop pour se réchauffer, ils se piquent ; trop loin, ils gèlent : l'art de la bonne distance humaine." },
+        { "title": "La Musique qui console", "desc": "De tous les arts, la musique parle directement à la source de notre être et suspend la souffrance." },
+        { "title": "Pionnier Orient-Occident", "desc": "Il gardait les Upanishads ouvertes sur sa table et fut le premier grand philosophe européen à dialoguer avec le bouddhisme." }
+      ],
+      "juicy_facts": [
+        "Il a écrit un manuel hilarant et redoutable — L'Art d'avoir toujours raison — qui liste les 38 stratagèmes de mauvaise foi utilisés dans les débats (toujours imparable dans les dîners !).",
+        "Exaspéré par une couturière bavarde sur son palier, il l'a poussée si fort qu'elle a chuté et qu'un tribunal l'a condamné à lui verser une rente à vie… Quand elle est morte 20 ans plus tard, il a noté sur son carnet : « Obit anus, abit onus » (« La vieille meurt, le fardeau disparaît ») !",
+        "Il détestait tellement le bruit des fouets de cochers qu'il a écrit un essai rageur entier… contre le bruit !"
+      ],
+      "works": ["Le Monde comme volonté et comme représentation (1819)", "Aphorismes sur la sagesse dans la vie", "L'Art d'avoir toujours raison"],
+      "related": ["kant", "hegel", "nietzsche", "epicure"],
+      "takeaway": "Un pessimiste paradoxalement ultra-drôle et réconfortant : en baissant nos illusions, on retrouve la paix, l'art et la compassion.",
+      "sample_questions": [
+        "Explique-moi le « Dilemme du Hérisson » de Schopenhauer",
+        "Quels sont les meilleurs coups tordus de « L'Art d'avoir toujours raison » ?",
+        "Comment Schopenhauer a-t-il introduit le bouddhisme et les Upanishads en philosophie européenne ?"
+      ]
+    },
+    {
+      "id": "kierkegaard",
+      "name": "Søren Kierkegaard",
+      "monogram": "SK",
+      "icon": "🌊",
+      "era_id": "xix",
+      "era_label": "XIXe · Volonté & Ruptures",
+      "years": "1813 – 1855",
+      "year_num": 1843,
+      "place": "Copenhague (Danemark)",
+      "school": "Père de l'existentialisme",
+      "tagline": "Le romantique mélancolique de Copenhague qui a compris que l'angoisse est le vertige de la liberté",
+      "quote": "« La vie ne peut être comprise qu'en regardant en arrière, mais elle doit être vécue en regardant en avant. »",
+      "story_paragraphs": [
+        "Alors que Hegel construisait de gigantesques cathédrales abstraites expliquant toute l'Histoire, un jeune Danois ironique et tourmenté lève la main : « Super ton palais philosophique, mais toi-même tu dors dans la niche à chien à côté ! Que fais-tu de l'individu concret, qui aime, qui doute et qui a peur de choisir ? »",
+        "Kierkegaard publie ses livres sous des dizaines de pseudonymes décalés (Victor Eremita, Johannes Climacus…), explore nos trois façons de vivre — le stade esthétique (la chasse aux plaisirs), le stade éthique (l'engagement) et le stade religieux (le saut dans l'inconnu).",
+        "Pour lui, l'angoisse n'est pas une maladie honteuse : c'est le vertige normal de quelqu'un qui regarde au bord d'une falaise et réalise qu'il est libre de choisir son destin."
+      ],
+      "key_ideas": [
+        { "title": "Le vertige de la liberté", "desc": "L'angoisse naît du possible : c'est le prix à payer pour ne pas être un automate." },
+        { "title": "Les 3 stades de l'existence", "desc": "Esthétique (séduction & fuite) → Éthique (responsabilité) → Spirituel (saut de la foi)." },
+        { "title": "Devenir un Individu", "desc": "Ne jamais se dissoudre dans « la foule » ou le conformisme : choisir sa propre vérité." }
+      ],
+      "juicy_facts": [
+        "L'épisode le plus célèbre de sa vie : il a rompu ses fiançailles avec Régine Olsen, qu'il aimait passionnément, parce qu'il se jugeait trop mélancolique pour la rendre heureuse — et il a écrit presque toute son œuvre en pensant à elle !",
+        "Un journal satirique danois, Le Corsaire, s'est tellement moqué de son pantalon trop court et de sa silhouette que les enfants le huaient dans les rues de Copenhague.",
+        "Il est l'ancêtre direct de tout l'existentialisme du XXe siècle (Sartre, Camus, Beauvoir)."
+      ],
+      "works": ["Ou bien… ou bien (1843)", "Crainte et Tremblement", "Le Concept d'angoisse"],
+      "related": ["pascal", "hegel", "sartre", "camus"],
+      "takeaway": "Le philosophe qui nous rappelle qu'on ne peut pas vivre sa vie par procuration — il faut oser le saut !",
+      "sample_questions": [
+        "Explique-moi les 3 stades de l'existence selon Kierkegaard (esthétique, éthique, religieux)",
+        "Pourquoi Kierkegaard dit-il que « l'angoisse est le vertige de la liberté » ?",
+        "Raconte-moi l'histoire d'amour brisée entre Kierkegaard et Régine Olsen"
+      ]
+    },
+    {
+      "id": "marx",
+      "name": "Karl Marx",
+      "monogram": "KM",
+      "icon": "⚙️",
+      "era_id": "xix",
+      "era_label": "XIXe · Volonté & Ruptures",
+      "years": "1818 – 1883",
+      "year_num": 1848,
+      "place": "Trèves, Paris, Bruxelles & Londres",
+      "school": "Matérialisme historique",
+      "tagline": "Le journaliste rebelle qui a renversé la philosophie sur ses pieds pour analyser l'économie",
+      "quote": "« Les philosophes n'ont fait qu'interpréter le monde de diverses manières ; ce qui importe, c'est de le transformer. »",
+      "story_paragraphs": [
+        "Bien avant les régimes qui se réclameront de lui au XXe siècle, Karl Marx est un jeune docteur en philosophie (il a fait sa thèse sur Épicure !), journaliste censuré en Prusse, expulsé de Paris puis de Bruxelles, qui passe ses journées à la bibliothèque du British Museum à Londres tout en luttant contre les dettes, soutenu par son ami industriel Friedrich Engels.",
+        "Son renversement est décisif : pour comprendre une époque, ne regarde pas seulement ses beaux discours — regarde comment les gens travaillent, qui possède les machines, comment circule l'argent !",
+        "Même ses adversaires libéraux reconnaissent son analyse fulgurante de l'aliénation au travail (le sentiment de devenir un simple rouage étranger à ce qu'on produit) et de la dynamique mondiale du capitalisme."
+      ],
+      "key_ideas": [
+        { "title": "L'Aliénation", "desc": "Quand le travail cesse d'exprimer notre créativité pour nous réduire à une marchandise interchangeable." },
+        { "title": "Matérialisme historique", "desc": "Nos conditions matérielles et économiques façonnent nos lois, nos cultures et nos idées." },
+        { "title": "Fétichisme de la marchandise", "desc": "On finit par voir des objets et des prix à la place des relations humaines cachées derrière eux." }
+      ],
+      "juicy_facts": [
+        "Étudiant à Bonn, le jeune Marx aimait faire la fête, s'est battu en duel au sabre (avec une cicatrice au-dessus de l'œil !) et a passé une nuit en cellule universitaire pour tapage nocturne.",
+        "Sa thèse de doctorat portait sur… la physique des atomes chez Démocrite et Épicure !",
+        "Ses fameuses « 11e thèse sur Feuerbach » (« transformer le monde ») sont gravées en lettres d'or sur sa tombe à Highgate, à Londres."
+      ],
+      "works": ["Manuscrits de 1844", "Manifeste du parti communiste (1848)", "Le Capital (1867)"],
+      "related": ["hegel", "rousseau", "simone-weil", "foucault"],
+      "takeaway": "Qu'on adhère ou non à ses solutions politiques, il a donné à l'humanité des lunettes incontournables pour décrypter le travail et l'économie.",
+      "sample_questions": [
+        "Explique-moi le concept d'aliénation au travail chez Marx aujourd'hui (bullshit jobs, ubérisation)",
+        "Quelle différence entre ce que Karl Marx a vraiment écrit et l'URSS du XXe siècle ?",
+        "C'est quoi le « fétichisme de la marchandise » avec un exemple concret ?"
+      ]
+    },
+    {
+      "id": "nietzsche",
+      "name": "Friedrich Nietzsche",
+      "monogram": "⚡",
+      "icon": "🔨",
+      "era_id": "xix",
+      "era_label": "XIXe · Volonté & Ruptures",
+      "years": "1844 – 1900",
+      "year_num": 1883,
+      "place": "Bâle, Sils-Maria & Turin",
+      "school": "Vitalisme · Philosophie au marteau",
+      "tagline": "Le dynamiteur solitaire des Alpes qui voulait dire un immense « OUI » à la vie",
+      "quote": "« Deviens ce que tu es. »",
+      "story_paragraphs": [
+        "Nommé professeur d'université à seulement 24 ans sans même avoir fini sa thèse, Friedrich Nietzsche quitte l'enseignement dix ans plus tard, rongé par des migraines atroces, pour mener une vie nomade entre les Alpes suisses (Sils-Maria) et le soleil italien, écrivant en marchant six heures par jour.",
+        "Quand il lance son célèbre « Dieu est mort », ce n'est pas un cri de victoire athée : c'est un avertissement lucide ! Les vieilles béquilles morales s'effondrent, le risque du vide (le nihilisme) guette — alors comment créer des valeurs joyeuses, fières et créatrices sans tomber dans le ressentiment ?",
+        "Son remède ultime ? L'Amor Fati (« aimer son destin ») : vivre de telle manière que tu souhaiterais revivre cette même vie une infinité de fois !"
+      ],
+      "key_ideas": [
+        { "title": "Amor Fati & Éternel Retour", "desc": "Aimer la vie telle qu'elle est, joies et cicatrices comprises, sans fuir dans un arrière-monde." },
+        { "title": "Philosopher au marteau", "desc": "Non pas tout casser par rage, mais ausculter les idoles avec un marteau de médecin pour voir si elles sonnent creux !" },
+        { "title": "Le Surhumain (Übermensch)", "desc": "Non pas une race supérieure (horrible falsification nazie !), mais l'humain qui se dépasse et crée ses propres valeurs." }
+      ],
+      "juicy_facts": [
+        "C'est sa sœur antisémite, Elisabeth, qui a charcuté et falsifié ses carnets posthumes après son effondrement mental pour les offrir aux nazis — alors que Nietzsche lui-même détestait viscéralement l'antisémitisme et le nationalisme allemand !",
+        "Le 3 janvier 1889 à Turin, il s'est effondré en pleurs en enlaçant le cou d'un cheval de fiacre fouetté par son cocher — le début de ses onze dernières années de silence.",
+        "Il a écrit Ainsi parlait Zarathoustra par éclairs fulgurants lors de longues randonnées à 1 800 mètres d'altitude en Engadine."
+      ],
+      "works": ["Ainsi parlait Zarathoustra (1883)", "Par-delà le bien et le mal (1886)", "Le Gai Savoir", "Généalogie de la morale"],
+      "related": ["heraclite", "schopenhauer", "spinoza", "camus"],
+      "takeaway": "Le grand décapant des hypocrisies et du troupeau — une invitation électrique à sculpter une vie dont on soit fier.",
+      "sample_questions": [
+        "Que voulait vraiment dire Nietzsche par « Dieu est mort » ?",
+        "Explique-moi le test de l'Éternel Retour et l'Amor Fati",
+        "Comment la sœur de Nietzsche a-t-elle falsifié son œuvre au profit des nazis ?"
+      ]
+    },
+    {
+      "id": "bergson",
+      "name": "Henri Bergson",
+      "monogram": "HB",
+      "icon": "🌊",
+      "era_id": "xx",
+      "era_label": "XXe · Liberté & Sens",
+      "years": "1859 – 1941",
+      "year_num": 1907,
+      "place": "Paris (Collège de France)",
+      "school": "Philosophie de la durée & Intuition",
+      "tagline": "La rockstar du Collège de France qui a redécouvert le temps vécu et le sens du rire",
+      "quote": "« L'avenir n'est pas ce qui va arriver, mais ce que nous allons faire. »",
+      "story_paragraphs": [
+        "Avant Sartre, la plus grande célébrité philosophique de Paris s'appelait Henri Bergson ! À ses cours au Collège de France, on faisait la queue une heure à l'avance, des dames élégantes envoyaient leurs domestiques garder des places, et on lui a même décerné le prix Nobel de littérature en 1927 pour la beauté musicale de sa prose.",
+        "Son intuition majeure ? Nous confondons le temps des horloges (des secondes mortes et identiques) avec la « durée » réelle — ce temps vivant où une minute d'ennui paraît une heure et une heure de joie file comme un éclair. La vie est un « élan vital » créateur, imprévisible, pas une machine mécanique.",
+        "En 1940, à 81 ans, très malade, il refuse l'exemption que lui propose le régime de Vichy en tant que grand savant et va courageusement faire la queue dans le froid pour se faire recenser comme Juif par solidarité."
+      ],
+      "key_ideas": [
+        { "title": "La Durée", "desc": "Le temps vécu de l'intérieur est continu, fluide et créateur — impossible à réduire à un chronomètre." },
+        { "title": "Le Rire", "desc": "Pourquoi rit-on ? Quand du « mécanique plaqué sur du vivant » apparaît (un homme raide qui glisse sur une peau de banane !)." },
+        { "title": "Société close vs ouverte", "desc": "Dépasser la morale de tribu fermée vers une humanité ouverte et créatrice." }
+      ],
+      "juicy_facts": [
+        "En 1922 à Paris, Bergson a eu un débat mythique face à Albert Einstein sur la nature du temps (temps physique des horloges vs temps vécu de la conscience) — un clash qui fascine encore physiciens et philosophes !",
+        "Marcel Proust (dont la cousine avait épousé Bergson) a nourri toute « À la recherche du temps perdu » de sa philosophie de la mémoire.",
+        "Il a présidé la Commission internationale de coopération intellectuelle — l'ancêtre direct de l'UNESCO !"
+      ],
+      "works": ["Essai sur les données immédiates de la conscience", "Le Rire (1900)", "L'Évolution créatrice (1907)"],
+      "related": ["augustin", "nietzsche", "pierre-hadot"],
+      "takeaway": "Le poète de la conscience vivante : contre la tyrannie des chiffres et du chrono, il redonne droit de cité à l'intuition.",
+      "sample_questions": [
+        "Raconte-moi le célèbre débat entre Henri Bergson et Albert Einstein sur le temps",
+        "Comment Bergson explique-t-il le mécanisme du rire et de l'humour ?",
+        "C'est quoi exactement « l'élan vital » chez Bergson ?"
+      ]
+    },
+    {
+      "id": "arendt",
+      "name": "Hannah Arendt",
+      "monogram": "HA",
+      "icon": "🕊",
+      "era_id": "xx",
+      "era_label": "XXe · Liberté & Sens",
+      "years": "1906 – 1975",
+      "year_num": 1951,
+      "place": "Hanovre, Paris & New York",
+      "school": "Philosophie politique",
+      "tagline": "La penseuse intrépide qui a percé le secret des totalitarismes et de la « banalité du mal »",
+      "quote": "« Le plus grand mal commis dans le monde est le mal commis par des gens sans visage, qui refusent de penser. »",
+      "story_paragraphs": [
+        "Juive allemande qui fuit le nazisme en 1933, réfugiée à Paris puis internée au camp de Gurs avant de s'échapper vers New York en 1941, Hannah Arendt n'a pas réfléchi à la politique dans une tour d'ivoire : elle a survécu aux pires gouffres du XXe siècle.",
+        "Dans Les Origines du totalitarisme (1951), elle démonte avec une lucidité chirurgicale comment le nazisme et le stalinisme fabriquent l'isolement, la propagande et la terreur pour détruire la capacité même de distinguer le vrai du faux.",
+        "En 1961, envoyée par le New Yorker couvrir le procès du criminel nazi Adolf Eichmann à Jérusalem, elle provoque un séisme mondial : loin d'être un monstre shakespearien, Eichmann lui apparaît comme un bureaucrate terne qui « ne pensait pas » — ce qu'elle nomme la « banalité du mal »."
+      ],
+      "key_ideas": [
+        { "title": "La banalité du mal", "desc": "Les pires horreurs peuvent être exécutées par des fonctionnaires obéissants qui ont éteint leur esprit critique." },
+        { "title": "Penser = dialoguer avec soi", "desc": "Comme Socrate, penser c'est se demander : « Pourrais-je encore vivre avec moi-même si je faisais cela ? »" },
+        { "title": "Natalité & Nouveau départ", "desc": "Chaque être humain qui naît porte la capacité de commencer quelque chose d'imprévu et de neuf." }
+      ],
+      "juicy_facts": [
+        "Arendt refusait qu'on l'appelle « philosophe » : elle préférait le titre de « théoricienne politique » parce que trop de philosophes avaient fermé les yeux devant les dictatures.",
+        "Fumeuse invétérée, drôle, directe, son interview télévisée de 1964 avec Günter Gaus est devenue un monument culte d'intelligence libre.",
+        "Sa relation complexe et douloureuse avec son ancien professeur Martin Heidegger (qui avait adhéré au nazisme en 1933) reste l'un des drames intellectuels les plus célèbres du XXe siècle."
+      ],
+      "works": ["Les Origines du totalitarisme (1951)", "Condition de l'homme moderne (1958)", "Eichmann à Jérusalem (1963)"],
+      "related": ["socrate", "montesquieu", "simone-weil", "camus"],
+      "takeaway": "L'alerte la plus vitale pour nos démocraties : la vraie défense contre la barbarie commence par le refus d'éteindre son cerveau.",
+      "sample_questions": [
+        "Que veut vraiment dire « la banalité du mal » chez Hannah Arendt (et quels contresens éviter) ?",
+        "Comment Hannah Arendt explique-t-elle la montée de la propagande et des fake news ?",
+        "Pourquoi Arendt insistait-elle autant sur l'idée de « natalité » (le pouvoir de recommencer) ?"
+      ]
+    },
+    {
+      "id": "simone-weil",
+      "name": "Simone Weil",
+      "monogram": "SW",
+      "icon": "🌾",
+      "era_id": "xx",
+      "era_label": "XXe · Liberté & Sens",
+      "years": "1909 – 1943",
+      "year_num": 1942,
+      "place": "Paris, Marseille & Londres",
+      "school": "Attention · Mystique & Justice",
+      "tagline": "La normalienne indomptable qui a quitté sa chaire pour travailler à l'usine et penser l'attention",
+      "quote": "« L'attention est la forme la plus rare et la plus pure de la générosité. »",
+      "story_paragraphs": [
+        "Camarade de promo de Simone de Beauvoir à l'École Normale Supérieure (elle arrive 1re à l'examen, Beauvoir 2e !), Simone Weil refuse de parler de la condition ouvrière depuis un bureau confortable : elle prend un congé de prof de philo et s'embauche comme fraiseuse à l'usine Renault pour vivre dans sa chair l'épuisement de la chaîne.",
+        "Partout où elle passe, son exigence de vérité stupéfie : elle part couvrir la guerre d'Espagne, s'engage dans la France Libre à Londres auprès de De Gaulle, et rédige en urgence L'Enracinement — un texte visionnaire sur nos besoins spirituels et sociaux.",
+        "Parallèlement, cette libre-penseuse d'origine juive vit une expérience mystique fulgurante à Assise et Solesmes, tout en refusant le baptême pour rester solidaire de ceux qui sont « au-dehors ». Morte d'épuisement à 34 ans, elle a laissé une œuvre d'une pureté incandescente (Albert Camus l'a publiée avec admiration)."
+      ],
+      "key_ideas": [
+        { "title": "L'Attention pure", "desc": "Savoir vraiment écouter quelqu'un qui souffre ou contempler le monde sans projection d'ego." },
+        { "title": "L'Enracinement", "desc": "L'être humain a besoin de racines culturelles et de liens vivants autant que de nourriture." },
+        { "title": "La Pesanteur et la Grâce", "desc": "Tout obéit à la loi de la force et de l'orgueil — sauf de rares éclairs de générosité gratuite." }
+      ],
+      "juicy_facts": [
+        "À 6 ans, en pleine Première Guerre mondiale, elle refusait déjà de manger du sucre pour ne pas en avoir plus que les soldats au front !",
+        "À l'usine Renault, terriblement myope et maladroite, elle s'est brûlée et blessée — mais en a tiré le témoignage philosophique le plus bouleversant jamais écrit sur le travail industriel.",
+        "Albert Camus considérait Simone Weil comme « le seul grand esprit de notre temps » et a médité dans sa chambre avant d'aller recevoir son prix Nobel !"
+      ],
+      "works": ["La Pesanteur et la Grâce", "L'Enracinement", "La Condition ouvrière"],
+      "related": ["camus", "beauvoir", "maitre-eckhart", "pascal"],
+      "takeaway": "Une comète de courage et de lucidité : à l'ère de la distraction permanente, sa philosophie de l'attention vaut de l'or.",
+      "sample_questions": [
+        "Pourquoi Simone Weil a-t-elle quitté son poste de prof pour travailler chez Renault ?",
+        "Que veut dire Simone Weil quand elle parle de « l'attention pure » ?",
+        "Pourquoi Albert Camus admirait-il autant Simone Weil ?"
+      ]
+    },
+    {
+      "id": "sartre",
+      "name": "Jean-Paul Sartre",
+      "monogram": "JS",
+      "icon": "☕",
+      "era_id": "xx",
+      "era_label": "XXe · Liberté & Sens",
+      "years": "1905 – 1980",
+      "year_num": 1945,
+      "place": "Paris (Saint-Germain-des-Prés)",
+      "school": "Existentialisme",
+      "tagline": "Le roi des cafés de Saint-Germain qui nous a dit : zéro excuse, nous sommes condamnés à être libres",
+      "quote": "« L'existence précède l'essence. »",
+      "story_paragraphs": [
+        "À la Libération en 1945, une conférence de Jean-Paul Sartre dans une petite salle parisienne déclenche une telle émeute que des gens s'évanouissent et que des chaises volent en éclats : l'existentialisme vient de devenir un phénomène pop mondial !",
+        "Son idée choc tient en quatre mots : « L'existence précède l'essence. » Un coupe-papier est fabriqué pour un usage précis déjà prévu d'avance. L'être humain, non : tu existes d'abord, et ensuite c'est à toi de te définir par tes actes ! Inutile de te cacher derrière « je suis né comme ça » ou « je n'avais pas le choix » — c'est ce que Sartre appelle la « mauvaise foi ».",
+        "Écrivain, dramaturge, philosophe, figure du Café de Flore avec Simone de Beauvoir, il pousse l'indépendance si loin qu'il refuse même le prix Nobel de littérature en 1964 !"
+      ],
+      "key_ideas": [
+        { "title": "Condamnés à être libres", "desc": "Même ne pas choisir est encore un choix : on est responsable de ce qu'on fait de ce qu'on a fait de nous." },
+        { "title": "La Mauvaise Foi", "desc": "Se mentir à soi-même en jouant un rôle social figé (« je ne suis qu'un garçon de café ») pour fuir sa liberté." },
+        { "title": "« L'enfer, c'est les autres »", "desc": "Pas de la misanthropie ! Cela veut dire que le regard des autres peut nous figer dans une étiquette si on les laisse faire." }
+      ],
+      "juicy_facts": [
+        "Sartre est l'une des rarissimes personnes à avoir volontairement REFUSÉ le prix Nobel de littérature (1964) pour ne pas se laisser « institutionnaliser » !",
+        "Le Café de Flore et Les Deux Magots à Saint-Germain-des-Prés étaient son vrai bureau — parce que le café était mieux chauffé que son petit appartement pendant la guerre !",
+        "À ses funérailles en 1980 à Paris, 50 000 personnes ont suivi spontanément son cercueil jusqu'au cimetière du Montparnasse."
+      ],
+      "works": ["L'Existentialisme est un humanisme (1946)", "L'Être et le Néant (1943)", "La Nausée", "Huis clos"],
+      "related": ["beauvoir", "camus", "kierkegaard", "pic-mirandole"],
+      "takeaway": "Un coup de pied tonique dans nos excuses toutes faites : personne n'écrit ta vie à ta place.",
+      "sample_questions": [
+        "Que veut vraiment dire « L'enfer, c'est les autres » dans Huis clos ?",
+        "Explique-moi la « mauvaise foi » de Sartre avec l'exemple célèbre du garçon de café",
+        "Pourquoi Sartre et Camus se sont-ils brouillés à mort en 1952 ?"
+      ]
+    },
+    {
+      "id": "beauvoir",
+      "name": "Simone de Beauvoir",
+      "monogram": "SB",
+      "icon": "✊",
+      "era_id": "xx",
+      "era_label": "XXe · Liberté & Sens",
+      "years": "1908 – 1986",
+      "year_num": 1949,
+      "place": "Paris",
+      "school": "Existentialisme & Féminisme",
+      "tagline": "L'autrice du Deuxième Sexe qui a libéré l'existentialisme en montrant comment la société fabrique nos rôles",
+      "quote": "« On ne naît pas femme : on le devient. »",
+      "story_paragraphs": [
+        "Surnommée « le Castor » par ses amis pour son énergie bâtisseuse, Simone de Beauvoir n'a jamais été l'ombre de Sartre : elle était une philosophe majeure à part entière, qui a d'ailleurs enrichi l'existentialisme là où Sartre restait trop abstrait — en regardant comment notre corps, notre éducation et notre situation sociale pèsent sur notre liberté.",
+        "En 1949, elle publie Le Deuxième Sexe. Scandale gigantesque (le Vatican met le livre à l'Index, des écrivains hurlent à l'obscénité !) et best-seller planétaire : avec une érudition vertigineuse, elle démontre que ce qu'on appelait « la nature féminine » est en réalité une construction culturelle et historique qui a longtemps enfermé la moitié de l'humanité dans le rôle de « l'Autre ».",
+        "Elle a aussi écrit l'un des livres les plus justes sur la vieillesse (La Vieillesse) et des mémoires passionnants qui se lisent comme un roman du XXe siècle."
+      ],
+      "key_ideas": [
+        { "title": "On ne naît pas femme, on le devient", "desc": "Ce n'est pas la biologie mais l'éducation et la culture qui fabriquent les rôles figés." },
+        { "title": "Liberté en situation", "desc": "La liberté ne flotte pas dans le vide : il faut libérer aussi les conditions concrètes (autonomie financière, droits)." },
+        { "title": "Morale de l'ambiguïté", "desc": "Vouloir sa propre liberté implique nécessairement de vouloir aussi la liberté des autres." }
+      ],
+      "juicy_facts": [
+        "Beauvoir et Sartre ont signé en 1929 un célèbre pacte d'« amour nécessaire » et d'« amours contingentes », refusant le mariage et vivant chacun dans son propre appartement à Paris !",
+        "À 21 ans, elle devient la plus jeune agrégée de philosophie de France — et le jury aurait hésité longtemps entre elle et Sartre pour la 1re place !",
+        "Le Deuxième Sexe s'est vendu à 22 000 exemplaires dès la première semaine à Paris malgré les attaques furieuses de la presse."
+      ],
+      "works": ["Le Deuxième Sexe (1949)", "Pour une morale de l'ambiguïté (1947)", "Mémoires d'une jeune fille rangée"],
+      "related": ["sartre", "simone-weil", "arendt", "foucault"],
+      "takeaway": "Celle qui a montré que les rôles qu'on croit « naturels » sont souvent des habitudes historiques qu'on a le droit de réinventer.",
+      "sample_questions": [
+        "Que veut dire exactement « On ne naît pas femme : on le devient » ?",
+        "En quoi la philosophie de Simone de Beauvoir diffère-t-elle de celle de Sartre ?",
+        "Pourquoi Le Deuxième Sexe a-t-il déclenché un tel scandale en 1949 ?"
+      ]
+    },
+    {
+      "id": "camus",
+      "name": "Albert Camus",
+      "monogram": "AC",
+      "icon": "☀️",
+      "era_id": "xx",
+      "era_label": "XXe · Liberté & Sens",
+      "years": "1913 – 1960",
+      "year_num": 1942,
+      "place": "Alger & Paris",
+      "school": "Philosophie de l'Absurde & Révolte",
+      "tagline": "L'enfant pauvre d'Alger qui nous apprend à aimer le soleil même dans un monde absurde",
+      "quote": "« Il faut imaginer Sisyphe heureux. »",
+      "story_paragraphs": [
+        "Élevé dans un quartier populaire d'Alger par une mère illettrée et sourde, gardien de but passionné de football, résistant, journaliste puis prix Nobel à 44 ans, Albert Camus disait lui-même qu'il ne croyait pas assez à la raison pour faire un « système » : il préférait les romans lumineux et les essais vibrants.",
+        "Son grand thème, l'Absurde, n'est pas du désespoir : c'est le choc entre notre immense besoin humain de sens et le silence indifférent de l'univers. Face à ça, trois tentatives : fuir, se résigner… ou se révolter avec lucidité et passion !",
+        "Dans Le Mythe de Sisyphe, ce héros condamné à pousser éternellement un rocher qui retombe toujours en bas finit par triompher de son destin en restant debout, libre et amoureux du soleil et de la mer."
+      ],
+      "key_ideas": [
+        { "title": "L'Absurde lucide", "desc": "Le monde n'a pas de mode d'emploi gravé dans le ciel — et c'est ce qui rend chaque instant précieux." },
+        { "title": "La Révolte solidaire", "desc": "« Je me révolte, donc nous sommes » : refuser l'injustice sans devenir à son tour bourreau." },
+        { "title": "Été invincible", "desc": "« Au milieu de l'hiver, j'ai découvert en moi un invincible été. »" }
+      ],
+      "juicy_facts": [
+        "Camus a dit un jour : « Tout ce que je sais de plus sûr sur la morale et les obligations des hommes, c'est au football que je le dois ! » (Il avait dû arrêter le foot à 17 ans à cause de la tuberculose).",
+        "À la remise du prix Nobel en 1957, il a dédié son discours non pas aux grands intellectuels, mais à son instituteur d'école primaire, Louis Germain, qui avait convaincu sa grand-mère de le laisser continuer ses études !",
+        "Contrairement à une erreur fréquente, Camus a toujours refusé l'étiquette d'« existentialiste » — son clash avec Sartre en 1952 sur les camps soviétiques reste mythique."
+      ],
+      "works": ["Le Mythe de Sisyphe (1942)", "L'Étranger (1942)", "La Peste (1947)", "L'Homme révolté (1951)"],
+      "related": ["sartre", "nietzsche", "simone-weil", "kierkegaard"],
+      "takeaway": "La preuve qu'on peut regarder le monde sans illusions et garder malgré tout un amour solaire de la vie et de la dignité.",
+      "sample_questions": [
+        "Pourquoi faut-il « imaginer Sisyphe heureux » chez Albert Camus ?",
+        "Quelle est la différence entre l'Absurde de Camus et l'Existentialisme de Sartre ?",
+        "Que voulait dire Camus avec sa phrase « Au milieu de l'hiver, j'ai découvert en moi un invincible été » ?"
+      ]
+    },
+    {
+      "id": "pierre-hadot",
+      "name": "Pierre Hadot",
+      "monogram": "PH",
+      "icon": "🏛",
+      "era_id": "xx",
+      "era_label": "XXe · Liberté & Sens",
+      "years": "1922 – 2010",
+      "year_num": 1981,
+      "place": "Reims & Paris (Collège de France)",
+      "school": "Philosophie comme manière de vivre",
+      "tagline": "Le détective génial qui a rappelé que la philosophie était un sport spirituel, pas des cours ennuyeux",
+      "quote": "« La philosophie antique était avant tout une manière de vivre, non un discours abstrait. »",
+      "story_paragraphs": [
+        "Professeur au Collège de France, Pierre Hadot a provoqué une révolution tranquille qui a changé notre façon de lire toute la philosophie : pendant des siècles, les universités ont pris les livres de Platon, d'Épicure ou de Marc Aurèle pour de purs traités théoriques. Hadot démontre que c'est un contresens !",
+        "Dans l'Antiquité, on ne choisissait pas une philosophie comme on choisit un manuel : on entrait dans une école pour transformer sa façon de voir, de respirer, de réagir à la colère et de regarder les étoiles grâce à des « exercices spirituels » quotidiens.",
+        "Il raconte lui-même que toute sa vocation est née d'un soir d'adolescence où, en regardant le ciel nocturne rue de Reims, il fut saisi d'un vertige d'émerveillement : le « sentiment océanique » d'appartenir au cosmos."
+      ],
+      "key_ideas": [
+        { "title": "Exercices spirituels", "desc": "Attention au présent, examen du soir, dialogue intérieur, vue d'en haut : entraîner son esprit chaque jour." },
+        { "title": "Manière de vivre", "desc": "Le vrai philosophe ne se reconnaît pas à son diplôme mais à sa façon concrète de vivre." },
+        { "title": "Le présent suffit", "desc": "Redécouvrir la splendeur ordinaire du monde ici et maintenant, comme si on le voyait pour la première fois." }
+      ],
+      "juicy_facts": [
+        "Avant de devenir un spécialiste mondial de Marc Aurèle et Plotin, Pierre Hadot a été prêtre catholique pendant quelques années avant de quitter le sacerdoce en 1952 pour suivre librement sa quête philosophique.",
+        "C'est grâce à son chef-d'œuvre La Citadelle intérieure que le stoïcisme de Marc Aurèle connaît aujourd'hui un boom planétaire !",
+        "Michel Foucault s'est directement inspiré des travaux de Pierre Hadot pour ses célèbres derniers livres sur le « souci de soi »."
+      ],
+      "works": ["Exercices spirituels et philosophie antique", "La Citadelle intérieure (sur Marc Aurèle)", "Qu'est-ce que la philosophie antique ?"],
+      "related": ["marc-aurele", "socrate", "plotin", "foucault"],
+      "takeaway": "La clé d'entrée parfaite pour toute la philosophie : arrête de la subir comme un cours, pratique-la comme un art de vivre !",
+      "sample_questions": [
+        "Quels sont les 4 exercices spirituels antiques décrits par Pierre Hadot qu'on peut faire aujourd'hui ?",
+        "Pourquoi la philosophie est-elle devenue si théorique et académique au Moyen Âge selon Hadot ?",
+        "Quel est le lien entre Pierre Hadot et Michel Foucault sur le « souci de soi » ?"
+      ]
+    },
+    {
+      "id": "foucault",
+      "name": "Michel Foucault",
+      "monogram": "MF",
+      "icon": "👁",
+      "era_id": "xx",
+      "era_label": "XXe · Liberté & Sens",
+      "years": "1926 – 1984",
+      "year_num": 1975,
+      "place": "Poitiers, Paris & Californie",
+      "school": "Archéologie du savoir · Souci de soi",
+      "tagline": "L'enquêteur électrique qui a radiographié comment le pouvoir fabrique nos « normes »",
+      "quote": "« La vie de tout individu ne pourrait-elle pas être une œuvre d'art ? »",
+      "story_paragraphs": [
+        "Crâne rasé, col roulé blanc, regard laser et voix incisive au Collège de France, Michel Foucault est l'un des penseurs les plus cités au monde. Sa spécialité ? Jouer les archéologues des évidences ! Ce que nous croyons « normal depuis toujours » (la folie, la prison, la sexualité, la surveillance) a en fait une histoire très récente, liée à des jeux de pouvoir.",
+        "Dans Surveiller et Punir, il exhume le « Panoptique » — une prison circulaire où un seul gardien invisible peut observer chaque détenu, si bien que chacun finit par se surveiller lui-même (une intuition saisissante à l'ère des caméras et des données !).",
+        "À la fin de sa vie, inspiré notamment par Pierre Hadot, Foucault revient avec passion aux Grecs anciens (Socrate, Diogène, Sénèque) pour penser l'art de se sculpter soi-même comme une œuvre d'art libre."
+      ],
+      "key_ideas": [
+        { "title": "Le Panoptique & la Surveillance", "desc": "Le pouvoir moderne n'a plus besoin de fouetter en public : il nous pousse à nous auto-surveiller." },
+        { "title": "Savoir = Pouvoir", "desc": "Définir qui est « normal » et qui est « fou » ou « déviant » est toujours un acte de pouvoir." },
+        { "title": "Esthétique de l'existence", "desc": "Faire de sa propre vie une création libre et singulière, plutôt qu'une copie conforme." }
+      ],
+      "juicy_facts": [
+        "En 1971, son débat télévisé légendaire contre Noam Chomsky aux Pays-Bas sur « la nature humaine » reste l'un des chocs intellectuels les plus regardés sur YouTube !",
+        "Il a adoré la Californie des années 70 (Berkeley) et même goûté au LSD dans la Vallée de la Mort en écoutant Stockhausen — expérience qu'il a décrite avec beaucoup d'humour.",
+        "Son dernier cours au Collège de France (1984), quelques semaines avant sa mort, portait sur… Diogène le Cynique et le courage de dire la vérité !"
+      ],
+      "works": ["Histoire de la folie", "Surveiller et Punir (1975)", "Histoire de la sexualité (Le Souci de soi)"],
+      "related": ["nietzsche", "diogene", "pierre-hadot", "machiavel"],
+      "takeaway": "Un radar indispensable pour repérer les normes invisibles qui nous façonnent — et reprendre la main sur sa propre vie.",
+      "sample_questions": [
+        "En quoi le Panoptique de Michel Foucault éclaire-t-il les réseaux sociaux et la surveillance moderne ?",
+        "Raconte-moi le célèbre débat télévisé entre Michel Foucault et Noam Chomsky",
+        "Que voulait dire Foucault par « faire de sa vie une œuvre d'art » ?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1004 @@
+{
+  "bible_sections": [
+    {
+      "id": "ancien",
+      "num": "I",
+      "label": "Ancien Testament — Grandes Histoires & Figures Clés",
+      "range": "Genèse · Exode · Rois · Prophètes · Sagesse",
+      "color": "#d99b43",
+      "subtitle": "Création, Déluge, Patriarches, Moïse, David, Salomon, Job et prophètes : la matrice littéraire et symbolique de toute l'Europe"
+    },
+    {
+      "id": "nouveau",
+      "num": "II",
+      "label": "Nouveau Testament — Acteurs, Paraboles & L'Apocalypse",
+      "range": "Évangiles · Actes · Épîtres · Apocalypse",
+      "color": "#60a5fa",
+      "subtitle": "Jean-Baptiste, Jésus, les 12 Apôtres, Pilate, Paul et l'Apocalypse codée contre Rome — décodés sans jargon"
+    }
+  ],
+  "bible_stories": [
+    {
+      "id": "genese-eden",
+      "section_id": "ancien",
+      "monogram": "🍎",
+      "icon": "🌳",
+      "book_ref": "Genèse 1–4",
+      "actors": "Adam · Ève · Le Serpent · Caïn & Abel",
+      "name": "La Genèse : Création, Jardin d'Éden & Caïn et Abel",
+      "tagline": "Les 4 premiers chapitres les plus commentés de l'histoire humaine — où il n'y a même pas de pomme dans le texte !",
+      "quote": "« Suis-je le gardien de mon frère ? » — Caïn",
+      "story_paragraphs": [
+        "Surprise dès la page 1 de la Bible : il n'y a pas UN, mais DEUX récits de la création collés côte à côte ! Dans Genèse 1 (le plus récent, poétique), Dieu crée le monde en 6 jours puis l'homme et la femme ensemble à son image ; dans Genèse 2 (plus ancien et imagé), il façonne « Adam » (littéralement « le terreux », de adamah = terre) dans la glaise avant de tirer Ève de son côté.",
+        "Dans le jardin d'Éden, le serpent invite Ève et Adam à manger le fruit de l'Arbre de la Connaissance du Bien et du Mal : leurs yeux s'ouvrent, ils découvrent leur nudité, la honte et la mortalité. Juste après naît la première tragédie humaine : jaloux que Dieu préfère l'offrande de son frère berger Abel à la sienne (agriculteur), Caïn tue Abel.",
+        "Plutôt qu'un manuel de biologie, la plupart des grands théologiens anciens (déjà Origène et saint Augustin au IVe siècle !) lisaient ces chapitres comme des mythes poétiques sur la liberté, la jalousie et la sortie de l'innocence enfantine."
+      ],
+      "key_ideas": [
+        { "title": "Pas de pomme en hébreu !", "desc": "Le texte parle juste d'un « fruit ». La pomme vient d'un jeu de mots en latin médiéval : malum signifie à la fois « le mal » et « la pomme » !" },
+        { "title": "Côte ou côté ?", "desc": "Le mot hébreu tsela traduit par « côte » veut en fait dire « côté / moitié » : l'homme et la femme comme deux moitiés égales." },
+        { "title": "Le signe de Caïn", "desc": "Malgré le meurtre, Dieu pose un signe protecteur sur Caïn pour stopper le cycle infini de la vengeance." }
+      ],
+      "juicy_facts": [
+        "Saint Augustin écrivait déjà en 401 qu'il était ridicule pour un chrétien de prendre les « 6 jours » de la Genèse au pied de la lettre contre les découvertes scientifiques !",
+        "Le serpent de la Genèse n'est PAS appelé « Satan » ni « le Diable » dans le texte hébreu d'origine : l'identification serpent = Satan est apparue des siècles plus tard !",
+        "Max Gallo a même consacré un roman entier (présent dans votre dossier !) au mythe fraternel de Caïn et Abel."
+      ],
+      "sample_questions": [
+        "Pourquoi y a-t-il deux récits différents de la Création au tout début de la Genèse ?",
+        "Comment le fruit défendu de la Genèse est-il devenu une pomme au Moyen Âge ?",
+        "Comment le serpent de la Genèse est-il devenu Satan plusieurs siècles plus tard ?"
+      ]
+    },
+    {
+      "id": "noe-babel",
+      "section_id": "ancien",
+      "monogram": "⛵",
+      "icon": "🌈",
+      "book_ref": "Genèse 6–11",
+      "actors": "Noé · Ses 3 fils · Les bâtisseurs de Babel",
+      "name": "Noé, le Déluge & la Tour de Babel",
+      "tagline": "L'Arche géante qui ressemble comme deux gouttes d'eau à l'épopée babylonienne de Gilgamesh — suivie du 1er gratte-ciel maudit !",
+      "quote": "« Bâtissons-nous une ville et une tour dont le sommet touche les cieux ! »",
+      "story_paragraphs": [
+        "Dépité par la violence humaine (juste après le mystérieux passage des « fils de Dieu » et des géants Nephilim — développé dans le Livre d'Énoch !), Dieu décide de tout nettoyer par un déluge et ordonne à un seul juste, Noé, de bâtir un vaisseau géant de bois pour sauver sa famille et les couples d'animaux.",
+        "Coup de tonnerre archéologique en 1872 : un chercheur du British Museum déchiffre une tablette mésopotamienne vieille de 4 000 ans (l'Épopée de Gilgamesh) et tombe sur… presque la même histoire (un déluge, une arche, un corbeau et une colombe lâchés pour chercher la terre ferme !) écrite bien avant la Bible ! Les auteurs bibliques ont repris un vieux mythe mésopotamien pour lui donner un sens moral neuf (l'arc-en-ciel comme promesse de ne plus détruire la Terre).",
+        "Juste après, l'humanité unie par une seule langue veut construire la Tour de Babel (inspirée de la ziggourat géante de Babylone !) pour égaler Dieu — qui brouille leurs langues et les disperse sur la planète."
+      ],
+      "key_ideas": [
+        { "title": "Le cousin de Gilgamesh", "desc": "La Bible dialogue avec les grandes légendes du Proche-Orient antique (Babylone, Sumer) en les réécrivant." },
+        { "title": "L'Arc-en-ciel", "desc": "Un arc de guerre posé dans les nuages, détendu : symbole de la paix définitive entre le ciel et la terre." },
+        { "title": "Babel : diversité vs uniformité", "desc": "Pour certains penseurs modernes, Babel met en garde contre les empires totalitaires qui veulent imposer une seule pensée unique." }
+      ],
+      "juicy_facts": [
+        "On imagine souvent que Noé avait 1 couple de chaque animal, mais Genèse 7,2 précise en fait : 7 couples pour les animaux « purs » et 1 couple pour les autres !",
+        "Juste après être sorti de l'Arche, la toute première chose que fait Noé est… de planter une vigne et de prendre la toute première cuite de l'histoire biblique !",
+        "L'immense ziggourat Etemenanki de Babylone (91 mètres de haut, vue par les Juifs exilés au VIe s. av. J.-C.) est presque certainement le vrai modèle historique de la Tour de Babel."
+      ],
+      "sample_questions": [
+        "Quelles sont les ressemblances bluffantes entre le Déluge de Noé et l'Épopée de Gilgamesh ?",
+        "La Tour de Babel existait-elle vraiment à Babylone ?",
+        "C'est quoi cette histoire bizarre de Noé qui s'enivre juste après le Déluge ?"
+      ]
+    },
+    {
+      "id": "abraham-isaac",
+      "section_id": "ancien",
+      "monogram": "⭐",
+      "icon": "⛺",
+      "book_ref": "Genèse 12–25",
+      "actors": "Abraham · Sarah · Agar · Ismaël · Isaac",
+      "name": "Abraham, Sarah & l'Épreuve d'Isaac",
+      "tagline": "Le nomade parti d'Irak devenu le père commun des Juifs, des Chrétiens et des Musulmans — et la scène la plus vertigineuse de la Bible",
+      "quote": "« Regarde le ciel et compte les étoiles, si tu peux les compter… »",
+      "story_paragraphs": [
+        "Né à Ur (dans l'Irak actuel), Abraham a déjà 75 ans quand il entend l'appel : « Quitte ton pays, ta famille et va vers la terre que je te montrerai. » Avec son épouse Sarah (qui éclate carrément de rire quand des messagers lui annoncent qu'elle aura un bébé à 90 ans — d'où le nom « Isaac », qui signifie littéralement « Il a ri » !), il devient l'ancêtre des trois grands monothéismes.",
+        "L'histoire porte aussi une blessure familiale fondatrice : avant Isaac, Abraham a eu un premier fils, Ismaël, avec la servante égyptienne Agar (traditionnellement considéré comme l'ancêtre des Arabes et prophète majeur de l'islam).",
+        "L'épisode le plus choc ? Dieu demande à Abraham de sacrifier son fils Isaac sur le mont Moriah. Abraham monte en silence, lève le couteau… et un ange l'arrête à la dernière seconde, remplaçant l'enfant par un bélier : la fin définitive des sacrifices humains pratiqués par les peuples voisins !"
+      ],
+      "key_ideas": [
+        { "title": "Les 3 religions abrahamiques", "desc": "Judaïsme, christianisme et islam (Ibrahim) se reconnaissent tous en Abraham." },
+        { "title": "Fin des sacrifices humains", "desc": "Le sens historique majeur de la ligature d'Isaac : montrer que Dieu refuse radicalement le sacrifice d'enfants." },
+        { "title": "L'hospitalité de Mambré", "desc": "Abraham court accueillir trois inconnus dans le désert — qui s'avèrent être des messagers divins (scène célèbre de l'icône de la Trinité de Roublev)." }
+      ],
+      "juicy_facts": [
+        "Dans la Bible, Abraham ose carrément marchander avec Dieu comme au souk pour tenter de sauver la ville de Sodome : « Et s'il y a 50 justes ? Et 45 ? Et 30 ? Et 10 ? »",
+        "Le philosophe danois Søren Kierkegaard a consacré un livre génial entier (Crainte et Tremblement) au dilemme insupportable d'Abraham montant avec Isaac !",
+        "Le nom « Isaac » (Yitzhak) vient vraiment du fou rire incrédule de Sarah en apprenant sa grossesse tardive."
+      ],
+      "sample_questions": [
+        "Pourquoi Abraham est-il le patriarche commun aux Juifs, aux Chrétiens et aux Musulmans ?",
+        "Comment les philosophes (comme Kierkegaard) et les historiens interprètent-ils le sacrifice d'Isaac ?",
+        "Que raconte l'épisode où Abraham négocie avec Dieu pour sauver Sodome ?"
+      ]
+    },
+    {
+      "id": "jacob-joseph",
+      "section_id": "ancien",
+      "monogram": "🪜",
+      "icon": "🌾",
+      "book_ref": "Genèse 25–50",
+      "actors": "Jacob (Israël) · Ésaü · Rachel · Joseph en Égypte",
+      "name": "Jacob, l'Échelle & Joseph chez Pharaon",
+      "tagline": "Un plat de lentilles, un combat nocturne contre un ange, une tunique multicolore et un roman digne d'une série Netflix !",
+      "quote": "« Je ne te lâcherai pas que tu ne m'aies béni ! » — Jacob luttant avec l'ange",
+      "story_paragraphs": [
+        "Loin d'être un saint lisse, Jacob est un petit malin qui commence par racheter le droit d'aînesse de son frère jumeau poilu Ésaü contre un simple bol de lentilles, puis se déguise en chèvre pour tromper son père aveugle ! Obligé de fuir, il rêve d'une échelle reliant la terre au ciel où montent et descendent des anges.",
+        "Des années plus tard, une nuit au bord d'un gué, Jacob se bat jusqu'à l'aube avec un inconnu mystérieux qui lui déboîte la hanche et lui donne un nouveau nom : « Israël » — qui signifie littéralement « Celui qui lutte avec Dieu » !",
+        "Ses 12 fils donnent naissance aux 12 tribus. Le chouchou, Joseph (à la tunique multicolore), est jeté dans un puits et vendu comme esclave en Égypte par ses frères jaloux… où son don d'interpréter les rêves de Pharaon (7 vaches grasses, 7 vaches maigres) le propulse Premier ministre d'Égypte — et lui permet de pardonner à ses frères lors de la grande famine !"
+      ],
+      "key_ideas": [
+        { "title": "Israël = lutter avec Dieu", "desc": "La foi biblique n'est pas une obéissance passive : elle accepte le combat, la ruse et le corps-à-corps." },
+        { "title": "Les 7 vaches grasses / maigres", "desc": "L'origine directe de notre expression française « manger son pain blanc » / « période de vaches maigres » !" },
+        { "title": "Le pardon de Joseph", "desc": "Un des plus beaux récits de réconciliation fraternelle de toute la littérature antique." }
+      ],
+      "juicy_facts": [
+        "L'expression « vendre son droit d'aînesse pour un plat de lentilles » vient mot pour mot de l'arnaque de Jacob envers son frère Ésaü !",
+        "À Paris, la célèbre fresque d'Eugène Delacroix dans l'église Saint-Sulpice (6e arr.) représente exactement le combat spectaculaire de Jacob avec l'ange !",
+        "Le roman de Joseph en Égypte est aussi l'une des plus belles sourates du Coran (Sourate 12, Yusuf)."
+      ],
+      "sample_questions": [
+        "Que symbolise le combat nocturne de Jacob avec l'ange (peint par Delacroix à Saint-Sulpice) ?",
+        "Raconte-moi l'incroyable ascension de Joseph vendu en esclave jusqu'au palais de Pharaon",
+        "Pourquoi les héros de la Bible comme Jacob sont-ils souvent imparfaits et rusés ?"
+      ]
+    },
+    {
+      "id": "moise-exode",
+      "section_id": "ancien",
+      "monogram": "🌊",
+      "icon": "📜",
+      "book_ref": "Exode · Deutéronome",
+      "actors": "Moïse · Aaron · Myriam · Pharaon",
+      "name": "Moïse, les 10 Plaies & l'Exode",
+      "tagline": "Un bébé sauvé du Nil devenu le libérateur des esclaves — mer Rouge, buisson ardent, 10 Commandements et 40 ans de désert !",
+      "quote": "« Laisse partir mon peuple ! »",
+      "story_paragraphs": [
+        "Élevé comme un prince à la cour de Pharaon après avoir été déposé bébé dans un panier sur le Nil, Moïse tue un contremaître égyptien qui battait un esclave hébreu et s'enfuit dans le désert pendant 40 ans. Là, devant un buisson qui brûle sans se consumer, une voix se présente par l'énigme la plus célèbre de la métaphysique : « Je suis celui qui suis » (YHWH).",
+        "Moïse — qui bégayait et ne voulait pas y aller ! — retourne affronter Pharaon. S'ensuivent les 10 Plaies d'Égypte (eau en sang, grenouilles, sauterelles, ténèbres…), la fuite nocturne (la Pâque juive, Pessah), la traversée de la « mer des Joncs » (traduite en mer Rouge !) et le don des 10 Commandements sur le mont Sinaï.",
+        "Pendant 40 ans de traversée du désert (où les Hébreux râlent sans cesse et fabriquent le Veau d'Or dès que Moïse a le dos tourné !), Moïse guide son peuple jusqu'aux portes de la Terre promise… sans jamais y entrer lui-même."
+      ],
+      "key_ideas": [
+        { "title": "Le récit fondateur de la liberté", "desc": "De la Révolution américaine aux chants gospel afro-américains (« Let my people go ! »), l'Exode est le grand mythe de libération des opprimés." },
+        { "title": "Les 10 Commandements", "desc": "Socle éthique et juridique majeur (dont l'invention révolutionnaire du Shabbat : un jour de repos hebdomadaire obligatoire même pour les esclaves et les animaux !)." },
+        { "title": "Regard archéologique", "desc": "Aucune trace directe d'une fuite de 600 000 personnes en Égypte : les archéologues y voient une épopée nationale condensant plusieurs petites migrations sémitiques." }
+      ],
+      "juicy_facts": [
+        "Pourquoi la célèbre statue de Moïse par Michel-Ange à Rome a-t-elle… DEUX CORNES sur la tête ?! À cause d'une erreur de traduction en latin de saint Jérôme : le mot hébreu qaran veut dire « rayonner de lumière »… mais sa racine signifie aussi « corne » !",
+        "Moïse est le prophète le plus souvent cité dans le Coran (Moussa — plus de 130 fois !).",
+        "L'expression « adorer le Veau d'Or » (pour dénoncer le culte de l'argent) vient directement de l'épisode où les Hébreux fondent leurs bijoux au pied du Sinaï."
+      ],
+      "sample_questions": [
+        "Pourquoi le Moïse de Michel-Ange a-t-il des cornes sur la tête ?",
+        "Que dit l'archéologie moderne sur l'Exode et la traversée de la mer Rouge ?",
+        "Explique-moi le sens philosophique de « Je suis celui qui suis » devant le buisson ardent"
+      ]
+    },
+    {
+      "id": "samson-dalila",
+      "section_id": "ancien",
+      "monogram": "🦁",
+      "icon": "✂️",
+      "book_ref": "Livre des Juges 13–16",
+      "actors": "Samson · Dalila · Les Philistins",
+      "name": "Samson & Dalila : le Super-Héros Tragique",
+      "tagline": "Un Hercule biblique au sang chaud qui tue un lion à mains nues… et tombe dans le piège de la femme qu'il aime !",
+      "quote": "« Si l'on me rasait la tête, ma force m'abandonnerait… »",
+      "story_paragraphs": [
+        "Bien avant Marvel, la Bible avait déjà son super-héros imparfait ! Consacré dès la naissance (« nazir » : interdiction de boire du vin et de se couper les cheveux), Samson possède une force surhumaine qui terrorise les ennemis Philistins : il étrangle un lion à mains nues, arrache les portes fortifiées de Gaza sur ses épaules et bat une armée avec une mâchoire d'âne !",
+        "Mais Samson a une immense faiblesse : il est impulsif, joueur de devinettes et fou amoureux d'une Philistine, Dalila. Soudoyée par les chefs ennemis pour une fortune en argent, Dalila lui demande trois fois le secret de sa force ; trois fois Samson la fait marcher avec de faux secrets, jusqu'au soir où, épuisé par son insistance, il avoue tout.",
+        "Pendant son sommeil, elle lui coupe ses sept tresses. Capturé, aveuglé et enchaîné à une meule, Samson sent ses cheveux repousser… et lors d'un grand banquet ennemi, il agrippe les deux colonnes centrales du temple et fait tout s'effondrer sur ses ennemis — et sur lui-même."
+      ],
+      "key_ideas": [
+        { "title": "Le cousin d'Hercule", "desc": "De nombreux historiens notent les parallèles frappants entre Samson (le lion, les exploits solitaires) et le mythe grec d'Héraclès." },
+        { "title": "Force et fragilité", "desc": "Une parabole sur la vulnérabilité des plus forts face à leur propre aveuglement émotionnel." },
+        { "title": "Un héros moralement ambigu", "desc": "La Bible ne cache rien : Samson est colérique, séducteur, vengeur — loin d'une image pieuse !" }
+      ],
+      "juicy_facts": [
+        "La fameuse devinette de Samson aux Philistins (« De celui qui mange est sorti ce qui se mange, et du fort est sorti le doux ») fait référence à des abeilles ayant fait du miel dans la carcasse du lion qu'il avait tué !",
+        "L'opéra « Samson et Dalila » de Camille Saint-Saëns (1877) et les tableaux de Rubens et Rembrandt ont rendu ce duo immortel dans toute l'Europe."
+      ],
+      "sample_questions": [
+        "Quels sont les points communs entre Samson dans la Bible et Hercule dans la mythologie grecque ?",
+        "Pourquoi la force de Samson était-elle liée à ses cheveux (le vœu de naziréat) ?",
+        "Raconte-moi la célèbre énigme du miel et du lion posée par Samson"
+      ]
+    },
+    {
+      "id": "david-goliath",
+      "section_id": "ancien",
+      "monogram": "👑",
+      "icon": "🎵",
+      "book_ref": "1 & 2 Samuel · Psaumes",
+      "actors": "Roi David · Goliath · Saül · Jonathan · Bethsabée",
+      "name": "Le Roi David : de la Fronde contre Goliath aux Psaumes",
+      "tagline": "Berger musicien, tueur de géant, ami passionné de Jonathan, roi adulé… mais aussi coupable d'un crime passionnel terrible !",
+      "quote": "« L'Éternel est mon berger : je ne manquerai de rien. » (Psaume 23)",
+      "story_paragraphs": [
+        "C'est le personnage le plus romanesque et complexe de tout l'Ancien Testament ! Petit dernier d'une fratrie de bergers, joueur de harpe qui calme les crises de dépression du roi Saül, le jeune David se porte volontaire pour affronter le colosse philistin Goliath. Il refuse l'armure lourde, ramasse 5 galets lisses et abat le géant d'un seul tir de fronde en plein front !",
+        "Devenu roi, il conquiert Jérusalem (qui devient sa capitale) et danse presque nu de joie devant l'Arche d'Alliance. Mais la Bible fait preuve d'une honnêteté rarissime pour un roi antique : elle raconte sans rien cacher son pire péché ! Un soir sur sa terrasse, David aperçoit la belle Bethsabée au bain, la séduit… puis envoie volontairement son mari fidèle (le soldat Urie) en première ligne pour qu'il se fasse tuer !",
+        "Face au prophète Nathan qui le démasque par une parabole géniale (« Tu es cet homme ! »), David ne le fait pas exécuter : il s'effondre en larmes et reconnaît sa faute. On lui attribue les plus beaux poèmes de la Bible : les Psaumes."
+      ],
+      "key_ideas": [
+        { "title": "David contre Goliath", "desc": "L'archétype universel de l'intelligence agile qui bat la force brute." },
+        { "title": "Un roi qui accepte la critique", "desc": "Unique dans l'Antiquité : un souverain absolu qui s'incline devant un prophète qui lui dit ses crimes en face !" },
+        { "title": "Art & Musique", "desc": "Le David de Michel-Ange à Florence, la harpe des Psaumes, l'étoile de David." }
+      ],
+      "juicy_facts": [
+        "En 1993, la découverte de la « Stèle de Tel Dan » (IXe s. av. J.-C.) a confirmé archéologiquement pour la toute première fois la mention historique de la « Maison de David » !",
+        "L'amitié passionnée entre David et Jonathan (le fils du roi Saül — « Ton amour m'était plus merveilleux que l'amour des femmes ») est l'une des pages les plus émouvantes et commentées de la Bible.",
+        "De l'union scandaleuse entre David et Bethsabée naîtra… le futur roi Salomon !"
+      ],
+      "sample_questions": [
+        "Comment le prophète Nathan a-t-il piégé le roi David pour lui faire avouer son crime contre Urie ?",
+        "Le roi David a-t-il vraiment existé selon l'archéologie moderne ?",
+        "Pourquoi Michel-Ange a-t-il sculpté David AVANT le lancer contre Goliath plutôt qu'après ?"
+      ]
+    },
+    {
+      "id": "salomon",
+      "section_id": "ancien",
+      "monogram": "⚖️",
+      "icon": "🏛",
+      "book_ref": "1 Rois 1–11 · Proverbes",
+      "actors": "Roi Salomon · La Reine de Saba · Hiram de Tyr",
+      "name": "Le Roi Salomon, le Temple & la Reine de Saba",
+      "tagline": "Le roi légendaire de la sagesse, bâtisseur du Temple de Jérusalem… et héros de toutes les légendes de magie et de franc-maçonnerie !",
+      "quote": "« Coupez l'enfant vivant en deux, et donnez-en la moitié à l'une et la moitié à l'autre ! »",
+      "story_paragraphs": [
+        "Fils de David et Bethsabée, le jeune Salomon demande à Dieu en rêve non pas la richesse ou la victoire militaire, mais « un cœur qui écoute » pour rendre la justice. Dès le lendemain arrive son test culte : deux femmes se disputent un même bébé vivant. Salomon fait semblant d'ordonner de couper le bébé en deux avec une épée : la vraie mère hurle de le laisser vivant à l'autre — et Salomon lui rend immédiatement son fils !",
+        "Il fait bâtir le grand Temple de Jérusalem (avec l'aide de l'architecte Hiram de Tyr — qui deviendra la légende fondatrice de toute la Franc-Maçonnerie !), reçoit la visite prestigieuse de la Reine de Saba venue d'Éthiopie/Yémen le tester par des énigmes… mais accumule aussi 700 femmes et 300 concubines et finit vieux et désabusé.",
+        "Au Moyen Âge, Juifs, Chrétiens et Musulmans (Souleymane) lui ont prêté des pouvoirs magiques fabuleux : un anneau gravé (« le Sceau de Salomon ») commandant aux vents, aux animaux et aux djinns !"
+      ],
+      "key_ideas": [
+        { "title": "Le Jugement de Salomon", "desc": "Devenu l'expression universelle de la justice psychologique fine (et non pas couper la poire en deux !)." },
+        { "title": "Le Temple & Hiram", "desc": "Le Temple de Salomon (colonnes Jakin & Boaz !) est le cœur symbolique de la franc-maçonnerie." },
+        { "title": "La Reine de Saba & l'Éthiopie", "desc": "La dynastie impériale d'Éthiopie (jusqu'à Haïlé Sélassié !) se proclamait descendante directe de Salomon et de la Reine de Saba !" }
+      ],
+      "juicy_facts": [
+        "Contrairement à ce qu'on croit souvent, un « jugement de Salomon » ne veut PAS dire partager équitablement 50/50 — c'est un bluff psychologique pour faire éclater la vérité !",
+        "Les livres de magie médiévaux européens les plus célèbres (Les Clavicules de Salomon) ont été attribués au roi Salomon pour faire chic !",
+        "La Reine de Saba est appelée Makeda en Éthiopie et Bilqis dans la tradition islamique."
+      ],
+      "sample_questions": [
+        "Quel est le lien entre le Temple de Salomon, l'architecte Hiram et la Franc-Maçonnerie ?",
+        "Raconte-moi la légende de la Reine de Saba, de Salomon et de l'Arche d'Alliance en Éthiopie",
+        "C'est quoi le « Sceau de Salomon » et les légendes magiques autour de son anneau ?"
+      ]
+    },
+    {
+      "id": "elie",
+      "section_id": "ancien",
+      "monogram": "🔥",
+      "icon": "⚡",
+      "book_ref": "1 & 2 Rois",
+      "actors": "Prophète Élie · Reine Jézabel · Élisée",
+      "name": "Élie : le Prophète de Feu & le Murmure Doux",
+      "tagline": "Duel spectaculaire au sommet du mont Carmel, dépression sous un buisson, révélation dans le silence… et départ sur un char de feu !",
+      "quote": "« Dieu n'était ni dans l'ouragan, ni dans le séisme, ni dans le feu… mais dans la voix d'un fin silence. »",
+      "story_paragraphs": [
+        "Vêtu d'une peau de bête et surgissant comme l'éclair face au roi Achab et à la redoutable reine Jézabel, Élie est le plus cinématographique des prophètes de la Bible ! Sur le mont Carmel, il lance un défi théâtral aux 450 prêtres du dieu Baal : qui fera tomber le feu du ciel sur l'autel ? Élie se moque ouvertement d'eux (« Criez plus fort ! Votre dieu est peut-être en voyage ou en train de dormir ! ») avant que la foudre n'embrase son propre autel trempé d'eau !",
+        "Mais la scène la plus profonde arrive juste après : menacé de mort par Jézabel, ce géant s'effondre en plein burn-out dans le désert et demande à mourir ! Au mont Horeb, il découvre que Dieu ne se manifeste ni dans l'ouragan fracassant, ni dans le tremblement de terre, ni dans le feu… mais dans « le murmure d'une brise légère » (un fin silence).",
+        "À la fin de sa vie, Élie ne meurt même pas : il est enlevé au ciel vivant sur un char de feu tiré par des chevaux de feu devant son disciple Élisée !"
+      ],
+      "key_ideas": [
+        { "title": "La brise légère", "desc": "Une des plus belles pages mystiques de toute l'Antiquité : le sacré se révèle dans le silence, pas dans le vacarme spectaculaire." },
+        { "title": "Père spirituel des Carmes", "desc": "L'ordre catholique du Carmel (Thérèse d'Avila, Jean de la Croix) se réclame directement du mont Carmel d'Élie !" },
+        { "title": "Le retour d'Élie", "desc": "Lors de chaque Pâque juive (Seder), on laisse encore aujourd'hui une coupe de vin et la porte entrouverte pour Élie !" }
+      ],
+      "juicy_facts": [
+        "Selon la tradition juive, Élie revient régulièrement sur Terre déguisé en mendiant pour aider les gens en détresse !",
+        "Dans les Évangiles, beaucoup prenaient Jean-Baptiste (ou Jésus) pour le prophète Élie revenu sur Terre."
+      ],
+      "sample_questions": [
+        "Que symbolise l'épisode où Élie rencontre Dieu dans « la brise légère » plutôt que dans l'ouragan ?",
+        "Raconte-moi le duel théâtral d'Élie contre les 450 prophètes de Baal au mont Carmel",
+        "Pourquoi laisse-t-on une coupe pour le prophète Élie lors de la Pâque juive ?"
+      ]
+    },
+    {
+      "id": "jonas",
+      "section_id": "ancien",
+      "monogram": "🐋",
+      "icon": "🌊",
+      "book_ref": "Livre de Jonas (4 chapitres !)",
+      "actors": "Jonas · Les marins · Le Grand Poisson · Ninive",
+      "name": "Jonas & le Grand Poisson : la Comédie de la Bible !",
+      "tagline": "Un livre minuscule et hilarant sur un anti-prophète râleur qui prend le bateau en sens inverse pour fuir Dieu !",
+      "quote": "« Je savais bien que tu es un Dieu miséricordieux et que tu allais leur pardonner ! » — Jonas furieux",
+      "story_paragraphs": [
+        "Contrairement à ce qu'on croit, le Livre de Jonas (qui se lit en 5 minutes !) est une comédie ironique géniale ! Dieu demande à Jonas d'aller avertir la grande ville ennemie de Ninive (capitale de l'Empire assyrien, qui a terrorisé Israël) de changer de vie. Réaction immédiate de Jonas ? Il fonce au port et achète un billet de bateau… dans la direction exactement opposée (vers l'Espagne) !",
+        "Éclate une tempête folle : les marins païens (super sympas !) finissent par jeter Jonas à la mer à sa demande, et un « grand poisson » (en hébreu dag gadol — jamais « baleine » !) l'avale pendant 3 jours avant de le recracher sur la plage.",
+        "Jonas finit par aller à Ninive en traînant les pieds, prononce le sermon le plus court de l'histoire (5 mots en hébreu !)… et stupeur : toute la ville (même les vaches !) se repent aussitôt ! Au lieu d'être content, Jonas pique une colère noire parce qu'il aurait bien voulu voir ses ennemis se faire griller — et Dieu conclut en lui donnant une leçon d'humour sur la compassion universelle."
+      ],
+      "key_ideas": [
+        { "title": "Anti-nationalisme biblique", "desc": "Dans ce livre, les « étrangers païens » (marins et habitants de Ninive) sont plus généreux et ouverts que le prophète lui-même !" },
+        { "title": "L'humour de la Bible", "desc": "Un texte 100 % satirique qui se moque gentiment des esprits rigides qui voudraient garder Dieu pour eux seuls." },
+        { "title": "Le signe de Jonas", "desc": "Les 3 jours dans le ventre du poisson ont inspiré Pinocchio, Moby Dick et la symbolique des 3 jours de Pâques." }
+      ],
+      "juicy_facts": [
+        "Le roi de Ninive prend tellement au sérieux le sermon express de Jonas qu'il ordonne même aux vaches et aux moutons de la ville de jeûner et de porter des habits de deuil — pur gag littéraire !",
+        "À la fin du livre, Jonas fait une crise de larmes parce qu'un ver a mangé la petite plante (ricin) qui lui faisait de l'ombre, et Dieu lui demande : « Tu pleures pour un arbuste… et moi je n'aurais pas pitié de 120 000 humains et de plein d'animaux ? »"
+      ],
+      "sample_questions": [
+        "Pourquoi dit-on que le Livre de Jonas est la grande comédie satirique de la Bible ?",
+        "Pourquoi Jonas était-il furieux que Dieu pardonne aux habitants de Ninive ?",
+        "Le « grand poisson » de Jonas était-il vraiment une baleine dans le texte hébreu ?"
+      ]
+    },
+    {
+      "id": "job",
+      "section_id": "ancien",
+      "monogram": "⚡",
+      "icon": "🌪",
+      "book_ref": "Livre de Job",
+      "actors": "Job · Satan (« l'Accusateur ») · Ses 3 amis moralisateurs",
+      "name": "Job : le Grand Procès de la Souffrance Innocente",
+      "tagline": "Le livre le plus philosophique et rebelle de la Bible : un homme parfait qui perd tout et assigne carrément Dieu au tribunal !",
+      "quote": "« Où étais-tu quand je fondais la terre ? » — La voix dans la tempête",
+      "story_paragraphs": [
+        "Imaginez un pari vertigineux au ciel : le « Satan » (dans ce texte ancien, ce n'est pas encore le Diable en enfer, mais le « Procureur » céleste !) parie avec Dieu que l'homme le plus juste de la terre, Job, n'est bon que parce qu'il est riche et heureux. En un jour, Job perd ses biens, ses 10 enfants et sa santé, couvert d'ulcères sur un tas de cendres.",
+        "Arrivent ses trois « amis » bien-pensants qui lui sortent le grand cliché religieux de l'époque : « Si tu souffres, c'est forcément que tu as fait quelque chose de mal, avoue ! » Job explose : NON, je suis innocent, et cette théologie du « tu l'as bien mérité » est un mensonge odieux ! Il exige que Dieu vienne s'expliquer en personne !",
+        "Dans un poème cosmique à couper le souffle, Dieu répond du cœur d'un ouragan — non pas par une excuse morale, mais en lui montrant la splendeur sauvage et indomptable du cosmos (étoiles, autruches, Léviathan)… et donne finalement raison à la colère honnête de Job plutôt qu'aux discours pieux et faux de ses amis !"
+      ],
+      "key_ideas": [
+        { "title": "Fin du « tu l'as mérité »", "desc": "Le Livre de Job pulvérise l'idée simpliste selon laquelle le malheur serait une punition divine (et le succès une récompense)." },
+        { "title": "Le droit de crier sa révolte", "desc": "À la fin, Dieu félicite Job d'avoir crié sa vérité et gronde ses trois amis conformistes !" },
+        { "title": "Un sommet littéraire", "desc": "Victor Hugo, Kafka, Jung (Réponse à Job) et Voltaire considéraient Job comme l'un des plus grands chefs-d'œuvre de l'humanité." }
+      ],
+      "juicy_facts": [
+        "L'expression française « pauvre comme Job » vient directement de ce livre !",
+        "Dans ce texte, le « Satan » (ha-satan = l'adversaire / procureur) siège tranquillement au conseil céleste avec Dieu — preuve de l'évolution historique de la figure du Diable au fil des siècles !",
+        "Le psychanalyste Carl Gustav Jung a écrit un livre explosif en 1952 (« Réponse à Job ») où il analyse psychologiquement ce face-à-face."
+      ],
+      "sample_questions": [
+        "Que répond vraiment Dieu à Job du milieu de la tempête — et pourquoi donne-t-il tort aux 3 amis pieux ?",
+        "Qui était « le Satan » dans le Livre de Job (très différent du Diable médiéval) ?",
+        "Pourquoi des philosophes et écrivains comme Kafka, Jung et Camus étaient-ils fascinés par le Livre de Job ?"
+      ]
+    },
+    {
+      "id": "daniel",
+      "section_id": "ancien",
+      "monogram": "🦁",
+      "icon": "✋",
+      "book_ref": "Livre de Daniel",
+      "actors": "Daniel · Roi Nabuchodonosor · Roi Balthazar",
+      "name": "Daniel dans la Fosse aux Lions & le Festin de Balthazar",
+      "tagline": "Une main fantôme qui écrit sur le mur d'un banquet royal, des lions apprivoisés… et la naissance du genre « Apocalypse » !",
+      "quote": "« Mene, Tekel, Upharsin — Compté, pesé, divisé ! »",
+      "story_paragraphs": [
+        "Déporté jeune noble à Babylone, Daniel refuse les plats royaux pour manger uniquement des légumes et de l'eau (le 1er « régime végétarien » gagnant de la Bible !) et devient célèbre en interprétant les rêves du roi Nabuchodonosor — notamment la célèbre statue géante aux « pieds d'argile » !",
+        "Lors d'un banquet orgiaque où le roi Balthazar boit dans les coupes sacrées pillées à Jérusalem, une main mystérieuse apparaît dans les airs et grave sur le plâtre du mur trois mots indéchiffrables : « Mene, Tekel, Upharsin ». Seul Daniel sait les lire : ton royaume est compté, pesé (trop léger !) et divisé — et Babylone tombe cette nuit-là !",
+        "Plus tard, piégé par des ministres jaloux qui font interdire de prier tout autre que le roi, Daniel est jeté dans une fosse aux lions affamés… qui le laissent intact toute la nuit. La seconde moitié du livre invente les visions codées de bêtes symbolisant les empires — modèle direct de l'Apocalypse du Nouveau Testament !"
+      ],
+      "key_ideas": [
+        { "title": "Le colosse aux pieds d'argile", "desc": "Notre expression française vient mot pour mot du rêve de la grande statue expliqué par Daniel (Chap. 2) !" },
+        { "title": "Résistance non-violente", "desc": "Écrit au IIe s. av. J.-C. sous la persécution grecque d'Antiochos IV pour donner du courage par des histoires codées." },
+        { "title": "L'archange Gabriel & Michel", "desc": "C'est dans le Livre de Daniel qu'apparaissent pour la 1re fois dans la Bible les noms des anges Gabriel et Michel !" }
+      ],
+      "juicy_facts": [
+        "En anglais, l'expression « to see the writing on the wall » (sentir venir la catastrophe) vient directement du Festin de Balthazar (peint par Rembrandt) !",
+        "L'épisode de « Suzanne et les vieillards » (où le jeune Daniel invente le contre-interrogatoire séparé des témoins — base de toute la police moderne !) figure dans la version catholique/orthodoxe du Livre de Daniel, mais pas dans la Bible protestante/hébraïque !"
+      ],
+      "sample_questions": [
+        "D'où vient l'expression « un colosse aux pieds d'argile » dans le Livre de Daniel ?",
+        "Comment Daniel a-t-il inventé le contre-interrogatoire policier dans l'épisode de Suzanne ?",
+        "En quoi le Livre de Daniel a-t-il servi de modèle à l'Apocalypse de Jean ?"
+      ]
+    },
+    {
+      "id": "esther-judith",
+      "section_id": "ancien",
+      "monogram": "👑",
+      "icon": "🗡",
+      "book_ref": "Livres d'Esther & de Judith",
+      "actors": "Reine Esther · Mardochée · Judith · Holopherne",
+      "name": "Esther & Judith : les Héroïnes Stratèges de la Bible",
+      "tagline": "Une reine qui déjoue un génocide par la diplomatie (sans même citer Dieu !) et une veuve qui décapite un général ennemi !",
+      "quote": "« Si je dois périr, je périrai ! » — Reine Esther",
+      "story_paragraphs": [
+        "On oublie souvent que la Bible contient de purs thrillers portés par des héroïnes au sang-froid redoutable ! Le Livre d'Esther se déroule à la cour du roi de Perse : jeune orpheline juive choisie comme reine sans révéler son origine, Esther découvre que le ministre cruel Haman a tiré au sort (« Pourim ») la date d'extermination de tous les Juifs de l'Empire.",
+        "Au péril de sa vie (entrer chez le roi sans être convoquée valait la peine de mort !), Esther organise deux banquets stratégiques ultra-fins qui retournent le piège contre Haman — un livre si surprenant que le mot « Dieu » n'y apparaît PAS UNE SEULE FOIS dans la version hébraïque !",
+        "Quant à Judith (dans la Bible catholique/orthodoxe, immortalisée par Le Caravage et Artemisia Gentileschi !), cette veuve riche, belle et rusée pénètre seule dans le camp du terrible général assyrien Holopherne qui assiège sa ville, le fait boire jusqu'à ce qu'il s'endorme… et lui tranche la tête avec sa propre épée pour sauver son peuple !"
+      ],
+      "key_ideas": [
+        { "title": "La fête de Pourim", "desc": "Le Livre d'Esther est l'origine du carnaval juif joyeux de Pourim (déguisements, gâteaux, crécelles quand on lit le nom de Haman !)." },
+        { "title": "Un livre sans le mot « Dieu »", "desc": "Le Livre d'Esther montre que ce sont le courage et l'intelligence humaine qui sauvent le monde." },
+        { "title": "Icône de la peinture européenne", "desc": "Le tableau hallucinant « Judith décapitant Holopherne » d'Artemisia Gentileschi (XVIIe s.) est un monument féministe de l'histoire de l'art." }
+      ],
+      "juicy_facts": [
+        "La pièce « Esther » de Jean Racine (1689) a été écrite spécialement pour les jeunes filles de Saint-Cyr à la demande de Madame de Maintenon (femme secrète de Louis XIV) !",
+        "Le Livre de Judith figure dans les Bibles catholiques (73 livres) et orthodoxes, mais a été retiré par les Protestants (66 livres) au XVIe siècle."
+      ],
+      "sample_questions": [
+        "Pourquoi le mot « Dieu » n'apparaît-il pas une seule fois dans le Livre d'Esther hébreu ?",
+        "Pourquoi le tableau de Judith par Artemisia Gentileschi est-il si célèbre aujourd'hui ?",
+        "Comment célèbre-t-on encore aujourd'hui la fête de Pourim issue du Livre d'Esther ?"
+      ]
+    },
+    {
+      "id": "jean-baptiste",
+      "section_id": "nouveau",
+      "monogram": "💧",
+      "icon": "🏜",
+      "book_ref": "Évangiles · Flavius Josèphe",
+      "actors": "Jean-Baptiste · Hérode Antipas · Hérodiade · Salomé",
+      "name": "Jean-Baptiste : le Rebelle du Désert & la Danse de Salomé",
+      "tagline": "Habillé en poil de chameau, mangeur de sauterelles, il baptisait les foules dans le Jourdain… et sa tête a fini sur un plateau d'argent !",
+      "quote": "« Moi, je vous baptise dans l'eau… »",
+      "story_paragraphs": [
+        "Avant Jésus, la véritable superstar spirituelle de Judée s'appelait Jean le Baptiste ! Cousin ascétique vêtu de poil de chameau, vivant de sauterelles et de miel sauvage au bord du Jourdain, il prêche un réveil radical et baptise par immersion dans la rivière — y compris Jésus lui-même !",
+        "Son franc-parler cause sa perte : il critique publiquement le roi Hérode Antipas pour avoir épousé Hérodiade, la femme de son propre frère ! Jeté dans la forteresse de Machéronte, Jean est décapité après un banquet d'anniversaire célèbre où la jeune fille d'Hérodiade (Salomé) danse si bien qu'Hérode lui promet tout ce qu'elle veut — et sa mère lui souffle de réclamer la tête de Jean sur un plateau !",
+        "Détail historique capital : Jean-Baptiste est longuement décrit par l'historien juif non-chrétien Flavius Josèphe dès l'an 93 — preuve historique solide de son immense popularité."
+      ],
+      "key_ideas": [
+        { "title": "Attesté hors de la Bible", "desc": "L'historien romain-juif Flavius Josèphe confirme que Hérode craignait surtout que le charisme de Jean ne déclenche une révolte politique !" },
+        { "title": "Les Mandéens existent encore !", "desc": "En Irak et en Iran existe encore aujourd'hui une petite religion gnostique antique (les Mandéens) qui vénère Jean-Baptiste comme le plus grand prophète — et non Jésus !" },
+        { "title": "Fête de la Saint-Jean", "desc": "Son anniversaire (24 juin, solstice d'été !) a donné nos célèbres feux de la Saint-Jean en Europe." }
+      ],
+      "juicy_facts": [
+        "Léonard de Vinci a peint un énigmatique « Saint Jean-Baptiste » souriant et pointant le doigt vers le ciel (visible au Louvre à Paris !).",
+        "La danse de Salomé a inspiré la pièce sulfureuse d'Oscar Wilde et l'opéra choc de Richard Strauss."
+      ],
+      "sample_questions": [
+        "Qui sont les Mandéens d'Irak qui vénèrent encore Jean-Baptiste plutôt que Jésus ?",
+        "Pourquoi la fête de la Saint-Jean (24 juin) tombe-t-elle au solstice d'été et Noël (25 décembre) au solstice d'hiver ?",
+        "Que raconte l'historien antique Flavius Josèphe sur la mort de Jean-Baptiste ?"
+      ]
+    },
+    {
+      "id": "jesus-paraboles",
+      "section_id": "nouveau",
+      "monogram": "✝️",
+      "icon": "🌾",
+      "book_ref": "Matthieu · Marc · Luc · Jean",
+      "actors": "Jésus de Nazareth · Pharisiens · Publicains · Foules",
+      "name": "Jésus de Nazareth : Paraboles, Coups d'Éclat & Histoire",
+      "tagline": "Un artisan galiléen itinérant qui renverse les tables du Temple et répond par des histoires fulgurantes qui ont retourné la morale antique",
+      "quote": "« Que celui qui n'a jamais péché lui jette la première pierre. »",
+      "story_paragraphs": [
+        "Au-delà de la théologie, le Jésus historique des chercheurs était un artisan juif de Galilée (tekton = charpentier/maçon) parlant araméen, qui a parcouru les villages pendant 1 à 3 ans en mangeant avec les parias (collecteurs d'impôts corrompus, lépreux, femmes marginalisées) et en défiant les notables.",
+        "Sa signature pédagogique ? Les paraboles — des micro-histoires explosives à chute inattendue ! Dans le Bon Samaritain, le prêtre et le notable pieux passent leur chemin devant un blessé, et c'est l'étranger hérétique méprisé (le Samaritain) qui le sauve ! Dans le Fils Prodigue, le père court embrasser le fils qui a claqué tout son héritage, rendant fou de jalousie le frère modèle !",
+        "À Jérusalem pour la Pâque (vers l'an 30 ou 33), son coup d'éclat contre les changeurs et marchands du Temple déclenche son arrestation par les autorités qui redoutent une émeute."
+      ],
+      "key_ideas": [
+        { "title": "L'inversion des valeurs", "desc": "Les Béatitudes (« Heureux les doux, les artisans de paix ») renversent l'idéal guerrier gréco-romain (ce que Nietzsche analysera avec fascination et colère !)." },
+        { "title": "Les 4 Évangiles : 4 portraits", "desc": "Marc (le plus ancien, v. 70, nerveux), Matthieu (juif pédagogue), Luc (médecin conteur des pauvres), Jean (v. 95, mystique et philosophique)." },
+        { "title": "Langue parlée : l'Araméen", "desc": "Les Évangiles sont écrits en grec, mais Jésus parlait araméen (d'où les quelques mots gardés tels quels : Abba, Talitha koum, Eloï…)." }
+      ],
+      "juicy_facts": [
+        "L'an 1 de notre calendrier est décalé par erreur ! Un moine du VIe siècle (Denys le Petit) s'est trompé de quelques années dans son calcul : le roi Hérode le Grand étant mort en -4, Jésus est historiquement né vers 6 à 4 AVANT Jésus-Christ !",
+        "La célèbre scène de la femme adultère (« Que celui qui n'a jamais péché jette la première pierre ») n'apparaît pas dans les plus anciens manuscrits de l'Évangile de Jean : elle a été insérée plus tard à partir d'une tradition orale très populaire !"
+      ],
+      "sample_questions": [
+        "Pourquoi Jésus est-il historiquement né vers 4 ou 6 ans AVANT Jésus-Christ ?",
+        "Quelles sont les grandes différences entre les 4 Évangiles (Marc, Matthieu, Luc, Jean) ?",
+        "Explique-moi le côté subversif des paraboles du Bon Samaritain et du Fils Prodigue"
+      ]
+    },
+    {
+      "id": "douze-apotres-judas",
+      "section_id": "nouveau",
+      "monogram": "XII",
+      "icon": "⛵",
+      "book_ref": "Évangiles · Actes",
+      "actors": "Pierre · Jean · Thomas · Matthieu · Judas Iscariote",
+      "name": "Les 12 Apôtres & l'Énigme de Judas",
+      "tagline": "Un casting improbable de pêcheurs bagarreurs, d'un percepteur d'impôts collabo, d'un militant radical… et du traître le plus célèbre de l'histoire !",
+      "quote": "« Si je ne mets mon doigt dans la trace des clous, je ne croirai pas ! » — Thomas",
+      "story_paragraphs": [
+        "Oubliez l'image de 12 anges parfaits : les Douze choisis par Jésus formaient une équipe explosive qui passait son temps à ne rien comprendre aux paraboles et à se disputer pour savoir qui serait le chef ! On y trouvait côte à côte Matthieu (collecteur d'impôts haï qui travaillait pour Rome) ET Simon le Zélote (militant anti-romain !), ainsi que Jacques et Jean surnommés « les Fils du Tonnerre » tant ils avaient mauvais caractère !",
+        "Thomas (« le Jumeau ») est devenu le patron universel des sceptiques honnêtes pour avoir réclamé des preuves concrètes — et la tradition raconte qu'il serait parti évangéliser jusqu'en Inde du Sud (Kerala, où les « Chrétiens de Saint-Thomas » existent depuis presque 2 000 ans !).",
+        "Et puis il y a Judas Iscariote, le trésorier du groupe qui livre Jésus pour 30 pièces d'argent avec un baiser. Pourquoi a-t-il fait ça ? Cupide ? Déçu que Jésus refuse une révolte armée contre Rome ? Ou instrument nécessaire du destin (comme le suggère l'Évangile apocryphe de Judas retrouvé en Égypte) ?"
+      ],
+      "key_ideas": [
+        { "title": "12 = les 12 Tribus", "desc": "Le chiffre 12 symbolise la reconstitution symbolique du peuple d'Israël entier." },
+        { "title": "Thomas jusqu'en Inde", "desc": "L'Inde (Kerala & Chennai) abrite l'une des plus anciennes communautés chrétiennes du monde, liée à saint Thomas !" },
+        { "title": "L'énigme de Judas", "desc": "De Dante (qui le place dans la gueule de Lucifer) jusqu'à Borges et l'Évangile de Judas (2006), c'est le personnage le plus débattu du Nouveau Testament." }
+      ],
+      "juicy_facts": [
+        "Deux versions très différentes de la mort de Judas existent dans la Bible elle-même : pendaison dans Matthieu 27, chute mortelle dans un champ dans les Actes des Apôtres 1 !",
+        "Sur le célèbre tableau « La Cène » de Léonard de Vinci à Milan, chacun des 12 apôtres exprime une réaction différente à la phrase « L'un de vous va me trahir » — et Judas renverse la salière (origine de la superstition du sel renversé !)."
+      ],
+      "sample_questions": [
+        "Pourquoi existe-t-il deux récits différents de la mort de Judas dans le Nouveau Testament ?",
+        "C'est vrai que saint Thomas est allé en Inde (Kerala) au Ier siècle ?",
+        "Qui était vraiment chacun des 12 apôtres (métiers, caractères et destins) ?"
+      ]
+    },
+    {
+      "id": "marie-lazare",
+      "section_id": "nouveau",
+      "monogram": "M",
+      "icon": "💙",
+      "book_ref": "Luc · Jean · Tradition d'Europe",
+      "actors": "Marie de Nazareth · Joseph · Marthe & Marie · Lazare",
+      "name": "Marie de Nazareth, Joseph & les Amis de Béthanie",
+      "tagline": "Discrète dans les Évangiles (elle parle à peine 4 fois !), Marie est pourtant devenue la figure la plus peinte et célébrée d'Europe",
+      "quote": "« Mon âme exalte le Seigneur… il a renversé les puissants de leurs trônes. » (Le Magnificat)",
+      "story_paragraphs": [
+        "Fait surprenant quand on ouvre vraiment les Évangiles : Marie de Nazareth parle très peu (quatre fois en tout !). Son seul grand texte, le « Magnificat » (Luc 1), est d'ailleurs un chant étonnamment social et révolutionnaire : « Il disperse les superbes, il renverse les puissants de leurs trônes et élève les humbles ! »",
+        "C'est surtout au fil des siècles — notamment au Concile d'Éphèse (431, dans l'ancienne ville du grand temple de la déesse Artémis !) puis au XIIe siècle avec les grandes cathédrales « Notre-Dame » de France — que Marie devient la figure maternelle centrale de l'art, de la poésie et des sanctuaires européens (Chartres, Paris, Lourdes, Fatima, Vierges Noires).",
+        "À côté d'elle, l'Évangile de Jean fait vivre les trois amis intimes de Jésus à Béthanie : Marthe (la pragmatique qui s'active en cuisine), sa sœur Marie (qui préfère discuter philosophie aux pieds de Jésus) et leur frère Lazare, ressuscité après quatre jours au tombeau."
+      ],
+      "key_ideas": [
+        { "title": "Les Cathédrales « Notre-Dame »", "desc": "Paris, Chartres, Reims, Amiens, Strasbourg : le Moyen Âge français voue un amour poétique immense à Marie (héritier aussi de l'amour courtois !)." },
+        { "title": "Marie dans le Coran", "desc": "Marie (Maryam) est la SEULE femme nommée par son prénom dans le Coran — qui lui consacre toute une sourate (Sourate 19) et la cite plus souvent que dans le Nouveau Testament !" },
+        { "title": "Marthe vs Marie", "desc": "L'archétype célèbre en Europe de la vie active (Marthe) face à la vie contemplative (Marie)." }
+      ],
+      "juicy_facts": [
+        "L'histoire des parents de Marie (Anne et Joachim) et son enfance au Temple ne viennent PAS de la Bible officielle… mais d'un texte apocryphe du IIe siècle (le Protévangile de Jacques) !",
+        "Les célèbres « Vierges Noires » de France (Rocamadour, Le Puy-en-Velay, Marseille) fascinent encore : bois noirci par les cierges, écho aux déesses-mères antiques (Isis/Cybèle) ou citation du Cantique des Cantiques (« Je suis noire mais belle »)."
+      ],
+      "sample_questions": [
+        "Pourquoi y a-t-il tant de « Vierges Noires » dans les sanctuaires anciens de France ?",
+        "Pourquoi Marie est-elle la seule femme nommée dans le Coran (Sourate 19) ?",
+        "Que disent les Évangiles officiels sur Marie vs ce qui vient des textes apocryphes ?"
+      ]
+    },
+    {
+      "id": "ponce-pilate",
+      "section_id": "nouveau",
+      "monogram": "SP",
+      "icon": "🧼",
+      "book_ref": "Évangiles · Tacite · Philon",
+      "actors": "Ponce Pilate · Caïphe · Barabbas",
+      "name": "Ponce Pilate & le Procès de Jérusalem",
+      "tagline": "Le gouverneur romain pragmatique qui pose la question la plus philosophique des Évangiles — et s'en lave les mains !",
+      "quote": "« Qu'est-ce que la vérité ? » — Ponce Pilate",
+      "story_paragraphs": [
+        "Ponce Pilate (préfet romain de Judée de 26 à 36 apr. J.-C.) est l'un des personnages les plus fascinants du Nouveau Testament : dans les sources romaines et juives extérieures (Philon d'Alexandrie, Flavius Josèphe), c'était un administrateur brutal, inflexible et habitué aux répressions sanglantes — finalement rappelé à Rome en 36 pour excès de violence !",
+        "Dans l'Évangile de Jean, son tête-à-tête avec Jésus est d'une tension dramatique incroyable : quand Jésus dit être venu « rendre témoignage à la vérité », le fonctionnaire romain blasé laisse tomber le mot le plus cynique et moderne du livre : « Qu'est-ce que la vérité ? » puis s'en lave les mains devant la foule pour éviter une émeute politique face à l'empereur Tibère !",
+        "Son inscription sur la croix (« INRI » — Jésus de Nazareth, Roi des Juifs) prouve que pour Rome, l'exécution par crucifixion était avant tout une condamnation politique pour sédition."
+      ],
+      "key_ideas": [
+        { "title": "La Pierre de Pilate (1961)", "desc": "En 1961 à Césarée Maritime (Israël), les archéologues ont déterré une vraie dalle romaine gravée du nom « Pontius Pilatus, Praefectus Iudaeae » !" },
+        { "title": "Se laver les mains", "desc": "Expression universelle née directement de Matthieu 27,24 pour désigner celui qui fuit ses responsabilités." },
+        { "title": "Un saint en Éthiopie ?!", "desc": "Incroyable mais vrai : dans la tradition copte et éthiopienne, des légendes tardives ont imaginé que Pilate s'était converti — et l'Église d'Éthiopie le vénère comme un saint le 25 juin !" }
+      ],
+      "juicy_facts": [
+        "Le romancier russe Mikhaïl Boulgakov a fait du face-à-face entre Pilate et Jésus le cœur incandescent de son chef-d'œuvre « Le Maître et Marguerite » !",
+        "Une vieille légende suisse prétend que le corps de Pilate aurait été jeté dans un lac près de Lucerne… donnant son nom au célèbre Mont Pilatus en Suisse !"
+      ],
+      "sample_questions": [
+        "Qui était le vrai Ponce Pilate selon les historiens romains (et la pierre découverte en 1961) ?",
+        "C'est vrai que Ponce Pilate est considéré comme un saint en Éthiopie ?",
+        "Comment le procès de Jésus est-il vu par les historiens du droit romain ?"
+      ]
+    },
+    {
+      "id": "actes-paul",
+      "section_id": "nouveau",
+      "monogram": "⛵",
+      "icon": "🏛",
+      "book_ref": "Actes des Apôtres · Épîtres",
+      "actors": "Paul de Tarse · Barnabé · Luc · Étienne · Lydie",
+      "name": "Les Actes des Apôtres : de Jérusalem à Athènes & Rome",
+      "tagline": "La Pentecôte, des naufrages à Malte, un discours devant les stoïciens d'Athènes : le road-movie qui fait entrer le christianisme en Europe !",
+      "quote": "« Athéniens, j'ai vu chez vous un autel portant l'inscription : AU DIEU INCONNU… »",
+      "story_paragraphs": [
+        "Écrit par l'auteur de l'Évangile de Luc, le livre des Actes des Apôtres se lit comme un vrai roman d'aventures méditerranéen ! Tout démarre à la Pentecôte (les langues de feu qui font parler toutes les langues — exact inverse de la Tour de Babel !), suivi de la vie communautaire radicale des premiers chrétiens qui mettaient tous leurs biens en commun.",
+        "Puis la caméra suit l'infatigable Paul de Tarse sur plus de 15 000 kilomètres en bateau et à pied : émeutes à Éphèse (les vendeurs de statuettes d'Artémis craignent pour leur business !), évasions de prison, naufrage spectaculaire sur l'île de Malte (où une vipère le mord sans effet !).",
+        "Moment culturel sommet (Actes 17) : Paul débarque à Athènes et débat directement sur la colline de l'Aréopage face aux philosophes Épicuriens et Stoïciens ! En citant même un poète grec antique, il tente la toute première passerelle entre la Bible et la philosophie grecque."
+      ],
+      "key_ideas": [
+        { "title": "Pentecôte = Anti-Babel", "desc": "À Babel les langues divisent l'humanité ; à la Pentecôte, chacun se comprend dans sa propre langue." },
+        { "title": "Rencontre Bible & Philosophie", "desc": "Le discours de Paul à Athènes devant stoïciens et épicuriens inaugure 2 000 ans de dialogue entre Athènes et Jérusalem." },
+        { "title": "Lydie, 1re chrétienne d'Europe", "desc": "La toute première convertie sur le sol européen est une riche entrepreneuse marchande de pourpre à Philippes (Grèce) : Lydie !" }
+      ],
+      "juicy_facts": [
+        "Dans Actes 20, Paul fait un sermon tellement long jusqu'à minuit qu'un jeune homme (Eutyche) s'endort sur le rebord de la fenêtre du 3e étage… et tombe dans le vide (avant d'être relevé sain et sauf) !",
+        "Les lettres de Paul (vers l'an 50–60) sont en réalité PLUS ANCIENNES que les 4 Évangiles (écrits entre 70 et 100) !"
+      ],
+      "sample_questions": [
+        "Raconte-moi le face-à-face fascinant entre saint Paul et les philosophes stoïciens et épicuriens à Athènes",
+        "Pourquoi les lettres de Paul sont-elles plus anciennes que les 4 Évangiles ?",
+        "Qui était Lydie, la toute première chrétienne d'Europe dans les Actes des Apôtres ?"
+      ]
+    },
+    {
+      "id": "apocalypse-jean",
+      "section_id": "nouveau",
+      "monogram": "666",
+      "icon": "🐉",
+      "book_ref": "Apocalypse (Révélation) · Patmos",
+      "actors": "Jean de Patmos · Les 4 Cavaliers · La Bête · Babylone",
+      "name": "L'Apocalypse de Jean : 666, 4 Cavaliers & Vrai Code Secret !",
+      "tagline": "Non, « Apocalypse » ne veut PAS dire fin du monde : c'est un thriller politique codé contre l'Empire romain et l'empereur Néron !",
+      "quote": "« Que celui qui a de l'intelligence calcule le chiffre de la Bête : c'est un chiffre d'homme, et ce chiffre est 666. »",
+      "story_paragraphs": [
+        "C'est le livre le plus mal compris — et le plus psychédélique ! — de toute la Bible. D'abord, en grec, « Apokalypsis » ne veut PAS dire catastrophe : cela signifie « Dévoilement / Révélation » (lever le voile sur ce qui se passe vraiment derrière les apparences !).",
+        "Écrit vers l'an 95 sur la petite île grecque de Patmos par un visionnaire nommé Jean, sous la persécution de l'empereur Domitien, le texte utilise des codes secrets transparents pour ses lecteurs de l'époque (et opaques pour la police romaine !) : la « Grande Prostituée de Babylone assise sur 7 collines » = ROME ! Et le fameux chiffre de la Bête, 666 (ou 616 dans certains très vieux manuscrits !) = la somme numérique des lettres hébraïques de « QSR NRWN »… CÉSAR NÉRON !",
+        "Les 4 Cavaliers (Conquête, Guerre, Famine, Mort), les 7 Sceaux, les 7 Trompettes, le Dragon à 7 têtes et la bataille d'Armageddon (la colline de Megiddo en Israël) culminent finalement non sur la destruction, mais sur une ville lumineuse sans temple ni nuit : la Nouvelle Jérusalem."
+      ],
+      "key_ideas": [
+        { "title": "666 = César Néron", "desc": "En guématrie hébraïque (chaque lettre vaut un chiffre), « Neron Qesar » donne exactement 666 (et la variante latine « Nero » donne 616 — retrouvée sur un papyrus antique !)." },
+        { "title": "Un livre qui a failli être exclu !", "desc": "Pendant trois siècles, les Églises d'Orient se méfiaient de l'Apocalypse, qu'elles trouvaient trop bizarre ; Luther lui-même ne l'aimait pas !" },
+        { "title": "Influence folle sur l'art", "desc": "De la Tapisserie d'Angers (100 mètres de long !) à Dürer, Bosch, Ingmar Bergman (Le Septième Sceau) et le rock/cinéma moderne." }
+      ],
+      "juicy_facts": [
+        "La gigantesque « Tapisserie de l'Apocalypse » au château d'Angers (France, XIVe s. — 104 mètres de long !) est la plus grande bande dessinée médiévale du monde !",
+        "Le mot « Armageddon » vient simplement de l'hébreu Har Megiddo (« la colline de Megiddo »), un carrefour stratégique du nord d'Israël où se sont livrées des dizaines de batailles antiques !",
+        "Un papyrus du IIIe siècle retrouvé à Oxyrhynque (Égypte) donne le chiffre 616 au lieu de 666 — ce qui confirme de façon éclatante le codage sur Néron !"
+      ],
+      "sample_questions": [
+        "Explique-moi exactement comment le calcul hébreu donne 666 (et 616) pour l'empereur Néron",
+        "Que représentent vraiment les 4 Cavaliers de l'Apocalypse et la « Bête » ?",
+        "Pourquoi l'Apocalypse a-t-elle failli ne jamais être intégrée dans le Nouveau Testament ?"
+      ]
+    },
+    {
+      "id": "cantique-ecclesiaste",
+      "section_id": "ancien",
+      "monogram": "🌹",
+      "icon": "⏳",
+      "book_ref": "Cantique des Cantiques · Qohélet",
+      "actors": "Les deux Amants · Qohélet (l'Ecclésiaste)",
+      "name": "Les 2 Livres les Plus Insolites : Cantique des Cantiques & Ecclésiaste",
+      "tagline": "Un poème d'amour sensuel qui ne parle même pas de Dieu… suivi d'un sage désabusé qui dit « Tout est vanité, profite de la vie ! »",
+      "quote": "« Vanité des vanités, tout est vanité — il y a un temps pour tout sous le soleil. »",
+      "story_paragraphs": [
+        "Si vous croyez que la Bible est uniquement un livre austère de règles morales, ouvrez ces deux bijoux incroyables ! Le Cantique des Cantiques est un chant d'amour passionné et sensuel entre deux jeunes amants qui célèbrent leurs corps, leurs baisers, les grenades et les vignes en fleurs — sans mentionner Dieu une seule fois ! (Les rabbins et les moines médiévaux l'ont gardé en le lisant comme une allégorie de l'amour mystique !)",
+        "Juste à côté se trouve l'Ecclésiaste (Qohélet), écrit par un philosophe juif lucide qui ressemble furieusement à Épicure, Montaigne ou Camus ! Il observe que riches et pauvres, sages et fous finissent tous poussière : « Vanité des vanités » (en hébreu hevel = buée, souffle éphémère !).",
+        "Sa conclusion ? Loin du désespoir, un carpe diem radieux : « Va, mange ton pain avec joie, bois ton vin d'un cœur heureux et jouis de la vie avec celle que tu aimes ! »"
+      ],
+      "key_ideas": [
+        { "title": "Hevel = Buée éphémère", "desc": "« Vanité » ne veut pas dire orgueil, mais « souffle fragile, vapeur qui passe » — un appel à savourer l'instant." },
+        { "title": "« Un temps pour tout »", "desc": "Le poème culte de Qohélet 3 (un temps pour naître, mourir, pleurer, danser…) est devenu un tube rock planétaire (Turn! Turn! Turn! des Byrds en 1965 !)." },
+        { "title": "Poésie érotique sacrée", "desc": "Le rabbin Akiva (IIe s.) défendait le Cantique des Cantiques en disant : « Tous les livres sont saints, mais le Cantique est le Saint des Saints ! »" }
+      ],
+      "juicy_facts": [
+        "L'Ecclésiaste a failli être censuré par des rabbins inquiets de son scepticisme si libre… avant d'être sauvé parce qu'on l'attribuait au roi Salomon !",
+        "Les célèbres expressions « Rien de nouveau sous le soleil » et « Courir après le vent » viennent mot pour mot de l'Ecclésiaste !"
+      ],
+      "sample_questions": [
+        "Comment un poème d'amour aussi sensuel que le Cantique des Cantiques est-il entré dans la Bible ?",
+        "Pourquoi l'Ecclésiaste (Qohélet) fait-il autant penser aux philosophes grecs comme Épicure ou à Camus ?",
+        "Que veut vraiment dire le mot hébreu « hevel » traduit par « vanité » ?"
+      ]
+    },
+    {
+      "id": "fabrication-bible",
+      "section_id": "nouveau",
+      "monogram": "📚",
+      "icon": "🖋",
+      "book_ref": "Histoire du Canon (Xe s. av. – XVIe s.)",
+      "actors": "Scribes · Septante · Saint Jérôme · Conciles · Gutenberg",
+      "name": "Comment la Bible a Vraiment été Écrite, Traduite & Triée",
+      "tagline": "Pas un livre tombé du ciel en un bloc, mais une bibliothèque de 66 à 81 livres écrits sur 1 000 ans en 3 langues !",
+      "quote": "« Ta biblia » — en grec, le mot « Bible » est un pluriel : « les petits livres » !",
+      "story_paragraphs": [
+        "C'est la clé de lecture qui éclaire tout le reste : la Bible n'est pas UN livre écrit par un auteur unique, mais une bibliothèque entière (ta biblia = « les livres ») composée sur près de mille ans, en trois langues (hébreu, un peu d'araméen, et grec pour le Nouveau Testament), par des poètes, des chroniqueurs, des prêtres, des prophètes rebelles et des apôtres !",
+        "Comment a-t-on choisi quels livres garder (« le Canon ») et lesquels écarter (« les Apocryphes ») ? Très progressivement, entre le IIe et le IVe siècle (notamment la célèbre liste de l'évêque Athanase d'Alexandrie en 367, puis les conciles d'Hippone et de Carthage en 393–397) — et jamais avec un consensus unique : 66 livres chez les Protestants, 73 chez les Catholiques, 76+ chez les Orthodoxes, 81 en Éthiopie !",
+        "Autour de l'an 400, saint Jérôme s'installe dans une grotte à Bethléem pour traduire toute la Bible en latin (la Vulgate), qui régnera mille ans en Europe jusqu'à ce que Gutenberg l'imprime en 1455 et que Luther la traduise en allemand !"
+      ],
+      "key_ideas": [
+        { "title": "66 vs 73 vs 81 livres", "desc": "Pourquoi ces écarts ? Les Catholiques gardent 7 livres grecs de la Septante (Judith, Tobie, Sagesse, Maccabées…) retirés par Luther au XVIe siècle." },
+        { "title": "Les chapitres & versets sont tardifs !", "desc": "Les manuscrits anciens n'avaient ni chapitres ni versets : les chapitres ont été inventés en 1205 à Paris par Étienne Langton, et les versets en 1551 par l'imprimeur Robert Estienne… en voyage à cheval entre Paris et Lyon !" },
+        { "title": "La Septante d'Alexandrie", "desc": "Selon la légende, 72 savants juifs enfermés séparément en Égypte (IIIe s. av. J.-C.) auraient produit 72 traductions grecques identiques au mot près !" }
+      ],
+      "juicy_facts": [
+        "La Bible de Gutenberg (1455) fut le tout premier livre imprimé en série en Europe — il en reste 49 exemplaires dans le monde (dont un à la BnF à Paris), valant chacun des dizaines de millions !",
+        "Saint Jérôme (le traducteur de la Bible en latin) avait si mauvais caractère et une plume si féroce qu'il se disputait par courrier avec saint Augustin… et est pourtant toujours représenté avec un lion apprivoisé à ses pieds !"
+      ],
+      "sample_questions": [
+        "Pourquoi la Bible catholique a-t-elle 73 livres, la protestante 66 et l'éthiopienne 81 ?",
+        "Comment l'évêque Athanase (367) et les conciles ont-ils choisi quels évangiles garder ou rejeter ?",
+        "Est-ce vrai que les versets numérotés de la Bible ont été inventés en 1551 sur un trajet Paris–Lyon ?"
+      ]
+    }
+  ],
+  "apocrypha_expanded": [
+    {
+      "id": "enoch",
+      "monogram": "🪽",
+      "icon": "🪽",
+      "color": "#a78bfa",
+      "date": "IIIe – Ier siècle av. J.-C.",
+      "status": "Canonique en Éthiopie · Écarté en Europe",
+      "title": "Le Livre d'Énoch (1 Énoch)",
+      "subtitle": "Les 200 Anges Veilleurs, les Géants Nephilim & les Voyages Célestes",
+      "tagline": "Un récit cosmique hallucinant attribué à l'arrière-grand-père de Noé : anges rebelles, savoirs interdits et géants dévorant la Terre !",
+      "story_paragraphs": [
+        "Le Livre d'Énoch développe en 108 chapitres flamboyants ce que la Genèse n'évoque qu'en 4 versets mystérieux (Genèse 6,1-4) ! 200 anges appelés « les Veilleurs », menés par Semjaza et Azazel, descendent sur le mont Hermon, s'unissent aux femmes humaines et leur enseignent des secrets interdits : forger des épées, la métallurgie, l'astrologie, la magie… et même le maquillage !",
+        "De leurs unions naissent des géants monstrueux (les Nephilim) qui ravagent la Terre, déclenchant l'intervention des archanges Michel, Gabriel, Raphaël et Uriel (qui enchaînent Azazel sous les pierres du désert) puis le Déluge !",
+        "Énoch lui-même est emmené dans un voyage vertigineux à travers les cieux, les entrepôts des vents, des étoiles et de la neige — et prophétise le Jugement final. Fait stupéfiant : le Nouveau Testament (Épître de Jude, v. 14) cite Énoch mot pour mot comme un vrai prophète !"
+      ],
+      "compare_official": "La Genèse mentionne les « fils de Dieu » et géants en 4 lignes cryptiques ; aucun nom d'ange rebelle.",
+      "compare_apocrypha": "Énoch nomme les chefs des anges rebelles, raconte la chute originelle dans le ciel et invente presque toute la démonologie et l'angélologie occidentales !",
+      "juicy_facts": [
+        "Disparu en Europe pendant 1 300 ans, il n'a été redécouvert qu'en 1773 par l'explorateur écossais James Bruce en Éthiopie, où l'Église ne l'avait jamais retiré de sa Bible !",
+        "Les découvertes de Qumrân (1947) ont mis au jour 11 manuscrits araméens d'Énoch : preuve qu'il était ultra-populaire au temps de Jésus !",
+        "Dans votre bibliothèque, Helena Blavatsky a consacré tout un essai (« Blavatsky on the Book of Enoch ») à ce texte."
+      ],
+      "sample_questions": [
+        "Que racontent exactement les 5 parties du Livre d'Énoch (Veilleurs, Paraboles, Astronomie…) ?",
+        "Pourquoi l'Épître de Jude dans le Nouveau Testament cite-t-elle Énoch alors que l'Église l'a ensuite écarté ?",
+        "Qui sont Azazel, Semjaza et les Nephilim dans le Livre d'Énoch ?"
+      ]
+    },
+    {
+      "id": "thomas",
+      "monogram": "📜",
+      "icon": "📜",
+      "color": "#2dd4bf",
+      "date": "Ier – IIe siècle (retrouvé en 1945)",
+      "status": "Apocryphe · Nag Hammadi (Égypte)",
+      "title": "L'Évangile de Thomas",
+      "subtitle": "114 paroles secrètes — zéro miracle, zéro crucifixion !",
+      "tagline": "Un Jésus maître de sagesse quasi zen : « Fends le bois, je suis là ; soulève la pierre et tu m'y trouveras ! »",
+      "story_paragraphs": [
+        "Découvert en décembre 1945 dans une jarre scellée en Haute-Égypte (Nag Hammadi), l'Évangile selon Thomas est le texte apocryphe qui a le plus électrisé les chercheurs modernes : aucun récit de naissance, aucun miracle, aucune Passion ni résurrection — juste une liste brute de 114 paroles (« logia ») commençant toutes par « Jésus a dit :… » !",
+        "Environ la moitié de ces paroles ressemblent à celles des Évangiles officiels (parfois dans une forme encore plus ancienne !), tandis que l'autre moitié dévoile une spiritualité intérieure stupéfiante : « Le Royaume du Père est répandu sur la terre et les hommes ne le voient pas », « Si vous faites naître ce qui est en vous, cela vous sauvera ».",
+        "Il a été écarté parce que l'Église naissante voulait un christianisme centré sur le salut historique (Croix & Résurrection) et communautaire, plutôt que sur l'éveil mystique individuel proche des courants gnostiques."
+      ],
+      "compare_official": "Les 4 Évangiles racontent la vie, la croix, la résurrection et fondent l'Église.",
+      "compare_apocrypha": "Thomas propose une sagesse directe d'éveil intérieur (« deviens passant »), sans hiérarchie ni dogme.",
+      "juicy_facts": [
+        "Le paysan égyptien Mohamed Ali al-Samman a trouvé la jarre en creusant pour de l'engrais : sa mère a brûlé plusieurs feuillets antiques de 1 600 ans dans son four à pain avant qu'on ne réalise leur valeur inestimable !",
+        "Le tout dernier verset (Logion 114), très étrange, fait dire à Pierre que Marie devrait partir, et Jésus la défend avec une métaphore symbolique complexe sur le masculin et le féminin.",
+        "De nombreux historiens pensent que certaines paroles de Thomas pourraient remonter aussi haut que l'an 50–70 !"
+      ],
+      "sample_questions": [
+        "Quelles sont les 5 plus belles paroles (logia) de l'Évangile de Thomas ?",
+        "Comment s'est déroulée la découverte rocambolesque des jarres de Nag Hammadi en 1945 ?",
+        "Pourquoi l'Évangile de Thomas ressemble-t-il autant à une sagesse philosophique ou zen ?"
+      ]
+    },
+    {
+      "id": "judas",
+      "monogram": "💋",
+      "icon": "🌒",
+      "color": "#f472b6",
+      "date": "IIe siècle (publié en 2006 !)",
+      "status": "Apocryphe gnostique · Codex Tchacos",
+      "title": "L'Évangile de Judas",
+      "subtitle": "Et si le « traître » était le seul disciple à avoir compris le plan secret ?",
+      "tagline": "Un vieux codex copte pillé en Égypte, gelé dans un congélateur bancaire pendant 16 ans… qui retourne l'histoire de Judas !",
+      "story_paragraphs": [
+        "On connaissait son existence uniquement parce que saint Irénée de Lyon le dénonçait avec horreur dès l'an 180 ! Puis en 1978, des pilleurs d'antiquités trouvent un manuscrit copte en Égypte : après 25 ans de trafic, de valises et même un séjour dans un coffre humide à New York (qui a abîmé les pages en confetti !), National Geographic publie sa traduction mondiale en 2006.",
+        "Le scénario est dingue : dans cet évangile gnostique séthien, les autres apôtres ne comprennent rien et adorent un faux dieu créateur inférieur. Seul Judas comprend d'où vient vraiment Jésus, qui lui confie en privé les secrets du cosmos et lui demande de « livrer l'enveloppe charnelle » pour libérer son esprit !",
+        "Attention à la nuance des chercheurs : après l'enthousiasme de 2006, d'autres spécialistes ont montré que le texte appelle quand même Judas le « 13e démon » — un personnage tragique plutôt qu'un simple héros lumineux."
+      ],
+      "compare_official": "Judas trahit Jésus par cupidité ou aveuglement (30 pièces d'argent).",
+      "compare_apocrypha": "Jésus prend Judas à part pour lui révéler des secrets cosmiques et lui confier le rôle tragique qui déclenche sa libération.",
+      "juicy_facts": [
+        "Un marchand d'antiquités peu scrupuleux a laissé le manuscrit unique vieux de 1 700 ans moisir dans un coffre à Long Island puis l'a mis dans un congélateur — obligeant les restaurateurs suisses à recoller plus de 1 000 fragments comme un puzzle géant !",
+        "La datation au carbone 14 a confirmé que le papyrus date bien du IIIe–IVe siècle."
+      ],
+      "sample_questions": [
+        "Que dit vraiment l'Évangile de Judas publié en 2006 — héros ou figure tragique ?",
+        "Raconte-moi le polar incroyable du trafic et de la restauration du Codex Tchacos",
+        "Qui étaient les Gnostiques « séthiens » qui ont rédigé cet évangile ?"
+      ]
+    },
+    {
+      "id": "evangile-marie",
+      "monogram": "🌹",
+      "icon": "👑",
+      "color": "#fb923c",
+      "date": "IIe siècle (Codex de Berlin)",
+      "status": "Apocryphe · Redécouvert en 1896",
+      "title": "L'Évangile de Marie (Madeleine)",
+      "subtitle": "La jalousie de Pierre face à la disciple la plus avancée !",
+      "tagline": "Un texte fascinant où Marie console les apôtres terrorisés et provoque la colère de Pierre : « A-t-il vraiment parlé en secret à une femme plutôt qu'à nous ? »",
+      "story_paragraphs": [
+        "Acheté au Caire en 1896 par un érudit allemand (et publié seulement en 1955 après deux guerres mondiales !), l'Évangile selon Marie est hélas incomplet (il manque les pages 1 à 6 et 11 à 14), mais ce qui reste est une pépite absolue !",
+        "Après le départ de Jésus, les apôtres hommes pleurent de peur. Marie Madeleine se lève, leur redonne courage et leur transmet une vision profonde que Jésus lui a confiée sur l'ascension de l'âme au-delà des 4 puissances négatives (Ténèbres, Désir, Ignorance, Colère).",
+        "André et Pierre explosent de jalousie : « Est-ce qu'il aurait vraiment parlé en secret à une femme plutôt qu'à nous ? Devons-nous tous l'écouter ? » Lévi prend alors la défense de Marie en recadrant Pierre : « Pierre, tu as toujours été colérique ! Si le Sauveur l'a jugée digne, qui es-tu pour la rejeter ? »"
+      ],
+      "compare_official": "Marie Madeleine annonce la Résurrection mais s'efface ensuite derrière l'autorité des 12 apôtres masculins.",
+      "compare_apocrypha": "Preuve directe d'un grand débat aux IIe–IIIe siècles sur l'autorité spirituelle des femmes dans le christianisme primitif !",
+      "juicy_facts": [
+        "Le texte reflète la vraie lutte historique entre deux visions du premier christianisme : une Église hiérarchique masculine (représentée par Pierre) face à des communautés mystiques où des femmes enseignaient (représentées par Marie) !",
+        "Dans un passage célèbre, Jésus explique qu'il n'existe pas de « péché » comme chose matérielle, mais seulement un déséquilibre quand l'âme oublie sa vraie nature."
+      ],
+      "sample_questions": [
+        "Raconte-moi la dispute entre Pierre et Marie Madeleine dans l'Évangile de Marie",
+        "Que révèle l'Évangile de Marie sur la place des femmes dans les tout premiers siècles chrétiens ?",
+        "Pourquoi manque-t-il la moitié des pages de l'Évangile de Marie ?"
+      ]
+    },
+    {
+      "id": "evangiles-enfance",
+      "monogram": "🐂",
+      "icon": "⭐",
+      "book_ref": "IIe siècle",
+      "color": "#d99b43",
+      "date": "IIe siècle",
+      "status": "Apocryphes ultra-populaires (crèches de Noël !)",
+      "title": "Les Évangiles de l'Enfance (Jacques & Pseudo-Thomas)",
+      "subtitle": "C'est de LÀ que viennent le bœuf, l'âne, la grotte de Noël… et un petit Jésus un peu turbulent !",
+      "tagline": "Deux best-sellers médiévaux écartés de la Bible… mais qui ont pourtant inventé presque tout notre décor de Noël !",
+      "story_paragraphs": [
+        "Test surprise : essayez de trouver le bœuf, l'âne, la grotte de Bethléem ou les noms des parents de Marie (Anne & Joachim) dans la Bible officielle — impossible, ils n'y sont PAS ! Tout cela vient d'un apocryphe du IIe siècle adoré au Moyen Âge : le Protévangile de Jacques (et l'Évangile du Pseudo-Matthieu) !",
+        "Encore plus fou : l'Évangile de l'Enfance selon Thomas (à ne pas confondre avec les 114 paroles !) imagine la jeunesse de Jésus entre 5 et 12 ans — comme un petit garçon doté de super-pouvoirs qu'il apprend doucement à maîtriser ! À 5 ans, il façonne 12 petits moineaux en argile un jour de sabbat, frappe dans ses mains et les oiseaux s'envolent vivants !",
+        "Mais au début du récit, quand un garnement le bouscule ou détruit ses flaques d'eau, le petit Jésus le fige sur place… jusqu'à ce que Joseph le gronde par l'oreille et qu'il apprenne à n'utiliser ses dons que pour guérir !"
+      ],
+      "compare_official": "Les 4 Évangiles ne racontent presque rien de l'enfance de Jésus entre sa naissance et ses 30 ans (sauf un épisode à 12 ans au Temple).",
+      "compare_apocrypha": "Les apocryphes de l'enfance comblent le silence avec des récits merveilleux — dont certains (les oiseaux d'argile !) se retrouvent même cités dans le Coran !"
+      ,
+      "juicy_facts": [
+        "L'épisode des oiseaux façonnés en argile qui prennent vie dans les mains de Jésus enfant se retrouve littéralement dans le Coran (Sourate 3, v. 49 et Sourate 5, v. 110) !",
+        "Même si Rome a écarté le Protévangile de Jacques du canon, l'Église a gardé les prénoms de sainte Anne et saint Joachim (les grands-parents de Jésus) qui ne viennent QUE de ce texte !"
+      ],
+      "sample_questions": [
+        "Quels éléments de nos crèches de Noël viennent des Évangiles apocryphes et non de la Bible ?",
+        "Raconte-moi les anecdotes les plus folles de l'Évangile de l'Enfance sur Jésus enfant",
+        "Pourquoi retrouve-t-on l'histoire des oiseaux d'argile dans le Coran ?"
+      ]
+    },
+    {
+      "id": "apocalypse-pierre",
+      "monogram": "🔥",
+      "icon": "🌋",
+      "color": "#ef4444",
+      "date": "v. 135 apr. J.-C.",
+      "status": "Failli entrer dans le Canon · Inspirateur de Dante !",
+      "title": "L'Apocalypse de Pierre : la Naissance Visuelle de l'Enfer",
+      "subtitle": "Un texte glaçant du IIe siècle qui a inventé l'Enfer « sur-mesure » bien avant Dante !",
+      "tagline": "Saviez-vous que la Bible officielle ne décrit presque pas les tortures de l'Enfer ? Tout l'imaginaire médiéval vient de cet apocryphe !",
+      "story_paragraphs": [
+        "Au IIe siècle, deux Apocalypses étaient en compétition pour entrer dans le Nouveau Testament : celle de Jean (qui a gagné !) et l'Apocalypse de Pierre (citée comme texte sacré dans le plus vieux catalogue chrétien, le Fragment de Muratori, vers l'an 180 !).",
+        "Pourquoi ce texte a-t-il marqué toute la culture européenne ? Parce qu'il est le TOUT PREMIER texte chrétien à faire une visite guidée détaillée du Paradis lumineux… et surtout de l'Enfer, avec des punitions sur-mesure inspirées des enfers grecs (Tartare) : les blasphémateurs pendus par la langue, les menteurs par les lèvres, les riches avares roulant sur des cailloux brûlants !",
+        "C'est cette vision (et son successeur l'Apocalypse de Paul) qui a directement inspiré la Divine Comédie de Dante Alighieri et les fresques terrifiantes de Jérôme Bosch et Michel-Ange !"
+      ],
+      "compare_official": "Les Évangiles évoquent seulement la « Géhenne » (une vallée d'ordures près de Jérusalem) en quelques images sobres.",
+      "compare_apocrypha": "L'Apocalypse de Pierre inaugure le grand « tourisme infernal » qui va nourrir mille ans d'art, de sermons et de littérature en Europe.",
+      "juicy_facts": [
+        "Fait stupéfiant : dans un fragment éthiopien de cette même Apocalypse de Pierre, on trouve une promesse secrète finale que Dieu finira par pardonner même aux damnés de l'Enfer à la prière des justes — une idée jugée trop indulgente par saint Augustin !",
+        "Retrouvé dans la tombe d'un moine en Égypte en 1886 (à Akhmîm), ce texte prouve à quel point les frontières du canon sont restées mouvantes pendant des siècles."
+      ],
+      "sample_questions": [
+        "Comment l'Apocalypse de Pierre a-t-elle inventé l'imagerie de l'Enfer reprise par Dante et Bosch ?",
+        "Que dit vraiment la Bible officielle sur l'Enfer (la Géhenne) par rapport aux apocryphes ?",
+        "Pourquoi l'Apocalypse de Jean a-t-elle été retenue plutôt que l'Apocalypse de Pierre ?"
+      ]
+    },
+    {
+      "id": "evangile-philippe",
+      "monogram": "🕯",
+      "icon": "💎",
+      "color": "#c084fc",
+      "date": "IIIe siècle (Nag Hammadi)",
+      "status": "Apocryphe gnostique · Cité par le Da Vinci Code",
+      "title": "L'Évangile de Philippe & le « Baiser » Gnostique",
+      "subtitle": "Le vrai texte derrière le buzz du Da Vinci Code — remis à l'endroit par les historiens !",
+      "tagline": "Non, ce n'est pas un scoop people sur un mariage secret, mais un traité mystique sur la « Chambre nuptiale » de l'âme !",
+      "story_paragraphs": [
+        "Rendu mondialement célèbre par le polar Da Vinci Code, l'Évangile de Philippe (retrouvé à Nag Hammadi en 1945) contient effectivement un passage très lacunaire où un mot manque sur le papyrus mangé par les vers : « La compagne [koinônos] du Sauveur est Marie Madeleine… Le Christ l'aimait plus que tous les disciples et l'embrassait souvent sur [trou dans le manuscrit !]. »",
+        "Ce que les vrais spécialistes expliquent en souriant : chez les gnostiques valentiniens qui ont écrit ce texte au IIIe siècle (et qui se méfiaient justement de la chair !), le « baiser » symbolisait la transmission du Souffle spirituel (la connaissance secrète transmise de maître à disciple), et la « Chambre nuptiale » désignait l'union intérieure de l'âme humaine avec son ange ou le Divin !",
+        "Par-delà le buzz romanesque, c'est un texte d'une beauté poétique folle : « La vérité n'est pas venue nue dans le monde, mais elle est venue en symboles et en images. »"
+      ],
+      "compare_official": "Aucune mention d'une relation privilégiée ou d'un enseignement secret à part.",
+      "compare_apocrypha": "Une méditation symbolique sur les sacrements (baptême, onction, chambre nuptiale) et la réunion intérieure du masculin et du féminin.",
+      "juicy_facts": [
+        "L'endroit exact où Jésus embrassait Marie dans le manuscrit copte est littéralement un TROU physique dans le papyrus — les traducteurs ont restitué « sur la bouche » par déduction grammaticale !",
+        "La citation la plus profonde de l'Évangile de Philippe reste un bijou de philosophie : « Les noms que l'on donne aux choses de ce monde comportent une grande erreur : ils détournent le cœur du réel vers l'illusoire. »"
+      ],
+      "sample_questions": [
+        "Que signifie vraiment le passage célèbre sur Jésus et Marie Madeleine dans l'Évangile de Philippe ?",
+        "C'était quoi le sacrement mystérieux de la « Chambre nuptiale » chez les gnostiques ?",
+        "Quelle part de vrai et de fiction y a-t-il dans le Da Vinci Code par rapport aux vrais manuscrits de Nag Hammadi ?"
+      ]
+    },
+    {
+      "id": "ethiopie-canon",
+      "monogram": "81",
+      "icon": "🌍",
+      "color": "#34d399",
+      "date": "IVe – Ve siècle (langue guèze)",
+      "status": "Toujours officiel en Éthiopie !",
+      "title": "La Bible d'Éthiopie : la Plus Vaste du Monde (81 livres !)",
+      "subtitle": "Énoch, les Jubilés, le Livre de la Vache… le coffre-fort vivant des premiers siècles",
+      "tagline": "Alors que l'Europe a fermé le canon à 66 ou 73 livres, les hauts plateaux d'Éthiopie ont gardé intacte une bibliothèque antique unique !",
+      "story_paragraphs": [
+        "Convertie dès 330 apr. J.-C. (royaume d'Aksoum), l'Église orthodoxe éthiopienne a vécu isolée sur ses hauts plateaux pendant plus de mille ans. Résultat magnifique pour les historiens : elle a conservé dans sa Bible officielle de 81 livres des joyaux que Rome et Constantinople avaient fini par éliminer !",
+        "Outre le Livre d'Énoch, on y trouve le Livre des Jubilés (une réécriture fascinante de la Genèse découpée en cycles sacrés de 49 ans et pleine d'histoires d'anges), l'Ascension d'Isaïe, les 3 livres des Meqabyan éthiopiens et des textes uniques de discipline des premiers chrétiens.",
+        "Les Évangiles de Garima (conservés dans un monastère du Tigré et datés au carbone 14 entre 390 et 570) sont les plus anciens manuscrits chrétiens enluminés en couleur jamais retrouvés au monde !"
+      ],
+      "compare_official": "Europe : 73 livres (Catholiques) ou 66 livres (Protestants).",
+      "compare_apocrypha": "Éthiopie : 81 livres, gardant vivante la mémoire judéo-chrétienne des tout premiers siècles.",
+      "juicy_facts": [
+        "Contrairement à une légende tenace, la Bible d'Éthiopie ne contient PAS l'Évangile de Thomas ni l'Évangile de Judas — son surplus de livres vient surtout de textes juifs anciens (Énoch, Jubilés) et de textes apostoliques anciens !",
+        "À Lalibela en Éthiopie, 11 églises monumentales du XIIe siècle ont été creusées par le haut d'un seul bloc dans la roche volcanique rouge."
+      ],
+      "sample_questions": [
+        "Quels sont les livres exacts présents dans la Bible d'Éthiopie (81 livres) qu'on ne trouve pas en Europe ?",
+        "Que raconte le mystérieux « Livre des Jubilés » gardé en Éthiopie ?",
+        "Que sont les Évangiles de Garima, les plus vieux manuscrits chrétiens illustrés du monde ?"
+      ]
+    },
+    {
+      "id": "qumran",
+      "monogram": "🏺",
+      "icon": "🏜",
+      "color": "#38bdf8",
+      "date": "IIIe s. av. – Ier s. (retrouvés en 1947)",
+      "status": "Archives historiques · Mer Morte",
+      "title": "Les Manuscrits de la Mer Morte (Qumrân, 1947)",
+      "subtitle": "Un berger jette un caillou dans une grotte… et fait reculer l'histoire biblique de 1 000 ans !",
+      "tagline": "Près de 900 rouleaux cachés dans des grottes face à la mer Morte — dont un rouleau en CUIVRE listant un mystérieux trésor !",
+      "story_paragraphs": [
+        "Printemps 1947 : un jeune berger bédouin cherchant une chèvre égarée près de la mer Morte jette un caillou dans une grotte sombre… et entend le bruit d'une jarre en terre cuite qui se brise ! À l'intérieur : des rouleaux de cuir vieux de 2 000 ans — la plus grande découverte archéologique du XXe siècle.",
+        "Avant 1947, le plus vieux manuscrit hébreu complet de l'Ancien Testament datait de l'an 1008 ; d'un seul coup, on gagne mille ans ! On y trouve des copies presque identiques d'Isaïe et des Psaumes, MAIS AUSSI les textes secrets d'une communauté ascétique rebelle (les Esséniens) qui attendaient la guerre finale entre les « Fils de la Lumière » et les « Fils des Ténèbres » !",
+        "Le plus dingue de tous ? Le « Rouleau de Cuivre » (gravé sur du métal pur !) qui dresse une liste précise de 64 caches secrètes remplies de tonnes d'or et d'argent enfouies autour de Jérusalem… jamais retrouvées à ce jour !"
+      ],
+      "compare_official": "Avant 1947, on imaginait un judaïsme très uniforme au Ier siècle.",
+      "compare_apocrypha": "Qumrân révèle un bouillonnement incroyable de courants, de bains rituels, de calendriers solaires et de textes apocryphes (Énoch, Jubilés) qui éclaireront la naissance du christianisme.",
+      "juicy_facts": [
+        "Le seul livre de l'Ancien Testament dont on n'a retrouvé AUCUN fragment dans les grottes de Qumrân est… le Livre d'Esther !",
+        "Les quatre premiers rouleaux ont été vendus en 1954 à New York grâce à une petite annonce minuscule dans le Wall Street Journal (« Manuscrits bibliques à vendre — cadeau idéal pour un établissement éducatif ») !"
+      ],
+      "sample_questions": [
+        "C'est quoi le mystérieux « Rouleau de Cuivre » et sa liste de 64 trésors cachés à Qumrân ?",
+        "Qui étaient les Esséniens de Qumrân — et Jean-Baptiste en faisait-il partie ?",
+        "Est-ce que les manuscrits de Qumrân ont prouvé que la Bible avait été modifiée ou préservée fidèlement ?"
+      ]
+    },
+    {
+      "id": "lilith",
+      "monogram": "🌙",
+      "icon": "🦉",
+      "color": "#e879f9",
+      "date": "Antiquité · Folklore médiéval (VIIIe–Xe s.)",
+      "status": "Légende du Midrash (hors Bible officielle)",
+      "title": "Lilith : la Légende de la « Première Femme d'Adam »",
+      "tagline": "Façonnée de la même terre qu'Adam, elle refuse d'obéir et s'envole librement — comment un démon antique est devenu une icône féministe !",
+      "quote": "« Nous sommes tous deux faits de terre : pourquoi devrais-je rester sous toi ? »",
+      "story_paragraphs": [
+        "D'où vient cette figure fascinante qu'on croise partout dans la littérature, l'ésotérisme et les séries ? Dans la Bible officielle, le mot « lilith » n'apparaît qu'UNE SEULE FOIS (Isaïe 34,14) — et désigne simplement un oiseau nocturne (chouette/effraie) ou un esprit du désert venu de Mésopotamie !",
+        "C'est au Moyen Âge (dans un texte satirique juif du VIIIe–Xe siècle, l'Alphabet de Ben Sira) qu'apparaît la légende complète pour résoudre une énigme : pourquoi y a-t-il DEUX créations de la femme dans Genèse 1 et Genèse 2 ? Réponse malicieuse du folklore : parce qu'avant Ève (tirée de la côte), Dieu avait créé une première femme égale à Adam dans la même argile : Lilith !",
+        "Refusant qu'Adam se croie supérieur à elle, Lilith prononce le nom secret de Dieu, déploie des ailes et s'envole librement au bord de la mer Rouge ! Diabolisée au Moyen Âge, elle a été réhabilitée au XXe siècle comme un symbole d'indépendance féminine."
+      ],
+      "compare_official": "Dans la Bible, seule Ève est la femme d'Adam ; « lilith » est juste une créature nocturne mentionnée une fois dans Isaïe.",
+      "compare_apocrypha": "Le folklore médiéval et la Kabbale (le Zohar) en font une figure puissante qui cristallise toutes les peurs et fascinations autour de la liberté féminine.",
+      "juicy_facts": [
+        "L'existence de Lilith est née d'une lecture hyper-pointue des rabbins essayant d'expliquer la contradiction entre Genèse 1,27 (« homme et femme il les créa ») et Genèse 2,22 (Ève créée après) !",
+        "En astrologie moderne, « Lilith » désigne aussi la « Lune Noire » (l'apogée de l'orbite lunaire)."
+      ],
+      "sample_questions": [
+        "Comment la légende de Lilith comme « première femme d'Adam » est-elle née au Moyen Âge ?",
+        "Que signifie le seul verset de la Bible (Isaïe 34) où apparaît le mot « lilith » ?",
+        "Comment la Kabbale (le Zohar) puis les écrivains modernes ont-ils réinterprété Lilith ?"
+      ]
+    }
+  ],
+  "comparison_rows": [
+    {
+      "theme": "Nombre de livres dans la Bible",
+      "official": "73 (Catholiques) · 66 (Protestants) · 76+ (Orthodoxes)",
+      "apocrypha": "81 dans la Bible officielle d'Éthiopie (inclut le Livre d'Énoch et les Jubilés !)"
+    },
+    {
+      "theme": "Origine du Mal & Anges déchus",
+      "official": "Chute d'Adam & Ève (Genèse 3) ; le « Satan » reste rare et discret dans l'Ancien Testament.",
+      "apocrypha": "Livre d'Énoch : révolte des 200 anges Veilleurs (Azazel, Semjaza) qui enseignent la guerre et la magie."
+    },
+    {
+      "theme": "Comment atteindre le salut ?",
+      "official": "Par la foi, la grâce, l'amour du prochain, les sacrements et la communauté de l'Église.",
+      "apocrypha": "Évangile de Thomas & gnostiques : par l'éveil et la connaissance intérieure (« connais-toi toi-même »)."
+    },
+    {
+      "theme": "Rôle de Marie Madeleine",
+      "official": "Première témoin de la Résurrection, puis effacée derrière les 12 apôtres masculins.",
+      "apocrypha": "Évangile de Marie & de Philippe : interlocutrice privilégiée qui console les apôtres (provoquant la jalousie de Pierre !)."
+    },
+    {
+      "theme": "Le décor de Noël (Bœuf, Âne, Grotte)",
+      "official": "Absent des 4 Évangiles officiels ! Luc ne mentionne qu'une mangeoire.",
+      "apocrypha": "Protévangile de Jacques & Pseudo-Matthieu (IIe s.) : inventent la grotte, le bœuf, l'âne et les noms d'Anne & Joachim !"
+    },
+    {
+      "theme": "L'image visuelle de l'Enfer",
+      "official": "Quelques images sobres sur la « Géhenne » et les ténèbres.",
+      "apocrypha": "Apocalypse de Pierre (v. 135) : invente la visite guidée des châtiments sur-mesure qui inspirera Dante et Bosch !"
+    },
+    {
+      "theme": "Le rôle de Judas Iscariote",
+      "official": "Traître qui vend Jésus pour 30 pièces d'argent.",
+      "apocrypha": "Évangile de Judas (IIe s., publié en 2006) : figure tragique initiée à part par Jésus pour accomplir la libération de son esprit."
+    }
+  ]
+}

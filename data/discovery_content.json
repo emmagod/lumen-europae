@@ -1,0 +1,1360 @@
+{
+  "epopee_acts": [
+    {
+      "id": "act-1",
+      "num": "Acte I",
+      "era": "Ier – IVe siècle",
+      "title": "Des dieux antiques à l'Empire chrétien",
+      "icon": "🏛",
+      "color": "#60a5fa",
+      "countries": [
+        "Italie",
+        "Grèce",
+        "Gaule",
+        "Hispanie"
+      ],
+      "pitch": "En trois siècles, une petite communauté juive persécutée devient la religion officielle de l'Empire romain.",
+      "turning_point": "313 (Édit de Milan, Constantin) puis 380 (Théodose) : le christianisme passe des catacombes aux basiliques.",
+      "france_italy_spain": "Rome devient le siège de la papauté ; Lyon (saint Irénée) et Tolède ancrent la foi en Gaule et en Hispanie.",
+      "anecdote": "Les premiers chrétiens utilisaient le poisson (ICHTUS) comme signe de ralliement discret, avant que la croix ne devienne le symbole dominant au IVe siècle.",
+      "key_shift": "Polythéisme & philosophie antique → Monothéisme d'État"
+    },
+    {
+      "id": "act-2",
+      "num": "Acte II",
+      "era": "Ve – XIIe siècle",
+      "title": "Monastères, reliques & temps des cathédrales",
+      "icon": "⛪",
+      "color": "#d99b43",
+      "countries": [
+        "France",
+        "Italie",
+        "Espagne"
+      ],
+      "pitch": "Quand l'Empire s'effondre, les abbayes sauvent les livres antiques et façonnent toute la vie quotidienne européenne.",
+      "turning_point": "Benoît de Nursie (Italie, VIe s.) crée la règle bénédictine ; Cluny (France) rayonne sur 1 400 monastères ; Compostelle (Espagne) attire toute l'Europe.",
+      "france_italy_spain": "Chartres, Cluny et le Mont-Saint-Michel en France ; Mont-Cassin en Italie ; Saint-Jacques-de-Compostelle et Tolède (où chrétiens, juifs et musulmans traduisent Aristote) en Espagne.",
+      "anecdote": "Les cloches des monastères ont littéralement inventé la notion moderne d'heure régulière en Europe pour rythmer les prières.",
+      "key_shift": "Chaos post-romain → Europe unifiée par la cloche et le pèlerinage"
+    },
+    {
+      "id": "act-3",
+      "num": "Acte III",
+      "era": "XIIe – XIVe siècle",
+      "title": "Contestataires, mystiques & bûchers",
+      "icon": "🔥",
+      "color": "#f472b6",
+      "countries": [
+        "France",
+        "Italie",
+        "Espagne"
+      ],
+      "pitch": "Face à une Église riche et puissante, des mouvements réclament la pauvreté radicale… certains deviennent saints, d'autres sont déclarés hérétiques.",
+      "turning_point": "Croisade contre les Cathares (1209–1244, Occitanie), naissance de l'Inquisition, puis procès des Templiers par Philippe le Bel (1307).",
+      "france_italy_spain": "Les Cathares à Carcassonne et Montségur (France) ; François d'Assise qui réussit à réformer l'Église de l'intérieur (Italie) ; Dominique de Guzmán né en Castille (Espagne).",
+      "anecdote": "François d'Assise et les Cathares prônaient presque la même pauvreté — la grande différence ? François a accepté l'autorité du Pape, les Cathares l'ont rejetée.",
+      "key_shift": "Unité médiévale → Premières grandes fractures & Inquisition"
+    },
+    {
+      "id": "act-4",
+      "num": "Acte IV",
+      "era": "XVe – XVIe siècle",
+      "title": "Renaissance, hermétisme & choc protestant",
+      "icon": "⚖️",
+      "color": "#a78bfa",
+      "countries": [
+        "Italie",
+        "France",
+        "Espagne",
+        "Allemagne"
+      ],
+      "pitch": "L'imprimerie libère la Bible : Luther et Calvin brisent le monopole de Rome pendant que l'Italie redécouvre la magie savante et Platon.",
+      "turning_point": "1517 : Luther affiche ses 95 thèses. En France, 36 ans de guerres de religion culminent avec la Saint-Barthélemy (1572) et l'Édit de Nantes (1598).",
+      "france_italy_spain": "Florence (Médicis, Marsile Ficin, hermétisme) en Italie ; guerres entre catholiques et huguenots en France ; Contre-Réforme flamboyante et mystiques (Thérèse d'Avila, Jean de la Croix) en Espagne.",
+      "anecdote": "Sans l'imprimerie de Gutenberg, les textes de Luther n'auraient jamais circulé en 15 jours dans toute l'Europe — c'est le premier phénomène « viral » de l'histoire.",
+      "key_shift": "Église unique → Pluralisme chrétien & retour de la raison critique"
+    },
+    {
+      "id": "act-5",
+      "num": "Acte V",
+      "era": "XVIIe siècle",
+      "title": "La révolution scientifique défie le ciel",
+      "icon": "🔭",
+      "color": "#38bdf8",
+      "countries": [
+        "Italie",
+        "France",
+        "Angleterre"
+      ],
+      "pitch": "Le télescope et le doute méthodique séparent peu à peu ce qui relève de la foi et ce qui relève des lois de la nature.",
+      "turning_point": "1633 : procès de Galilée à Rome. 1637 : Descartes publie le Discours de la méthode (« Je pense, donc je suis »).",
+      "france_italy_spain": "Galilée et Giordano Bruno en Italie ; Descartes et Pascal en France (Pascal vit une nuit mystique fulgurante tout en inventant la calculatrice !).",
+      "anecdote": "Contrairement à la légende, Galilée n'a jamais été brûlé ni jeté dans un cachot : il a été assigné à résidence dans sa villa près de Florence.",
+      "key_shift": "Vérité révélée → Méthode expérimentale & mathématiques"
+    },
+    {
+      "id": "act-6",
+      "num": "Acte VI",
+      "era": "XVIIIe siècle",
+      "title": "Les Lumières, les loges & la tolérance",
+      "icon": "☀️",
+      "color": "#2dd4bf",
+      "countries": [
+        "France",
+        "Angleterre",
+        "Prusse",
+        "Italie"
+      ],
+      "pitch": "« Ose savoir ! » : les philosophes réclament la liberté de conscience, la séparation des pouvoirs et la fin du fanatisme religieux.",
+      "turning_point": "1717 : naissance de la franc-maçonnerie moderne à Londres ; 1751 : l'Encyclopédie en France ; 1789 : Déclaration des Droits de l'Homme.",
+      "france_italy_spain": "Paris devient le cœur battant des salons (Voltaire, Diderot, Rousseau) ; Naples et Milan s'ouvrent aux idées réformatrices ; l'Espagne résiste puis débat entre conservateurs et ilustrados.",
+      "anecdote": "La plupart des philosophes des Lumières n'étaient pas athées mais « déistes » : Voltaire parlait d'un « Grand Horloger » plutôt que d'une Église dogmatique.",
+      "key_shift": "Droit divin → Droits humains, tolérance & esprit critique"
+    },
+    {
+      "id": "act-7",
+      "num": "Acte VII",
+      "era": "XIXe siècle",
+      "title": "Science triomphante… et boom du spiritisme !",
+      "icon": "🔮",
+      "color": "#c084fc",
+      "countries": [
+        "France",
+        "Angleterre",
+        "Italie",
+        "Espagne"
+      ],
+      "pitch": "Paradoxe fascinant : au siècle de Darwin, de la vapeur et de la laïcité, toute l'Europe se passionne pour les tables tournantes et l'au-delà.",
+      "turning_point": "1857 : Allan Kardec publie Le Livre des Esprits à Paris ; 1859 : Darwin publie L'Origine des espèces ; 1875 : Blavatsky fonde la Société Théosophique.",
+      "france_italy_spain": "Victor Hugo fait tourner les tables à Jersey ; Lourdes (1858) devient un pèlerinage mondial ; la France prépare la loi de 1905 (séparation Église/État).",
+      "anecdote": "La tombe d'Allan Kardec au Père-Lachaise reste encore aujourd'hui l'une des plus fleuries de Paris, 150 ans après sa mort !",
+      "key_shift": "Positivisme scientifique → Quête de nouvelles spiritualités hors Église"
+    },
+    {
+      "id": "act-8",
+      "num": "Acte VIII",
+      "era": "XXe – XXIe siècle",
+      "title": "Laïcité, textes redécouverts & quête de sens",
+      "icon": "✨",
+      "color": "#fbbf24",
+      "countries": [
+        "France",
+        "Italie",
+        "Espagne",
+        "Europe"
+      ],
+      "pitch": "La religion recule comme obligation sociale, mais la curiosité pour les manuscrits oubliés, la philosophie comme art de vivre et les symboles explose.",
+      "turning_point": "1905 : loi de séparation en France ; 1945–1947 : découverte de Nag Hammadi (Évangile de Thomas) et de Qumrân ; Vatican II (1962–1965).",
+      "france_italy_spain": "La messe passe du latin aux langues locales ; Pierre Hadot redécouvre la philosophie antique comme exercice spirituel ; les chemins de Compostelle battent des records de fréquentation.",
+      "anecdote": "Aujourd'hui, plus de la moitié des pèlerins de Compostelle marchent pour une quête personnelle ou culturelle plutôt que par strict devoir religieux.",
+      "key_shift": "Foi héritée → Spiritualité choisie, culture & patrimoine"
+    }
+  ],
+  "apocrypha_texts": [
+    {
+      "id": "enoch",
+      "title": "Le Livre d'Énoch",
+      "subtitle": "Anges déchus, géants & voyages célestes",
+      "icon": "🪽",
+      "date": "IIIe – Ier siècle av. J.-C.",
+      "status": "Canonique en Éthiopie · Écarté en Europe",
+      "color": "#a78bfa",
+      "tldr": "Un texte juif ancien attribué à l'arrière-grand-père de Noé. Il raconte comment 200 anges (« les Veilleurs ») descendent sur Terre, enseignent la métallurgie, l'astronomie et la magie aux humains, et engendrent des géants (les Nephilim).",
+      "why_excluded": "Trop visionnaire et proche des récits mythologiques pour les conciles des IVe–Ve siècles ; certains Pères de l'Église (comme saint Augustin) doutaient de son origine.",
+      "wow_fact": "Pourtant, le Nouveau Testament (Épître de Jude, v. 14) cite directement le Livre d'Énoch ! Il n'a survécu intégralement que grâce à l'Église d'Éthiopie, qui l'a toujours gardé dans sa Bible.",
+      "compare_official": "La Genèse n'évoque les « fils de Dieu » et les géants qu'en 4 versets très mystérieux (Genèse 6, 1-4).",
+      "compare_apocrypha": "Énoch consacre des dizaines de chapitres à nommer les anges rebelles (Azazel, Semjaza), décrire les cieux et expliquer l'origine du mal."
+    },
+    {
+      "id": "thomas",
+      "title": "L'Évangile de Thomas",
+      "subtitle": "114 paroles secrètes sans crucifixion",
+      "icon": "📜",
+      "date": "Ier – IIe siècle (redécouvert en 1945)",
+      "status": "Apocryphe · Redécouvert à Nag Hammadi (Égypte)",
+      "color": "#2dd4bf",
+      "tldr": "Aucune histoire de naissance, aucun miracle, aucune crucifixion ! Juste 114 paroles (« logia ») attribuées à Jésus, très proches d'une sagesse mystique intérieure : « Le Royaume est au-dedans de vous et autour de vous. »",
+      "why_excluded": "Jugé trop proche des courants gnostiques (qui prônaient le salut par la connaissance intérieure plutôt que par le sacrifice et l'Église institutionnelle).",
+      "wow_fact": "Un paysan égyptien a trouvé la jarre contenant ce manuscrit en creusant pour de l'engrais en 1945 — sa mère a failli en brûler une partie pour allumer le feu !",
+      "compare_official": "Les 4 Évangiles (Matthieu, Marc, Luc, Jean) racontent la vie, les miracles, la Passion et la Résurrection de Jésus.",
+      "compare_apocrypha": "Thomas propose un Jésus maître de sagesse : « Fends le bois, je suis là ; soulève la pierre, et tu m'y trouveras. »"
+    },
+    {
+      "id": "ethiopia",
+      "title": "La Bible & le Canon d'Éthiopie",
+      "subtitle": "La Bible la plus vaste du monde (81 livres !)",
+      "icon": "🌍",
+      "date": "IVe – Ve siècle (traduction en guèze)",
+      "status": "Toujours officiel dans l'Église orthodoxe éthiopienne",
+      "color": "#d99b43",
+      "tldr": "Alors que la Bible catholique compte 73 livres et la Bible protestante 66, la Bible éthiopienne en contient 81 — dont le Livre d'Énoch, le Livre des Jubilés et des textes uniques sur les anges et la création.",
+      "why_excluded": "Isolée géographiquement très tôt (royaume d'Aksoum, IVe s.), l'Église éthiopienne a conservé des textes anciens que Rome et Constantinople ont fini par écarter.",
+      "wow_fact": "Les manuscrits éthiopiens d'Évangiles enluminés (Évangiles de Garima, IVe–VIe s.) sont parmi les plus anciens livres chrétiens illustrés au monde !",
+      "compare_official": "Canon catholique : 73 livres. Canon protestant : 66 livres. Fixés principalement aux IVe–XVIe siècles en Europe.",
+      "compare_apocrypha": "Canon éthiopien : 81 livres, gardant vivante toute une mémoire judéo-chrétienne disparue ailleurs."
+    },
+    {
+      "id": "nag-hammadi",
+      "title": "Nag Hammadi & Qumrân",
+      "subtitle": "Les deux coffres au trésor du XXe siècle",
+      "icon": "🏺",
+      "date": "Découverts en 1945 (Égypte) & 1947 (Mer Morte)",
+      "status": "Archives historiques majeures",
+      "color": "#f472b6",
+      "tldr": "Deux découvertes archéologiques coup sur coup ont bouleversé notre vision des origines : à Qumrân (les Esséniens juifs) et à Nag Hammadi (les chrétiens gnostiques, Évangile de Marie, Évangile de Philippe…).",
+      "why_excluded": "Au IVe siècle, l'évêque Athanase ordonna de détruire les livres hors-canon : des moines égyptiens préférèrent cacher leurs manuscrits dans une jarre scellée dans le désert.",
+      "wow_fact": "On y trouve l'Évangile de Marie (Madeleine), qui la présente comme la disciple la plus proche de la compréhension spirituelle de Jésus — provoquant la jalousie de Pierre !",
+      "compare_official": "Vision d'un christianisme unifié très tôt autour des 4 Évangiles canoniques.",
+      "compare_apocrypha": "Preuve qu'aux IIe–IIIe siècles existaient des dizaines de christianismes très différents, parfois très mystiques ou féminins."
+    }
+  ],
+  "apocrypha_comparison": [
+    {
+      "theme": "Nombre de livres dans la Bible",
+      "official": "73 (Catholiques) · 66 (Protestants)",
+      "apocrypha": "81 dans la Bible orthodoxe d'Éthiopie (inclut Énoch et les Jubilés)"
+    },
+    {
+      "theme": "Comment atteindre le salut ?",
+      "official": "Par la foi, la grâce, les sacrements et la communauté de l'Église.",
+      "apocrypha": "Dans Thomas & les gnostiques : par l'éveil et la connaissance intérieure (« connais-toi toi-même »)."
+    },
+    {
+      "theme": "Origine du Mal & des Anges déchus",
+      "official": "Chute d'Adam & Ève (Genèse 3) ; Satan reste discret dans l'Ancien Testament.",
+      "apocrypha": "Livre d'Énoch : révolte des 200 anges Veilleurs qui corrompent la Terre par des savoirs interdits."
+    },
+    {
+      "theme": "Rôle de Marie Madeleine",
+      "official": "Témoin fidèle de la Résurrection, puis effacée derrière les 12 apôtres masculins.",
+      "apocrypha": "Évangile de Marie & de Philippe : interlocutrice privilégiée de Jésus, dépositaire d'un enseignement profond."
+    },
+    {
+      "theme": "Jésus : histoire ou sagesse ?",
+      "official": "Un récit complet : naissance, miracles, crucifixion, résurrection.",
+      "apocrypha": "Évangile de Thomas : 114 aphorismes zen/philosophiques, aucune scène de croix ni de miracle."
+    }
+  ],
+  "rites_flip_cards": [
+    {
+      "id": "encens",
+      "category": "Rites & Liturgie",
+      "icon": "💨",
+      "question": "Pourquoi brûle-t-on de l'encens dans les églises ?",
+      "short_answer": "Un rituel antique repris pour « matérialiser » la prière qui monte vers le ciel.",
+      "detail": "Utilisé dès l'Égypte ancienne et les temples romains pour honorer les dieux (et masquer les odeurs de foule !), l'encens est adopté par les chrétiens au IVe siècle comme symbole visible de la prière qui s'élève.",
+      "anecdote": "Au Moyen Âge à Compostelle, on balançait l'immense Botafumeiro (50 kg d'encens) autant pour le sacré que pour purifier l'air des milliers de pèlerins épuisés !"
+    },
+    {
+      "id": "noel",
+      "category": "Fêtes & Coutumes",
+      "icon": "🎄",
+      "question": "Pourquoi Noël tombe-t-il le 25 décembre ?",
+      "short_answer": "La Bible ne donne aucune date — Rome a choisi le solstice d'hiver !",
+      "detail": "Au IVe siècle, l'Église fixe Noël au 25 décembre pour remplacer la grande fête romaine du Sol Invictus (« Soleil Invaincu ») et les Saturnales qui célébraient le retour de la lumière après les nuits les plus longues.",
+      "anecdote": "Le sapin décoré vient des traditions hivernales germaniques (arbre toujours vert = promesse de vie), popularisé en France seulement au XIXe siècle."
+    },
+    {
+      "id": "vitraux",
+      "category": "Symboles",
+      "icon": "🌈",
+      "question": "À quoi servaient vraiment les vitraux des cathédrales ?",
+      "short_answer": "C'étaient les « bandes dessinées » lumineuses d'un peuple qui ne savait pas lire.",
+      "detail": "Au Moyen Âge, la lumière colorée qui traverse le verre sans le briser symbolisait la présence divine. En plus, chaque panneau racontait des scènes bibliques et la vie des artisans qui avaient financé la fenêtre.",
+      "anecdote": "Le célèbre « bleu de Chartres » (XIIe s.) est si lumineux grâce au cobalt et à la façon dont la lumière rasante frappe le verre irrégulier soufflé à la main."
+    },
+    {
+      "id": "labyrinthe",
+      "category": "Symboles",
+      "icon": "🌀",
+      "question": "Pourquoi y a-t-il un labyrinthe géant sur le sol de Chartres ?",
+      "short_answer": "Un « pèlerinage miniature » vers Jérusalem pour ceux qui ne pouvaient pas voyager.",
+      "detail": "Long de 261 mètres sans aucun cul-de-sac, le labyrinthe de Chartres (vers 1200) se parcourt en marchant lentement jusqu'au centre : il symbolise les détours de la vie humaine menant vers la paix intérieure.",
+      "anecdote": "Il n'y a qu'un seul chemin — on ne peut jamais s'y perdre, seulement avancer, tourner et revenir vers le centre."
+    },
+    {
+      "id": "carnaval",
+      "category": "Fêtes & Coutumes",
+      "icon": "🎭",
+      "question": "D'où viennent le Carnaval et Mardi Gras ?",
+      "short_answer": "De « carne levare » (ôter la viande) : la grande fête avant 40 jours de jeûne !",
+      "detail": "Avant le Carême (40 jours de sobriété jusqu'à Pâques), l'Europe médiévale s'autorisait une semaine de renversement total : masques, festins, moqueries des puissants — héritage direct des Saturnales romaines.",
+      "anecdote": "Les crêpes de la Chandeleur (2 février) imitaient par leur forme ronde et dorée le retour du soleil à la sortie de l'hiver."
+    },
+    {
+      "id": "exorcisme",
+      "category": "Rites & Liturgie",
+      "icon": "✝️",
+      "question": "Comment se déroule réellement un exorcisme catholique ?",
+      "short_answer": "Loin d'Hollywood : un rituel codifié en 1614, encadré aujourd'hui par des médecins.",
+      "detail": "Le Rituel romain (1614, révisé en 1999) impose d'abord d'écarter toute cause psychiatrique ou médicale. Il consiste en prières, lectures bibliques, eau bénite et imposition des mains, uniquement par un prêtre mandaté par l'évêque.",
+      "anecdote": "Le père Gabriele Amorth, célèbre exorciste de Rome (1925–2016), répétait que 98 % des personnes venues le voir avaient surtout besoin d'écoute ou d'un médecin."
+    },
+    {
+      "id": "tables-tournantes",
+      "category": "Ésotérisme & Spiritisme",
+      "icon": "🪑",
+      "question": "Comment est né l'engouement des tables tournantes au XIXe s. ?",
+      "short_answer": "D'une maison dans l'État de New York (1848)… qui a conquis tout Paris en 5 ans !",
+      "detail": "Après les coups frappés entendus par les sœurs Fox aux États-Unis, toute la bourgeoisie française se réunit autour de guéridons. En 1857, le pédagogue lyonnais Allan Kardec codifie le « spiritisme » (réincarnation + dialogue avec les esprits).",
+      "anecdote": "En exil à Jersey, Victor Hugo a noté des centaines de pages de « conversations » avec Shakespeare, Molière et… le Lion d'Androclès !"
+    },
+    {
+      "id": "equerre-compas",
+      "category": "Ésotérisme & Spiritisme",
+      "icon": "📐",
+      "question": "Que signifient l'Équerre et le Compas francs-maçons ?",
+      "short_answer": "Les outils des bâtisseurs de cathédrales transformés en métaphore morale.",
+      "detail": "L'Équerre représente la droiture, l'honnêteté et l'ancrage terrestre ; le Compas représente l'esprit, la mesure et l'ouverture universelle. Au centre, la lettre « G » évoque la Géométrie (ou le Grand Architecte).",
+      "anecdote": "Avant 1717, les loges étaient de vrais syndicats de tailleurs de pierre ; les « maçons acceptés » (intellectuels, savants) ont transformé leurs outils en symboles philosophiques."
+    },
+    {
+      "id": "pierre-philosophale",
+      "category": "Ésotérisme & Spiritisme",
+      "icon": "⚗️",
+      "question": "Les alchimistes cherchaient-ils vraiment à fabriquer de l'or ?",
+      "short_answer": "Oui… mais surtout à purifier leur propre âme en même temps que la matière !",
+      "detail": "Le « Grand Œuvre » alchimique en 3 étapes — Œuvre au Noir (dissolution), au Blanc (purification), au Rouge (accomplissement) — était autant une proto-chimie qu'une métaphore de transformation intérieure.",
+      "anecdote": "Isaac Newton, père de la physique moderne, a écrit plus de pages sur l'alchimie et la prophétie biblique que sur la gravité !"
+    },
+    {
+      "id": "coquille",
+      "category": "Fêtes & Coutumes",
+      "icon": "🐚",
+      "question": "Pourquoi la coquille Saint-Jacques est-elle l'emblème des pèlerins ?",
+      "short_answer": "À la fois un « passeport », une louche de voyage et le symbole des routes qui convergent.",
+      "detail": "Ramassée sur les plages de Galice comme preuve qu'on avait atteint Compostelle, la coquille permettait de boire aux sources et d'être hébergé gratuitement. Ses rainures rappellent tous les chemins d'Europe convergeant vers un seul point.",
+      "anecdote": "Au Moyen Âge, il existait déjà un marché noir de fausses coquilles vendues par des escrocs pour profiter de l'hospitalité des abbayes !"
+    },
+    {
+      "id": "cloches",
+      "category": "Rites & Liturgie",
+      "icon": "🔔",
+      "question": "Pourquoi baptise-t-on les cloches avec un prénom ?",
+      "short_answer": "On leur attribuait une « voix » capable d'éloigner les orages et les mauvais esprits.",
+      "detail": "Depuis le Moyen Âge, chaque grande cloche reçoit un parrain, une marraine et un prénom (comme « Emmanuel », le grand bourdon de 13 tonnes de Notre-Dame de Paris). Elle annonçait les naissances, incendies, victoires et prières.",
+      "anecdote": "Jusqu'au XVIIIe siècle, on sonnait les cloches à toute volée pendant les orages pour « chasser la grêle » — ce qui attirait hélas la foudre sur les clochers !"
+    },
+    {
+      "id": "orient-eglise",
+      "category": "Symboles",
+      "icon": "🧭",
+      "question": "Pourquoi les anciennes églises sont-elles tournées vers l'Est ?",
+      "short_answer": "Pour regarder vers le soleil levant — d'où vient le verbe « s'orienter » !",
+      "detail": "Le chœur des églises médiévales pointe vers l'Orient (l'Est), direction de Jérusalem et du lever du soleil, symbole de la lumière qui triomphe de la nuit. C'est littéralement ce qui a donné le mot français « orienter ».",
+      "anecdote": "La plupart des églises romanes et gothiques ont même un axe légèrement incliné, parfois aligné sur le lever du soleil le jour de la fête de leur saint patron."
+    }
+  ],
+  "philosophy_currents": [
+    {
+      "id": "stoicisme",
+      "era": "IIIe s. av. J.-C. – IIe s.",
+      "name": "Stoïcisme",
+      "icon": "🛡",
+      "color": "#60a5fa",
+      "stars": "Épictète · Sénèque · Marc Aurèle",
+      "one_liner": "Distinguer ce qui dépend de nous (nos pensées, nos actes) de ce qui n'en dépend pas (la météo, l'avis des autres).",
+      "quote": "« Ce qui trouble les hommes, ce ne sont pas les choses, mais les jugements qu'ils portent sur les choses. » — Épictète",
+      "legacy": "Ancêtre direct des thérapies cognitives (TCC) et de la gestion du stress moderne."
+    },
+    {
+      "id": "platonisme",
+      "era": "IVe s. av. J.-C. – IIIe s.",
+      "name": "Platonisme & Néoplatonisme",
+      "icon": "☀️",
+      "color": "#818cf8",
+      "stars": "Platon · Plotin · Saint Augustin",
+      "one_liner": "Derrière les apparences changeantes (la Caverne) existe un monde supérieur d'Idées éternelles : le Beau, le Vrai, le Bien.",
+      "quote": "« La philosophie est l'exercice qui prépare l'âme à voir la lumière. » — Platon",
+      "legacy": "A façonné toute la théologie chrétienne occidentale et le mysticisme de la Renaissance."
+    },
+    {
+      "id": "epicure",
+      "era": "IIIe s. av. J.-C.",
+      "name": "Épicurisme",
+      "icon": "🌿",
+      "color": "#34d399",
+      "stars": "Épicure · Lucrèce",
+      "one_liner": "Non pas faire des excès, mais cultiver des plaisirs simples (amitié, pain, absence de peur) pour atteindre la sérénité.",
+      "quote": "« Quand nous sommes là, la mort n'est pas ; quand la mort est là, nous ne sommes plus. » — Épicure",
+      "legacy": "A inspiré l'idée d'atomes et la recherche moderne de sobriété heureuse."
+    },
+    {
+      "id": "scolastique",
+      "era": "XIIe – XIVe siècle",
+      "name": "Scolastique médiévale",
+      "icon": "⚖️",
+      "color": "#d99b43",
+      "stars": "Thomas d'Aquin · Abélard · Averroès",
+      "one_liner": "Réconcilier la foi chrétienne avec la logique rigoureuse d'Aristote grâce au débat argumenté dans les premières universités.",
+      "quote": "« La grâce ne détruit pas la nature, elle la perfectionne. » — Thomas d'Aquin",
+      "legacy": "A créé les universités (Sorbonne, Bologne, Salamanque) et l'art du plan thèse / antithèse."
+    },
+    {
+      "id": "humanisme",
+      "era": "XVe – XVIe siècle",
+      "name": "Humanisme & Hermétisme",
+      "icon": "✨",
+      "color": "#f472b6",
+      "stars": "Érasme · Montaigne · Pic de la Mirandole",
+      "one_liner": "Remettre l'être humain, sa dignité, son libre arbitre et la curiosité universelle au centre de la culture.",
+      "quote": "« Que sais-je ? » — Michel de Montaigne",
+      "legacy": "Naissance de l'esprit critique, des essais littéraires et de la tolérance culturelle."
+    },
+    {
+      "id": "rationalisme",
+      "era": "XVIIe siècle",
+      "name": "Rationalisme & Panthéisme",
+      "icon": "🧭",
+      "color": "#38bdf8",
+      "stars": "Descartes · Spinoza · Pascal",
+      "one_liner": "Douter de tout ce qui n'est pas prouvé ; pour Spinoza, Dieu et la Nature ne font qu'un (« Deus sive Natura »).",
+      "quote": "« Ne pas rire, ne pas pleurer, ne pas haïr, mais comprendre. » — Spinoza",
+      "legacy": "Socle de la science moderne, de la liberté de pensée et de l'écologie philosophique."
+    },
+    {
+      "id": "lumieres",
+      "era": "XVIIIe siècle",
+      "name": "Les Lumières",
+      "icon": "💡",
+      "color": "#2dd4bf",
+      "stars": "Voltaire · Montesquieu · Rousseau · Kant",
+      "one_liner": "Sortir de la tutelle des dogmes : penser par soi-même, séparer les pouvoirs et garantir les droits humains.",
+      "quote": "« Sapere aude ! Aie le courage de te servir de ton propre entendement. » — Emmanuel Kant",
+      "legacy": "Nos démocraties, la liberté de la presse, l'école publique et la laïcité."
+    },
+    {
+      "id": "nietzsche-moderne",
+      "era": "XIXe – XXe siècle",
+      "name": "Vitalisme, Critique & Art de vivre",
+      "icon": "⚡",
+      "color": "#fbbf24",
+      "stars": "Nietzsche · Simone Weil · Pierre Hadot",
+      "one_liner": "Après le déclin des dogmes (« Dieu est mort »), comment créer ses propres valeurs et retrouver la philosophie comme pratique quotidienne ?",
+      "quote": "« Deviens ce que tu es. » — Friedrich Nietzsche",
+      "legacy": "Réconcilie l'esprit critique contemporain avec la recherche personnelle de sens."
+    }
+  ],
+  "spiritism_highlights": [
+    {
+      "title": "Allan Kardec (1804–1869)",
+      "badge": "Paris · Le codificateur",
+      "text": "Né Hippolyte Rivail à Lyon, ce pédagogue rationnel enquête sur les tables tournantes puis publie en 1857 Le Livre des Esprits. Il mêle réincarnation, progrès moral et optimisme scientifique — un immense succès en France puis au Brésil."
+    },
+    {
+      "title": "Les salons de tables tournantes",
+      "badge": "1853–1870 · Phénomène viral",
+      "text": "De Paris à Naples, aristocrates, écrivains (Victor Hugo, Théophile Gautier) et savants posent les mains sur un guéridon pour interroger les défunts via des coups frappés ou la planchette (ancêtre du Ouija)."
+    },
+    {
+      "title": "Helena Blavatsky & la Théosophie",
+      "badge": "1875 · Pont Orient-Occident",
+      "text": "Voyageuse russe installée entre Londres, Paris et l'Inde, elle popularise en Europe les mots « karma », « chakra » et « réincarnation », en cherchant une sagesse commune à toutes les religions."
+    },
+    {
+      "title": "Science vs Médiums",
+      "badge": "XIXe–XXe s.",
+      "text": "Des prix Nobel comme Pierre et Marie Curie ou Charles Richet ont étudié des médiums en laboratoire pour tester scientifiquement s'il existait des phénomènes inconnus — la plupart ont été expliqués par l'effet idéomoteur (mouvements inconscients)."
+    }
+  ],
+  "quiz_true_false": [
+    {
+      "statement": "Le Tarot de Marseille a été inventé par les prêtres de l'Égypte antique.",
+      "is_true": false,
+      "explanation": "Mythe ! Le tarot est né en Italie du Nord au XVe siècle (les « tarocchi » de la Renaissance) comme jeu de cartes de cour. C'est seulement en 1781 qu'un érudit français (Court de Gébelin) a imaginé une origine égyptienne."
+    },
+    {
+      "statement": "La Bible officielle de l'Église d'Éthiopie contient le Livre d'Énoch.",
+      "is_true": true,
+      "explanation": "Vrai ! La Bible orthodoxe éthiopienne compte 81 livres (contre 73 chez les catholiques et 66 chez les protestants) et a préservé le Livre d'Énoch intact."
+    },
+    {
+      "statement": "L'Évangile de Thomas ne raconte ni la crucifixion ni la résurrection de Jésus.",
+      "is_true": true,
+      "explanation": "Vrai ! Redécouvert en 1945 à Nag Hammadi (Égypte), c'est un recueil pur de 114 paroles de sagesse, sans aucun récit narratif."
+    },
+    {
+      "statement": "Galilée a été brûlé sur le bûcher par l'Inquisition romaine en 1633.",
+      "is_true": false,
+      "explanation": "Mythe ! C'est Giordano Bruno qui a été brûlé en 1600. Galilée a abjuré et a fini sa vie assigné à résidence dans sa villa près de Florence."
+    },
+    {
+      "statement": "La date du 25 décembre pour Noël figure clairement dans l'Évangile de Luc.",
+      "is_true": false,
+      "explanation": "Mythe ! Aucun évangile ne donne la date de naissance de Jésus. Le 25 décembre a été choisi au IVe siècle pour coïncider avec le solstice d'hiver et la fête romaine du Soleil Invaincu."
+    },
+    {
+      "statement": "Victor Hugo a pratiqué les tables tournantes pendant des années en exil.",
+      "is_true": true,
+      "explanation": "Vrai ! Entre 1853 et 1855 à Jersey, Hugo et sa famille ont tenu des dizaines de séances spirites dont les procès-verbaux ont été publiés."
+    },
+    {
+      "statement": "Les Cathares et Saint François d'Assise prônaient tous deux une pauvreté radicale.",
+      "is_true": true,
+      "explanation": "Vrai ! Mais François a choisi de rester fidèle au Pape et a réformé l'Église de l'intérieur, alors que les Cathares rejetaient l'Église romaine et ont été écrasés."
+    },
+    {
+      "statement": "Voltaire était un athée convaincu qui niait l'existence de tout Dieu.",
+      "is_true": false,
+      "explanation": "Mythe ! Voltaire combattait le fanatisme et les dogmes de l'Église, mais il était « déiste » : il croyait en un « Grand Horloger » à l'origine de l'univers."
+    },
+    {
+      "statement": "Le mot français « s'orienter » vient de la construction des églises tournées vers l'Est.",
+      "is_true": true,
+      "explanation": "Vrai ! Le chœur des églises médiévales pointait vers l'Orient (soleil levant et Jérusalem), ce qui a donné le verbe « orienter »."
+    },
+    {
+      "statement": "Isaac Newton n'a jamais touché à l'alchimie, qu'il jugeait ridicule.",
+      "is_true": false,
+      "explanation": "Mythe ! Newton a passé près de 30 ans à faire des expériences alchimiques et a rédigé plus d'un million de mots sur l'alchimie et l'interprétation de la Bible."
+    }
+  ],
+  "quiz_who_said": [
+    {
+      "quote": "« Fends le bois, je suis là ; soulève la pierre, et tu m'y trouveras. »",
+      "options": [
+        "L'Évangile de Thomas",
+        "Voltaire",
+        "Marc Aurèle",
+        "Allan Kardec"
+      ],
+      "answer": 0,
+      "explanation": "Logion 77 de l'Évangile apocryphe de Thomas : une vision mystique d'une présence divine diffuse dans toute la matière."
+    },
+    {
+      "quote": "« Ce qui trouble les hommes, ce ne sont pas les choses, mais les jugements qu'ils portent sur les choses. »",
+      "options": [
+        "Saint Augustin",
+        "Épictète (Stoïcisme)",
+        "Friedrich Nietzsche",
+        "René Descartes"
+      ],
+      "answer": 1,
+      "explanation": "Épictète, ancien esclave devenu maître stoïcien : la sérénité commence par le regard que nous portons sur les événements."
+    },
+    {
+      "quote": "« Sapere aude ! Aie le courage de te servir de ton propre entendement. »",
+      "options": [
+        "Emmanuel Kant (Lumières)",
+        "Thomas d'Aquin",
+        "Martin Luther",
+        "Platon"
+      ],
+      "answer": 0,
+      "explanation": "Dans « Qu'est-ce que les Lumières ? » (1784), Kant résume ainsi la devise de tout le XVIIIe siècle."
+    },
+    {
+      "quote": "« Ne pas rire, ne pas pleurer, ne pas haïr, mais comprendre. »",
+      "options": [
+        "Baruch Spinoza",
+        "Blaise Pascal",
+        "Helena Blavatsky",
+        "Jean-Jacques Rousseau"
+      ],
+      "answer": 0,
+      "explanation": "Spinoza (XVIIe s.) : comprendre les passions humaines avec la même clarté que la géométrie."
+    },
+    {
+      "quote": "« Naître, mourir, renaître encore et progresser sans cesse, telle est la loi. »",
+      "options": [
+        "Allan Kardec (Spiritisme)",
+        "Saint Benoît",
+        "Galilée",
+        "Montesquieu"
+      ],
+      "answer": 0,
+      "explanation": "C'est l'épitaphe gravée sur le dolmen funéraire d'Allan Kardec au cimetière du Père-Lachaise à Paris."
+    },
+    {
+      "quote": "« Deviens ce que tu es. »",
+      "options": [
+        "Friedrich Nietzsche",
+        "Jean Calvin",
+        "François d'Assise",
+        "Érasme"
+      ],
+      "answer": 0,
+      "explanation": "Reprise du poète grec Pindare par Nietzsche, appelant chacun à créer son propre chemin hors du conformisme."
+    },
+    {
+      "quote": "« Loué sois-tu, mon Seigneur, pour frère Soleil et sœur Lune ! »",
+      "options": [
+        "François d'Assise",
+        "Giordano Bruno",
+        "Voltaire",
+        "Plotin"
+      ],
+      "answer": 0,
+      "explanation": "Le Cantique des Créatures (1225), premier grand poème en langue italienne, célébrant la fraternité avec la nature."
+    },
+    {
+      "quote": "« Que sais-je ? »",
+      "options": [
+        "Michel de Montaigne",
+        "René Descartes",
+        "Sénèque",
+        "Denis Diderot"
+      ],
+      "answer": 0,
+      "explanation": "La devise humaniste de Montaigne (XVIe s.), gravée sur sa médaille avec une balance : un antidote au fanatisme des guerres de religion."
+    }
+  ],
+  "schisms_duels": [
+    {
+      "id": "rome-byzance",
+      "title": "Catholiques (Rome) vs Orthodoxes (Byzance)",
+      "date": "1054 — Le Grand Schisme d’Orient",
+      "icon": "☦️",
+      "color": "#60a5fa",
+      "intro": "Pendant 1 000 ans, il n’y avait qu’une seule Église chrétienne. En 1054, l’Ouest latin (Rome) et l’Est grec (Constantinople / Byzance) s’excommunient mutuellement — autant pour des raisons politiques que théologiques.",
+      "left_title": "⛪ Catholiques (Rome · Ouest)",
+      "right_title": "☦️ Orthodoxes (Byzance · Est)",
+      "points": [
+        {
+          "label": "Autorité",
+          "left": "Un chef unique : le Pape à Rome, successeur de saint Pierre.",
+          "right": "Pas de Pape : des Églises indépendantes (Grèce, Russie, Serbie, Roumanie…) unies autour du Patriarche de Constantinople (« premier parmi ses pairs »)."
+        },
+        {
+          "label": "Art sacré",
+          "left": "Statues en 3D, vitraux narratifs, orgues et musique polyphonique.",
+          "right": "Icônes peintes sur bois (jamais de statues), fresques dorées et chants a cappella (sans instruments)."
+        },
+        {
+          "label": "Prêtres",
+          "left": "Célibat obligatoire des prêtres depuis le Moyen Âge (XIe–XIIe s.).",
+          "right": "Les prêtres paroissiaux peuvent être mariés avant l’ordination (seuls les évêques sont moines célibataires)."
+        },
+        {
+          "label": "Le détail théologique",
+          "left": "Le « Filioque » : l’Esprit Saint procède du Père ET du Fils.",
+          "right": "Refus de cet ajout romain : l’Esprit Saint procède du Père seul."
+        },
+        {
+          "label": "À voir à Paris",
+          "left": "Notre-Dame, Saint-Sulpice, Saint-Étienne-du-Mont…",
+          "right": "La pépite Saint-Serge-de-Radonège (19e) et la cathédrale Saint-Alexandre-Nevsky (8e)."
+        }
+      ],
+      "anecdote": "Le sac de Constantinople par les Croisés occidentaux en 1204 a rendu la fracture définitive. L’excommunication mutuelle de 1054 n’a été levée symboliquement qu’en 1965 !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Imaginez la scène en juillet 1054 dans la basilique Sainte-Sophie de Constantinople : le cardinal Humbert, envoyé par Rome, débarque en pleine messe, claque une bulle d'excommunication sur l'autel principal et repart en secouant la poussière de ses sandales ! Petit détail comique : le Pape qui l'avait envoyé… était déjà mort depuis 3 mois à Rome, donc sa lettre n'avait même plus de valeur légale !",
+          "Mais le mal était fait. Depuis des siècles, l'Ouest latin (Rome) et l'Est grec (Byzance) ne se comprenaient plus : les Romains avaient ajouté un seul mot latin au Credo (« Filioque » = « et du Fils »), les Grecs trouvaient les Occidentaux incultes et barbares, et Rome reprochait aux Grecs de se laisser pousser la barbe et de marier leurs prêtres.",
+          "Le vrai point de non-retour arrive en 1204 lors de la 4e Croisade : censés aller à Jérusalem, les croisés occidentaux (endettés envers Venise) décident finalement de piller Constantinople — une ville chrétienne ! Ils volent les chevaux de bronze de l'hippodrome (aujourd'hui sur la basilique Saint-Marc à Venise) et saccagent Sainte-Sophie. Les Orthodoxes ne l'ont jamais oublié."
+        ],
+        "juicy_facts": [
+          "À Paris, l'église orthodoxe russe Saint-Serge-de-Radonège (19e arr., cachée sur une colline boisée) est un pur joyau pour ressentir l'atmosphère orientale sans quitter la capitale.",
+          "Les Grecs appelaient les catholiques « azymites » parce qu'ils utilisaient du pain sans levain (hostie) au lieu de vrai pain levé !",
+          "Les excommunications de 1054 n'ont été officiellement annulées qu'en décembre 1965 entre le pape Paul VI et le patriarche Athénagoras."
+        ],
+        "mystic_vs_intellect": "Un seul mot ajouté dans une prière + des egos impériaux + un envoyé dont le patron était déjà mort = mille ans de séparation !",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "catholiques-protestants",
+      "title": "Catholiques vs Protestants (La Réforme)",
+      "date": "1517 — Luther, Calvin & l’imprimerie",
+      "icon": "📖",
+      "color": "#a78bfa",
+      "intro": "En 1517, le moine allemand Martin Luther dénonce la vente d’« indulgences » (payer pour réduire son temps au purgatoire). En quelques décennies, l’Europe se coupe en deux : Nord protestant, Sud catholique, et guerres de religion en France.",
+      "left_title": "⛪ Catholiques",
+      "right_title": "📖 Protestants (Luthériens, Calvinistes…)",
+      "points": [
+        {
+          "label": "Source de la foi",
+          "left": "La Bible + la Tradition de l’Église et l’interprétation du Pape.",
+          "right": "« Sola Scriptura » : la Bible seule, traduite dans la langue de chacun pour être lue directement."
+        },
+        {
+          "label": "Les Saints & Marie",
+          "left": "Culte important de la Vierge Marie, des saints, des reliques et des pèlerinages.",
+          "right": "Aucun culte des saints ni des reliques : relation directe avec Dieu, sans intermédiaire."
+        },
+        {
+          "label": "Lieux de culte",
+          "left": "Églises riches en tableaux, statues, bougies, encens et dorures.",
+          "right": "Temples sobres et épurés, centrés sur la parole, la lecture et le chant collectif."
+        },
+        {
+          "label": "Clergé",
+          "left": "Prêtres célibataires ordonnés (hommes uniquement).",
+          "right": "Pasteurs (hommes et femmes dans de nombreuses Églises), mariés et souvent parents."
+        }
+      ],
+      "anecdote": "La France a vécu 8 guerres de religion au XVIe siècle (Saint-Barthélemy en 1572), apaisées par l’Édit de Nantes (1598) d’Henri IV… avant que Louis XIV ne le révoque en 1685, poussant 200 000 protestants français à l’exil.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Au début du XVIe siècle, le pape Léon X a besoin de beaucoup d'argent pour reconstruire la basilique Saint-Pierre de Rome. Son idée de financement ? Vendre des « indulgences » à travers l'Europe : un moine commercial nommé Tetzel sillonne l'Allemagne avec un slogan publicitaire imparable : « Aussitôt que la pièce tinte dans le coffre, l'âme s'envole hors du purgatoire ! »",
+          "En 1517, Martin Luther, un moine professeur de théologie rongé d'angoisse spirituelle, explose de colère et rédige 95 thèses. Grâce à l'imprimerie fraîchement inventée par Gutenberg, son texte est traduit, imprimé et lu partout en Europe en quelques semaines.",
+          "En France, la fracture tourne au drame absolu : pendant 36 ans (1562–1598), catholiques et protestants (huguenots) se livrent 8 guerres civiles atroces. Henri IV finit par ramener la paix en se convertissant au catholicisme (« Paris vaut bien une messe ! ») et en signant l'Édit de Nantes — qui invente pour la première fois en Europe le droit de pratiquer deux religions dans un même royaume."
+        ],
+        "juicy_facts": [
+          "Luther a épousé une ancienne religieuse (Katharina von Bora) évadée de son couvent… cachée dans un tonneau de harengs !",
+          "La Bible traduite en allemand par Luther a littéralement unifié et créé la langue allemande moderne.",
+          "À Paris, le Temple de l'Oratoire du Louvre (1er arr., dans votre carte Paris Sacré !) est l'un des plus beaux témoins de l'histoire protestante."
+        ],
+        "mystic_vs_intellect": "D'une dispute sur la vente de billets pour le purgatoire est né le pluralisme moderne, la traduction des textes pour tous… au prix d'un siècle de guerres fratricides.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "benedictins-jesuites",
+      "title": "Bénédictins vs Jésuites",
+      "date": "VIe siècle vs XVIe siècle — Deux visions de la vie religieuse",
+      "icon": "⚖️",
+      "color": "#d99b43",
+      "intro": "On les confond souvent, pourtant ce sont presque deux opposés ! Les Bénédictins incarnent le monastère stable et contemplatif du Moyen Âge ; les Jésuites sont l’ordre intellectuel, mobile et mondial de la Renaissance.",
+      "left_title": "🕯 Bénédictins (fondés en 529)",
+      "right_title": "🎓 Jésuites (fondés en 1540)",
+      "points": [
+        {
+          "label": "Fondateur & devise",
+          "left": "Saint Benoît de Nursie (Italie). Devise : « Ora et Labora » (Prie et travaille).",
+          "right": "Saint Ignace de Loyola (Espagne). Devise : « Pour la plus grande gloire de Dieu »."
+        },
+        {
+          "label": "Mode de vie",
+          "left": "Vœu de stabilité : on vit toute sa vie dans la même abbaye, rythmée par 7 prières chantées par jour.",
+          "right": "Mobilité totale, pas d’abbaye close ni d’habit monastique : ils vivent « dans le monde » et voyagent partout."
+        },
+        {
+          "label": "Mission phare",
+          "left": "Sauvegarder les manuscrits antiques, l’agriculture, l’hospitalité, le chant grégorien (et les liqueurs !).",
+          "right": "L’éducation d’élite (collèges, sciences, astronomie), les missions en Asie/Amérique et le conseil aux princes."
+        },
+        {
+          "label": "Image populaire",
+          "left": "Sérénité, silence, abbayes comme Cluny, Solesmes ou le Mont-Saint-Michel.",
+          "right": "Brillants stratèges, intellectuels redoutés (et accusés de complots au XVIIIe s., d’où l’adjectif « jésuite »)."
+        }
+      ],
+      "anecdote": "Voltaire et Descartes ont tous deux été formés chez les Jésuites ! Et le pape François (2013–2025) fut le tout premier pape jésuite de l’histoire.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Difficile de trouver deux styles plus différents au sein de la même Église ! Les Bénédictins (fondés en 529 par saint Benoît en Italie) sont les gardiens du temps long : on entre dans une abbaye et on y reste toute sa vie, entre silence, chant grégorien, bibliothèque et jardinage. Ce sont eux qui ont recopié Cicéron, Virgile et Sénèque quand l'Empire romain s'est effondré.",
+          "Mille ans plus tard (1540), le Basque Ignace de Loyola — un ancien soldat blessé par un boulet de canon — fonde les Jésuites comme une « compagnie » mobile, disciplinée et ultra-diplômée. Pas de robe de moine, pas d'abbaye : ils ouvrent les meilleurs lycées d'Europe, apprennent le chinois à la cour de l'empereur de Pékin (Matteo Ricci), cartographient les cratères de la Lune et conseillent les rois.",
+          "Leur succès est tellement fulgurant qu'ils se mettent tout le monde à dos : les Jansénistes (Pascal), les rois jaloux de leur indépendance et les philosophes des Lumières… qui étaient pourtant presque tous leurs anciens élèves ! En 1773, le Pape lui-même cède à la pression des rois de France et d'Espagne et dissout les Jésuites (ils ne seront rétablis qu'en 1814)."
+        ],
+        "juicy_facts": [
+          "Plus de 35 cratères de la Lune portent le nom d'astronomes jésuites !",
+          "Quand les Jésuites sont bannis d'Europe catholique en 1773, qui les accueille à bras ouverts pour diriger ses écoles ? Catherine II de Russie (orthodoxe) et Frédéric II de Prusse (protestant) !",
+          "Voltaire a passé sa vie à brocarder les Jésuites… tout en gardant beaucoup d'affection pour ses anciens professeurs du collège Louis-le-Grand à Paris."
+        ],
+        "mystic_vs_intellect": "Les Bénédictins cherchaient la paix loin du bruit du monde ; les Jésuites ont plongé en plein cœur du pouvoir et du savoir — avec toutes les tempêtes qui vont avec !",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    }
+  ],
+  "saints_miracles": [
+    {
+      "id": "francois-assise",
+      "name": "Saint François d’Assise",
+      "years": "1181–1226 · Italie",
+      "icon": "🕊",
+      "color": "#34d399",
+      "phenomena": "Premier « stigmatisé » de l’histoire · Lien mythique avec les animaux",
+      "story": "Fils de riche marchand drapier, jeune fêtard puis prisonnier de guerre, il abandonne tout pour vivre dans la pauvreté absolue et la joie. En 1224 sur le mont Alverne, ses compagnons rapportent l’apparition des cinq plaies du Christ (stigmates) sur son corps.",
+      "historical_lens": "C’est le premier cas documenté de stigmates dans l’histoire chrétienne. Il a aussi inventé la première crèche vivante (1223) et écrit le Cantique des Créatures, premier grand texte poétique en italien.",
+      "anecdote": "En pleine croisade (1219), François traverse les lignes ennemies sans armes pour aller discuter paisiblement de foi avec le sultan d’Égypte Al-Kâmil — qui le renvoie sain et sauf, impressionné !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Au milieu d'un XIIIe siècle où l'Église médiévale est riche, procédurière et obsédée par la chasse aux hérétiques, François d'Assise éclate comme une fleur sauvage. Fils d'un riche marchand de draps, il dépense d'abord sans compter pour faire la fête avec ses amis, rêve d'être chevalier, se fait capturer à la guerre, puis tombe malade et change radicalement de regard.",
+          "Quand son père furieux le traîne devant l'évêque d'Assise parce qu'il a donné l'argent du magasin aux pauvres, François fait un coup de théâtre inoubliable : il se déshabille entièrement sur la place publique, rend jusqu'à sa chemise à son père et déclare : « Désormais je ne dirai plus Père Pierre Bernardone, mais Notre Père qui êtes aux cieux ! »",
+          "Contrairement aux intellectuels qui écrivent des traités de 1 000 pages, François ne veut même pas que ses frères possèdent des livres. Il chante en français (la langue des troubadours !), apprivoise selon la légende le loup de Gubbio, invente la crèche vivante avec un vrai bœuf et un vrai âne, et part en Égypte discuter calmement avec le sultan en pleine croisade.",
+          "Mais l'ironie décrite par l'historien André Vauchez est frappante : dès les dernières années de sa vie, l'ordre qu'il a créé devient immense, s'organise, construit des universités et commence à se déchirer en deux camps (les « Spirituels » fidèles à la pauvreté absolue vs les « Conventuels » pragmatiques) !"
+        ],
+        "juicy_facts": [
+          "François préférait chanter en français — langue de sa mère et des troubadours — quand il était joyeux.",
+          "À la fin de sa vie, presque aveugle, il s'est excusé auprès de son propre corps (« Frère Âne ») de l'avoir trop malmené par ses jeûnes !",
+          "Deux ans après sa mort, ses successeurs construisent à Assise une basilique somptueuse couverte de fresques de Giotto… exactement le genre de palais dont François n'aurait jamais voulu !",
+          "Selon André Vauchez (dans votre dossier), dès 1230 les frères ont caché le corps de François profondément sous la roche de la nouvelle basilique d’Assise pour empêcher les villes rivales de le voler : son tombeau n’a été redécouvert qu’en 1818 !"
+        ],
+        "mystic_vs_intellect": "L'archétype absolu de la « fleur mystique pure » : aussitôt mort, les intellectuels et les bâtisseurs récupèrent sa mémoire pour en faire une institution.",
+        "source_book": "André Vauchez — Francis of Assisi (The Life and Afterlife of a Medieval Saint)"
+      }
+    },
+    {
+      "id": "padre-pio",
+      "name": "Padre Pio (Pio de Pietrelcina)",
+      "years": "1887–1968 · Italie",
+      "icon": "✋",
+      "color": "#d99b43",
+      "phenomena": "Stigmates pendant 50 ans · Bilocation · Parfum de fleurs · Lecture des âmes",
+      "story": "Moine capucin du sud de l’Italie, il porte des plaies sanglantes aux mains, aux pieds et au côté de 1918 jusqu’à sa mort. Des centaines de témoins affirment l’avoir vu à deux endroits à la fois (bilocation) ou senti un fort parfum de rose à son approche.",
+      "historical_lens": "L’Église elle-même a été très méfiante : le Vatican l’a suspendu pendant 10 ans et fait examiner par des médecins (certains évoquant des plaies psychosomatiques ou de l’acide phénique, sans preuve définitive). À sa mort, les plaies avaient totalement disparu sans cicatrice.",
+      "anecdote": "Malgré les enquêtes et les controverses, il a fondé l’un des plus grands hôpitaux modernes du sud de l’Italie grâce aux dons des pèlerins.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Padre Pio (1887–1968) est l'un des phénomènes les plus déroutants du XXe siècle : un capucin paysan du sud de l'Italie qui n'a presque jamais quitté son couvent perdu de San Giovanni Rotondo, et qui est pourtant devenu une superstar mondiale.",
+          "En septembre 1918, il déclare recevoir les stigmates (plaies aux mains, aux pieds et au flanc) qui saignent pendant 50 ans. Des témoins racontent des choses stupéfiantes : il aurait lu dans les pensées lors des confessions (allant jusqu'à chasser brutalement les pécheurs pas sincères !), laissé un parfum de violette ou de rose dans la pièce, et été aperçu à deux endroits à la fois.",
+          "Ce qu'on sait moins : le Vatican lui-même a longtemps soupçonné une supercherie ou une névrose ! Le Saint-Office lui interdit de dire la messe en public pendant 10 ans (1923–1933) et fait même poser des micros cachés dans son confessionnal dans les années 1960 !",
+          "Les médecins qui l'ont examiné ne se sont jamais mis d'accord (certains ont trouvé des flacons d'acide phénique utilisés par les moines comme désinfectant ; d'autres ont constaté que les plaies ne s'infectaient jamais et ont totalement disparu sans cicatrice juste avant sa mort)."
+        ],
+        "juicy_facts": [
+          "Il avait un caractère bien trempé : il n'hésitait pas à claquer la porte du confessionnal au nez des curieux venus juste « voir les stigmates ».",
+          "Le jeune prêtre polonais Karol Wojtyła (futur pape Jean-Paul II) est venu se confesser chez lui en 1947 — et c'est lui qui l'a canonisé en 2002 !",
+          "Avec les dons des fidèles, il a bâti un hôpital ultra-moderne (« Casa Sollievo della Sofferenza ») toujours en activité aujourd'hui."
+        ],
+        "mystic_vs_intellect": "Entre ferveur populaire immense, méfiance policière du Vatican et perplexité médicale : Padre Pio résume toute l'ambiguïté moderne face au « miracle ».",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "therese-avila",
+      "name": "Sainte Thérèse d’Avila",
+      "years": "1515–1582 · Espagne",
+      "icon": "🔥",
+      "color": "#f472b6",
+      "phenomena": "Extases mystiques · Lévitations rapportées · Transverbération",
+      "story": "Grande réformatrice des Carmélites en Espagne, elle décrit ses expériences intérieures avec une précision psychologique fascinante — dont la célèbre vision d’un ange lui perçant le cœur d’une flèche de feu (immortalisée par la sculpture du Bernin à Rome).",
+      "historical_lens": "L’Inquisition espagnole l’a longuement surveillée avant de la reconnaître. Aujourd’hui, neurologues et historiens relisent aussi ses écrits comme des témoignages rares d’états modifiés de conscience.",
+      "anecdote": "Loin d’être perchée, elle avait un humour redoutable : « Dieu me préserve des saints tristes ! » disait-elle en gérant 17 couvents d’une main de fer.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Thérèse d'Avila (1515–1582) est une femme de tête extraordinaire en pleine Espagne de l'Inquisition. Issue d'une famille de juifs convertis (conversos) — ce qui la rend automatiquement suspecte aux yeux des inquisiteurs — elle entre au couvent à 20 ans et trouve la vie religieuse de son époque bien trop mondaine : les couvents ressemblaient alors à des salons de thé pour filles de nobles !",
+          "À 40 ans, elle connaît des extases mystiques fulgurantes qu'elle raconte avec une honnêteté presque clinique. Elle demande même à ses sœurs de la retenir par la robe si elle sent son corps « s'élever » pendant la prière, tellement elle trouve cela embarrassant !",
+          "Elle parcourt toute l'Espagne en charrette cahotante pour fonder 17 couvents réformés. Un jour où sa charrette tombe dans une rivière boueuse, la légende dit qu'elle s'adresse à Dieu : « Seigneur, si c'est ainsi que vous traitez vos amis, pas étonnant que vous en ayez si peu ! »"
+        ],
+        "juicy_facts": [
+          "La sculpture de « L'Extase de sainte Thérèse » par Le Bernin à Rome est si sensuelle qu'elle a fait rougir des générations de visiteurs.",
+          "Avec son ami Jean de la Croix (qui a lui-même été emprisonné dans un cachot par ses propres frères carmes !), elle incarne le sommet du mysticisme espagnol.",
+          "Elle est la première femme proclamée « Docteur de l'Église » (en 1970 seulement !)."
+        ],
+        "mystic_vs_intellect": "Une mystique les pieds sur terre, pleine d'autodérision, qui se bat toute sa vie contre des bureaucrates religieux jaloux.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "lourdes-bac",
+      "name": "Bernadette (Lourdes) & Catherine Labouré (Paris)",
+      "years": "1830 & 1858 · France",
+      "icon": "💧",
+      "color": "#38bdf8",
+      "phenomena": "Apparitions mariales · Guérisons examinées par des médecins",
+      "story": "En 1830 rue du Bac à Paris, la novice Catherine Labouré dit voir la Vierge et fait frapper la « Médaille Miraculeuse ». En 1858, Bernadette Soubirous, 14 ans, décrit 18 apparitions dans une grotte à Lourdes où jaillit une source.",
+      "historical_lens": "Pour éviter les fraudes, Lourdes crée dès 1883 un Bureau des Constatations Médicales ouvert aux médecins de toutes croyances (même athées). Sur plus de 7 000 guérisons déclarées en 160 ans, seules 70 ont été reconnues comme « médicalement inexpliquées ».",
+      "anecdote": "Vous pouvez visiter la Chapelle de la Médaille Miraculeuse au 140 rue du Bac (Paris 7e) — elle est dans votre module Paris Sacré !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "En 1858, Bernadette Soubirous, 14 ans, fille d'un meunier ruiné de Lourdes qui ne sait ni lire ni écrire, raconte qu'une « petite dame en blanc » lui apparaît dans une grotte humide qui sert de décharge municipale. Le commissaire de police l'interroge, le curé la traite de menteuse, les médecins parlent d'hallucinations…",
+          "Le détail le plus curieux : quand le curé exige de savoir le nom de la dame, Bernadette revient en répétant un terme de théologie savante qu'elle ne comprend même pas (« Que soy era Immaculada Councepciou » — dogme proclamé par le Pape seulement 4 ans plus tôt !).",
+          "L'écrivain Émile Zola se rend à Lourdes en 1892 pour observer les foules et les guérisons. Fasciné mais sceptique, il écrit un roman où il attribue les guérisons à la puissance incroyable de la suggestion et de l'espoir collectif. Pour répondre aux critiques scientifiques, Lourdes crée un Bureau Médical indépendant qui n'a reconnu que 70 guérisons « inexpliquées » sur plus de 7 000 dossiers en 160 ans."
+        ],
+        "juicy_facts": [
+          "Bernadette a fui la célébrité en entrant au couvent à Nevers : « On m'a utilisée comme un balai ; quand on a fini de balayer, on le range derrière la porte ! »",
+          "À Paris, la Chapelle de la Médaille Miraculeuse (140 rue du Bac) reçoit plus de 2 millions de visiteurs par an dans une petite cour cachée du 7e arrondissement.",
+          "Plusieurs médecins ayant validé des dossiers médicaux à Lourdes étaient eux-mêmes agnostiques ou athées (comme le prix Nobel Alexis Carrel)."
+        ],
+        "mystic_vs_intellect": "D'un côté le « business » des souvenirs en plastique et les foules ; de l'autre une adolescente modeste qui n'a jamais cherché ni gloire ni argent.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "hildegarde",
+      "name": "Sainte Hildegarde de Bingen",
+      "years": "1098–1179 · Allemagne / Europe",
+      "icon": "🌿",
+      "color": "#a78bfa",
+      "phenomena": "Visions cosmiques lumineuses · Musique · Médecine par les plantes",
+      "story": "Abbesse bénédictine visionnaire, elle dicte des livres d’illustrations cosmiques, compose 77 chants célestes, invente une langue secrète et rédige les premiers traités de phytothérapie et diététique médiévale.",
+      "historical_lens": "Le neurologue Oliver Sacks a proposé que ses visions d’« étoiles scintillantes » et d’« auras lumineuses » correspondaient à des migraines ophtalmiques qu’elle a sublimées en art et en philosophie.",
+      "anecdote": "Elle est la première femme à avoir osé écrire un traité décrivant la sexualité humaine de façon naturelle et positive… au XIIe siècle !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Au XIIe siècle, à une époque où les femmes n'avaient presque jamais droit à la parole en théologie, Hildegarde de Bingen écrit directement au Pape et à l'empereur Frédéric Barberousse… pour leur faire la leçon !",
+          "Depuis l'enfance, elle voit des « vagues de lumière vivante », des étoiles et des cercles de feu qu'elle fait enluminer dans des manuscrits psychédéliques fascinants. Le neurologue Oliver Sacks a montré que ses dessins ressemblent trait pour trait aux auras visuelles des migraines ophtalmiques — qu'elle a transformées en poésie cosmique.",
+          "Botaniste, compositrice d'une musique planante redécouverte dans les années 1980, elle écrit aussi des livres de médecine naturelle (« Cause et remèdes ») où elle vante l'épeautre, le fenouil, les pierres… et décrit le plaisir amoureux féminin avec une liberté stupéfiante pour une religieuse de 1150 !"
+        ],
+        "juicy_facts": [
+          "Elle a inventé sa propre langue secrète de 1 000 mots (la « Lingua Ignota ») avec son propre alphabet !",
+          "Quand un évêque a voulu lui interdire de chanter la messe parce qu'elle avait enterré un jeune noble excommunié dans son cimetière, elle a tenu tête jusqu'à ce que l'évêque cède !",
+          "Ses chants médiévaux sont aujourd'hui écoutés par des millions de personnes pour se détendre."
+        ],
+        "mystic_vs_intellect": "L'une des plus belles « fleurs » du Moyen Âge : artiste, scientifique curieuse, musicienne et femme libre en plein XIIe siècle.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "cure-ars-amorth",
+      "name": "Du Curé d’Ars au Père Gabriele Amorth",
+      "years": "XIXe – XXIe s. · Ars-sur-Formans (Ain, 35 km nord de Lyon) & Rome",
+      "icon": "✝️",
+      "color": "#fbbf24",
+      "phenomena": "« Combats spirituels » · Exorcisme & psychologie",
+      "story": "Jean-Marie Vianney (le Curé d’Ars, France) confessait jusqu’à 16 heures par jour et parlait de bruits nocturnes dans son presbytère. Au XXe siècle, le père Gabriele Amorth devient l’exorciste le plus médiatisé de Rome.",
+      "historical_lens": "L’Église catholique exige depuis 1999 un avis médical/psychiatrique préalable avant tout exorcisme. Le père Amorth lui-même estimait que l’immense majorité des demandes relevaient de la souffrance psychique ou de la solitude.",
+      "anecdote": "À Ars-sur-Formans (près de Lyon), la SNCF avait dû créer un guichet spécial « billets pour Ars » tant les foules venaient écouter ce petit curé de campagne !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "D’abord, où est Ars ? Il s’agit d’Ars-sur-Formans, un tout petit village de l’Ain (dans la Dombes, à 35 km au nord de Lyon, près de Villefranche-sur-Saône — à ne pas confondre avec Ars-en-Ré !). En 1818, l’évêque y envoie le jeune Jean-Marie Vianney, jugé trop mauvais en latin pour une grande paroisse. En quelques années, ce curé timide attire jusqu’à 100 000 visiteurs par an venus se confesser jusqu’à 16 heures par jour !",
+          "Le père Gabriele Amorth (1925–2016) a été pendant 30 ans l'exorciste officiel du diocèse de Rome — et son livre (dans votre dossier !) surprend par son mélange de récits glaçants et de bon sens italien très terre-à-terre.",
+          "Loin des effets spéciaux de L'Exorciste, Amorth répète que sur 100 personnes qui viennent frapper à sa porte en se croyant « possédées », 98 ont en réalité besoin d'un psychiatre, d'un médecin ou simplement de quelqu'un qui les écoute. Il travaillait main dans la main avec des psychiatres romains.",
+          "Cela ne l'empêchait pas d'avoir des prises de position savoureuses (et très discutées) : il s'est attiré les moqueries de la presse mondiale en déclarant que le yoga ou les livres de Harry Potter pouvaient « ouvrir des portes au diable » — ce qui a fait rire jusqu'au Vatican !"
+        ],
+        "juicy_facts": [
+          "Avant de devenir prêtre, Gabriele Amorth a été partisan résistant contre les nazis en Italie pendant la Seconde Guerre mondiale, puis avocat et journaliste.",
+          "Le rituel officiel d'exorcisme catholique (révisé en 1999) interdit strictement de pratiquer un exorcisme sans avoir d'abord consulté un médecin.",
+          "Au XIXe siècle, le Curé d'Ars racontait que le « Grappin » (le diable) venait secouer son lit la nuit — ce qui ne l'empêchait pas d'en plaisanter avec ses paroissiens.",
+          "Dans son livre (dans votre dossier), le père Amorth classe les phénomènes en 4 niveaux précis : possession, vexation, obsession et infestation — tout en ouvrant le livre par une mise en garde contre le sensationnalisme."
+        ],
+        "mystic_vs_intellect": "Même sur le sujet le plus dramatisé par Hollywood, la réalité oscille entre psychologie humaine, humour involontaire et écoute de la détresse.",
+        "source_book": "Gabriele Amorth — An Exorcist Explains the Demonic"
+      }
+    }
+  ],
+  "miracle_criteria": {
+    "title": "Comment l’Église enquête-t-elle sur un « miracle » ?",
+    "intro": "Contrairement aux idées reçues, l’Église moderne se méfie beaucoup des faux miracles. Pour qu’une guérison soit reconnue « inexplicable » (critères de Benoît XIV, 1734, toujours utilisés à Lourdes), 7 conditions strictes doivent être réunies :",
+    "steps": [
+      "Maladie grave, organique et formellement diagnostiquée par des médecins.",
+      "Pronostic sombre ou incurable au moment des faits.",
+      "Aucun traitement médical en cours ne peut expliquer la guérison.",
+      "Guérison soudaine, instantanée et complète (pas de rémission progressive).",
+      "Absence de rechute durable (suivi sur plusieurs années).",
+      "Examen par un comité médical international indépendant (incluant des médecins non croyants).",
+      "Même si la médecine dit « inexpliqué », cela ne prouve pas scientifiquement un miracle — la science dit « on ne sait pas encore expliquer », la foi y voit un signe."
+    ]
+  },
+  "secret_orders_dossiers": [
+    {
+      "id": "spiritisme-kardec",
+      "name": "Les Spiritistes & Tables Tournantes",
+      "badge": "1848–1920 · États-Unis → Paris → Londres",
+      "icon": "🔮",
+      "color": "#818cf8",
+      "club_type": "Salons spirites, médiums & canulars légendaires",
+      "secret_question": "Pourquoi toute l'Europe cultivée a-t-elle cru aux tables qui parlent ?",
+      "reality": "Au XIXe siècle, la science ébranle les dogmes religieux mais les gens refusent de croire que la mort est la fin. En 1848, deux adolescentes américaines (les sœurs Fox) entendent des coups frappés dans leur maison : en 5 ans, toute la bourgeoisie parisienne fait tourner des guéridons !",
+      "myths": "40 ans plus tard, Margaret Fox avoue publiquement qu'elles faisaient craquer les articulations de leurs gros orteils ! Mais entre-temps, Victor Hugo, Conan Doyle et Allan Kardec avaient déjà écrit des milliers de pages…",
+      "anecdote": "Pierre et Marie Curie ont enquêté en laboratoire sur la célèbre médium Eusapia Palladino… et l'ont coincée dans le noir en train de soulever la table avec le bout de sa chaussure !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "L'histoire du spiritisme est un festival absolu de tragédie, de poésie et de gags involontaires. Tout commence en 1848 à Hydesville (New York) : les jeunes sœurs Fox affirment communiquer avec l'esprit d'un colporteur assassiné grâce à des coups frappés. En 1888, Margaret Fox monte sur scène à New York et fait une démonstration publique : elle faisait craquer ses orteils contre le parquet !",
+          "En France, la folie déferle en 1853. En exil à Jersey, Victor Hugo et sa famille interrogent chaque soir un guéridon à trois pieds. Qui répond ? Dante, Shakespeare, Molière, Galilée, la Mort… et même le Lion d'Androclès ! Le plus drôle : tous ces esprits parlent étrangement en alexandrins grandioses, exactement dans le style de Victor Hugo.",
+          "À Londres, Sir Arthur Conan Doyle — pourtant le créateur du plus rationnel des détectives, Sherlock Holmes — devient un fervent spirite après la mort de son fils à la guerre. En 1920, il défend corps et âme les célèbres photos des « Fées de Cottingley » prises par deux fillettes… qui avoueront en 1983 avoir simplement découpé des fées dans un livre d'images et les avoir fait tenir avec des épingles à chapeau !",
+          "Pendant ce temps, à Paris, un pédagogue lyonnais très sérieux nommé Hippolyte Rivail adopte le pseudonyme d'Allan Kardec et publie Le Livre des Esprits (1857). Il transforme cette mode de salon en une philosophie structurée (réincarnation, progrès moral, charité) qui séduit encore aujourd'hui des millions de personnes au Brésil."
+        ],
+        "juicy_facts": [
+          "L'illusionniste Harry Houdini, ancien ami de Conan Doyle, a passé la fin de sa vie à démasquer les faux médiums en reproduisant leurs trucs sur scène.",
+          "Les scientifiques (Faraday, Chevreul) ont prouvé dès 1853 que les tables tournent grâce à l'« effet idéomoteur » : des micro-poussées musculaires totalement inconscientes des participants.",
+          "La tombe-dolmen d'Allan Kardec au Père-Lachaise est encore aujourd'hui recouverte de fleurs fraîches tous les jours."
+        ],
+        "mystic_vs_intellect": "Le besoin humain de consoler le deuil et de croire à un au-delà est si puissant qu'il peut piéger même le créateur de Sherlock Holmes !",
+        "source_book": "Encyclopedia of Occultism and Parapsychology (Vol. 2)"
+      }
+    },
+    {
+      "id": "saint-germain",
+      "name": "Le Comte de Saint-Germain",
+      "badge": "XVIIIe siècle · Cour de Louis XV & Europe",
+      "icon": "🎩",
+      "color": "#fbbf24",
+      "club_type": "Aventurier ésotérique · « L'homme qui ne meurt jamais »",
+      "secret_question": "Génie chimiste, espion royal ou immortel de 300 ans ?",
+      "reality": "Personnage bien réel qui a ébloui la cour de Louis XV et Madame de Pompadour : violoniste virtuose, polyglotte parlant 12 langues, chimiste brillant capable de teindre le cuir et d'effacer les défauts des diamants… qui refusait toujours de manger en public !",
+      "myths": "Il laissait entendre qu'il avait connu François Ier ou Cléopâtre, ne prenait qu'un « élixir » secret et un peu de gruau d'avoine. Un siècle plus tard, Helena Blavatsky en a fait l'un des grands « Maîtres immortels » de la théosophie !",
+      "anecdote": "Voltaire, pourtant ultra-sceptique, écrivait de lui à Frédéric II de Prusse : « C'est un homme qui ne meurt point, et qui sait tout ! »",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Vers 1758, un inconnu élégant couvert de diamants débarque à Versailles. Personne ne connaît son vrai nom ni son âge. Il parle français, italien, allemand, anglais, espagnol, latin et grec sans accent, joue du violon comme un maître, peint à l'huile et fascine Louis XV, qui lui offre un laboratoire privé au château de Chambord !",
+          "Sa mise en scène est géniale : invité aux plus grands dîners de Paris, il ne touche jamais à son assiette. Il raconte des anecdotes du XVIe siècle avec tant de détails que les courtisans lui demandent s'il y était. Son valet complice répond alors innocemment : « Oh, moi je ne suis au service de Monsieur le Comte que depuis cent ans ! »",
+          "En réalité, les historiens pensent qu'il était probablement un noble lettré (peut-être le fils illégitime d'un prince de Transylvanie ou d'un médecin portugais) doublé d'un chimiste très malin et d'un agent diplomatique secret de Louis XV.",
+          "Il meurt officiellement en Allemagne en 1784 chez le prince de Hesse-Cassel… ce qui n'empêche pas des dizaines de témoins d'affirmer l'avoir recroisé à Paris pendant la Révolution, puis au XIXe siècle dans les écrits de Blavatsky !"
+        ],
+        "juicy_facts": [
+          "Casanova l'a rencontré à Paris et a écrit dans ses Mémoires : « Cet homme extraordinaire, né pour être le roi des imposteurs et des charlatans, se faisait admirer de tous. »",
+          "Louis XV lui aurait confié un diamant taché de 6 000 livres qu'il rendit parfaitement pur et brillant (valant 10 000 livres).",
+          "Blavatsky consacre tout un essai (dans votre dossier !) à défendre Saint-Germain comme un véritable adepte rosicrucien.",
+          "Dans son texte sur Saint-Germain (dans votre dossier), Blavatsky rappelle qu’il fréquentait à Paris la Loge des Philalèthes aux côtés d’un autre personnage incroyable : Franz Mesmer !"
+        ],
+        "mystic_vs_intellect": "Le chef-d'œuvre absolu du storytelling au siècle des Lumières : quand un chimiste brillant comprend que le mystère fascine mille fois plus que la vérité.",
+        "source_book": "Blavatsky on the Count de Saint-Germain"
+      }
+    },
+    {
+      "id": "mesmer-paris",
+      "name": "Franz Mesmer & le Baquet Magnétique",
+      "badge": "1778–1784 · Paris (Place Vendôme) · Loge des Philalèthes",
+      "icon": "🧲",
+      "color": "#38bdf8",
+      "club_type": "Médecine magnétique & premier test scientifique en aveugle !",
+      "secret_question": "Comment un baquet en bois rempli de bouteilles a fait s’évanouir tout Paris ?",
+      "reality": "Médecin allemand arrivé à Paris en 1778 (ami de Mozart et membre de la même loge que Saint-Germain), Franz Mesmer affirme guérir toutes les maladies en rééquilibrant un « fluide magnétique universel » autour d’un grand baquet en bois muni de tiges de fer.",
+      "myths": "En 1784, Louis XVI charge Benjamin Franklin et le chimiste Lavoisier d’enquêter. Ils inventent le tout premier test en aveugle de l’histoire : yeux bandés, les patients font des crises devant un arbre NON magnétisé… et ne sentent rien devant l’arbre « magnétisé » !",
+      "anecdote": "Mesmer a été ridiculisé sur le « fluide », mais ses expériences ont indirectement conduit à la découverte… de l’hypnose et de l’effet placebo ! (D’où le mot anglais « mesmerize »).",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Dans les années 1780, le tout-Paris aristocratique (y compris La Fayette et des proches de Marie-Antoinette) se presse place Vendôme chez le docteur Franz Anton Mesmer. L’ambiance est théâtrale : rideaux tirés, musique douce d’harmonica de verre, et au centre du salon un immense baquet en chêne rempli d’eau, de limaille de fer et de bouteilles d’où sortent des tiges métalliques.",
+          "Les patients tiennent les tiges contre leurs zones douloureuses en se reliant par une corde. Mesmer arrive alors vêtu d’une robe de soie lilas, une baguette de fer à la main… et soudain des duchesses se mettent à rire, pleurer, convulser ou s’évanouir ! On les transporte alors dans la « salle des crises », entièrement matelassée.",
+          "Inquiet de cette hystérie mondaine, Louis XVI nomme en 1784 une commission de choc : Benjamin Franklin (ambassadeur américain à Paris), Antoine Lavoisier (père de la chimie) et le docteur Guillotin ! Leur idée est géniale : bander les yeux d’un jeune patient dans le jardin de Franklin à Passy et lui dire qu’un arbre a été « magnétisé ». Le garçon s’écroule en transe devant un arbre parfaitement ordinaire !",
+          "Le rapport conclut que le « fluide magnétique » n’existe pas, mais que « l’imagination sans le magnétisme produit des convulsions, et le magnétisme sans l’imagination ne produit rien ». Mesmer quitte Paris vexé, mais ses disciples découvriront l’état de transe hypnotique qui inspirera Charcot et Freud un siècle plus tard !"
+        ],
+        "juicy_facts": [
+          "Le jeune Mozart a composé son opéra « Bastien et Bastienne » à 12 ans dans le jardin de Mesmer à Vienne — et s’est gentiment moqué de son aimant géant dans « Così fan tutte » !",
+          "Le verbe anglais « to mesmerize » (fasciner / hypnotiser) vient directement de son nom.",
+          "C’est officiellement la première expérience « en aveugle » (contrôle placebo) de l’histoire de la médecine moderne."
+        ],
+        "mystic_vs_intellect": "Un médecin persuadé d’avoir découvert une force cosmique, démonté avec humour par Benjamin Franklin… mais qui venait sans le savoir d’ouvrir la porte à la psychologie moderne !",
+        "source_book": "Blavatsky on the Count de Saint-Germain (Lodge of the Philalethes)"
+      }
+    },
+    {
+      "id": "cagliostro",
+      "name": "Le Comte de Cagliostro",
+      "badge": "1743–1795 · Palerme → Paris → Prison du Pape",
+      "icon": "🎭",
+      "color": "#f97316",
+      "club_type": "Mage-guérisseur & fondateur de la « Maçonnerie Égyptienne »",
+      "secret_question": "Guérisseur sincère des pauvres ou plus grand bluffeur du XVIIIe siècle ?",
+      "reality": "Né Giuseppe Balsamo dans les rues pauvres de Palerme, ce Sicilien au bagout phénoménal se réinvente en « Comte de Cagliostro », soigne gratuitement les pauvres à Strasbourg et Paris, et crée un rite maçonnique égyptien ouvert aux femmes !",
+      "myths": "Mêlé à la scandaleuse Affaire du Collier de la Reine (1785), enfermé à la Bastille puis acquitté sous les acclamations de la foule parisienne, il finit arrêté par l'Inquisition à Rome et meurt emmuré dans la forteresse de San Leo.",
+      "anecdote": "Quand on l'interroge sur ses origines lors de son procès à Paris, il répond majestueusement : « Je suis noble voyageur, élevé dans le palais du Mufti de Médine ! » — la foule applaudit à tout rompre !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Si le XVIIIe siècle avait eu un cinéma, Cagliostro en aurait été la plus grande star. Né Giuseppe Balsamo à Palerme (où il commence par vendre de fausses cartes au trésor à un orfèvre naïf !), il parcourt l'Europe avec sa charmante épouse Lorenza et se transforme en guérisseur magnétique irrésistible.",
+          "À Strasbourg et à Paris, il a un coup de génie : il fait payer des fortunes aux aristocrates pour ses séances d'alchimie et de « franc-maçonnerie égyptienne », mais il soigne les pauvres GRATUITEMENT et distribue de l'argent ! Résultat : quand il passe en calèche, le peuple l'acclame comme un saint.",
+          "En 1785, il se retrouve piégé dans l'Affaire du Collier de la Reine (une escroquerie géante impliquant le cardinal de Rohan et Marie-Antoinette). Enfermé 9 mois à la Bastille, il se défend avec un tel panache qu'il est acquitté — mais expulsé de France. Il écrit alors une lettre prophétique annonçant la chute prochaine de la Bastille (qui tombe 3 ans plus tard !).",
+          "De retour en Italie, sa femme le dénonce à l'Inquisition romaine pour hérésie et franc-maçonnerie. Condamné à mort puis commué en prison à perpétuité, il meurt en 1795 dans la forteresse vertigineuse de San Leo."
+        ],
+        "juicy_facts": [
+          "Goethe, fasciné, est allé enquêter personnellement chez la famille Balsamo à Palerme pour vérifier si Cagliostro et le petit escroc sicilien étaient bien la même personne.",
+          "Contrairement aux loges masculines de l'époque, Cagliostro admettait les femmes à égalité dans sa « Maçonnerie Égyptienne » (avec sa femme comme Grande Maîtresse !).",
+          "Blavatsky le défend ardemment dans son essai comme un mystique persécuté par les Jésuites et l'Inquisition.",
+          "L’essai de Blavatsky sur Cagliostro (dans votre dossier) a été publié en 1890 dans sa propre revue londonienne qu’elle avait provocativement baptisée… « Lucifer » (« porteur de lumière » en latin) !"
+        ],
+        "mystic_vs_intellect": "Moitié robin des bois, moitié showman génial : Cagliostro montre combien l'Europe des Lumières adorait le merveilleux tout en se disant rationnelle.",
+        "source_book": "Blavatsky on Count Alessandro di Cagliostro"
+      }
+    },
+    {
+      "id": "blavatsky-theosophie",
+      "name": "Helena Blavatsky & la Théosophie",
+      "badge": "1831–1891 · Russie · New York · Paris · Inde",
+      "icon": "🪷",
+      "color": "#c084fc",
+      "club_type": "Société Théosophique (pont Orient–Occident)",
+      "secret_question": "Génie visionnaire ou fabulatrice au placard à double fond ?",
+      "reality": "Aristocrate russe au tempérament volcanique (elle fumait des cigarettes roulées sans arrêt et jurait comme un charretier !), elle fonde en 1875 la Société Théosophique pour unir toutes les religions autour d'une « Sagesse Éternelle » et introduit karma, chakras et réincarnation en Europe.",
+      "myths": "À son QG d'Adyar (Inde), des « lettres des Maîtres du Tibet » tombaient mystérieusement du plafond… jusqu'à ce qu'un enquêteur britannique (le rapport Hodgson, 1885) découvre un panneau coulissant dans le mur !",
+      "anecdote": "Malgré ce scandale retentissant, ses livres ont directement inspiré l'invention de l'art abstrait (Kandinsky, Mondrian) et éveillé le jeune Gandhi à ses propres textes indiens !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Helena Petrovna Blavatsky est un roman à elle toute seule. Mariée à 17 ans à un général russe beaucoup plus âgé, elle s'enfuit à cheval quelques semaines plus tard et passe vingt ans à voyager (Égypte, Europe, Amérique, Inde — elle prétend même être entrée au Tibet interdit).",
+          "En 1875 à New York, elle fonde la Société Théosophique. Son idée est révolutionnaire pour le XIXe siècle : au lieu d'opposer science, christianisme et religions d'Asie, elle affirme qu'Énoch, la Kabbale, l'Égypte antique, le bouddhisme et l'hindouisme parlent tous de la même réalité cosmique.",
+          "Mais Blavatsky adore aussi épater la galerie avec des « phénomènes » : clochettes astrales dans le vide, tasses à thé matérialisées lors d'un pique-nique, et lettres des Maîtres tibétains Koot Hoomi et Morya qui tombent du plafond. En 1884, d'anciens domestiques fâchés révèlent l'existence d'une trappe secrète dans son sanctuaire d'Adyar !",
+          "Chassée d'Inde, malade mais infatigable, elle se réfugie en Europe et rédige en 3 ans son monument de 1 500 pages, La Doctrine Secrète (1888). Qu'on la croie ou non, elle a changé à jamais la culture spirituelle occidentale."
+        ],
+        "juicy_facts": [
+          "Le jeune avocat Mohandas Gandhi a découvert la Bhagavad-Gita pour la première fois… à Londres, grâce à des amis théosophes de Blavatsky !",
+          "Les peintres Vassily Kandinsky et Piet Mondrian étaient passionnés par ses idées sur les « vibrations occultes » et les couleurs de l'aura.",
+          "Votre dossier contient 8 de ses textes (dont Énoch, la Kabbale, Cagliostro, Saint-Germain et la magie égyptienne)."
+        ],
+        "mystic_vs_intellect": "Un mélange unique d'érudition folle, de tours de passe-passe dignes d'un magicien et d'une vraie intuition cosmopolite avant l'heure.",
+        "source_book": "Blavatsky — The Secret Doctrine & Studies in Occultism"
+      }
+    },
+    {
+      "id": "rose-croix",
+      "name": "Les Rose-Croix (Rosicruciens)",
+      "badge": "1614–1623 · Allemagne → Panique à Paris",
+      "icon": "🌹",
+      "color": "#e11d48",
+      "club_type": "Le « canular » utopique devenu vrai mouvement !",
+      "secret_question": "Une société secrète née… d'un jeu d'étudiants en 1614 ?",
+      "reality": "En 1614, un petit livre anonyme annonce l'existence d'une fraternité secrète de savants-mystiques (« les Frères de la Rose-Croix ») qui soignent gratuitement, parlent toutes les langues et détiennent les secrets de la nature.",
+      "myths": "Son auteur, le jeune pasteur Johann Valentin Andreae, avouera plus tard qu'il s'agissait d'un « ludibrium » (une fiction satirique pour rêver d'un monde meilleur !). Mais tout le monde l'a pris au sérieux — même René Descartes !",
+      "anecdote": "En 1623, quand des affiches « Rose-Croix » apparaissent sur les murs de Paris, la rumeur accuse Descartes d'être devenu un « Invisible » : il doit sortir se montrer dans tous les salons parisiens pour prouver qu'on le voit encore !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "C'est probablement le meilleur « fake » philosophique de toute l'histoire européenne. En 1614 et 1615 paraissent en Allemagne deux courts manifestes (Fama Fraternitatis et Confessio) racontant la vie d'un chevalier légendaire, Christian Rosenkreutz, qui aurait voyagé en Orient, appris la sagesse secrète et fondé un ordre invisible pour réformer la science et la religion.",
+          "L'effet est électrique : en pleine Europe déchirée par les guerres de religion entre catholiques et protestants, des centaines de savants, de médecins et d'alchimistes écrivent des lettres publiques suppliant les Rose-Croix de les recruter !",
+          "Problème : personne ne répond jamais… parce que l'ordre n'existe pas ! Le jeune théologien Johann Valentin Andreae confiera des années plus tard que c'était une fable utopique écrite avec ses amis étudiants à Tübingen.",
+          "En 1623, des étudiants facétieux placardent à Paris des affiches proclamant que les Frères de la Rose-Croix « font séjour visible et invisible dans cette ville ». Panique générale ! Et comme la nature a horreur du vide, de vrais ordres rosicruciens finiront par être créés au XVIIIe puis au XXe siècle."
+        ],
+        "juicy_facts": [
+          "René Descartes, revenu d'Allemagne en 1623, a eu un mal fou à convaincre ses amis parisiens qu'il n'était pas un Rose-Croix invisible.",
+          "L'emblème de la rose au centre de la croix mêle symbolisme chrétien, alchimie et perfection spirituelle.",
+          "L'idée d'une « société de savants qui partagent librement leurs découvertes » a inspiré la création de la Royal Society de Londres en 1660 !"
+        ],
+        "mystic_vs_intellect": "Quand un roman utopique répond si bien au désir d'harmonie d'une époque que les lecteurs décident de le rendre réel !",
+        "source_book": "Antoine Faivre — L'Ésotérisme"
+      }
+    },
+    {
+      "id": "templiers",
+      "name": "Les Templiers",
+      "badge": "1119–1312 · Moines-soldats & Banquiers",
+      "icon": "⚔️",
+      "color": "#f472b6",
+      "club_type": "Ordre militaire + première banque multinationale",
+      "secret_question": "Quel était leur vrai « secret » ? (Indice : ce n'est pas le Graal)",
+      "reality": "Leur vrai génie était financier : en inventant la lettre de change (ancêtre du chèque de voyage), ils sont devenus les banquiers des rois d'Europe… jusqu'à ce que Philippe le Bel, ruiné, les fasse arrêter tous le même jour (vendredi 13 octobre 1307).",
+      "myths": "Pour confisquer leurs biens, les juristes du roi leur extorquent sous la torture des aveux délirants : adorer une tête barbue nommée « Baphomet », embrasser un chat noir et cracher sur la croix. Deux siècles plus tard, les romans y ajoutent le Graal et l'Arche d'Alliance !",
+      "anecdote": "Le quartier du Temple (Paris 3e) tirait son nom de leur immense forteresse où était gardé le Trésor royal de France !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "À l'origine (1119), neuf chevaliers pauvres décident de protéger les pèlerins sur les routes dangereuses vers Jérusalem. Le roi de Jérusalem les loge sur l'ancien emplacement du Temple de Salomon — d'où leur nom de « Templiers ». Saint Bernard leur écrit une règle stricte : moines par la prière, soldats par l'épée.",
+          "En un siècle, les dons affluent. Pour sécuriser l'argent des pèlerins, les Templiers inventent un système bancaire génial : vous déposez vos pièces d'or à la commanderie de Paris, on vous remet un parchemin codé, et vous retirez l'argent en arrivant à Acre ou Jérusalem !",
+          "En 1307, le roi de France Philippe le Bel est criblé de dettes… envers les Templiers. Pour s'en débarrasser (et récupérer leur trésor), il monte la première grande opération de propagande d'État : le vendredi 13 octobre 1307 à l'aube, tous les Templiers de France sont arrêtés simultanément.",
+          "Torturés pendant des mois, ils avouent tout ce que les inquisiteurs veulent entendre (le mystérieux « Baphomet », probablement une déformation médiévale du nom de Mahomet). Le grand maître Jacques de Molay se rétracte et est brûlé vif sur l'île de la Cité à Paris en 1314."
+        ],
+        "juicy_facts": [
+          "La légende veut que Jacques de Molay ait maudit le roi et le pape depuis le bûcher (« Maudits jusqu'à la 13e génération ! ») — et tous deux sont effectivement morts dans l'année !",
+          "Une plaque discrète sur le square du Vert-Galant (pointe de l'île de la Cité, Paris) marque encore l'endroit exact du bûcher de 1314.",
+          "C'est au XVIIIe siècle que des francs-maçons romantiques ont inventé un lien secret entre eux et les Templiers disparus."
+        ],
+        "mystic_vs_intellect": "Une histoire très humaine de dette royale maquillée en procès d'hérésie — qui a fini par nourrir 700 ans de romans ésotériques.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "querelles-absurdes",
+      "name": "Les Errances & Querelles Absurdes",
+      "badge": "Moyen Âge → XVIIIe siècle · Anthologie d'humour historique",
+      "icon": "🤪",
+      "color": "#2dd4bf",
+      "club_type": "Quand les humains se battent pour avoir raison !",
+      "secret_question": "3 têtes de saint Jean-Baptiste, procès de cochons et guerres de virgules…",
+      "reality": "L'histoire des croyances européennes est aussi une comédie humaine irrésistible : entre faux reliquaires en série, procès d'animaux devant les tribunaux ecclésiastiques et guerres sanglantes sur un seul mot de théologie.",
+      "myths": "Au XVIe siècle, Jean Calvin s'est amusé à dresser l'inventaire satirique des reliques d'Europe : assez de morceaux de la Vraie Croix pour charger un grand navire, et 3 têtes différentes de saint Jean-Baptiste vénérées en même temps !",
+      "anecdote": "En 1386 à Falaise (Normandie), une truie a été jugée en bonne et due forme par un tribunal, habillée en vêtements humains, défendue par un avocat… puis condamnée !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Si l'on veut rire doucement des errances humaines, l'histoire religieuse d'Europe est une mine d'or inépuisable. Prenez la fièvre des reliques au Moyen Âge : chaque village voulait son saint pour attirer les pèlerins. Résultat ? On comptait en Europe pas moins de 14 saints prépuces, plusieurs têtes de saint Jean-Baptiste (dont une à Amiens), des fioles de « lait de la Vierge » et même… une fiole contenant « un peu de l'obscurité des plaies d'Égypte » !",
+          "Autre sommet : les procès d'animaux. Entre le XIIIe et le XVIIe siècle, les tribunaux d'Église en France ont jugé solennellement des chenilles, des charançons, des rats et des cochons ! Les bêtes avaient droit à un avocat commis d'office : en 1522 à Autun, l'avocat Barthélemy de Chasseneuz obtient le report du procès des rats en plaidant que ses clients ne pouvaient pas venir au tribunal sans risquer d'être mangés par les chats des plaignants !",
+          "Et que dire des querelles d'intellectuels ? À Byzance, la ville se passionnait tellement pour les nuances théologiques qu'un évêque du IVe siècle (Grégoire de Nysse) se plaignait : « Si vous demandez le prix du pain au boulanger, il vous répond que le Père est plus grand que le Fils ! »",
+          "Pourtant, au milieu de tout ce vacarme d'egos, de bûchers et de syllogismes, quelques figures lumineuses (Marc Aurèle, François d'Assise, Montaigne, Spinoza) rappelaient simplement la bienveillance, le doute humble et la joie d'exister."
+        ],
+        "juicy_facts": [
+          "En 897 à Rome, lors du « Concile Cadavérique », le pape Étienne VI a fait déterrer le cadavre de son prédécesseur Formose, l'a habillé en habit papal sur un trône… et l'a fait juger et condamner !",
+          "Montaigne (XVIe s.), écoeuré par les guerres de religion où l'on s'entretuait sur des certitudes, écrivait : « C'est mettre ses conjectures à bien haut prix que d'en faire cuire un homme tout vif. »",
+          "Érasme, dans son Éloge de la Folie (1511), se moquait déjà des théologiens capables de discuter trois heures pour savoir si Dieu aurait pu s'incarner en citrouille !"
+        ],
+        "mystic_vs_intellect": "Le vrai fil rouge de 2 000 ans d'histoire : des montagnes d'intellectuels qui se battent pour posséder LA vérité, entourant quelques fleurs rares de simplicité et d'humour.",
+        "source_book": "Alain Corbin (Histoire du christianisme) & Nietzsche (Par-delà le bien et le mal)"
+      }
+    },
+    {
+      "id": "magie-egyptienne",
+      "name": "Magie Égyptienne, Kabbale & Mystères",
+      "badge": "Antiquité → Renaissance → XIXe s. (Blavatsky)",
+      "icon": "𓂀",
+      "color": "#eab308",
+      "club_type": "Le fantasme européen de la « sagesse cachée d’Égypte »",
+      "secret_question": "Pourquoi tous les ésotéristes d’Europe invoquent-ils toujours l’Égypte ?",
+      "reality": "De la Renaissance (Hermès Trismégiste) aux francs-maçons, à Cagliostro et à Blavatsky, l’Égypte antique a été le grand « mythe miroir » de l’Europe : avant que Champollion ne déchiffre les hiéroglyphes en 1822, chacun pouvait y projeter tous les secrets du monde !",
+      "myths": "Dans son essai « Egyptian Magic, Good and Bad » (dans votre dossier), Blavatsky soutient que les temples égyptiens pratiquaient une « science divine » et que ce n’est pas le christianisme qui a détruit les Mystères, mais la dérive vers la magie noire.",
+      "anecdote": "Quand Champollion déchiffre enfin la pierre de Rosette en 1822, petite déception pour les ésotéristes : beaucoup de hiéroglyphes mystérieux étaient en fait… des décrets fiscaux et des listes d’impôts !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Pendant près de 1 500 ans, personne en Europe ne savait plus lire les hiéroglyphes. Et quand personne ne sait lire un texte ancien, l’imagination s’emballe ! Dès 1463 à Florence, quand Cosme de Médicis reçoit un manuscrit grec attribué au mythique « Hermès Trismégiste », il demande à Marsile Ficin d’arrêter de traduire Platon pour traduire d’abord cette « sagesse égyptienne antérieure à Moïse ».",
+          "Un siècle et demi plus tard (1614), un érudit protestant (Isaac Casaubon) prouve par la linguistique que ces textes n’ont pas 4 000 ans : ils ont été écrits au IIe–IIIe siècle de notre ère à Alexandrie ! Qu’importe : la mode égyptienne est lancée pour toujours (pyramides maçonniques, opéras de Mozart, Tarot « égyptien » de Court de Gébelin, Maçonnerie Égyptienne de Cagliostro…).",
+          "Au XIXe siècle, Helena Blavatsky reprend le flambeau dans son essai sur la Magie Égyptienne (dans votre dossier) : elle y oppose la « magie blanche » (théurgie, élévation de l’âme, connaissance de la nature) à la « magie noire » (manipulation égoïste), tout en reliant les temples du Nil à la Kabbale et au Livre d’Énoch."
+        ],
+        "juicy_facts": [
+          "Avant 1822, le savant jésuite Athanasius Kircher a traduit des obélisques entiers de Rome en y lisant de grands poèmes mystiques… qui se sont révélés après Champollion être de simples cartouches disant « Pharaon Ramsès, aimé d’Amon » !",
+          "En 1798, l’expédition de Bonaparte en Égypte déclenche une « égyptomanie » folle à Paris (fontaines, sphinx, et plus tard l’obélisque de la Concorde).",
+          "Votre dossier contient les essais de Blavatsky sur la Magie Égyptienne, la Kabbale et le Livre d’Énoch."
+        ],
+        "mystic_vs_intellect": "Quand l’Europe rêve d’une sagesse perdue plus ancienne que ses propres querelles religieuses, elle regarde toujours vers les pyramides — même quand les hiéroglyphes parlent d’impôts !",
+        "source_book": "Blavatsky on Egyptian Magic, Good and Bad & Antoine Faivre (L’Ésotérisme)"
+      }
+    }
+  ],
+  "french_abbeys": [
+    {
+      "id": "conques",
+      "name": "Abbaye de Conques",
+      "region": "Aveyron · Occitanie",
+      "era": "IXe – XIIe siècle",
+      "icon": "🕵️",
+      "color": "#f472b6",
+      "tagline": "Le « vol pieux » le plus culotté du Moyen Âge !",
+      "summary": "Perdue dans une gorge sauvage de l'Aveyron, Conques est devenue l'une des plus riches étapes vers Compostelle grâce à une opération d'espionnage digne d'un polar.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Au IXe siècle, l'abbaye de Conques est pauvre et isolée. Les pèlerins lui préfèrent l'abbaye d'Agen, qui possède un trésor inestimable : les reliques de sainte Foy, une jeune martyre très populaire. Les moines de Conques décident donc de… la voler !",
+          "Un moine nommé Aronisde s'infiltre à Agen comme un simple frère dévoué. Il y reste DIX ANS pour gagner la confiance absolue de tout le monde et obtenir les clés du trésor. Une nuit de 866, il force la châsse, met les ossements dans un sac, et s'enfuit à pied vers Conques.",
+          "Loin d'être choqué, le Moyen Âge appelle cela une « furta sacra » (vol sacré) : si sainte Foy s'est laissé voler, c'est forcément qu'elle préférait habiter à Conques ! L'abbaye devient aussitôt un aimant à pèlerins et recouvre son reliquaire d'or et de pierres précieuses — encore visible aujourd'hui."
+        ],
+        "juicy_facts": [
+          "La statue-reliquaire en or de sainte Foy a une tête romaine antique recyclée (probablement celle d'un empereur romain !).",
+          "Au XIIe siècle, le tympan de Conques représente un Jugement Dernier plein d'humour noir : on y voit un moine cupide pendu à sa bourse d'or en enfer.",
+          "Les vitraux modernes, blancs et translucides, ont été réalisés par le peintre Pierre Soulages."
+        ],
+        "mystic_vs_intellect": "Pendant que les théologiens débattaient gravement de la nature des reliques, les moines de terrain faisaient du marketing touristique à coups de cambriolages pieux !",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "cluny",
+      "name": "Abbaye de Cluny",
+      "region": "Saône-et-Loire · Bourgogne",
+      "era": "910 – 1790",
+      "icon": "🏰",
+      "color": "#d99b43",
+      "tagline": "La « multinationale » médiévale — démontée pierre par pierre",
+      "summary": "Pendant 500 ans, l'église de Cluny fut la plus grande de toute la chrétienté (plus grande que Notre-Dame !). À son apogée, l'abbé de Cluny dirigeait 1 400 monastères dans toute l'Europe.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Fondée en 910 par le duc d'Aquitaine qui veut sauver son âme, Cluny obtient un privilège génial : elle ne dépend d'aucun seigneur ni d'aucun évêque local, uniquement du Pape à Rome. Résultat : une indépendance totale et une richesse colossale.",
+          "Les moines de Cluny finissent par prier et chanter tellement d'heures par jour (jusqu'à 8 heures de liturgie somptueuse !) qu'ils n'ont plus le temps de cultiver la terre eux-mêmes. C'est ce luxe doré qui provoquera la révolte des Cisterciens (saint Bernard) qui les accuseront d'avoir oublié la pauvreté.",
+          "Ironie suprême de l'histoire : après la Révolution française, en 1798, l'immense abbaye est vendue à un marchand de matériaux qui utilise de la poudre à canon pour la démolir et vendre les pierres pour construire des maisons et des routes. Il n'en reste aujourd'hui qu'un seul bras de transept — déjà gigantesque !"
+        ],
+        "juicy_facts": [
+          "Son abbatiale (Cluny III) mesurait 187 mètres de long : seule Saint-Pierre de Rome la dépassera au XVIe siècle.",
+          "Les clunisiens étaient célèbres pour leur « langue des signes » monastique : comme ils faisaient vœu de silence à table, ils avaient inventé plus de 100 signes (dont un pour demander du vin ou du poisson !).",
+          "Ils ont inventé la « Fête des Morts » (le 2 novembre), toujours célébrée aujourd'hui."
+        ],
+        "mystic_vs_intellect": "Quand un idéal de prière pure (Cluny) réussit trop bien, il devient un empire immobilier… et suscite aussitôt des rebelles qui repartent vivre dans la boue (Cîteaux).",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "fontevraud",
+      "name": "Abbaye Royale de Fontevraud",
+      "region": "Maine-et-Loire · Vallée de la Loire",
+      "era": "1101 – 1792",
+      "icon": "👑",
+      "color": "#a78bfa",
+      "tagline": "Le monastère où une femme commandait aux moines hommes !",
+      "summary": "En plein XIIe siècle féodal, Robert d'Arbrissel fonde une cité monastique mixte (femmes, hommes, lépreux, anciennes prostituées) placée sous l'autorité absolue d'une abbesse femme.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Robert d'Arbrissel est un prédicateur itinérant un peu fou qui attire des milliers de marginaux, de nobles lassées de leurs maris et d'anciennes prostituées. Pour éviter le scandale, il fonde Fontevraud en 1101 avec une règle inouïe : les moines hommes doivent obéissance totale à l'abbesse !",
+          "Les évêques voisins sont scandalisés : comment des hommes peuvent-ils obéir à une femme ? Robert répond que sur la croix, Jésus a confié saint Jean à sa mère Marie. L'argument cloue le bec aux théologiens, et l'abbaye devient la favorite des rois Plantagenêts.",
+          "Aliénor d'Aquitaine y finit sa vie et y repose encore aujourd'hui avec son gisant (un livre ouvert entre les mains !), à côté de son fils Richard Cœur de Lion. Napoléon transformera ensuite l'abbaye en l'une des prisons les plus dures de France (jusqu'en 1963 !)."
+        ],
+        "juicy_facts": [
+          "36 abbesses se sont succédé pendant 700 ans, dont plusieurs princesses de sang royal.",
+          "Les cuisines romanes octogonales de Fontevraud (XIIe s.), avec leurs 20 cheminées en cône, sont uniques en Europe.",
+          "L'écrivain Jean Genet a été détenu dans la prison de Fontevraud et en a tiré son roman « Miracle de la rose »."
+        ],
+        "mystic_vs_intellect": "La preuve que le Moyen Âge était bien plus surprenant et inventif que les clichés : une véritable « république de femmes » au cœur de l'Anjou.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "port-royal",
+      "name": "Port-Royal des Champs",
+      "region": "Yvelines · Vallée de Chevreuse (près de Paris)",
+      "era": "1204 – 1711",
+      "icon": "🔥",
+      "color": "#38bdf8",
+      "tagline": "L'abbaye qui a rendu Louis XIV fou de rage !",
+      "summary": "Repaire des Jansénistes (des catholiques ultra-rigoureux, ennemis jurés des Jésuites), Port-Royal a inspiré Blaise Pascal et Racine… jusqu'à ce que Louis XIV la fasse raser au sol.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Au XVIIe siècle, une guerre intellectuelle féroce déchire la France : d'un côté les Jésuites (confesseurs du roi, souples et diplomates), de l'autre les Jansénistes de Port-Royal (rigoristes, intransigeants sur la grâce divine et allergiques au pouvoir royal).",
+          "À Port-Royal vivent des religieuses têtues dirigées par la mère Angélique Arnauld et des « Solitaires » brillants qui inventent des méthodes pédagogiques révolutionnaires (ils enseignent la lecture en français au lieu du latin !). Blaise Pascal y écrit ses célèbres « Provinciales », un chef-d'œuvre d'ironie qui ridiculise les Jésuites dans tout Paris.",
+          "Louis XIV ne supporte plus ce foyer d'esprits libres à 30 km de Versailles. En 1709, il envoie la police disperser les 22 dernières vieilles religieuses, puis en 1710–1711, il fait démolir l'abbaye pierre par pierre et même labourer le cimetière pour effacer jusqu'à leur souvenir !"
+        ],
+        "juicy_facts": [
+          "Blaise Pascal y a vécu sa célèbre « Nuit de Feu » (23 novembre 1654), dont il a cousu le récit (« Feu. Dieu d'Abraham… Joie, joie, joie, pleurs de joie ») dans la doublure de son manteau jusqu'à sa mort !",
+          "Jean Racine a été élevé aux Petites Écoles de Port-Royal et y a demandé à être enterré.",
+          "Aujourd'hui, les ruines paisibles de la vallée de Chevreuse se visitent à 40 minutes de Paris."
+        ],
+        "mystic_vs_intellect": "Le sommet absolu de la querelle d'intellectuels : des milliers de pages de disputes sur la « grâce efficace vs suffisante » qui finissent à coups de pioches royales.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "grande-chartreuse",
+      "name": "Monastère de la Grande Chartreuse",
+      "region": "Isère · Massif de la Chartreuse (Alpes)",
+      "era": "1084 – Aujourd'hui",
+      "icon": "🥃",
+      "color": "#34d399",
+      "tagline": "Silence absolu depuis 1084… et la recette secrète de 130 plantes",
+      "summary": "Fondé par saint Bruno dans un désert de montagne, l'ordre des Chartreux est le seul grand ordre médiéval qui n'a jamais eu besoin d'être réformé — financé par un élixir alchimique !",
+      "deep_dive": {
+        "story_paragraphs": [
+          "En 1084, Bruno de Cologne, professeur brillant à Reims, en a assez des intrigues politiques et des évêques corrompus. Avec six compagnons, il s'enfonce dans les gorges glaciales des Alpes et construit de petites maisonnettes individuelles : chacun vit seul, prie, jardine et ne parle qu'une fois par semaine lors d'une promenade.",
+          "En 1605, le maréchal d'Estrées remet aux moines un vieux manuscrit mystérieux contenant la recette d'un « Élixir de longue vie » à base de 130 plantes. Les moines apothicaires mettent plus de 130 ans à déchiffrer et perfectionner la formule !",
+          "Aujourd'hui encore, seuls deux moines connaissent l'intégralité de la recette de la Chartreuse verte et jaune. Les ventes de la liqueur financent la vie silencieuse des monastères à travers le monde, et le monastère lui-même reste strictement fermé au public."
+        ],
+        "juicy_facts": [
+          "Les Chartreux sont les seuls à avoir refusé d'augmenter la production de Chartreuse malgré la pénurie mondiale en 2023 : « Nous sommes moines, pas industriels ! »",
+          "Leur devise est « Stat crux dum volvitur orbis » : La croix demeure tandis que le monde tourne.",
+          "Le film documentaire « Le Grand Silence » (2005) a mis 16 ans avant d'obtenir l'autorisation de filmer à l'intérieur."
+        ],
+        "mystic_vs_intellect": "Une vraie « fleur mystique » : zéro pouvoir politique, zéro scandale en 940 ans, juste du silence, des montagnes et de la botanique.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "mont-saint-michel",
+      "name": "Le Mont-Saint-Michel",
+      "region": "Manche · Normandie",
+      "era": "708 – Aujourd'hui",
+      "icon": "🌊",
+      "color": "#60a5fa",
+      "tagline": "Un doigt d'archange dans le crâne, une forteresse et une prison !",
+      "summary": "Avant d'être la merveille touristique mondiale, le Mont fut un sanctuaire bâti sur une légende musclée, un bastion imprenable contre les Anglais, puis une prison sinistre.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "En 708, l'évêque Aubert d'Avranches rêve que l'archange saint Michel lui ordonne de bâtir un sanctuaire sur le rocher battu par les marées. Sceptique, Aubert ignore le rêve deux fois. La troisième fois, l'archange agacé lui appuie son doigt sur le front… et lui laisse un trou rond dans le crâne ! (Le crâne troué d'Aubert est encore conservé à Avranches).",
+          "Au Moyen Âge, le Mont devient un haut lieu de traduction d'Aristote (avant même Paris !) et résiste à tous les sièges anglais pendant la Guerre de Cent Ans grâce aux sables mouvants et aux marées géantes.",
+          "À la Révolution, changement total d'ambiance : on chasse les moines, on rebaptise le rocher « Mont-Libre » et on le transforme en prison d'État (« la Bastille des mers ») où s'entassent prêtres réfractaires puis révolutionnaires républicains jusqu'en 1863 !"
+        ],
+        "juicy_facts": [
+          "Des médecins modernes qui ont examiné le crâne d'Aubert à Avranches penchent pour une trépanation préhistorique ou un kyste bénin…",
+          "Victor Hugo a mené campagne avec colère pour faire fermer la prison et sauver l'abbaye.",
+          "Au XIIe siècle, le Mont était l'un des plus grands ateliers de copie de manuscrits d'Europe."
+        ],
+        "mystic_vs_intellect": "Un rocher où la légende merveilleuse, la géopolitique, la traduction de textes grecs et la prison se sont succédé sur le même kilomètre carré.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "citeaux",
+      "name": "Cîteaux & la Révolte Cistercienne",
+      "region": "Bourgogne · Provence (Sénanque, Le Thoronet)",
+      "era": "1098 – Aujourd'hui",
+      "icon": "🌾",
+      "color": "#fbbf24",
+      "tagline": "Les « minimalistes » qui ont inventé la pierre nue et les grands crus !",
+      "summary": "Écœurés par le luxe doré de Cluny, des moines claquent la porte en 1098 pour fonder Cîteaux dans un marécage : zéro statue, zéro vitrail coloré, juste de la pierre, de la lumière et du travail manuel.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "En 1098, Robert de Molesme et une poignée de moines trouvent que les Bénédictins de Cluny vivent comme des princes. Ils partent s'installer dans un marais rempli de roseaux (les « cistels », d'où Cîteaux) pour revenir au minimalisme total.",
+          "Avec l'arrivée du charismatique Bernard de Clairvaux (1112), le mouvement explose : plus de 700 abbayes cisterciennes jaillissent en Europe en un siècle (Sénanque au milieu de la lavande, Le Thoronet, Fontenay). Bernard interdit les gargouilles, les dorures et les vitraux colorés, qu'il juge « ridicules distractions » !",
+          "Paradoxe délicieux : à force de défricher des terres sauvages, d'inventer des moulins hydrauliques et de sélectionner les meilleurs coteaux de Bourgogne (le Clos de Vougeot !), ces apôtres de la pauvreté deviennent à leur tour d'immenses propriétaires terriens."
+        ],
+        "juicy_facts": [
+          "Les Cisterciens ont créé le célèbre Clos de Vougeot en Bourgogne — et inventé la notion de « terroir » en goûtant littéralement la terre !",
+          "Le Corbusier a eu un choc esthétique en visitant l'abbaye cistercienne du Thoronet, qui a inspiré son architecture brutaliste moderne.",
+          "C'est saint Bernard de Clairvaux qui a rédigé la règle… des Templiers !"
+        ],
+        "mystic_vs_intellect": "L'éternel cycle des réformes religieuses : on rejette le luxe des anciens, on réussit brillamment par sa rigueur… et on devient riche malgré soi.",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    },
+    {
+      "id": "saint-denis",
+      "name": "Abbaye Royale de Saint-Denis",
+      "region": "Seine-Saint-Denis · Aux portes de Paris",
+      "era": "VIIe – XVIIIe siècle",
+      "icon": "💎",
+      "color": "#c084fc",
+      "tagline": "Là où un abbé génial a inventé le gothique (et une belle confusion de saints)",
+      "summary": "Nécropole des rois de France, Saint-Denis est surtout le laboratoire où l'abbé Suger invente en 1140 l'architecture gothique pour transformer la pierre en lumière.",
+      "deep_dive": {
+        "story_paragraphs": [
+          "Au IXe siècle, les moines de Saint-Denis commettent une « erreur » géniale : ils fusionnent en une seule personne trois personnages différents — saint Denis (premier évêque de Paris décapité à Montmartre), un disciple de saint Paul à Athènes, et un mystique syrien du Ve siècle (le Pseudo-Denys) qui a écrit une philosophie splendide sur Dieu comme Lumière !",
+          "Au XIIe siècle, l'abbé Suger prend cette théologie de la Lumière au pied de la lettre. Pour inonder son église de clarté colorée, il fait abattre les murs épais romans et invente les croisées d'ogives et les immenses verrières : l'art gothique vient de naître !",
+          "Pendant dix siècles, presque tous les rois et reines de France y sont enterrés… jusqu'en 1793, quand les révolutionnaires ouvrent les tombeaux pour fondre le plomb des cercueils en balles de fusil, jetant les ossements royaux dans une fosse commune."
+        ],
+        "juicy_facts": [
+          "La légende veut que saint Denis, décapité à Montmartre, ait ramassé sa tête et marché 6 kilomètres jusqu'à l'emplacement de l'abbaye — d'où les statues de saints « céphalophores » (porteurs de tête) !",
+          "L'abbé Suger s'est heurté violemment à saint Bernard (Cîteaux) qui détestait son goût pour l'or et les vitraux : deux visions de la beauté qui ont façonné toute la France.",
+          "Accessible en métro (ligne 13, Basilique de Saint-Denis) depuis Paris !"
+        ],
+        "mystic_vs_intellect": "Une erreur d'identité historique entre trois « Denis » a directement donné naissance à la plus belle révolution architecturale d'Europe : le gothique !",
+        "source_book": "Alain Corbin — Histoire du christianisme"
+      }
+    }
+  ]
+}

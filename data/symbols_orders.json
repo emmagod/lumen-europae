@@ -1,0 +1,360 @@
+{
+  "tarot_marseille": [
+    {
+      "num": "0 / Sans nombre",
+      "name": "Le Mat (Le Fou)",
+      "symbol": "🃏",
+      "archetype": "L'élan libre, le pèlerin hors des cadres, l'énergie pure avant toute forme.",
+      "history": "Issu des jeux de trionfi de la Renaissance italienne (XVe s.), le Mat incarne le voyageur détaché des conventions sociales."
+    },
+    {
+      "num": "I",
+      "name": "Le Bateleur",
+      "symbol": "✨",
+      "archetype": "Le commencement, l'artisan des possibles, la volonté créatrice qui rassemble les quatre éléments sur sa table.",
+      "history": "Inspiré des jongleurs et montreurs de foire médiévaux ; son chapeau en lemniscate (∞) fut ensuite lu comme symbole d'infini."
+    },
+    {
+      "num": "II",
+      "name": "La Papesse",
+      "symbol": "📖",
+      "archetype": "La connaissance silencieuse, l'intériorité, la gestation secrète et la lecture des textes sacrés.",
+      "history": "Écho de la légende médiévale de la papesse Jeanne et de l'allégorie de la Foi ou de la Sagesse (Sophia)."
+    },
+    {
+      "num": "III",
+      "name": "L'Impératrice",
+      "symbol": "👑",
+      "archetype": "La fécondité intellectuelle et créatrice, la parole qui donne forme au monde.",
+      "history": "Pendant féminin du pouvoir temporel, ornée d'un blason à l'aigle héraldique."
+    },
+    {
+      "num": "IV",
+      "name": "L'Empereur",
+      "symbol": "🏛",
+      "archetype": "La structure, la stabilité, l'ordre matériel et la responsabilité souveraine.",
+      "history": "Représente la stabilité terrestre (le chiffre 4 : quatre points cardinaux, quatre éléments)."
+    },
+    {
+      "num": "V",
+      "name": "Le Pape",
+      "symbol": "🔑",
+      "archetype": "La transmission, l'enseignement, le pont (pontifex) entre le visible et l'invisible.",
+      "history": "Allégorie de l'autorité spirituelle et de l'éducation morale qui relie deux disciples."
+    },
+    {
+      "num": "VI",
+      "name": "L'Amoureux",
+      "symbol": "♡",
+      "archetype": "Le choix libre, l'hésitation du cœur, la croisée des chemins entre devoir et désir.",
+      "history": "Souvent rapproché du mythe antique d'Hercule à la croisée des chemins (Vice et Vertu)."
+    },
+    {
+      "num": "VII",
+      "name": "Le Chariot",
+      "symbol": "🛞",
+      "archetype": "La maîtrise de forces opposées (les deux chevaux) pour avancer vers son destin.",
+      "history": "Rappelle le char ailé de l'âme dans le Phèdre de Platon et les chars triomphaux de la Renaissance."
+    },
+    {
+      "num": "VIII",
+      "name": "La Justice",
+      "symbol": "⚖",
+      "archetype": "L'équilibre, la clarté du jugement, la mesure juste et la lucidité sans complaisance.",
+      "history": "L'une des quatre vertus cardinales antiques (Platon) et chrétiennes, avec balance et épée."
+    },
+    {
+      "num": "IX",
+      "name": "L'Hermite",
+      "symbol": "🕯",
+      "archetype": "La recherche solitaire, la prudence, la lanterne intérieure qui éclaire un pas à la fois.",
+      "history": "Issu de l'allégorie du Temps (Saturne/Chronos) et du sage philosophe (Diogène cherchant l'homme avec sa lanterne)."
+    },
+    {
+      "num": "X",
+      "name": "La Roue de Fortune",
+      "symbol": "☸",
+      "archetype": "Les cycles de l'existence, l'impermanence, la nécessité d'un centre stable dans le mouvement.",
+      "history": "Motif omniprésent au Moyen Âge (Boèce, Consolation de Philosophie, rosaces de cathédrales)."
+    },
+    {
+      "num": "XI",
+      "name": "La Force",
+      "symbol": "🦁",
+      "archetype": "La maîtrise douce de l'instinct sans violence, le courage tranquille qui apprivoise le lion.",
+      "history": "Vertu cardinale de la Force d'âme (Fortitudo), illustrée par la douceur qui surpasse la brutalité."
+    },
+    {
+      "num": "XII",
+      "name": "Le Pendu",
+      "symbol": "🙃",
+      "archetype": "Le renversement du regard, la suspension volontaire, voir le monde autrement.",
+      "history": "Initialement figure du traître dans l'imagerie italienne, réinterprétée au XIXe siècle comme posture de méditation et d'initiation."
+    },
+    {
+      "num": "XIII",
+      "name": "L'Arcane sans nom",
+      "symbol": "🌾",
+      "archetype": "La transformation profonde, la fin d'un cycle qui libère le terreau d'un renouveau.",
+      "history": "Héritière des Danses Macabres médiévales rappelant l'égalité de tous devant le temps."
+    },
+    {
+      "num": "XIV",
+      "name": "Tempérance",
+      "symbol": "🏺",
+      "archetype": "L'alchimie de la mesure, la circulation fluide entre deux pôles, la guérison intérieure.",
+      "history": "Vertu cardinale platonicienne et chrétienne (Sophrosynê), transvasant l'eau entre deux coupes."
+    },
+    {
+      "num": "XV",
+      "name": "Le Diable",
+      "symbol": "⛓",
+      "archetype": "L'attachement, l'illusion des chaînes volontaires, la confrontation avec l'ombre et le désir brut.",
+      "history": "Figure issue des mystères théâtraux médiévaux, relue symboliquement comme l'épreuve de la liberté."
+    },
+    {
+      "num": "XVI",
+      "name": "La Maison Dieu",
+      "symbol": "⚡",
+      "archetype": "L'effondrement libérateur des fausses certitudes, l'éclair de vérité qui brise l'orgueil.",
+      "history": "Évoque la Tour de Babel et l'humilité nécessaire face à ce qui dépasse les constructions humaines."
+    },
+    {
+      "num": "XVII",
+      "name": "L'Étoile",
+      "symbol": "✦",
+      "archetype": "L'espérance nue, la confiance sereine, l'harmonie entre l'âme et le cosmos.",
+      "history": "Symbole de l'étoile guide et de la source qui donne sans s'épuiser."
+    },
+    {
+      "num": "XVIII",
+      "name": "La Lune",
+      "symbol": "☾",
+      "archetype": "Le monde des rêves, de l'imaginaire, des reflets et des profondeurs inconscientes.",
+      "history": "Représente la connaissance indirecte (reflet) et le passage nocturne vers la clarté."
+    },
+    {
+      "num": "XIX",
+      "name": "Le Soleil",
+      "symbol": "☀",
+      "archetype": "La clarté partagée, la fraternité, la joie simple et l'illumination consciente.",
+      "history": "Symbole platonicien du Bien et de la lumière de la connaissance qui unit deux figures fraternelles."
+    },
+    {
+      "num": "XX",
+      "name": "Le Jugement",
+      "symbol": "🎺",
+      "archetype": "L'éveil, l'appel à une vie nouvelle, la réconciliation avec son passé.",
+      "history": "Inspiré de l'iconographie chrétienne de la résurrection, lu comme l'éveil à une conscience plus vaste."
+    },
+    {
+      "num": "XXI",
+      "name": "Le Monde",
+      "symbol": "🌍",
+      "archetype": "L'accomplissement, la danse au centre de l'harmonie, l'unité retrouvée avec le tout.",
+      "history": "Entouré des quatre Vivants (Tétramorphe d'Ézéchiel / les quatre Évangélistes et quatre Éléments)."
+    }
+  ],
+  "numerology_sacred": [
+    {
+      "num": "1",
+      "title": "La Monade — L'Unité",
+      "tradition": "Pythagore & Plotin",
+      "meaning": "Origine indivise dont tout procède. Chez Plotin, l'Un est au-delà même de l'être et de la pensée."
+    },
+    {
+      "num": "2",
+      "title": "La Dyade — Polarité & Miroir",
+      "tradition": "Pythagorisme & Hermétisme",
+      "meaning": "Principe d'altérité, de dialogue et de tension féconde (lumière/ombre, esprit/matière, colonnes J & B)."
+    },
+    {
+      "num": "3",
+      "title": "La Triade — Harmonie & Synthèse",
+      "tradition": "Platon, Christianisme, Alchimie",
+      "meaning": "Résolution de la dualité : Corps-Âme-Esprit, Trinité chrétienne, Tria Prima alchimiques (Soufre, Mercure, Sel)."
+    },
+    {
+      "num": "4",
+      "title": "La Tétrade — Ordre du Monde",
+      "tradition": "Antiquité & Bâtisseurs",
+      "meaning": "Stabilité terrestre : 4 éléments, 4 saisons, 4 points cardinaux, 4 vertus cardinales, 4 fleuves du Paradis."
+    },
+    {
+      "num": "5",
+      "title": "La Pentade — L'Homme & la Vie",
+      "tradition": "Pythagore & Renaissance",
+      "meaning": "Le pentagramme pythagoricien, l'Homme de Vitruve, les 5 sens, la quintessence alchimique au-dessus des 4 éléments."
+    },
+    {
+      "num": "7",
+      "title": "L'Heptade — Cycles & Accomplissement",
+      "tradition": "Antiquité, Bible, Alchimie",
+      "meaning": "7 planètes classiques, 7 métaux alchimiques, 7 jours de la création, 7 arts libéraux, 7 demeures de Thérèse d'Avila."
+    },
+    {
+      "num": "10",
+      "title": "La Tétraktys (1+2+3+4)",
+      "tradition": "Pythagore",
+      "meaning": "Triangle sacré de dix points sur lequel prêtaient serment les pythagoriciens : résumé géométrique du cosmos et de l'harmonie musicale."
+    },
+    {
+      "num": "12",
+      "title": "Le Dodénaire — Totalité Cosmique",
+      "tradition": "Zodiaque, Bible, Europe",
+      "meaning": "12 signes du zodiaque, 12 mois, 12 tribus, 12 apôtres, 12 travaux d'Héraclès : la plénitude d'un cycle complet."
+    },
+    {
+      "num": "22",
+      "title": "Les 22 Clefs",
+      "tradition": "Kabbale & Tarot de Marseille",
+      "meaning": "Les 22 lettres de l'alphabet hébraïque (Sefer Yetsirah), mises en correspondance au XIXe siècle avec les 22 Arcanes Majeurs du Tarot."
+    },
+    {
+      "num": "φ (1,618)",
+      "title": "Le Nombre d'Or (Divine Proportion)",
+      "tradition": "Euclide, Luca Pacioli, Cathédrales",
+      "meaning": "Proportion harmonique étudiée depuis Euclide et célébrée à la Renaissance (Luca Pacioli, Léonard de Vinci) comme signature mathématique de la beauté."
+    }
+  ],
+  "freemasonry_symbols": [
+    {
+      "name": "L'Équerre et le Compas",
+      "icon": "📐",
+      "meaning": "L'Équerre symbolise la droiture morale et la matière (le carré de la terre) ; le Compas représente l'esprit, la mesure juste et l'ouverture universelle (le cercle du ciel)."
+    },
+    {
+      "name": "La Lettre G & l'Étoile Flamboyante",
+      "icon": "✦",
+      "meaning": "Associée à la Géométrie (science sacrée des bâtisseurs), à la Gnose (connaissance) et au Grand Architecte de l'Univers (principe d'ordre cosmique non dogmatique)."
+    },
+    {
+      "name": "La Pierre Brute & la Pierre Taillée",
+      "icon": "🪨",
+      "meaning": "Allégorie centrale du travail sur soi : passer de l'état brut de nos impulsions à une pierre polie capable de s'ajuster harmonieusement dans l'édifice humain."
+    },
+    {
+      "name": "Le Pavé Mosaïque",
+      "icon": "♟",
+      "meaning": "Damier noir et blanc du sol de la loge : rappelle que la vie tisse ensemble joie et peine, lumière et ombre, et invite à marcher avec équilibre entre les contraires."
+    },
+    {
+      "name": "Le Fil à Plomb & le Niveau",
+      "icon": "⚖",
+      "meaning": "Le Fil à plomb (perpendiculaire) invite à descendre en profondeur dans la connaissance de soi ; le Niveau symbolise l'égalité fondamentale entre les êtres humains."
+    },
+    {
+      "name": "Les Colonnes Jakin & Boaz (J & B)",
+      "icon": "🏛",
+      "meaning": "Inspirées du Temple de Salomon, elles encadrent l'entrée symbolique de la loge et représentent la complémentarité des pôles (force et beauté, actif et réceptif)."
+    },
+    {
+      "name": "Le Cabinet de Réflexion (V.I.T.R.I.O.L.)",
+      "icon": "🕯",
+      "meaning": "Pièce silencieuse où le candidat médite avant l'initiation. L'acronyme alchimique V.I.T.R.I.O.L. signifie : « Visite l'intérieur de la terre et en rectifiant tu trouveras la pierre cachée. »"
+    },
+    {
+      "name": "Histoire : 1717 & Lumières",
+      "icon": "📜",
+      "meaning": "Née à Londres en 1717 à partir des corporations de tailleurs de pierre, la franc-maçonnerie spéculative fut au XVIIIe siècle un laboratoire majeur de tolérance, de sociabilité et de diffusion des Lumières (Montesquieu, Voltaire, Mozart, Franklin)."
+    }
+  ],
+  "orders_and_movements": [
+    {
+      "name": "Bénédictins (529)",
+      "category": "Ordre monastique",
+      "tradition_id": "christianisme",
+      "dates": "VIe s. – Aujourd'hui",
+      "founder": "Saint Benoît de Nursie",
+      "overview": "Piliers de la civilisation européenne médiévale. Leur devise « Ora et Labora » (Prie et Travaille) a façonné Cluny, le Mont-Saint-Michel et sauvegardé dans leurs scriptoriums les textes de Platon, Cicéron et Marc Aurèle."
+    },
+    {
+      "name": "Cisterciens (1098)",
+      "category": "Ordre monastique",
+      "tradition_id": "christianisme",
+      "dates": "XIe s. – Aujourd'hui",
+      "founder": "Robert de Molesme & Saint Bernard de Clairvaux",
+      "overview": "Réforme austère et lumineuse née à Cîteaux : retour au silence, au travail agricole, à une architecture d'une pureté géométrique saisissante (Fontenay, Le Thoronet, Sénanque)."
+    },
+    {
+      "name": "Templiers (1119 – 1312)",
+      "category": "Ordre religieux & militaire",
+      "tradition_id": "christianisme_esoterique",
+      "dates": "1119 – 1312",
+      "founder": "Hugues de Payns",
+      "overview": "Protecteurs des pèlerins vers Jérusalem devenus une puissance européenne avant leur chute tragique en 1307-1312 sous Philippe le Bel. L'histoire distingue les faits médiévaux avérés du riche mythe templier apparu dans la franc-maçonnerie du XVIIIe siècle."
+    },
+    {
+      "name": "Cathares (XIIe – XIVe s.)",
+      "category": "Christianisme dualiste",
+      "tradition_id": "christianisme_esoterique",
+      "dates": "v. 1140 – 1321",
+      "founder": "Mouvement des « Bons Hommes » (Occitanie)",
+      "overview": "Courant chrétien dissident rejetant la richesse matérielle et l'Église romaine, professant un dualisme entre le monde spirituel et la matière. Éradiqué par la Croisade des Albigeois et l'Inquisition."
+    },
+    {
+      "name": "Franciscains (1209)",
+      "category": "Ordre mendiant",
+      "tradition_id": "christianisme",
+      "dates": "XIIIe s. – Aujourd'hui",
+      "founder": "Saint François d'Assise",
+      "overview": "Nés dans les villes italiennes en plein essor, les frères mineurs choisissent la pauvreté volontaire, la proximité avec les plus humbles et l'émerveillement devant la nature. Les Capucins (dont Padre Pio) en sont une branche."
+    },
+    {
+      "name": "Jésuites — Compagnie de Jésus (1540)",
+      "category": "Ordre apostolique & intellectuel",
+      "tradition_id": "christianisme",
+      "dates": "1540 – Aujourd'hui",
+      "founder": "Saint Ignace de Loyola",
+      "overview": "Ordre savant et missionnaire fondé sur les Exercices spirituels d'Ignace de Loyola : collèges humanistes en Europe, astronomie, dialogue culturel en Chine (Matteo Ricci) et en Inde, discernement intérieur."
+    },
+    {
+      "name": "Rose-Croix (1614)",
+      "category": "Courant ésotérique",
+      "tradition_id": "christianisme_esoterique",
+      "dates": "1614 – Aujourd'hui",
+      "founder": "Cercle de Tübingen (J. V. Andreae)",
+      "overview": "Apparus par trois manifestes anonymes en Allemagne (1614-1616), les Rose-Croix incarnent l'idéal d'une fraternité invisible unissant réforme spirituelle, médecine, alchimie intérieure et science."
+    },
+    {
+      "name": "Société Théosophique (1875)",
+      "category": "Synthèse Orient–Occident",
+      "tradition_id": "hermetisme_occultisme",
+      "dates": "1875 – Aujourd'hui",
+      "founder": "Helena P. Blavatsky & Henry S. Olcott",
+      "overview": "Fondée à New York puis installée à Adyar (Inde), elle a introduit en Europe les notions de karma, dharma et méditation orientale tout en les croisant avec l'hermétisme occidental. Ses grands textes de Blavatsky incluent Isis Dévoilée (1877), La Doctrine Secrète (1888), La Clef de la Théosophie (1889) et La Voix du Silence (1889)."
+    }
+  ],
+  "blavatsky_works": [
+    {
+      "year": "1877",
+      "title": "Isis Dévoilée (Isis Unveiled — 2 vol.)",
+      "summary": "Première grande somme de Blavatsky confrontant la science matérialiste du XIXe siècle et la théologie dogmatique aux traditions hermétiques, kabbalistiques et orientales."
+    },
+    {
+      "year": "1888",
+      "title": "La Doctrine Secrète (The Secret Doctrine — 2 vol.)",
+      "summary": "Son œuvre monumentale sur la Cosmogenèse (naissance des univers) et l'Anthropogenèse (évolution spirituelle de l'humanité), commentant les Stances de Dzyan."
+    },
+    {
+      "year": "1889",
+      "title": "La Clef de la Théosophie (The Key to Theosophy)",
+      "summary": "Exposé clair sous forme de questions-réponses des principes de la théosophie : fraternité universelle, karma, réincarnation, éthique et étude comparée des religions."
+    },
+    {
+      "year": "1889",
+      "title": "La Voix du Silence (The Voice of the Silence)",
+      "summary": "Petit recueil poétique et contemplatif d'inspiration bouddhiste mahāyāna sur la compassion et le sentier intérieur du bodhisattva."
+    },
+    {
+      "year": "1892",
+      "title": "Glossaire Théosophique (posthume)",
+      "summary": "Dictionnaire encyclopédique reliant termes sanskrits, tibétains, grecs, kabbalistiques et hermétiques."
+    },
+    {
+      "year": "1880–1891",
+      "title": "Des cavernes et des jungles de l'Hindoustan & Collected Writings",
+      "summary": "Récits de voyages en Inde et recueils d'articles (revues The Theosophist et Lucifer) qui firent découvrir les philosophies d'Asie à des artistes comme Kandinsky, Mondrian et Yeats."
+    }
+  ]
+}

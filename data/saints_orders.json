@@ -1,0 +1,1551 @@
+{
+  "saint_eras": [
+    {
+      "id": "origines",
+      "num": "I",
+      "label": "Origines & Antiquité",
+      "range": "Ier – Ve siècle",
+      "color": "#60a5fa",
+      "subtitle": "Apôtres, ermites du désert et protecteurs légendaires des cités d'Europe"
+    },
+    {
+      "id": "moyen_age",
+      "num": "II",
+      "label": "Moyen Âge · Bâtisseurs & Mystiques",
+      "range": "VIe – XVe siècle",
+      "color": "#d99b43",
+      "subtitle": "Des monastères bénédictins aux fleurs mystiques d'Assise, de Bingen et d'Orléans"
+    },
+    {
+      "id": "moderne",
+      "num": "III",
+      "label": "Renaissance & Temps Modernes",
+      "range": "XVIe – XIXe siècle",
+      "color": "#f472b6",
+      "subtitle": "Réformateurs de feu, extases espagnoles, charité de terrain et apparitions"
+    },
+    {
+      "id": "contemporain",
+      "num": "IV",
+      "label": "XXe siècle · Figures Contemporaines",
+      "range": "1880 – 2016",
+      "color": "#c084fc",
+      "subtitle": "Stigmates, résistance face au nazisme, petite voie et exorcisme moderne"
+    }
+  ],
+  "saints": [
+    {
+      "id": "marie-madeleine",
+      "name": "Sainte Marie-Madeleine",
+      "monogram": "MM",
+      "icon": "🏺",
+      "era_id": "origines",
+      "era_label": "Origines & Antiquité",
+      "years": "Ier siècle",
+      "place": "Magdala · Vézelay & Provence (légende)",
+      "role": "« Apôtre des apôtres » & figure mystique",
+      "tagline": "La disciple la plus proche de Jésus… injustement confondue avec une prostituée pendant 1 400 ans !",
+      "quote": "« J'ai vu le Seigneur. »",
+      "phenomena": "Première témoin de la Résurrection · Évangile apocryphe de Marie · Légende de la Sainte-Baume",
+      "story_paragraphs": [
+        "Dans les 4 Évangiles officiels, Marie de Magdala est la femme qui reste au pied de la croix quand presque tous les hommes ont fui, et la toute première personne à annoncer la Résurrection — ce qui lui a valu le titre d'« Apôtre des apôtres ».",
+        "Alors pourquoi tout le monde l'a crue prostituée repentie ? À cause d'une erreur d'un sermon du pape Grégoire le Grand en 591, qui a fusionné en une seule personne trois femmes différentes des Évangiles ! Le Vatican n'a officiellement corrigé la confusion qu'en 1969.",
+        "En Provence, une vieille légende médiévale raconte qu'elle aurait débarqué en barque aux Saintes-Maries-de-la-Mer et fini sa vie en ermite dans la grotte de la Sainte-Baume — et ses reliques supposées ont fait la fortune de Vézelay."
+      ],
+      "historical_lens": "La redécouverte en 1945 des manuscrits de Nag Hammadi (Évangile de Marie, Évangile de Philippe) montre qu'aux IIe–IIIe siècles, certains chrétiens la considéraient comme l'interlocutrice spirituelle privilégiée de Jésus.",
+      "juicy_facts": [
+        "L'Église catholique n'a jamais dit dans la Bible que Marie-Madeleine était prostituée : cette étiquette est venue d'un contresens du VIe siècle !",
+        "Les mots « pleurer comme une Madeleine » et le gâteau « madeleine » viennent indirectement de sa popularité immense en France.",
+        "Dans le Da Vinci Code, Dan Brown a recyclé des légendes provençales et des récits gnostiques bien réels, en les transformant en polar."
+      ],
+      "related": ["pierre-paul", "francois-assise", "therese-avila"],
+      "takeaway": "L'une des figures les plus fascinantes du christianisme, à la croisée des Évangiles, des apocryphes et des légendes de Provence.",
+      "sample_questions": [
+        "Comment le pape Grégoire le Grand a-t-il confondu Marie-Madeleine avec une prostituée en 591 ?",
+        "Que raconte vraiment l'Évangile apocryphe de Marie-Madeleine ?",
+        "D'où vient la légende de Marie-Madeleine en Provence (Sainte-Baume) et à Vézelay ?"
+      ]
+    },
+    {
+      "id": "pierre-paul",
+      "name": "Saint Pierre & Saint Paul",
+      "monogram": "PP",
+      "icon": "🔑",
+      "era_id": "origines",
+      "era_label": "Origines & Antiquité",
+      "years": "Ier siècle (morts v. 64–67 à Rome)",
+      "place": "Galilée, Tarse & Rome",
+      "role": "Les deux colonnes fondatrices de l'Église",
+      "tagline": "Un pêcheur impulsif et un ancien persécuteur intellectuel qui se sont disputés… puis ont bâti l'Europe",
+      "quote": "« Il n'y a plus ni Juif ni Grec, ni esclave ni homme libre. » — Paul",
+      "phenomena": "Conversion fulgurante sur le chemin de Damas · Martyre sous Néron à Rome",
+      "story_paragraphs": [
+        "Tout les opposait ! Pierre était un pêcheur de Galilée un peu bourru, impulsif, fidèle mais capable de renier Jésus trois fois par peur avant de pleurer de honte. Paul (Saul de Tarse) était un intellectuel juif citoyen romain qui a commencé par persécuter les chrétiens avant d'être renversé par une lumière aveuglante sur la route de Damas !",
+        "Les deux hommes ont même eu un clash célèbre à Antioche : fallait-il rester une branche du judaïsme ou ouvrir le message à tous les peuples de l'Empire sans circoncision ni interdits alimentaires ? Paul a gagné le débat — c'est ce qui a fait du christianisme une religion universelle.",
+        "Selon la tradition, tous deux furent exécutés à Rome sous Néron : Pierre crucifié la tête en bas (sous l'actuelle basilique Saint-Pierre), Paul décapité en tant que citoyen romain."
+      ],
+      "historical_lens": "Les fouilles archéologiques menées sous la basilique Saint-Pierre dans les années 1940 ont mis au jour une nécropole romaine du Ier siècle et un mémorial (« Trophée de Gaïus ») vénéré dès l'an 160.",
+      "juicy_facts": [
+        "La fameuse expression « tomber de son cheval sur le chemin de Damas » est une invention des peintres (le Caravage !) : la Bible ne mentionne aucun cheval !",
+        "Les clés de saint Pierre figurent encore aujourd'hui sur le drapeau officiel du Vatican.",
+        "Sans les voyages en bateau (et les naufrages !) de Paul à travers la Grèce et l'Italie, le christianisme serait sans doute resté un petit mouvement local du Proche-Orient."
+      ],
+      "related": ["marie-madeleine", "antoine-desert", "benoit-nursie"],
+      "takeaway": "Deux tempéraments opposés — l'ancre (Pierre) et la voile (Paul) — sans lesquels l'histoire européenne serait méconnaissable.",
+      "sample_questions": [
+        "Pourquoi saint Pierre et saint Paul se sont-ils violemment disputés à Antioche ?",
+        "A-t-on vraiment retrouvé le tombeau de saint Pierre sous le Vatican ?",
+        "Comment Paul de Tarse a-t-il transformé un mouvement juif en religion universelle ?"
+      ]
+    },
+    {
+      "id": "antoine-desert",
+      "name": "Saint Antoine le Grand",
+      "monogram": "An",
+      "icon": "🏜",
+      "era_id": "origines",
+      "era_label": "Origines & Antiquité",
+      "years": "251 – 356 (mort à 105 ans !)",
+      "place": "Désert d'Égypte",
+      "role": "Père des moines & ermites du désert",
+      "tagline": "Le premier « ermite » qui a fui dans le désert égyptien… et inventé le monachisme",
+      "quote": "« Notre vie et notre mort dépendent de notre prochain. »",
+      "phenomena": "Les célèbres Tentations de saint Antoine · Longévité extrême (105 ans) · Guérison du « feu de saint Antoine »",
+      "story_paragraphs": [
+        "À 20 ans, Antoine vend toutes ses terres riches d'Égypte, distribue l'argent aux pauvres et part vivre seul dans un vieux tombeau puis dans un fort abandonné en plein désert. Son but ? Affronter face à face ses propres démons intérieurs — ennui, orgueil, désir, peur — sans aucune distraction.",
+        "Sa biographie écrite par Athanase devient le plus grand best-seller de l'Antiquité tardive : elle déclenche la conversion de saint Augustin et inspire des milliers de chercheurs qui s'installent dans le désert (les « Pères du Désert »), puis tous les monastères d'Europe !",
+        "Ironie géniale : plus il fuyait les gens au fond du désert, plus les foules traversaient les dunes pour venir lui demander conseil — il est devenu malgré lui le tout premier coach spirituel de l'histoire chrétienne."
+      ],
+      "historical_lens": "Les « Tentations de saint Antoine » (démons grotesques, hallucinations) ont inspiré Jérôme Bosch, Dali, Flaubert — et ressemblent fort aux délires provoqués par le jeûne extrême ou l'ergotisme (le « feu de saint Antoine » que soignaient les moines antonins).",
+      "juicy_facts": [
+        "Saint Antoine est toujours représenté avec un petit cochon à ses pieds : au Moyen Âge, les moines antonins avaient le privilège exclusif de laisser leurs cochons circuler librement dans les rues des villes pour nourrir les malades !",
+        "Il aurait vécu jusqu'à 105 ans en gardant toutes ses dents et une santé de fer grâce à un régime de pain, de dattes et d'eau.",
+        "Son monastère en Égypte (Deir Mar Antonios, près de la mer Rouge) est toujours habité aujourd'hui — 1 670 ans après sa mort !"
+      ],
+      "related": ["benoit-nursie", "francois-assise", "hildegarde"],
+      "takeaway": "L'inventeur de la retraite intérieure — celui qui a lancé toute l'aventure des moines avant même l'Europe médiévale.",
+      "sample_questions": [
+        "C'était quoi le « feu de saint Antoine » et pourquoi a-t-il un cochon à ses pieds ?",
+        "Qui étaient les « Pères du Désert » en Égypte au IVe siècle ?",
+        "Pourquoi les peintres comme Jérôme Bosch et Salvador Dalí ont-ils tous peint les Tentations de saint Antoine ?"
+      ]
+    },
+    {
+      "id": "nicolas-myre",
+      "name": "Saint Nicolas de Myre",
+      "monogram": "Ni",
+      "icon": "🎅",
+      "era_id": "origines",
+      "era_label": "Origines & Antiquité",
+      "years": "v. 270 – v. 343",
+      "place": "Myre (Turquie actuelle) & Bari (Italie)",
+      "role": "Évêque généreux — le vrai modèle du Père Noël !",
+      "tagline": "L'évêque turc au sang chaud qui jetait des bourses d'or par les fenêtres… et est devenu Santa Claus",
+      "quote": "« La charité donnée en secret vaut deux fois. »",
+      "phenomena": "Dons anonymes d'or · Légende des 3 enfants ressuscités du saloir · Reliques volées par des marins italiens !",
+      "story_paragraphs": [
+        "Avant de finir habillé en rouge par les illustrateurs américains du XIXe siècle (« Sinterklaas » hollandais → « Santa Claus » !), saint Nicolas était un vrai évêque grec vivant à Myre (en Turquie actuelle) au IVe siècle !",
+        "Sa célébrité vient d'un geste concret : apprenant qu'un père ruiné s'apprêtait à vendre ses trois filles, Nicolas jette de nuit par la fenêtre (ou par la cheminée !) trois bourses d'or qui tombent dans les bas mis à sécher près du feu — voilà l'origine des chaussettes de Noël !",
+        "En 1087, des marins de Bari (Sud de l'Italie) ont carrément organisé un commando pour dérober ses ossements en Turquie et les rapporter en Italie, faisant de Bari un sanctuaire européen géant — et de saint Nicolas le patron de la Lorraine, des enfants, des marins… et des prêteurs sur gages (les 3 boules d'or) !"
+      ],
+      "historical_lens": "En 2004, la reconstitution médico-légale de son crâne conservé à Bari a révélé un homme trapu d'1,67 m… au nez cassé, probablement lors des persécutions romaines de Dioclétien !",
+      "juicy_facts": [
+        "Selon une anecdote célèbre du Concile de Nicée (325), Nicolas aurait perdu patience face à l'hérétique Arius et lui aurait collé une gifle mémorable en pleine assemblée d'évêques !",
+        "La chanson française « Il était trois petits enfants qui s'en allaient glaner aux champs » (ressuscités du saloir du boucher) est inspirée d'une vieille légende médiévale sur saint Nicolas !",
+        "Contrairement au mythe urbain, ce n'est pas Coca-Cola qui a inventé le costume rouge du Père Noël (Thomas Nast l'avait déjà dessiné en rouge dès les années 1860), mais Coca-Cola l'a popularisé dans le monde entier en 1931."
+      ],
+      "related": ["genevieve", "pierre-paul", "francois-assise"],
+      "takeaway": "De l'évêque grec au nez cassé jusqu'au Père Noël planétaire : la plus folle métamorphose culturelle d'un saint européen.",
+      "sample_questions": [
+        "Comment saint Nicolas de Turquie est-il devenu le Père Noël (Santa Claus) ?",
+        "Pourquoi des marins italiens ont-ils volé les reliques de saint Nicolas en 1087 ?",
+        "D'où vient la légende terrifiante du boucher et des 3 enfants dans le saloir ?"
+      ]
+    },
+    {
+      "id": "genevieve",
+      "name": "Sainte Geneviève",
+      "monogram": "Ge",
+      "icon": "🕯",
+      "era_id": "origines",
+      "era_label": "Origines & Antiquité",
+      "years": "v. 420 – v. 502",
+      "place": "Nanterre & Paris (Montagne Sainte-Geneviève)",
+      "role": "Patronne de Paris & stratège face à Attila",
+      "tagline": "La femme de tête qui a empêché les Parisiens de fuir devant Attila et organisé le ravitaillement par la Seine",
+      "quote": "« Que les hommes fuient s'ils veulent ; nous les femmes, nous resterons défendre Paris ! »",
+      "phenomena": "Détournement d'Attila en 451 · Ravitaillement de Paris assiégé · Miracle des Ardents (1130)",
+      "story_paragraphs": [
+        "Oubliez l'image douceâtre de la bergère timide : Geneviève était une riche propriétaire gallo-romaine de Nanterre, brillante, diplomate et dotée d'un sang-froid d'acier ! En 451, quand Attila et les Huns foncent sur Lutèce (Paris), les hommes paniquent et veulent évacuer la ville. Geneviève barre les ponts, convainc les femmes de rester… et Attila contourne finalement Paris !",
+        "Plus tard, quand les Francs de Childéric assiègent Paris et que la famine menace, elle monte elle-même une flottille de 11 bateaux sur la Seine jusqu'à Troyes pour ramener du blé et sauver la population.",
+        "Conseillère écoutée de Clovis et Clotilde, enterrée sur la colline qui porte son nom (le Panthéon actuel fut bâti à l'origine pour être son église !), sa châsse se trouve aujourd'hui dans la magnifique église Saint-Étienne-du-Mont (5e arr.)."
+      ],
+      "historical_lens": "Au-delà des légendes pieuses, les historiens confirment son rôle politique et logistique majeur dans le Paris du Ve siècle, au moment charnière entre l'Empire romain et le royaume franc.",
+      "juicy_facts": [
+        "Le Panthéon à Paris devait être la gigantesque basilique Sainte-Geneviève ! La Révolution l'a transformé en temple des Grands Hommes… et les révolutionnaires ont brûlé les reliques de Geneviève en place de Grève en 1793.",
+        "En 1914, pendant la bataille de la Marne, des milliers de Parisiens se sont rués prier devant sa châsse à Saint-Étienne-du-Mont — comme face à Attila 1 463 ans plus tôt !",
+        "La magnifique église Saint-Étienne-du-Mont (qui abrite aussi les tombes de Blaise Pascal et Racine) est visible dans notre module Paris Sacré !"
+      ],
+      "related": ["jeanne-darc", "benoit-nursie", "nicolas-myre"],
+      "takeaway": "La véritable « maire » spirituelle et stratège de Paris pendant 1 500 ans.",
+      "sample_questions": [
+        "Comment sainte Geneviève a-t-elle vraiment sauvé Paris d'Attila en 451 ?",
+        "Quel est le lien entre le Panthéon, Saint-Étienne-du-Mont et sainte Geneviève ?",
+        "Que s'est-il passé avec les reliques de sainte Geneviève pendant la Révolution française ?"
+      ]
+    },
+    {
+      "id": "benoit-nursie",
+      "name": "Saint Benoît de Nursie",
+      "monogram": "Bn",
+      "icon": "📜",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge · Bâtisseurs & Mystiques",
+      "years": "v. 480 – 547",
+      "place": "Subiaco & Mont-Cassin (Italie)",
+      "role": "Père du monachisme occidental & Patron de l'Europe",
+      "tagline": "L'inventeur du « Prie et Travaille » qui a sauvé les livres antiques quand Rome s'effondrait",
+      "quote": "« Ora et Labora — Prie et travaille. »",
+      "phenomena": "La coupe de vin empoisonnée qui se brise · Le corbeau fidèle · La médaille de saint Benoît",
+      "story_paragraphs": [
+        "Quand Benoît arrive à Rome vers l'an 500, l'Empire romain d'Occident vient de s'écrouler : chaos, invasions, corruption. Écœuré, le jeune homme fuit vivre trois ans dans une grotte près de Subiaco, puis fonde le célèbre monastère du Mont-Cassin sur les ruines d'un vieux temple d'Apollon.",
+        "Son coup de génie ? Sa Règle bénédictine (vers 540), un chef-d'œuvre de psychologie humaine et de bon sens : zéro ascétisme suicidaire ! Les moines dorment assez, mangent correctement, ont droit à un peu de vin, alternent prière, travail manuel et lecture (lectio divina), et doivent accueillir tout voyageur comme un hôte sacré.",
+        "Sans les abbayes bénédictines qui ont copié patiemment des manuscrits pendant 600 ans, nous aurions perdu presque toute la littérature antique (Cicéron, Virgile, Sénèque, Tacite) !"
+      ],
+      "historical_lens": "Proclamé « Saint patron de l'Europe » en 1964, Benoît a donné au continent son réseau d'abbayes (Cluny, Mont-Saint-Michel), ses bibliothèques, ses écoles… et la notion moderne d'horaire régulier grâce aux cloches !",
+      "juicy_facts": [
+        "Dans sa jeunesse, des moines paresseux qu'il essayait de réformer ont tenté de l'empoisonner avec du vin ! Selon la légende, quand Benoît a béni la coupe, le verre a volé en éclats.",
+        "Sa sœur jumelle, sainte Scholastique, a fondé la branche féminine — lors de leur dernière rencontre, elle aurait prié pour faire éclater un orage torrentiel afin d'obliger son frère trop rigide à rester discuter toute la nuit !",
+        "La « Médaille de saint Benoît » avec ses mystérieuses initiales latines (V.R.S.N.S.M.V.) est toujours l'un des médaillons les plus célèbres contre le mauvais œil en Europe."
+      ],
+      "related": ["bernard-clairvaux", "hildegarde", "antoine-desert"],
+      "takeaway": "L'architecte silencieux de la survie culturelle de l'Europe après la chute de Rome.",
+      "sample_questions": [
+        "Que signifient les lettres secrètes gravées sur la médaille de saint Benoît ?",
+        "Comment la Règle de saint Benoît a-t-elle sauvé les livres de l'Antiquité ?",
+        "Quelle est l'anecdote géniale de l'orage entre saint Benoît et sa sœur jumelle Scholastique ?"
+      ]
+    },
+    {
+      "id": "bernard-clairvaux",
+      "name": "Saint Bernard de Clairvaux",
+      "monogram": "BC",
+      "icon": "🌾",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge · Bâtisseurs & Mystiques",
+      "years": "1090 – 1153",
+      "place": "Cîteaux & Clairvaux (Bourgogne / Champagne)",
+      "role": "L'homme le plus puissant du XIIe siècle (sans être pape ni roi !)",
+      "tagline": "Le moine minimaliste qui a lancé les Cisterciens, rédigé la règle des Templiers… et secoué rois et papes",
+      "quote": "« La mesure d'aimer, c'est d'aimer sans mesure. »",
+      "phenomena": "Charisme magnétique (30 membres de sa famille le suivent au monastère !) · Prédication de la 2e Croisade à Vézelay",
+      "story_paragraphs": [
+        "À 22 ans, le jeune noble bourguignon Bernard frappe à la porte du pauvre monastère de Cîteaux… en amenant avec lui trente compagnons, dont quatre de ses propres frères et son oncle ! En quelques années, ce moine maigre et fiévreux devient la véritable conscience — et le redoutable arbitre — de toute la chrétienté.",
+        "C'est lui qui lance l'explosion des abbayes cisterciennes minimalistes (pierre nue, zéro gargouille, zéro dorure !), qui affronte l'abbé Suger (l'inventeur du gothique coloré à Saint-Denis) et qui fait condamner le brillant Pierre Abélard, qu'il juge trop rationaliste.",
+        "Pourtant, ce même homme intransigeant a aussi écrit les plus beaux sermons mystiques du Moyen Âge sur l'amour (le Cantique des Cantiques) — et a rédigé la règle militaire des Chevaliers du Temple !"
+      ],
+      "historical_lens": "Bernard incarne toute la contradiction fascinante du Moyen Âge : mystique poétique d'un côté, polémiste impitoyable et prédicateur de croisade de l'autre.",
+      "juicy_facts": [
+        "D'après la légende, les mères cachaient leurs fils et les femmes enfermaient leurs maris quand Bernard venait prêcher dans une ville, de peur qu'il ne les convainque tous de devenir moines !",
+        "Il a écrit une charge hilarante contre les sculptures des églises clunisiennes : « À quoi servent ces singes immondes, ces lions féroces et ces centaures qui distraient les moines ? On préfère lire dans le marbre plutôt que dans les livres ! »",
+        "Dante en a fait son dernier guide tout en haut du Paradis dans la Divine Comédie."
+      ],
+      "related": ["benoit-nursie", "francois-assise", "hildegarde"],
+      "takeaway": "L'influenceur absolu du XIIe siècle : minimalisme architectural, mysticisme incandescent et géopolitique médiévale.",
+      "sample_questions": [
+        "Pourquoi saint Bernard de Clairvaux a-t-il rédigé la règle des Templiers ?",
+        "Raconte-moi le duel artistique entre saint Bernard (Cîteaux) et l'abbé Suger (Saint-Denis)",
+        "Pourquoi saint Bernard s'est-il acharné contre le philosophe Pierre Abélard ?"
+      ]
+    },
+    {
+      "id": "hildegarde",
+      "name": "Sainte Hildegarde de Bingen",
+      "monogram": "HB",
+      "icon": "🌿",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge · Bâtisseurs & Mystiques",
+      "years": "1098 – 1179",
+      "year_num": 1150,
+      "place": "Vallée du Rhin (Allemagne)",
+      "role": "Abbesse, compositrice, médecin, naturaliste & visionnaire",
+      "tagline": "La « Léonard de Vinci » féminine du XIIe siècle — musique cosmique, plantes médicinales et langue secrète !",
+      "quote": "« L'âme est symphonique. »",
+      "phenomena": "Visions lumineuses (« l'Ombre de la Lumière Vivante ») · Création d'une langue secrète · Traités de médecine holistique",
+      "story_paragraphs": [
+        "Enfermée dès ses 8 ans dans un ermitage bénédictin comme « dîme » (dixième enfant de sa famille), Hildegarde garde secrètes pendant 40 ans des visions lumineuses fulgurantes. À 43 ans, elle décide enfin d'écrire, fonde ses propres abbayes indépendantes, part prêcher en public sur les places d'Allemagne (inouï pour une femme au XIIe s. !) et tance même l'empereur Frédéric Barberousse par courrier !",
+        "Son génie touche à tout : elle compose 77 chants sublimes et le premier opéra sacré de l'histoire (Ordo Virtutum), rédige une encyclopédie des plantes, pierres et poissons, parle avec une franchise stupéfiante de la sexualité et du plaisir féminin, et invente même sa propre langue secrète (Lingua Ignota) avec un alphabet de 23 lettres !",
+        "Au cœur de sa pensée brille la « Viriditas » : la force verte de vie qui fait pousser les plantes, circule dans le sang et relie l'humain à l'univers."
+      ],
+      "historical_lens": "Le neurologue Oliver Sacks a émis l'hypothèse célèbre que ses visions géométriques étincelantes (mandalas, étoiles, forts lumineux) pourraient être liées à des auras migraineuses qu'elle a sublimées en art et en philosophie.",
+      "juicy_facts": [
+        "C'est Hildegarde qui a documenté pour la première fois l'usage du houblon pour conserver la bière !",
+        "À 80 ans, son évêque lui interdit de chanter la messe parce qu'elle refuse de déterrer un jeune noble excommunié enterré dans son cimetière : elle tient tête à toute la hiérarchie et finit par gagner !",
+        "Ses « biscuits de la joie » à l'épeautre, cannelle et muscade sont toujours cuisinés partout en Europe aujourd'hui."
+      ],
+      "related": ["benoit-nursie", "francois-assise", "catherine-sienne"],
+      "takeaway": "L'une des femmes les plus libres, créatives et avant-gardistes de tout le Moyen Âge européen.",
+      "sample_questions": [
+        "C'était quoi la langue secrète (Lingua Ignota) inventée par Hildegarde de Bingen ?",
+        "Explique-moi le concept de « Viriditas » et la médecine holistique d'Hildegarde",
+        "Pourquoi le neurologue Oliver Sacks pensait-il que ses visions étaient liées à des migraines ?"
+      ]
+    },
+    {
+      "id": "francois-assise",
+      "name": "Saint François d'Assise",
+      "monogram": "FA",
+      "icon": "🕊",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge · Bâtisseurs & Mystiques",
+      "years": "1181 – 1226",
+      "place": "Assise (Ombrie, Italie)",
+      "role": "Fondateur des Franciscains · « Le Poverello »",
+      "tagline": "Le fils de riche fêtard qui s'est mis nu sur la place publique pour épouser Dame Pauvreté et parler aux oiseaux",
+      "quote": "« Loué sois-tu pour Frère Soleil, Sœur Lune et Sœur Eau ! »",
+      "phenomena": "Premiers stigmates documentés de l'histoire (1224, La Verna) · Rencontre pacifique avec le Sultan · Le loup de Gubbio",
+      "story_paragraphs": [
+        "Avant de devenir le saint le plus aimé d'Europe, Giovanni di Bernardone (surnommé « Francesco » parce que son père marchand de draps adorait la France !) était le roi des fêtes d'Assise, fan de chansons de troubadours et rêvant de gloire militaire. Après une année en prison de guerre et une longue maladie, tout bascule.",
+        "Convoqué par son père furieux devant l'évêque parce qu'il donnait l'argent du magasin aux pauvres, François se déshabille entièrement sur la place publique, lui rend jusqu'à sa chemise et part pieds nus réparer des petites chapelles en ruine.",
+        "En 1219, en pleine 5e Croisade, alors que chrétiens et musulmans s'entre-tuent en Égypte, François traverse seul et sans armes la ligne de front pour aller discuter calmement avec le sultan Al-Kâmil ! Impressionné par sa sincérité, le sultan l'accueille avec honneur et le laisse repartir vivant."
+      ],
+      "historical_lens": "L'historien André Vauchez (dans votre bibliothèque !) montre comment l'Église a dû s'y prendre avec précaution : les idées de pauvreté radicale de François ressemblaient beaucoup à celles des Cathares… mais sa fidélité joyeuse a réformé l'Église de l'intérieur.",
+      "juicy_facts": [
+        "En 1223 à Greccio, c'est saint François qui a inventé la toute première crèche de Noël vivante avec un vrai bœuf et un vrai âne !",
+        "En 1224 sur le mont Alverne, il reçoit les tout premiers stigmates (plaies aux mains, pieds et côté) documentés de toute l'histoire chrétienne — qu'il cachait soigneusement par pudeur.",
+        "Son Cantique des Créatures (1225), dicté presque aveugle, est considéré comme le tout premier chef-d'œuvre poétique de la langue italienne !"
+      ],
+      "related": ["claire-assise", "dominique", "padre-pio", "hildegarde"],
+      "takeaway": "La fleur mystique la plus solaire d'Europe : fraternité cosmique, écologie avant l'heure, paix et joie nue.",
+      "sample_questions": [
+        "Raconte-moi la rencontre incroyable entre saint François d'Assise et le sultan d'Égypte en 1219",
+        "Quelle était la différence entre saint François d'Assise et les Cathares ?",
+        "Comment saint François a-t-il réagi quand son propre ordre franciscain est devenu trop riche et organisé ?"
+      ]
+    },
+    {
+      "id": "claire-assise",
+      "name": "Sainte Claire d'Assise",
+      "monogram": "CA",
+      "icon": "✨",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge · Bâtisseurs & Mystiques",
+      "years": "1194 – 1253",
+      "place": "Assise (San Damiano, Italie)",
+      "role": "Fondatrice des Clarisses · Première femme à rédiger sa propre règle monastique",
+      "tagline": "La jeune noble qui s'est échappée de nuit pour rejoindre François et a tenu tête à 3 papes !",
+      "quote": "« Nous devenons ce que nous contemplons. »",
+      "phenomena": "Première règle religieuse écrite par une femme · Miracle de la « télévision » (vision de la messe de Noël à distance !)",
+      "story_paragraphs": [
+        "À 18 ans, issue d'une des plus puissantes familles nobles d'Assise, Claire s'enfuit en pleine nuit du palais familial pour rejoindre François d'Assise, qui lui coupe les cheveux dans la petite chapelle de la Portioncule. Ses oncles et frères armés débarquent furieux le lendemain pour la ramener de force : elle s'accroche à l'autel et leur montre sa tête rasée — ils repartent vaincus.",
+        "Pendant 40 ans à Saint-Damien, Claire mène un combat juridique incroyable : les papes veulent absolument imposer aux Clarisses de posséder des terres et des revenus « pour leur sécurité ». Claire refuse obstinément et réclame le « privilège de la pauvreté » totale — elle obtient enfin la signature officielle du pape… deux jours avant de mourir !",
+        "Elle est ainsi devenue la toute première femme de l'histoire à faire approuver une règle monastique écrite par une femme."
+      ],
+      "historical_lens": "Loin d'être un simple « double féminin » de François, les lettres conservées de Claire révèlent une stratège spirituelle d'une fermeté remarquable, qui a sauvé l'idéal originel de François après sa mort.",
+      "juicy_facts": [
+        "En 1958, le pape Pie XII a proclamé sainte Claire… patronne officielle de la TÉLÉVISION ! Pourquoi ? Parce que malade au lit un soir de Noël, elle aurait vu projetée sur le mur de sa cellule toute la messe qui se déroulait à deux kilomètres de là !",
+        "En 1240, quand des mercenaires de l'empereur Frédéric II escaladent les murs de son couvent, Claire malade se fait porter devant la fenêtre avec un ostensoir : pris de panique, les soldats détalent !",
+        "Son amitié spirituelle lumineuse avec François d'Assise reste l'un des plus beaux duos du Moyen Âge."
+      ],
+      "related": ["francois-assise", "catherine-sienne", "therese-avila"],
+      "takeaway": "Une volonté de fer dans une vie de douceur : la première femme à imposer son propre texte de règle à Rome.",
+      "sample_questions": [
+        "Pourquoi sainte Claire d'Assise est-elle la sainte patronne de la télévision ?",
+        "Comment Claire d'Assise a-t-elle réussi à tenir tête à plusieurs papes pour son « privilège de pauvreté » ?",
+        "Quelle était la vraie relation entre François et Claire d'Assise ?"
+      ]
+    },
+    {
+      "id": "dominique",
+      "name": "Saint Dominique de Guzmán",
+      "monogram": "Do",
+      "icon": "🐕",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge · Bâtisseurs & Mystiques",
+      "years": "1170 – 1221",
+      "place": "Castille (Espagne), Languedoc & Bologne",
+      "role": "Fondateur des Dominicains (Ordre des Prêcheurs)",
+      "tagline": "Le prêcheur espagnol qui a compris qu'on ne répond pas aux Cathares en carrosse doré, mais pieds nus et par la parole",
+      "quote": "« Étudier pour transmettre aux autres le fruit de sa contemplation. »",
+      "phenomena": "L'invention du dialogue argumenté en Languedoc · Le mythe du Rosaire · L'étoile sur le front",
+      "story_paragraphs": [
+        "En 1206, traversant le Sud de la France, le chanoine espagnol Dominique découvre pourquoi les Cathares séduisent tout le Languedoc : les « Bons Hommes » cathares vivent pauvrement et connaissent la Bible par cœur, tandis que les évêques catholiques arrivent à cheval avec escorte et robes de soie !",
+        "Dominique fait aussitôt sa révolution : il renvoie les chevaux, marche pieds nus et passe une nuit entière à débattre tranquillement avec un aubergiste cathare à Toulouse. De cette intuition naît l'Ordre des Prêcheurs (les Dominicains, 1216) : des moines pauvres, mobiles et ultra-formés dans les nouvelles universités (Paris, Bologne, Oxford).",
+        "Ses fils intellectuels deviendront des géants : Albert le Grand, Thomas d'Aquin, Maître Eckhart… mais aussi, hélas, les premiers juges de l'Inquisition médiévale (après la mort de Dominique)."
+      ],
+      "historical_lens": "Les historiens rappellent une nuance importante : Dominique lui-même prônait la prédication pacifique et l'argumentation ; c'est le pape Grégoire IX, dix ans après sa mort (1231), qui confia les tribunaux d'Inquisition aux Dominicains en raison de leur formation juridique.",
+      "juicy_facts": [
+        "Le surnom latin des Dominicains, « Domini canes », est un jeu de mots génial qui signifie « les chiens du Seigneur » — d'où le chien noir et blanc tenant une torche enflammée sur leurs blasons !",
+        "Dans sa jeunesse d'étudiant, pendant une grande famine en Espagne, Dominique a vendu ses précieux livres annotés à la main pour nourrir les pauvres : « Je ne peux pas étudier sur des peaux mortes pendant que des hommes meurent de faim ! »",
+        "Saint François et saint Dominique se seraient rencontrés à Rome et embrassés comme deux frères aux tempéraments complémentaires : le cœur (Assise) et l'intellect (Dominique)."
+      ],
+      "related": ["francois-assise", "catherine-sienne", "ignace-loyola"],
+      "takeaway": "Le fondateur d'une grande lignée d'intellectuels-prêcheurs, entre débats universitaires brillants et ombre de l'Inquisition.",
+      "sample_questions": [
+        "Saint Dominique a-t-il vraiment fondé l'Inquisition ou est-ce arrivé après sa mort ?",
+        "Quelle est la grande différence entre les Franciscains et les Dominicains ?",
+        "Pourquoi le symbole des Dominicains est-il un chien noir et blanc avec une torche ?"
+      ]
+    },
+    {
+      "id": "catherine-sienne",
+      "name": "Sainte Catherine de Sienne",
+      "monogram": "CS",
+      "icon": "✒️",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge · Bâtisseurs & Mystiques",
+      "years": "1347 – 1380",
+      "place": "Sienne, Avignon & Rome",
+      "role": "Mystique, diplomate & co-patronne de l'Europe",
+      "tagline": "La fille de teinturier illettrée qui a débarqué à Avignon pour ramener le Pape à Rome par l'oreille !",
+      "quote": "« Soyez ce que vous devez être, et vous mettrez le feu au monde entier ! »",
+      "phenomena": "Stigmates invisibles · 380 lettres politiques brûlantes · Retour de la papauté d'Avignon à Rome (1377)",
+      "story_paragraphs": [
+        "24e enfant d'un teinturier de Sienne (!), Catherine n'est jamais allée à l'école et a appris à lire sur le tard. Pourtant, elle dicte plus de 380 lettres électriques aux rois de France, aux seigneurs italiens, aux prisonniers condamnés à mort… et au pape Grégoire XI en Avignon !",
+        "Depuis 70 ans, les papes s'étaient confortablement installés en Avignon sous la coupe des rois de France. En 1376, Catherine traverse les Alpes à 29 ans, se plante devant le pape et lui dit sans détour : « Soyez un homme, ayez du courage et rentrez à Rome ! » Contre toute attente, le pape l'écoute et rentre à Rome quelques mois plus tard !",
+        "Soignant les pestiférés à Sienne, accompagnant un jeune noble condamné jusqu'au billot de l'échafaud, elle meurt épuisée à 33 ans — et devient l'une des rarissimes femmes proclamées « Docteur de l'Église »."
+      ],
+      "historical_lens": "Son jeûne extrême (ne se nourrissant presque plus que d'eau et d'herbes) a été étudié par l'historien Rudolph Bell sous le concept célèbre d'« anorexie sainte » (Holy Anorexia).",
+      "juicy_facts": [
+        "Pour éviter un mariage forcé à 16 ans, Catherine s'est coupé tous ses cheveux blonds — ses parents l'ont punie en la transformant en servante de la maison, mais elle a tenu bon !",
+        "Dans ses lettres au pape, elle l'appelait affectueusement « Babbo mio dolce » (« Mon doux petit papa »)… tout en le secouant comme un prunier sur la corruption de sa cour !",
+        "Sa tête est conservée comme relique dans la basilique San Domenico à Sienne, et son pied… à Venise !"
+      ],
+      "related": ["jeanne-darc", "hildegarde", "therese-avila"],
+      "takeaway": "Un feu de courage politique et mystique : la preuve qu'une simple citoyenne du XIVe siècle pouvait faire plier Avignon.",
+      "sample_questions": [
+        "Comment Catherine de Sienne a-t-elle convaincu le pape de quitter Avignon pour Rome ?",
+        "C'était quoi l'« anorexie sainte » étudiée par les historiens à propos de Catherine de Sienne ?",
+        "Quelles sont les phrases les plus cash des lettres de Catherine de Sienne aux papes ?"
+      ]
+    },
+    {
+      "id": "jeanne-darc",
+      "name": "Sainte Jeanne d'Arc",
+      "monogram": "JA",
+      "icon": "⚔️",
+      "era_id": "moyen_age",
+      "era_label": "Moyen Âge · Bâtisseurs & Mystiques",
+      "years": "v. 1412 – 1431 (morte à 19 ans)",
+      "place": "Domrémy, Orléans, Reims & Rouen",
+      "role": "Héroïne de la Guerre de Cent Ans & mystique rebelle",
+      "tagline": "L'ado paysanne de 17 ans qui a renversé la Guerre de Cent Ans et bluffé les juges les plus retors d'Europe",
+      "quote": "« Si je n'y suis, Dieu veuille m'y mettre ; si j'y suis, Dieu veuille m'y tenir ! »",
+      "phenomena": "Les « Voix » (Saint Michel, Sainte Catherine, Sainte Marguerite) · Libération d'Orléans en 9 jours · Procès de Rouen",
+      "story_paragraphs": [
+        "À 17 ans, cette fille de laboureurs lorrains qui ne sait ni lire ni écrire quitte son village persuadée d'une mission impossible : faire lever le siège d'Orléans et faire sacrer le dauphin Charles VII à Reims alors que la moitié de la France est aux mains des Anglais et des Bourguignons. En 9 jours à peine, son énergie folle galvanise l'armée et débloque Orléans !",
+        "Capturée à Compiègne, vendue aux Anglais pour 10 000 livres, elle subit à Rouen un procès politique truqué mené par l'évêque Cauchon et des dizaines de théologiens de l'université de Paris. Les minutes intégrales de son procès (conservées !) sont stupéfiantes : seule, enchaînée, à 19 ans, elle déjoue chaque piège théologique avec un humour et un bon sens foudroyants.",
+        "Brûlée vive à Rouen le 30 mai 1431 comme « hérétique et relapse » (surtout pour avoir remis ses habits d'homme en prison !), elle est réhabilitée 25 ans plus tard… et canonisée en 1920."
+      ],
+      "historical_lens": "Son procès de 1431 est l'un des documents les mieux conservés de tout le Moyen Âge : il nous fait entendre la voix réelle, vive, drôle et têtue d'une jeune fille de 19 ans face au pouvoir.",
+      "juicy_facts": [
+        "Quand les juges lui demandent sournoisement « Êtes-vous en état de grâce ? » (si elle dit oui = orgueil hérétique ; si elle dit non = elle avoue être pécheresse !), Jeanne sort la réplique la plus brillante du XVe siècle : « Si je n'y suis, Dieu veuille m'y mettre ; si j'y suis, Dieu veuille m'y tenir ! » Les juges en restent bouche bée.",
+        "À la question « Saint Michel avait-il des cheveux ? », elle répond du tac au tac : « Pourquoi les lui aurait-on coupés ? »",
+        "Elle n'a jamais tué personne de sa main : elle préférait porter son étendard pour éviter de verser le sang, mais elle était redoutable dans le placement de l'artillerie !"
+      ],
+      "related": ["genevieve", "catherine-sienne", "therese-lisieux"],
+      "takeaway": "L'étincelle absolue du courage insolent : une ado de 19 ans qui tient tête à tout un tribunal d'inquisiteurs.",
+      "sample_questions": [
+        "Quelles sont les meilleures répliques de Jeanne d'Arc face aux juges lors de son procès de 1431 ?",
+        "Pourquoi a-t-on reproché à Jeanne d'Arc de porter des habits d'homme ?",
+        "Que pensent aujourd'hui historiens et médecins des « voix » entendues par Jeanne d'Arc ?"
+      ]
+    },
+    {
+      "id": "ignace-loyola",
+      "name": "Saint Ignace de Loyola",
+      "monogram": "IL",
+      "icon": "🧭",
+      "era_id": "moderne",
+      "era_label": "Renaissance & Temps Modernes",
+      "years": "1491 – 1556",
+      "place": "Pays basque, Paris (Montmartre) & Rome",
+      "role": "Fondateur des Jésuites (Compagnie de Jésus)",
+      "tagline": "L'ancien soldat frivole blessé par un boulet de canon qui a inventé une méthode de psychologie intérieure",
+      "quote": "« Chercher et trouver Dieu en toutes choses. »",
+      "phenomena": "Conversion pendant sa convalescence (1521) · Les Exercices Spirituels · Vœu fondateur à Montmartre (1534)",
+      "story_paragraphs": [
+        "À 30 ans, Íñigo de Loyola est un chevalier basque coureur de jupons, obsédé par la gloire militaire et les romans de chevalerie. En 1521 au siège de Pampelune, un boulet de canon français lui fracasse la jambe droite. Cloué au lit pendant des mois (après deux opérations atroces sans anesthésie pour ne pas boiter !), il demande des romans d'aventures… il n'y a dans le château qu'une Vie du Christ et une Vie des Saints.",
+        "En lisant, il fait une découverte psychologique géniale : quand il rêve de gloire et de conquêtes amoureuses, il est excité sur le coup puis se sent vide et sec après ; quand il imagine une vie de service, la paix reste durablement. La méthode du « discernement des esprits » vient de naître !",
+        "Il reprend ses études à 33 ans sur les bancs de la Sorbonne à Paris, et le 15 août 1534 dans une petite chapelle de Montmartre, il fonde avec 6 amis (dont François Xavier) la future Compagnie de Jésus — les Jésuites !"
+      ],
+      "historical_lens": "Pierre Hadot a souligné combien les Exercices Spirituels d'Ignace prolongent directement la tradition antique des exercices de Marc Aurèle et d'Épictète : observation des pensées, examen du soir et entraînement de la volonté.",
+      "juicy_facts": [
+        "Ignace était si coquet dans sa jeunesse qu'après sa blessure, un os dépassait de sa jambe et l'empêchait de porter des bottes moulantes : il a ordonné aux chirurgiens de scier l'os à vif sans même qu'on l'attache !",
+        "L'Inquisition espagnole l'a emprisonné et interrogé plusieurs fois parce qu'il prêchait sans diplôme — c'est pour ça qu'il est venu faire ses études à Paris !",
+        "On peut toujours visiter la crypte du Martyrium (rue Yvonne-Le-Tac, Paris 18e, à Montmartre) où les Jésuites ont prononcé leurs tout premiers vœux en 1534 !"
+      ],
+      "related": ["therese-avila", "dominique", "vincent-paul"],
+      "takeaway": "D'un boulet de canon est née une méthode ultra-moderne de prise de décision et l'ordre le plus savant du monde catholique.",
+      "sample_questions": [
+        "Comment fonctionne concrètement le « discernement des esprits » d'Ignace de Loyola pour prendre une décision ?",
+        "Pourquoi les Jésuites ont-ils été fondés à Montmartre à Paris en 1534 ?",
+        "Pourquoi les Jésuites ont-ils été à la fois si admirés (sciences, Chine) et si redoutés en Europe ?"
+      ]
+    },
+    {
+      "id": "therese-avila",
+      "name": "Sainte Thérèse d'Avila",
+      "monogram": "TA",
+      "icon": "🏰",
+      "era_id": "moderne",
+      "era_label": "Renaissance & Temps Modernes",
+      "years": "1515 – 1582",
+      "place": "Ávila (Castille, Espagne)",
+      "role": "Réformatrice du Carmel · Mystique au caractère volcanique",
+      "tagline": "La mystique aux lévitations célèbres qui gardait les pieds dans la cuisine et disait ses quatre vérités à Dieu",
+      "quote": "« Dieu se promène aussi parmi les marmites ! »",
+      "phenomena": "La Transverbération (immortalisée par Le Bernin) · Lévitations · Le Château Intérieur (7 demeures)",
+      "story_paragraphs": [
+        "Petite-fille d'un juif converti traqué par l'Inquisition, grande lectrice de romans de chevalerie, pleine d'humour et redoutable femme d'affaires, Thérèse d'Avila a passé vingt ans à s'ennuyer dans un couvent mondain avant de décider à 47 ans de tout réformer : fonder 17 nouveaux carmels pauvres, joyeux et silencieux à travers toute l'Espagne en sillonnant les routes en charrette !",
+        "Son chef-d'œuvre, Le Château intérieur, décrit l'âme humaine comme un château de cristal aux 7 demeures concentriques — un voyage psychologique vertigineux vers le centre de soi.",
+        "Ses extases (où un ange lui perce le cœur d'une flèche d'or, chef-d'œuvre baroque du Bernin à Rome) étaient si intenses qu'elle racontait elle-même être embarrassée de se sentir décoller du sol et demandait à ses sœurs de s'asseoir sur sa robe pour la retenir !"
+      ],
+      "historical_lens": "Son auto-analyse lucide (elle craignait elle-même au début que ses visions ne soient des illusions ou des « mélancolies » !) a fasciné aussi bien les psychanalystes (Lacan !) que les historiens de la littérature espagnole.",
+      "juicy_facts": [
+        "Tombée de son chariot dans un ruisseau boueux sous une pluie battante, elle aurait levé les yeux au ciel en râlant : « Seigneur, si c'est comme ça que tu traites tes amis, ne t'étonne pas d'en avoir si peu ! »",
+        "Elle disait à ses sœurs trop austères : « Dieu me préserve des saints tristes ! » et adorait jouer du tambourin et danser les jours de fête au couvent.",
+        "La fameuse sculpture de l'Extase de Sainte Thérèse par Le Bernin (à Rome) est tellement sensuelle qu'elle fait encore débattre historiens d'art et visiteurs 370 ans plus tard !"
+      ],
+      "related": ["jean-croix", "therese-lisieux", "catherine-sienne"],
+      "takeaway": "Le mélange le plus délicieux de haute mystique, de psychologie fine et d'humour terre-à-terre de toute l'Europe.",
+      "sample_questions": [
+        "Explique-moi les 7 demeures du « Château intérieur » de Thérèse d'Avila",
+        "Que s'est-il passé avec l'extase de Thérèse d'Avila sculptée par Le Bernin à Rome ?",
+        "Comment Thérèse d'Avila a-t-elle échappé à l'Inquisition espagnole malgré ses origines juives ?"
+      ]
+    },
+    {
+      "id": "jean-croix",
+      "name": "Saint Jean de la Croix",
+      "monogram": "JC",
+      "icon": "🌑",
+      "era_id": "moderne",
+      "era_label": "Renaissance & Temps Modernes",
+      "years": "1542 – 1591",
+      "place": "Tolède & Andalousie (Espagne)",
+      "role": "Poète suprême & maître de la « Nuit Obscure »",
+      "tagline": "Enlevé et jeté dans un cachot minuscule par ses propres frères moines… où il a écrit les plus beaux poèmes d'Espagne",
+      "quote": "« Au soir de la vie, nous serons jugés sur l'amour. »",
+      "phenomena": "Évasion nocturne spectaculaire de la prison de Tolède · La Nuit obscure de l'âme",
+      "story_paragraphs": [
+        "Tout petit (à peine 1,50 m — Thérèse d'Avila l'appelait affectueusement « mon demi-moine » !), fils d'un tisserand pauvre, Jean de la Croix s'allie avec Thérèse pour réformer les couvents carmes masculins. Les moines conservateurs furieux le kidnappent en pleine nuit en 1577 et l'enferment pendant 9 mois dans un placard sans fenêtre à Tolède, fouetté chaque semaine !",
+        "C'est dans ce trou noir glacial, presque sans lumière, qu'il compose de mémoire les vers incandescents du Cantique spirituel et de la Nuit obscure — parmi les sommets absolus de la poésie européenne.",
+        "Une nuit d'août 1578, il dévisse discrètement le cadenas de sa porte, noue ses vieilles couvertures en corde, se laisse glisser le long des remparts au-dessus du Tage et s'évade !"
+      ],
+      "historical_lens": "Son concept de « Nuit obscure de l'âme » est passé dans le langage universel de la psychologie : ce moment de crise profonde où nos anciennes certitudes s'éteignent pour laisser place à une maturité nouvelle.",
+      "juicy_facts": [
+        "Comme il n'avait ni papier ni encre au début de sa captivité, il a appris des dizaines de strophes par cœur dans le noir avant qu'un jeune geôlier pris de pitié ne lui passe en cachette un peu de papier !",
+        "Son poème « La Nuit obscure » se lit comme un chant d'amour passionné entre deux amants qui se retrouvent secrètement dans le jardin — si brûlant que certains censeurs ont eu des sueurs froides !",
+        "Il a dessiné un croquis hallucinant du Christ vu du dessus (en plongée vertigineuse) qui a directement inspiré le célèbre tableau de Salvador Dalí !"
+      ],
+      "related": ["therese-avila", "therese-lisieux", "ignace-loyola"],
+      "takeaway": "La preuve que même dans le cachot le plus sombre, la poésie et la liberté intérieure peuvent briser les murs.",
+      "sample_questions": [
+        "C'est quoi exactement « la Nuit obscure de l'âme » chez Jean de la Croix ?",
+        "Raconte-moi l'évasion rocambolesque de Jean de la Croix de la prison de Tolède en 1578",
+        "Comment un petit dessin de Jean de la Croix a-t-il inspiré Salvador Dalí ?"
+      ]
+    },
+    {
+      "id": "vincent-paul",
+      "name": "Saint Vincent de Paul",
+      "monogram": "VP",
+      "icon": "🫶",
+      "era_id": "moderne",
+      "era_label": "Renaissance & Temps Modernes",
+      "years": "1581 – 1660",
+      "place": "Landes & Paris",
+      "role": "Pionnier de l'action sociale moderne & des Filles de la Charité",
+      "tagline": "L'ancien captif des pirates devenu le « patron des ONG » qui a révolutionné l'aide aux pauvres à Paris",
+      "quote": "« L'amour est inventif jusqu'à l'infini. »",
+      "phenomena": "Création des Enfants-Trouvés · Invention des « religieuses de rue » (hors cloître !) · Châsse de cire rue de Sèvres à Paris",
+      "story_paragraphs": [
+        "Fils de paysans gascons devenu prêtre surtout pour grimper dans la société, Vincent raconte dans ses lettres avoir été capturé en mer par des pirates barbaresques et vendu comme esclave à Tunis avant de s'enfuir (un épisode que les historiens adorent encore débattre !).",
+        "À Paris, au cœur de la misère terrible du XVIIe siècle (guerres, famines, bébés abandonnés sur les marches de Notre-Dame), il se transforme en un génie de l'organisation humanitaire : il collecte des fonds auprès des dames riches, crée des soupes populaires, fonde l'hospice des Enfants-Trouvés et obtient l'amélioration du sort des galériens.",
+        "Sa plus grande révolution ? Avec Louise de Marillac, il crée les Filles de la Charité : pour la première fois, des religieuses ne sont PAS enfermées dans un cloître mais travaillent dans les rues, les hôpitaux et les quartiers pauvres — « leur monastère, c'est les maisons des malades ! »"
+      ],
+      "historical_lens": "Vincent de Paul a littéralement inventé les méthodes modernes des ONG : réseaux locaux de bénévoles, comptabilité transparente, formation professionnelle des soignantes et plaidoyer auprès des ministres.",
+      "juicy_facts": [
+        "L'expression parisienne « aller chez les Enfants-Trouvés » et même l'hôpital Saint-Vincent-de-Paul à Paris viennent directement de son action !",
+        "On peut voir son reliquaire impressionnant (une châsse d'argent au-dessus de l'autel) dans la chapelle Saint-Vincent-de-Paul, rue de Sèvres (Paris 6e, juste à côté du Bon Marché !).",
+        "La légende raconte qu'il aurait pris la place d'un galérien enchaîné pour lui permettre de revoir sa femme et ses enfants."
+      ],
+      "related": ["ignace-loyola", "bernadette-lourdes", "francois-assise"],
+      "takeaway": "L'inventeur français de l'action sociale organisée : moins de grands discours, plus d'efficacité concrète pour les oubliés.",
+      "sample_questions": [
+        "Saint Vincent de Paul a-t-il vraiment été capturé comme esclave par des pirates à Tunis ?",
+        "Pourquoi la création des Filles de la Charité (hors cloître) était-elle une révolution au XVIIe siècle ?",
+        "Où peut-on voir les traces de Vincent de Paul aujourd'hui à Paris ?"
+      ]
+    },
+    {
+      "id": "cure-dars",
+      "name": "Saint Jean-Marie Vianney (Curé d'Ars)",
+      "monogram": "CA",
+      "icon": "⛪",
+      "era_id": "moderne",
+      "era_label": "Renaissance & Temps Modernes",
+      "years": "1786 – 1859",
+      "place": "Ars-sur-Formans (près de Lyon)",
+      "role": "Le « mauvais élève » devenu le confesseur le plus célèbre d'Europe",
+      "tagline": "Recalé en latin et envoyé dans un minuscule village oublié… où 80 000 personnes par an faisaient la queue !",
+      "quote": "« Je l'avise et il m'avise. » (Un paysan expliquant sa prière silencieuse au Curé d'Ars)",
+      "phenomena": "Lecture supposée dans les cœurs · Batailles nocturnes contre le « Grappin » (poltergeist !) · Jusqu'à 16h de confession par jour",
+      "story_paragraphs": [
+        "Au séminaire de Lyon, Jean-Marie Vianney était si mauvais en latin qu'on a failli le renvoyer plusieurs fois ! En 1818, l'évêque se débarrasse de lui en l'envoyant dans le plus petit hameau perdu de l'Ain : Ars, 230 habitants, quatre cabarets et une église vide.",
+        "Trente ans plus tard, la compagnie des chemins de fer de Lyon est obligée d'ouvrir un guichet spécial « billets pour Ars » : jusqu'à 80 000 pèlerins par an viennent de toute la France et d'Europe faire la queue des jours entiers pour se confesser à ce petit curé décharné qui ne mangeait presque que des pommes de terre froides !",
+        "Sa réputation ? Une écoute bouleversante, une intuition foudroyante des secrets cachés… et des nuits secouées par des bruits terrifiants dans son presbytère (meubles retournés, lit brûlé !) qu'il attribuait en souriant au « Grappin » (le diable)."
+      ],
+      "historical_lens": "Au XIXe siècle où le spiritisme et les tables tournantes explosent à Paris, le Curé d'Ars offre le versant catholique populaire du phénomène : charisme magnétique, phénomènes de « poltergeist » au presbytère et pèlerinage de masse.",
+      "juicy_facts": [
+        "Son lit brûlé en 1857 lors d'une des « attaques du Grappin » est toujours exposé dans son presbytère à Ars !",
+        "Il a tenté par trois fois de s'enfuir la nuit de sa propre paroisse tant la célébrité l'étouffait — à chaque fois, les villageois sonnaient le tocsin et lui barraient la route pour le ramener !",
+        "Son corps remarquablement conservé (visage recouvert d'un masque de cire) repose dans la basilique d'Ars."
+      ],
+      "related": ["bernadette-lourdes", "padre-pio", "amorth"],
+      "takeaway": "L'histoire folle d'un dernier de la classe qui a attiré toute l'Europe dans un village de 230 habitants.",
+      "sample_questions": [
+        "C'était quoi ces histoires de « Grappin » et de lit brûlé chez le Curé d'Ars ?",
+        "Comment un petit curé recalé en latin a-t-il attiré 80 000 personnes par an au XIXe siècle ?",
+        "Que signifiait la célèbre phrase « Je l'avise et il m'avise » racontée par le Curé d'Ars ?"
+      ]
+    },
+    {
+      "id": "bernadette-lourdes",
+      "name": "Sainte Bernadette & Lourdes",
+      "monogram": "BS",
+      "icon": "💧",
+      "era_id": "moderne",
+      "era_label": "Renaissance & Temps Modernes",
+      "years": "1844 – 1879",
+      "place": "Lourdes (Pyrénées) & Nevers",
+      "role": "La jeune fille pauvre de la grotte de Massabielle",
+      "tagline": "Fille de meunier ruiné, asthmatique et illettrée — qui a mis au défi la police, les médecins et Émile Zola !",
+      "quote": "« Je suis chargée de vous le dire, pas de vous le faire croire. »",
+      "phenomena": "18 apparitions (1858) · Source découverte en creusant la boue · 70 guérisons reconnues sur 7 000 dossiers",
+      "story_paragraphs": [
+        "En février 1858, Bernadette Soubirous a 14 ans, parle uniquement patois bigourdan, ne sait pas lire et vit avec ses parents ruinés dans l'ancien cachot humide de Lourdes. En ramassant du bois près d'une grotte sale servant de décharge (Massabielle), elle affirme voir une « petite dame » en blanc (Aquerò, « Cela »).",
+        "Ce qui a stupéfié jusqu'aux enquêteurs sceptiques ? Le sang-froid et l'absence totale d'intérêt financier de Bernadette ! Elle refuse tout cadeau, tient tête au commissaire de police qui tente de la piéger, puis quitte définitivement Lourdes pour devenir simple infirmière à Nevers afin d'échapper à la foule et aux marchands de souvenirs.",
+        "Depuis 1858, Lourdes a mis en place un Bureau des Constatations Médicales (ouvert aux médecins athées et de toutes religions) : sur plus de 7 000 dossiers de guérisons déclarées, seuls 70 cas ont été officiellement reconnus comme « médicalement inexpliqués » après des années d'enquêtes."
+      ],
+      "historical_lens": "Émile Zola lui-même est allé enquêter à Lourdes en 1892 (et en a tiré son roman Lourdes) : fasciné par l'espoir des foules, il y voyait la force immense de la suggestion psychosomatique face à la douleur.",
+      "juicy_facts": [
+        "Lors de la 9e apparition, la foule l'a crue folle parce qu'elle a gratté la boue à mains nues et bu de l'eau boueuse — le lendemain, une source claire jaillissait à cet endroit précis (qui coule toujours aujourd'hui) !",
+        "Le mot le plus célèbre de Bernadette reste un modèle de liberté d'esprit : « Je suis chargée de vous le dire, pas de vous le faire croire. »",
+        "Les 7 critères médicaux de Lourdes (maladie grave prouvée, guérison instantanée, complète, durable, sans rechute, sans traitement explicatif) sont les plus stricts au monde — d'où le chiffre minuscule de 70 cas en 168 ans."
+      ],
+      "related": ["therese-lisieux", "padre-pio", "cure-dars"],
+      "takeaway": "Un face-à-face fascinant entre piété populaire, science médicale exigeante et simplicité désarmante d'une ado de 14 ans.",
+      "sample_questions": [
+        "Quels sont les 7 critères médicaux très stricts pour qu'une guérison soit reconnue à Lourdes ?",
+        "Qu'a pensé Émile Zola quand il est venu enquêter en sceptique à Lourdes en 1892 ?",
+        "Pourquoi Bernadette a-t-elle fui Lourdes pour finir sa vie à Nevers ?"
+      ]
+    },
+    {
+      "id": "therese-lisieux",
+      "name": "Sainte Thérèse de Lisieux",
+      "monogram": "TL",
+      "icon": "🌹",
+      "era_id": "contemporain",
+      "era_label": "XXe siècle · Figures Contemporaines",
+      "years": "1873 – 1897 (morte à 24 ans)",
+      "place": "Alençon & Lisieux (Normandie)",
+      "role": "Carmélite & inventrice de la « Petite Voie »",
+      "tagline": "Morte à 24 ans en total anonyme… avant que son cahier d'écolière ne devienne un best-seller mondial !",
+      "quote": "« L'ascenseur qui doit m'élever jusqu'au Ciel, ce sont vos bras ! »",
+      "phenomena": "La « Petite Voie » (spiritualité des petits gestes) · Traversée radicale du doute · 50 millions d'exemplaires d'Histoire d'une âme",
+      "story_paragraphs": [
+        "À 15 ans, Thérèse Martin va jusqu'à Rome pour se jeter aux pieds du pape Léon XIII (malgré l'interdiction formelle des gardes !) afin d'obtenir la permission d'entrer au Carmel de Lisieux avant l'âge légal. Elle y vit neuf ans dans l'anonymat complet, lavant le linge glacé et supportant une sœur grincheuse qui l'éclaboussait exprès.",
+        "Juste avant de mourir de la tuberculose à 24 ans, ses sœurs lui demandent d'écrire ses souvenirs dans des petits cahiers. Elle y invente la « Petite Voie » : pas besoin d'exploits héroïques ni de grands jeûnes — il suffit d'un sourire, d'une petite attention, de « ramasser une épingle par amour ».",
+        "Ce qui la rend si bouleversante pour les modernes ? Pendant les 18 derniers mois de sa vie, elle traverse une nuit totale de doute (« elle s'assoit à la table des athées ») et comprend de l'intérieur ceux qui ne croient pas."
+      ],
+      "historical_lens": "Son journal (Histoire d'une âme) a été traduit en plus de 60 langues ; des soldats dans les tranchées de 1914–1918, Édith Piaf (qui lui devait sa guérison d'enfance !) et des millions de lecteurs dans le monde s'y sont reconnus.",
+      "juicy_facts": [
+        "À l'époque où les premiers ascenseurs venaient d'être inventés à Paris (1895), Thérèse utilise aussitôt la métaphore de « l'ascenseur » pour expliquer qu'elle est trop petite pour monter le dur escalier de la perfection !",
+        "Juste avant sa mort, ses sœurs au couvent se demandaient avec embarras quoi écrire sur son avis de décès tant sa vie avait semblé banale et sans aucun miracle !",
+        "Édith Piaf a fait toute sa vie un pèlerinage fidèle à Lisieux après avoir retrouvé la vue enfant lors d'un voyage sur la tombe de Thérèse."
+      ],
+      "related": ["therese-avila", "jean-croix", "edith-stein"],
+      "takeaway": "La sainte la plus moderne et anti-héroïque qui soit : la grandeur se cache dans les plus minuscules gestes du quotidien.",
+      "sample_questions": [
+        "C'est quoi exactement « la Petite Voie » de Thérèse de Lisieux ?",
+        "Pourquoi Thérèse de Lisieux a-t-elle connu une terrible crise de doute avant de mourir ?",
+        "Quel lien étonnant relie Édith Piaf à sainte Thérèse de Lisieux ?"
+      ]
+    },
+    {
+      "id": "padre-pio",
+      "name": "Saint Padre Pio",
+      "monogram": "PP",
+      "icon": "🩹",
+      "era_id": "contemporain",
+      "era_label": "XXe siècle · Figures Contemporaines",
+      "years": "1887 – 1968",
+      "place": "San Giovanni Rotondo (Pouilles, Italie)",
+      "role": "Frère capucin mystique du XXe siècle",
+      "tagline": "50 ans de stigmates, des parfums de roses, des enquêtes féroces du Vatican… et un grand hôpital moderne",
+      "quote": "« Prie, espère et ne t'inquiète pas. »",
+      "phenomena": "Stigmates pendant 50 ans (1918–1968) · Bilocation · Parfum de fleurs · Enquêtes médicales & micros cachés par le Vatican !",
+      "story_paragraphs": [
+        "Né Francesco Forgione dans un village pauvre d'Italie du Sud, Padre Pio devient frère capucin et affirme recevoir en septembre 1918 les stigmates (plaies aux mains, pieds et côté) qui saignent pendant exactement cinquante ans — puis disparaissent complètement sans laisser la moindre cicatrice le jour de sa mort en 1968 !",
+        "Son histoire n'a rien d'un conte lisse : le Vatican lui-même s'est méfié de lui pendant des décennies ! En 1923 puis en 1960, Rome lui interdit de dire la messe en public, le place sous surveillance stricte et va même jusqu'à installer des micros cachés dans son confessionnal !",
+        "Bourru, direct (il lui arrivait de claquer la porte du confessionnal au nez des gens qui se cherchaient des excuses !), il a utilisé tous les dons des pèlerins pour bâtir un immense hôpital de pointe dans les montagnes pauvres des Pouilles : la Casa Sollievo della Sofferenza."
+      ],
+      "historical_lens": "Le cas Padre Pio reste un objet d'étude fascinant : ses plaies n'ont jamais suppuré ni cicatrisé en 50 ans ; les sceptiques (comme l'historien Sergio Luzzatto) ont évoqué l'acide phénique trouvé dans sa pharmacie, tandis que ses médecins témoins affirmaient que la blessure du côté était impossible à entretenir ainsi.",
+      "juicy_facts": [
+        "En 1947, un jeune prêtre polonais est venu se confesser à Padre Pio : Karol Wojtyła, le futur pape Jean-Paul II (qui le canonisera en 2002) !",
+        "Des pilotes alliés pendant la Seconde Guerre mondiale ont raconté avoir vu un moine barbu flotter dans le ciel au-dessus de San Giovanni Rotondo et les empêcher de larguer leurs bombes sur la ville !",
+        "Son disciple spirituel le plus célèbre pendant 26 ans fut le père Gabriele Amorth, futur exorciste en chef de Rome."
+      ],
+      "related": ["francois-assise", "amorth", "cure-dars"],
+      "takeaway": "Le mystique le plus électrisant et controversé du XXe siècle — entre phénomènes énigmatiques, humour bourru et charité très concrète.",
+      "sample_questions": [
+        "Qu'ont trouvé les médecins et historiens sceptiques qui ont enquêté sur les stigmates de Padre Pio ?",
+        "Pourquoi le Vatican a-t-il mis Padre Pio sur écoute et interdit ses messes pendant des années ?",
+        "Raconte-moi les histoires célèbres de bilocation et de parfum de roses autour de Padre Pio"
+      ]
+    },
+    {
+      "id": "edith-stein",
+      "name": "Sainte Édith Stein",
+      "monogram": "ES",
+      "icon": "📚",
+      "era_id": "contemporain",
+      "era_label": "XXe siècle · Figures Contemporaines",
+      "years": "1891 – 1942",
+      "place": "Breslau, Fribourg, Cologne & Auschwitz",
+      "role": "Philosophe phénoménologue, carmélite & co-patronne de l'Europe",
+      "tagline": "L'assistante juive athée du philosophe Husserl devenue carmélite… et martyre à Auschwitz",
+      "quote": "« Quiconque cherche la vérité, consciemment ou inconsciemment, cherche Dieu. »",
+      "phenomena": "Pont unique entre philosophie moderne (phénoménologie), judaïsme et mystique carmélitaine",
+      "story_paragraphs": [
+        "Brillante étudiante juive devenue athée à l'adolescence, Édith Stein est l'une des toutes premières femmes docteures en philosophie d'Allemagne et la brillante assistante d'Edmund Husserl (père de la phénoménologie). Sa thèse porte sur un concept alors tout neuf : l'empathie !",
+        "En 1921, chez des amis, elle ouvre par hasard l'autobiographie de sainte Thérèse d'Avila, la lit toute la nuit sans s'arrêter et referme le livre au matin en disant : « C'est la vérité. » Elle se fait baptiser, enseigne la philosophie (et milite pour l'accès des femmes aux chaires universitaires !), puis entre au Carmel de Cologne en 1933 quand les nazis lui interdisent d'enseigner.",
+        "Exilée aux Pays-Bas pour lui éviter la Gestapo, elle est arrêtée en août 1942 avec sa sœur Rosa en représailles d'une lettre des évêques hollandais dénonçant les déportations, et meurt dans les chambres à gaz d'Auschwitz-Birkenau."
+      ],
+      "historical_lens": "Sa canonisation en 1998 a suscité un dialogue profond et délicat entre chrétiens et juifs : elle-même ne s'est jamais coupée de son peuple juif — au moment de son arrestation, elle dit à sa sœur : « Viens, nous partons pour notre peuple. »",
+      "juicy_facts": [
+        "En 1933, dès l'arrivée d'Hitler au pouvoir, elle a écrit une lettre prophétique au pape Pie XI pour le supplier de dénoncer publiquement l'antisémitisme nazi !",
+        "En 1915, pendant la Première Guerre mondiale, elle a suspendu sa thèse de philosophie pour aller travailler comme infirmière volontaire dans un hôpital de typhus.",
+        "Elle est aujourd'hui l'une des trois femmes co-patronnes de l'Europe, avec Catherine de Sienne et Brigitte de Suède."
+      ],
+      "related": ["therese-avila", "therese-lisieux", "maximilian-kolbe"],
+      "takeaway": "Un destin bouleversant où se croisent la haute philosophie allemande, le courage féminin et la tragédie du XXe siècle.",
+      "sample_questions": [
+        "Comment la lecture de Thérèse d'Avila a-t-elle bouleversé la philosophe Édith Stein en une nuit ?",
+        "Que disait Édith Stein dans sa thèse célèbre sur l'empathie ?",
+        "Quelle lettre courageuse Édith Stein a-t-elle écrite au pape Pie XI en 1933 contre Hitler ?"
+      ]
+    },
+    {
+      "id": "maximilian-kolbe",
+      "name": "Saint Maximilien Kolbe",
+      "monogram": "MK",
+      "icon": "🕯",
+      "era_id": "contemporain",
+      "era_label": "XXe siècle · Figures Contemporaines",
+      "years": "1894 – 1941",
+      "place": "Pologne, Nagasaki (Japon) & Auschwitz",
+      "role": "Frère franciscain, pionnier des médias & héros d'Auschwitz",
+      "tagline": "Le moine geek qui imprimait un journal à 1 million d'exemplaires… et a pris la place d'un père de famille à Auschwitz",
+      "quote": "« La haine n'est pas créatrice ; seul l'amour crée. »",
+      "phenomena": "Don de sa vie à Auschwitz (1941) · Son monastère de Nagasaki épargné par la bombe atomique en 1945 !",
+      "story_paragraphs": [
+        "Passionné de mathématiques, de physique et même de fusées spatiales (il avait dessiné des plans de vaisseau spatial jeune homme !), le frère franciscain polonais Maximilien Kolbe fonde près de Varsovie une « cité des médias » ultra-moderne avec imprimeries géantes, radio et revue tirée à un million d'exemplaires — puis part fonder un autre couvent au Japon, à Nagasaki !",
+        "Arrêté par la Gestapo en 1941 pour avoir caché 2 000 réfugiés juifs et publié des critiques du nazisme, il est déporté à Auschwitz (matricule 16670). En juillet 1941, après l'évasion d'un prisonnier, les SS sélectionnent dix hommes au hasard pour mourir de faim dans le bunker de la mort.",
+        "L'un des dix, Franciszek Gajowniczek, éclate en sanglots : « Ma femme ! Mes enfants ! » Kolbe sort alors calmement des rangs et demande au commandant SS de prendre sa place. Le SS stupéfait accepte. Gajowniczek survivra à la guerre — et assistera en larmes à la canonisation de Kolbe à Rome en 1982 !"
+      ],
+      "historical_lens": "Son sacrifice volontaire dans le bunker 11 d'Auschwitz est attesté par de nombreux survivants (dont Bruno Borgowiec, qui nettoyait les cellules) et reste l'un des gestes d'humanité les plus absolus du XXe siècle.",
+      "juicy_facts": [
+        "À Nagasaki en 1931, contre l'avis de tous, Kolbe avait construit son couvent sur le versant arrière du mont Hikosan… En août 1945, la montagne a protégé le couvent de l'onde de choc de la bombe atomique !",
+        "Dans le bunker de la faim à Auschwitz, Kolbe a tenu deux semaines en consolant les neuf autres condamnés par des chants — les gardes SS ont dû l'achever par une injection de phénol.",
+        "Franciszek Gajowniczek, l'homme qu'il a sauvé, a vécu jusqu'à 93 ans (mort en 1995) en témoignant partout dans le monde."
+      ],
+      "related": ["edith-stein", "francois-assise", "padre-pio"],
+      "takeaway": "La preuve que même au cœur de l'enfer absolu d'Auschwitz, un geste libre de solidarité peut rester plus fort que la terreur.",
+      "sample_questions": [
+        "Raconte-moi en détail ce qui s'est passé dans le bloc 11 d'Auschwitz avec Maximilien Kolbe",
+        "Comment le couvent bâti par Kolbe à Nagasaki a-t-il survécu à la bombe atomique ?",
+        "C'était quoi cette histoire de plans de fusée spatiale dessinés par Maximilien Kolbe ?"
+      ]
+    },
+    {
+      "id": "amorth",
+      "name": "Père Gabriele Amorth",
+      "monogram": "GA",
+      "icon": "✝️",
+      "era_id": "contemporain",
+      "era_label": "XXe siècle · Figures Contemporaines",
+      "years": "1925 – 2016",
+      "place": "Modène & Rome (Italie)",
+      "role": "Exorciste du diocèse de Rome & disciple de Padre Pio",
+      "tagline": "Ancien résistant anti-fasciste et juriste devenu le plus célèbre exorciste de Rome (qui envoyait 98 % des gens chez le médecin !)",
+      "quote": "« 98 % des personnes qui viennent me voir ont besoin d'un bon médecin ou d'écoute, pas d'un exorciste. »",
+      "phenomena": "Fondateur de l'Association internationale des exorcistes · 26 ans aux côtés de Padre Pio · 3 livres dans votre bibliothèque",
+      "story_paragraphs": [
+        "Bien loin du cliché hollywoodien de L'Exorciste, Gabriele Amorth a d'abord été un jeune résistant décoré contre les nazis en Italie, puis avocat et journaliste avant de devenir prêtre paulinien. Il a surtout côtoyé Padre Pio pendant 26 ans, qui fut son mentor spirituel.",
+        "Nommé exorciste du diocèse de Rome en 1986, il en fait un sujet public mondial à travers ses livres pleins d'humour mordant (Confessions, An Exorcist Explains the Demonic — présents dans votre corpus !). Il insistait toujours sur la collaboration avec les psychiatres avant tout rituel.",
+        "Avec son franc-parler décapant, il a même critiqué le Vatican quand il trouvait la révision du rituel d'exorcisme de 1999 « trop molle », et a inspiré le film The Pope's Exorcist (2023) avec Russell Crowe !"
+      ],
+      "historical_lens": "Le témoignage du père Amorth (qui n'est pas un saint canonisé, mais une figure majeure du catholicisme contemporain) éclaire comment l'Église moderne gère la frontière délicate entre psychiatrie, détresse psychologique et rituel religieux.",
+      "juicy_facts": [
+        "Le réalisateur de L'Exorciste, William Friedkin, a filmé en 2016 un vrai documentaire sur le père Amorth (The Devil and Father Amorth), juste avant sa mort !",
+        "Malgré ses dizaines de milliers de prières d'exorcisme, Amorth répétait lui-même n'avoir rencontré qu'une toute petite centaine de cas qu'il jugeait réellement « inexpliqués » sur 30 ans.",
+        "Dans sa jeunesse, il a reçu la médaille de la valeur militaire pour son courage dans la Résistance italienne."
+      ],
+      "related": ["padre-pio", "cure-dars", "antoine-desert"],
+      "takeaway": "Un regard sans tabou sur la tradition catholique du discernement — où l'humour, la médecine et le rituel cohabitent.",
+      "sample_questions": [
+        "Comment le père Amorth distinguait-il un problème psychiatrique d'un cas d'exorcisme ?",
+        "Quelle était la relation entre le père Gabriele Amorth et Padre Pio ?",
+        "Le film « L'Exorciste du Vatican » avec Russell Crowe est-il proche de la vraie vie d'Amorth ?"
+      ]
+    }
+  ],
+  "order_categories": [
+    {
+      "id": "branches",
+      "num": "I",
+      "label": "Grandes Branches du Christianisme",
+      "color": "#60a5fa",
+      "subtitle": "Catholiques, Orthodoxes, Luthériens, Calvinistes, Anglicans, Baptistes, Évangéliques, Quakers & Églises d'Orient"
+    },
+    {
+      "id": "monastic",
+      "num": "II",
+      "label": "Grands Ordres Monastiques & Religieux",
+      "color": "#d99b43",
+      "subtitle": "Bénédictins, Cisterciens, Chartreux, Franciscains, Dominicains, Carmes, Jésuites, Augustins & Charité"
+    },
+    {
+      "id": "esoteric",
+      "num": "III",
+      "label": "Chevaliers, Dissidents & Sociétés Ésotériques",
+      "color": "#c084fc",
+      "subtitle": "Templiers, Chevaliers de Malte, Cathares, Vaudois, Jansénistes, Rose-Croix, Francs-Maçons & Martinistes"
+    }
+  ],
+  "orders_branches": [
+    {
+      "id": "catholiques",
+      "category_id": "branches",
+      "name": "Catholiques (Rome)",
+      "monogram": "⛪",
+      "dates": "Ier s. – Aujourd'hui",
+      "founder": "Tradition de saint Pierre · Siège à Rome",
+      "motto": "Universalité (katholikos), Pape, 7 Sacrements & Saints",
+      "tagline": "La plus grande branche chrétienne (1,3 milliard) : le Pape, la messe, les saints, les cathédrales et 2 000 ans d'art",
+      "story_paragraphs": [
+        "Le mot « catholique » vient du grec katholikos (« universel »). Structurée autour de l'évêque de Rome (le Pape), l'Église catholique s'appuie à la fois sur la Bible (73 livres) et sur la Tradition accumulée au fil des conciles depuis 2 000 ans.",
+        "Sa signature culturelle en Europe est immense : cathédrales gothiques, vitraux, statues, culte de la Vierge Marie et des saints, pèlerinages (Lourdes, Compostelle, Rome), célibat des prêtres et 7 sacrements (baptême, eucharistie, mariage…).",
+        "Longtemps très hiérarchique et célébrée en latin, elle a connu un grand tournant moderne au concile Vatican II (1962–1965) : messe dans la langue de chacun, ouverture au dialogue avec les autres religions et fin des excommunications de 1054."
+      ],
+      "key_diff": "Seule branche reconnaissant l'autorité centrale du Pape à Rome et le culte très développé de Marie, des saints et des reliques.",
+      "juicy_facts": [
+        "Le Vatican est le plus petit État indépendant du monde (0,44 km²) — avec sa propre poste, sa garde suisse en uniforme Renaissance et sa banque !",
+        "Le célibat obligatoire des prêtres n'a pas toujours existé : il n'a été généralisé en Occident qu'aux XIe–XIIe siècles (et des prêtres catholiques de rite oriental peuvent encore être mariés !).",
+        "À Paris, on compte plus de 100 églises catholiques — dont 65 pépites discrètes dans notre carte Paris Sacré."
+      ],
+      "related": ["orthodoxes", "lutheriens", "jesuites", "franciscains"],
+      "sample_questions": [
+        "Quelles sont les vraies différences concrètes entre Catholiques, Orthodoxes et Protestants ?",
+        "Pourquoi les prêtres catholiques sont-ils célibataires alors que les prêtres orthodoxes peuvent se marier ?",
+        "Qu'est-ce que le concile Vatican II (1962–1965) a vraiment changé dans le catholicisme ?"
+      ]
+    },
+    {
+      "id": "orthodoxes",
+      "category_id": "branches",
+      "name": "Orthodoxes (Orient)",
+      "monogram": "☦️",
+      "dates": "Schisme de 1054 · Tradition de Byzance",
+      "founder": "Patriarcat de Constantinople & Églises autocéphales",
+      "motto": "Icônes, encens, chants a cappella & mystique de la Lumière",
+      "tagline": "Pas de Pape, des prêtres mariés, des icônes dorées et des liturgies célestes chantées sans instruments",
+      "story_paragraphs": [
+        "Séparée de Rome en 1054 lors du Grand Schisme d'Orient, l'Église orthodoxe domine l'Europe de l'Est et la Grèce (Grèce, Russie, Serbie, Roumanie, Bulgarie, Géorgie…). Pas de chef unique comme le Pape : chaque pays a son Église indépendante (« autocéphale »), unie spirituellement autour du Patriarche de Constantinople.",
+        "Entrer dans une église orthodoxe est un choc sensoriel : aucune statue en 3D (interdites !), mais des murs couverts d'icônes peintes sur bois (l'iconostase), des nuages d'encens, des cierges fins et des chœurs polyphoniques a cappella — jamais d'orgue ni de guitare !",
+        "Sa spiritualité est profondément mystique : moins juridique que Rome, elle vise la « theosis » (divinisation intérieure de l'homme par la lumière), portée par les moines du Mont Athos et la « Prière du cœur »."
+      ],
+      "key_diff": "Aucun Pape, prêtres paroissiaux autorisés à se marier avant l'ordination, icônes au lieu de statues, chants uniquement vocaux, et Pâques souvent à une autre date (calendrier julien).",
+      "juicy_facts": [
+        "La presqu'île du Mont Athos en Grèce est une « république monastique » autonome de 20 monastères vieux de 1 000 ans — interdite aux femmes depuis l'an 1046 !",
+        "À Paris, l'église orthodoxe russe Saint-Serge-de-Radonège (19e arr., cachée sur une colline boisée) est l'une des pépites les plus magiques de toute la ville !",
+        "Les Orthodoxes baptisent les bébés par triple immersion totale dans l'eau — et le pain de communion est du vrai pain levé, pas une hostie plate."
+      ],
+      "related": ["catholiques", "ethiopie-coptes", "lutheriens"],
+      "sample_questions": [
+        "Pourquoi les églises orthodoxes n'ont-elles jamais de statues mais uniquement des icônes ?",
+        "C'est quoi la « Prière du cœur » (hésychasme) dans la mystique orthodoxe ?",
+        "Pourquoi la Pâques orthodoxe tombe-t-elle souvent à une date différente de la Pâques catholique ?"
+      ]
+    },
+    {
+      "id": "lutheriens",
+      "category_id": "branches",
+      "name": "Luthériens (Réforme)",
+      "monogram": "📖",
+      "dates": "1517 – Aujourd'hui",
+      "founder": "Martin Luther (Wittenberg, Allemagne)",
+      "motto": "Sola Scriptura · Sola Fide · Sola Gratia",
+      "tagline": "L'étincelle de 1517 : la Bible traduite pour tous, la musique de Bach et la fin du monopole de Rome",
+      "story_paragraphs": [
+        "En 1517, le moine augustin allemand Martin Luther s'indigne de la vente des « indulgences » (payer pour raccourcir le purgatoire) et diffuse 95 thèses qui deviennent virales dans toute l'Europe grâce à l'imprimerie toute neuve de Gutenberg.",
+        "Sa révolution tient en trois principes : la Bible seule fait autorité (Sola Scriptura, traduite en allemand courant pour que chaque fidèle la lise !), on est sauvé par la grâce et la foi (pas en achetant des mérites), et plus de séparation sacrée entre clergé célibataire et laïcs — Luther lui-même épouse une ancienne religieuse !",
+        "Aujourd'hui majoritaire en Allemagne du Nord, en Scandinavie (Suède, Danemark, Norvège, Finlande) et en Alsace, le luthéranisme garde une liturgie soignée et a donné à l'humanité un trésor musical absolu : Jean-Sébastien Bach !"
+      ],
+      "key_diff": "Première grande branche protestante : rejette le Pape, le purgatoire et le culte des saints, mais conserve une belle liturgie, des orgues, des chorals et une forte culture musicale.",
+      "juicy_facts": [
+        "Luther adorait la musique, la bière (brassée par sa femme Katharina !) et avait un humour ultra-cru dans ses « Propos de table » !",
+        "Sa traduction de la Bible en allemand populaire a littéralement unifié et inventé la langue allemande moderne !",
+        "En Alsace-Moselle (France), en raison du Concordat de 1801, les pasteurs luthériens sont encore aujourd'hui payés par l'État français !"
+      ],
+      "related": ["calvinistes", "catholiques", "anglicans", "augustins"],
+      "sample_questions": [
+        "Quelles sont les différences entre Luthériens et Calvinistes ?",
+        "Comment la traduction de la Bible par Luther a-t-elle bouleversé l'alphabétisation en Europe ?",
+        "Comment Jean-Sébastien Bach a-t-il mis la théologie luthérienne en musique ?"
+      ]
+    },
+    {
+      "id": "calvinistes",
+      "category_id": "branches",
+      "name": "Calvinistes / Réformés (Huguenots)",
+      "monogram": "🕊",
+      "dates": "1536 – Aujourd'hui",
+      "founder": "Jean Calvin (Noyon · Genève)",
+      "motto": "Soli Deo Gloria · Temples épurés & Éthique du travail",
+      "tagline": "Les Protestants de France (Huguenots) et de Genève : temples ultra-sobres, rigueur morale et esprit d'entreprise",
+      "story_paragraphs": [
+        "Juriste français brillant exilé en Suisse, Jean Calvin publie en 1536 l'Institution de la religion chrétienne et transforme Genève en laboratoire d'une Réforme beaucoup plus radicale que celle de Luther : zéro statue, zéro image, zéro dorure dans les temples — juste la Parole, les psaumes chantés et une croix nue (sans Christ souffrant) !",
+        "En France, ses partisans — les Huguenots — déclenchent 36 ans de guerres de religion atroces (Saint-Barthélemy en 1572), apaisées par l'Édit de Nantes (1598), puis brisées par Louis XIV en 1685 qui pousse 200 000 artisans, banquiers et savants français à l'exil en Prusse, en Hollande et en Afrique du Sud.",
+        "Le sociologue Max Weber a rendu célèbre l'idée que l'éthique calviniste (sobriété, discipline, responsabilité individuelle) a joué un rôle clé dans l'essor du capitalisme moderne en Hollande, en Suisse et aux États-Unis (les Presbytériens et Puritains !)."
+      ],
+      "key_diff": "Beaucoup plus épuré que le luthéranisme (temples sans images, gouvernance démocratique par conseils d'anciens) et marqué historiquement par la doctrine de la prédestination.",
+      "juicy_facts": [
+        "Le mot « Huguenot » viendrait de l'allemand « Eidgenossen » (confédérés suisses) déformé par les Français !",
+        "Les célèbres « Huguenots » exilés par Louis XIV en 1685 ont fait la richesse de Berlin (où 1 habitant sur 5 était francophone au XVIIIe s. !) et fondé les grands vignobles de Franschhoek en Afrique du Sud !",
+        "À Paris, le Temple de l'Oratoire du Louvre (1er arr.) et le Temple du Marais sont les grands témoins de cette histoire."
+      ],
+      "related": ["lutheriens", "baptistes", "jansenistes", "vaudois"],
+      "sample_questions": [
+        "C'est quoi la thèse célèbre de Max Weber sur l'éthique protestante et le capitalisme ?",
+        "Pourquoi Louis XIV a-t-il révoqué l'Édit de Nantes en 1685 et quelles en ont été les conséquences ?",
+        "Quelle différence visuelle entre une église catholique et un temple protestant réformé ?"
+      ]
+    },
+    {
+      "id": "anglicans",
+      "category_id": "branches",
+      "name": "Anglicans (Église d'Angleterre)",
+      "monogram": "👑",
+      "dates": "1534 – Aujourd'hui",
+      "founder": "Roi Henri VIII & Reine Élisabeth Ière",
+      "motto": "Via Media (La Voie Moyenne entre Rome et Genève)",
+      "tagline": "Née d'un divorce royal retentissant — un pont unique qui marie liturgie catholique et liberté protestante",
+      "story_paragraphs": [
+        "L'origine politique est la plus people de l'histoire religieuse : en 1534, le roi Henri VIII d'Angleterre veut divorcer de Catherine d'Aragon pour épouser Anne Boleyn (afin d'avoir un héritier mâle). Le pape refuse : Henri VIII coupe les ponts avec Rome et se proclame lui-même « Chef suprême de l'Église d'Angleterre » !",
+        "Mais sa fille Élisabeth Ière transforme ce schisme en un génial compromis à l'anglaise (la Via Media) : l'anglicanisme garde les grandes cathédrales, les évêques, les chorales sublimes et les rituels proches du catholicisme, tout en adoptant la Bible en anglais, des prêtres (et aujourd'hui des femmes évêques !) mariés et une grande liberté théologique.",
+        "De l'abbaye de Westminster aux Épiscopaliens américains, la Communion anglicane compte aujourd'hui 85 millions de membres dans le monde."
+      ],
+      "key_diff": "À mi-chemin entre Catholiques et Protestants : liturgie solennelle et évêques comme Rome, mais indépendance du Pape, mariage du clergé et ordination des femmes.",
+      "juicy_facts": [
+        "Ironie délicieuse : quelques années avant sa rupture avec Rome, Henri VIII avait écrit un livre contre Martin Luther qui lui avait valu du pape le titre honorifique de « Défenseur de la Foi » — un titre toujours gravé sur les pièces de monnaie britanniques (F.D.) !",
+        "La Bible du Roi Jacques (King James Version, 1611) a autant façonné la langue anglaise que Shakespeare !",
+        "À Paris, la superbe cathédrale américaine (avenue George-V) est une église épiscopalienne (branche américaine de l'anglicanisme)."
+      ],
+      "related": ["catholiques", "lutheriens", "baptistes", "quakers"],
+      "sample_questions": [
+        "Comment le divorce d'Henri VIII a-t-il donné naissance à l'Église anglicane ?",
+        "Pourquoi l'anglicanisme se définit-il comme la « voie moyenne » entre catholiques et protestants ?",
+        "Quel rôle réel joue le roi Charles III aujourd'hui comme gouverneur de l'Église d'Angleterre ?"
+      ]
+    },
+    {
+      "id": "baptistes",
+      "category_id": "branches",
+      "name": "Baptistes",
+      "monogram": "💧",
+      "dates": "1609 – Aujourd'hui",
+      "founder": "John Smyth & Thomas Helwys (Amsterdam / Angleterre)",
+      "motto": "Baptême d'adulte par immersion & Liberté absolue de conscience",
+      "tagline": "Pas de baptême de bébés, églises 100 % autonomes, pionniers de la laïcité… et la voix de Martin Luther King !",
+      "story_paragraphs": [
+        "Nés en 1609 parmi des dissidents anglais réfugiés à Amsterdam, les Baptistes défendent une idée simple et explosive : on ne naît pas chrétien par hasard ou par décision d'État, on le choisit librement à l'âge adulte ! D'où leur signe distinctif : pas de baptême de nouveau-nés, mais un baptême d'adulte conscient, par immersion complète dans l'eau.",
+        "Autre immense contribution historique : les Baptistes du XVIIe siècle (comme Thomas Helwys et Roger Williams, fondateur du Rhode Island) ont été parmi les TOUT PREMIERS en Europe et en Amérique à réclamer la séparation totale de l'Église et de l'État et la liberté religieuse même pour les juifs, les musulmans et les athées !",
+        "Chaque église locale baptiste est totalement autonome (pas d'évêques ni de hiérarchie au-dessus). Aux États-Unis, les églises baptistes noires ont donné naissance au gospel et au mouvement des droits civiques porté par le pasteur Martin Luther King Jr."
+      ],
+      "key_diff": "Rejet du baptême des bébés (immersion volontaire à l'âge de raison), autonomie complète de chaque paroisse locale et attachement historique à la séparation Église/État.",
+      "juicy_facts": [
+        "En 1612, Thomas Helwys a envoyé au roi Jacques Ier d'Angleterre un livre audacieux affirmant que « le roi n'est qu'un homme mortel, sans aucun pouvoir sur l'âme des hérétiques, Turcs ou Juifs » — il a fini en prison jusqu'à sa mort !",
+        "Les Baptistes couvrent un spectre politique hallucinant : des églises très conservatrices du Sud américain jusqu'aux grandes figures progressistes comme Martin Luther King Jr. et Jimmy Carter !",
+        "Le gospel et la soul (Aretha Franklin était fille de pasteur baptiste !) doivent presque tout à l'énergie musicale des cultes baptistes."
+      ],
+      "related": ["evangeliques", "calvinistes", "quakers", "anglicans"],
+      "sample_questions": [
+        "Pourquoi les Baptistes refusent-ils le baptême des bébés ?",
+        "Comment les premiers Baptistes ont-ils inventé la séparation Église/État aux États-Unis ?",
+        "Quel rôle ont joué les églises baptistes dans le gospel et le combat de Martin Luther King ?"
+      ]
+    },
+    {
+      "id": "evangeliques",
+      "category_id": "branches",
+      "name": "Évangéliques & Pentecôtistes",
+      "monogram": "🔥",
+      "dates": "XVIIIe – XXe s. (Azusa Street, 1906)",
+      "founder": "Réveils protestants · William Seymour (1906)",
+      "motto": "Conversion personnelle, louange pop & dons de l'Esprit",
+      "tagline": "Le mouvement chrétien à la croissance la plus rapide au monde (650+ millions) — concerts, émotions et méga-églises",
+      "story_paragraphs": [
+        "Loin des vieilles cathédrales silencieuses, la mouvance évangélique et pentecôtiste est le grand raz-de-marée religieux du XXIe siècle (en Amérique latine, Afrique, Asie, États-Unis et de plus en plus en banlieue parisienne !). Son cœur ? Une « nouvelle naissance » personnelle (born again), une lecture directe de la Bible et des communautés très chaleureuses et participatives.",
+        "La branche pentecôtiste explose en 1906 à Los Angeles (Azusa Street) autour d'un pasteur noir fils d'anciens esclaves, William Seymour : cultes multiraciaux (scandale à l'époque de la ségrégation !), guérisons, chants vibrants et « parler en langues » (glossolalie).",
+        "Aujourd'hui, les cultes ressemblent souvent à des concerts rock/pop avec batteries, guitares électriques, écrans géants et prédicateurs ultra-connectés (comme Hillsong)."
+      ],
+      "key_diff": "Beaucoup plus expressif, émotionnel et décentralisé que le protestantisme historique : forte insistance sur l'expérience directe de l'Esprit Saint, la musique contemporaine et l'évangélisation active.",
+      "juicy_facts": [
+        "Le réveil d'Azusa Street en 1906 fut l'un des rares lieux d'Amérique où Noirs, Blancs et Latinos priaient ensemble sur un pied d'égalité en pleine ségrégation !",
+        "En France aujourd'hui, une nouvelle église évangélique ouvre en moyenne tous les 10 jours — c'est le courant protestant le plus dynamique.",
+        "Au Brésil, les Pentecôtistes représentent désormais près d'un tiers de la population (en concurrence directe avec le catholicisme et le spiritisme !)."
+      ],
+      "related": ["baptistes", "calvinistes", "catholiques"],
+      "sample_questions": [
+        "Quelle est la différence entre Protestants historiques, Évangéliques et Pentecôtistes ?",
+        "C'est quoi le « parler en langues » (glossolalie) dans les églises pentecôtistes ?",
+        "Pourquoi les églises évangéliques explosent-elles aujourd'hui en Afrique, en Amérique latine et en France ?"
+      ]
+    },
+    {
+      "id": "quakers",
+      "category_id": "branches",
+      "name": "Quakers & Anabaptistes (Amish)",
+      "monogram": "🕯",
+      "dates": "XVIe – XVIIe siècle",
+      "founder": "George Fox (Quakers, 1652) · Jakob Ammann (Amish, 1693)",
+      "motto": "Lumière intérieure, silence partagé & non-violence absolue",
+      "tagline": "Pas de prêtres, pas de guerre, pas de serments : les Quakers silencieux (Prix Nobel de la Paix) et les Amish d'Alsace",
+      "story_paragraphs": [
+        "Deux branches cousines ultra-originales nées de la « Réforme radicale » ! Les Quakers (Société religieuse des Amis, fondée par George Fox en Angleterre en 1652) croient qu'il y a « quelque chose de Dieu en chaque être humain » (la Lumière intérieure). Lors de leurs réunions, aucun prêtre, aucun sermon préparé : on s'assoit en cercle en silence, et quelqu'un parle seulement s'il se sent inspiré !",
+        "Les Quakers ont été en avance de deux siècles sur tout le monde : égalité complète femmes/hommes dès 1652, premiers abolitionnistes contre l'esclavage, fondateurs de la Pennsylvanie (William Penn), et lauréats du Prix Nobel de la Paix en 1947 !",
+        "Quant aux Amish, peu de gens savent qu'ils sont nés… en ALSACE (à Sainte-Marie-aux-Mines en 1693 !) autour du Suisse Jakob Ammann, avant d'émigrer en Pennsylvanie pour vivre en paix, sans violence et en filtrant les technologies modernes pour protéger la vie de famille."
+      ],
+      "key_diff": "Pacifisme absolu (objection de conscience face à toute guerre), refus des hiérarchies cléricales et des rituels lourds ; les Quakers privilégient le silence collectif et l'engagement humanitaire.",
+      "juicy_facts": [
+        "Le surnom moqueur « Quaker » (« trembleur ») vient d'un juge anglais auquel George Fox avait lancé : « Tremblez devant la parole du Seigneur ! »",
+        "Les Amish de Pennsylvanie parlent encore aujourd'hui le « Pennsylvania Dutch » — qui n'est pas du néerlandais, mais un vieux dialecte alsacien/palatin !",
+        "Les Quakers ont aussi inspiré des entreprises célèbres pour leur éthique sociale (les chocolats Cadbury, la banque Barclays… et les flocons d'avoine Quaker Oats n'ont rien à voir avec eux, c'était juste du marketing pour évoquer l'honnêteté !)."
+      ],
+      "related": ["baptistes", "calvinistes", "vaudois"],
+      "sample_questions": [
+        "Comment se déroule concrètement un culte silencieux chez les Quakers ?",
+        "C'est vrai que les Amish américains viennent d'Alsace ?",
+        "Pourquoi les Quakers ont-ils reçu le Prix Nobel de la Paix en 1947 ?"
+      ]
+    },
+    {
+      "id": "ethiopie-coptes",
+      "category_id": "branches",
+      "name": "Églises d'Orient : Éthiopie & Coptes",
+      "monogram": "🌍",
+      "dates": "Ier – IVe siècle (Aksoum, 330)",
+      "founder": "Saint Marc (Alexandrie) · Saint Frumence (Éthiopie)",
+      "motto": "Bible de 81 livres (Énoch !), églises taillées dans le roc & tambours sacrés",
+      "tagline": "Des christianismes africains plus vieux que la France, gardiens du Livre d'Énoch et de la légende de l'Arche d'Alliance !",
+      "story_paragraphs": [
+        "Loin du cliché d'un christianisme uniquement européen, l'Égypte (les Coptes) et l'Éthiopie (royaume d'Aksoum, converti vers 330 — 160 ans avant Clovis !) comptent parmi les toutes premières terres chrétiennes de l'histoire !",
+        "Isolée géographiquement très tôt après le concile de Chalcédoine (451), l'Église orthodoxe éthiopienne (Tewahedo) a préservé un patrimoine unique au monde : une Bible de 81 livres (incluant le Livre d'Énoch et les Jubilés écartés en Europe !), des églises entières creusées d'un seul bloc dans la roche volcanique (Lalibela), et des liturgies joyeuses accompagnées de tambours, de sistres et de danses sacrées.",
+        "De leur côté, les Coptes d'Égypte (10 % de la population égyptienne) ont littéralement inventé le monachisme mondial (saint Antoine) et sauvegardé la langue des anciens pharaons dans leur liturgie !"
+      ],
+      "key_diff": "Églises « orthodoxes orientales » distinctes de Rome ET de Byzance depuis 451 ; l'Éthiopie conserve des coutumes judéo-chrétiennes (sabbat, interdits alimentaires proches du judaïsme) et le canon biblique le plus vaste du monde (81 livres).",
+      "juicy_facts": [
+        "Dans la ville sainte d'Aksoum en Éthiopie, une petite chapelle gardée à vie par un seul moine affirme abriter la véritable Arche d'Alliance biblique !",
+        "Le mot « Copte » vient simplement du grec Aigyptos (« Égyptien ») : leur langue liturgique est l'ultime descendante directe des hiéroglyphes égyptiens !",
+        "À Paris, on trouve une belle église copte orthodoxe (Saint-Marc à Châtenay-Malabry / Paris) et une communauté éthiopienne vivante."
+      ],
+      "related": ["orthodoxes", "catholiques"],
+      "sample_questions": [
+        "Pourquoi la Bible d'Éthiopie contient-elle 81 livres dont le Livre d'Énoch ?",
+        "C'est quoi l'histoire de l'Arche d'Alliance gardée par un seul moine à Aksoum en Éthiopie ?",
+        "Comment la langue copte a-t-elle permis à Champollion de déchiffrer les hiéroglyphes ?"
+      ]
+    },
+    {
+      "id": "benedictins",
+      "category_id": "monastic",
+      "name": "Les Bénédictins",
+      "monogram": "Bn",
+      "icon": "📜",
+      "dates": "529 – Aujourd'hui",
+      "founder": "Saint Benoît de Nursie (Mont-Cassin)",
+      "motto": "Ora et Labora (Prie et Travaille) · Pax",
+      "tagline": "Les moines en robe noire qui ont bâti Cluny, le Mont-Saint-Michel et sauvé les livres de l'Antiquité",
+      "story_paragraphs": [
+        "C'est l'ordre-mère de presque tout le monachisme occidental ! Fondés par Benoît de Nursie au VIe siècle, les Bénédictins font vœu de stabilité : un moine s'attache pour la vie à UNE abbaye précise, qui fonctionne comme une grande famille autonome.",
+        "Au Moyen Âge, leur réseau (notamment l'empire de l'abbaye de Cluny et ses 1 400 monastères !) a littéralement reconstruit l'Europe : défrichage des forêts, hôpitaux, écoles, chant grégorien, enluminure et copie patiente de Platon, Cicéron et Virgile dans les scriptoriums.",
+        "Moins austères que les Chartreux, ils cultivent un art de vivre équilibré : prière chantée, étude, accueil des voyageurs, musique et gastronomie (c'est un moine bénédictin, Dom Pérignon, qui a perfectionné le champagne !)."
+      ],
+      "key_diff": "Habit noir, vœu de stabilité dans une seule abbaye, priorité à la liturgie chantée (grégorien), à l'étude et à l'hospitalité.",
+      "juicy_facts": [
+        "Dom Pérignon (1638–1715), le célèbre maître de chai de l'abbaye bénédictine d'Hautvillers, a révolutionné l'assemblage et le bouchage du champagne !",
+        "La liqueur Bénédictine (Fécamp) s'inspire d'une vieille recette d'élixir monastique de la Renaissance.",
+        "Le Mont-Saint-Michel, Solesmes (capitale mondiale du chant grégorien) et Cluny sont tous des joyaux bénédictins."
+      ],
+      "related": ["cisterciens", "chartreux", "catholiques"],
+      "sample_questions": [
+        "Quelle est la différence entre Bénédictins, Cisterciens et Chartreux ?",
+        "Comment vivaient concrètement les moines bénédictins heure par heure au Moyen Âge ?",
+        "Quel est le vrai rôle de Dom Pérignon dans l'invention du champagne ?"
+      ]
+    },
+    {
+      "id": "cisterciens",
+      "category_id": "monastic",
+      "name": "Cisterciens & Trappistes",
+      "monogram": "Ci",
+      "icon": "🌾",
+      "dates": "1098 (Cîteaux) · 1664 (La Trappe)",
+      "founder": "Robert de Molesme & Saint Bernard de Clairvaux",
+      "motto": "Minimalisme, pierre nue, silence… et les meilleures bières du monde !",
+      "tagline": "Les « rebelles minimalistes » qui ont claqué la porte du luxe de Cluny, inventé le terroir bourguignon et les bières trappistes",
+      "story_paragraphs": [
+        "En 1098, des moines écœurés par l'or et la richesse de Cluny repartent dans un marais de Bourgogne (Cîteaux) pour revenir à la sobriété radicale : robe blanche en laine non teinte, zéro statue, zéro vitrail coloré, silence et gros travail agricole manuel !",
+        "Portés par saint Bernard de Clairvaux, ils bâtissent en un siècle 700 abbayes d'une beauté architecturale époustouflante (Fontenay, Le Thoronet, Sénanque dans la lavande). Au XVIIe siècle, une nouvelle réforme encore plus austère naît à l'abbaye normande de La Trappe : ce sont les fameux Trappistes !",
+        "Paradoxe délicieux : en travaillant la terre eux-mêmes pour ne dépendre de personne, ces moines ultra-sobres sont devenus des légendes de la gastronomie européenne — grands crus de Bourgogne (Clos de Vougeot), fromages et bières trappistes (Chimay, Orval, Westvleteren, Rochefort) !"
+      ],
+      "key_diff": "Habit blanc (et scapulaire noir), architecture minimaliste sans ornements, fort travail manuel agricole et artisanal (les Trappistes en sont la branche la plus austère).",
+      "juicy_facts": [
+        "Il n'existe que 10 abbayes au monde autorisées à porter le label officiel « Authentic Trappist Product » pour leurs bières (notamment Chimay, Orval, Rochefort, Westmalle, Westvleteren) !",
+        "L'architecte moderne Le Corbusier a eu une révélation en visitant l'abbaye cistercienne du Thoronet (Var) : « La lumière et l'ombre sont les haut-parleurs de cette architecture de vérité ! »",
+        "Ce sont les moines cisterciens qui ont fondé le mythique Clos de Vougeot en Bourgogne."
+      ],
+      "related": ["benedictins", "chartreux", "templiers"],
+      "sample_questions": [
+        "Pourquoi les moines trappistes brassent-ils les meilleures bières du monde ?",
+        "Comment reconnaît-on au premier coup d'œil une abbaye cistercienne ?",
+        "Pourquoi les Cisterciens ont-ils fait sécession d'avec les Bénédictins de Cluny en 1098 ?"
+      ]
+    },
+    {
+      "id": "chartreux",
+      "category_id": "monastic",
+      "name": "Les Chartreux",
+      "monogram": "Ch",
+      "icon": "🥃",
+      "dates": "1084 – Aujourd'hui",
+      "founder": "Saint Bruno de Cologne (Massif de la Chartreuse)",
+      "motto": "Stat crux dum volvitur orbis (La croix demeure tandis que le monde tourne)",
+      "tagline": "Les ermites des Alpes au silence absolu — le seul ordre jamais réformé en 940 ans, financé par 130 plantes !",
+      "story_paragraphs": [
+        "En 1084, Bruno de Cologne fuit la corruption des évêques et s'enfonce dans les gorges neigeuses des Alpes près de Grenoble. Il invente une formule géniale unique au monde : chaque moine vit seul dans sa petite maisonnette (ermitage avec atelier et jardinet) autour d'un grand cloître, prie la nuit, ne parle presque jamais… mais partage une longue promenade bavarde une fois par semaine !",
+        "L'ordre est si discret et exigeant qu'il a un slogan de fierté tranquille : « Numquam reformata, quia numquam deformata » (« Jamais réformé, parce que jamais déformé ») — zéro scandale majeur en neuf siècles !",
+        "En 1605, un maréchal leur confie un vieux manuscrit alchimique d'« Élixir de longue vie » : c'est la naissance de la célèbre liqueur Chartreuse, dont seuls deux moines connaissent aujourd'hui la recette secrète aux 130 plantes !"
+      ],
+      "key_diff": "L'ordre le plus silencieux et contemplatif d'Europe : vie semi-érémitique en cellules individuelles, zéro apostolat extérieur, zéro visite publique des monastères.",
+      "juicy_facts": [
+        "Face à la pénurie mondiale de Chartreuse verte et jaune chez les barmen de New York et Paris en 2023, les moines ont refusé d'augmenter la production : « Nous voulons rester des moines, pas devenir une multinationale ! »",
+        "Le film documentaire « Le Grand Silence » (2005) tourné à la Grande Chartreuse a fasciné les salles de cinéma du monde entier sans presque un mot de dialogue.",
+        "La couleur « chartreuse » (ce jaune-vert électrique) dans la langue anglaise et française vient directement de leur liqueur !"
+      ],
+      "related": ["cisterciens", "benedictins", "carmes"],
+      "sample_questions": [
+        "Comment se déroule une journée type (y compris la nuit !) chez un moine chartreux ?",
+        "Quelle est l'histoire alchimique de la recette secrète de la liqueur Chartreuse ?",
+        "Pourquoi dit-on que les Chartreux sont le seul ordre médiéval qui n'a jamais eu besoin de réforme ?"
+      ]
+    },
+    {
+      "id": "franciscains",
+      "category_id": "monastic",
+      "name": "Franciscains & Capucins",
+      "monogram": "Fr",
+      "icon": "🕊",
+      "dates": "1209 (Assise) · 1525 (Capucins)",
+      "founder": "Saint François d'Assise",
+      "motto": "Pax et Bonum (Paix et Bien) · Pauvreté joyeuse",
+      "tagline": "Les « frères des rues » en bure brune : pauvreté, amour de la nature, proximité populaire et café cappuccino !",
+      "story_paragraphs": [
+        "Contrairement aux Bénédictins retranchés dans leurs abbayes rurales, François d'Assise crée en 1209 un « ordre mendiant » qui vit AU MILIEU DES VILLES et des pauvres ! Pas de domaines fonciers, pas de châteaux : les frères mineurs travaillent de leurs mains, vivent de dons et prêchent la joie et la fraternité avec toute la création.",
+        "Au fil des siècles, la grande famille franciscaine s'est divisée en 3 branches principales (toutes bien vivantes aujourd'hui) : les Franciscains classiques (OFM), les Conventuels et les Capucins (nés en 1525, reconnaissables à leur long capuchon pointu et leur barbe — dont faisait partie Padre Pio !).",
+        "Ce sont eux qui ont popularisé la crèche de Noël, les missions en Amérique (San Francisco s'appelle littéralement « Saint François » !) et une écologie spirituelle qui a inspiré le nom du pape François."
+      ],
+      "key_diff": "Bure marron (ou grise) serrée par une corde à 3 nœuds (pauvreté, chasteté, obéissance), priorité au cœur, aux plus pauvres, à la simplicité et à la nature.",
+      "juicy_facts": [
+        "Le mot « cappuccino » vient littéralement de la couleur brun-crème de la robe et du capuchon des moines Capucins italiens ! Et le singe capucin aussi !",
+        "Les 3 nœuds de la corde blanche autour de leur taille symbolisent leurs trois vœux — un clin d'œil que tout le monde remarque dans les films médiévaux.",
+        "La ville de San Francisco (et Los Angeles, fondée comme « Notre-Dame des Anges de la Portioncule » !) ont été nommées par des missionnaires franciscains !"
+      ],
+      "related": ["dominicains", "catholiques", "cathares"],
+      "sample_questions": [
+        "Quelle est la différence entre Franciscains, Capucins et Clarisses ?",
+        "C'est vrai que le cappuccino vient des moines capucins ?",
+        "Pourquoi l'ordre franciscain a-t-il connu des disputes si féroces sur la pauvreté après la mort de François ?"
+      ]
+    },
+    {
+      "id": "dominicains",
+      "category_id": "monastic",
+      "name": "Les Dominicains (Prêcheurs)",
+      "monogram": "OP",
+      "icon": "📚",
+      "dates": "1216 – Aujourd'hui",
+      "founder": "Saint Dominique de Guzmán (Toulouse)",
+      "motto": "Veritas (Vérité) · Contempler et transmettre",
+      "tagline": "Les intellectuels en robe blanche et manteau noir : Sorbonne, Thomas d'Aquin, démocratie interne… et Inquisition",
+      "story_paragraphs": [
+        "Fondés à Toulouse en 1216 pour répondre par le débat aux Cathares, les Dominicains (« Frères Prêcheurs ») sont l'autre grand ordre mendiant du Moyen Âge — mais là où les Franciscains misent d'abord sur le cœur et l'humilité, les Dominicains misent sur l'étude poussée, la philosophie et la parole claire !",
+        "Ils ont pris d'assaut les premières universités d'Europe (Paris, Oxford, Bologne), donné à la philosophie saint Thomas d'Aquin, Albert le Grand, Maître Eckhart, Savonarole et Bartolomé de Las Casas (le grand défenseur des peuples indigènes d'Amérique !).",
+        "Point sombre de leur histoire : dès 1231, la papauté les a choisis pour tenir les tribunaux d'Inquisition en raison de leur rigueur juridique — une mémoire lourde qu'ils regardent aujourd'hui sans détour."
+      ],
+      "key_diff": "Habit blanc sous cape noire, gouvernance étonnamment démocratique (tous les supérieurs sont élus pour un mandat limité !), accent majeur sur l'intelligence, les livres et le débat.",
+      "juicy_facts": [
+        "À Paris, on appelait les Dominicains les « Jacobins » parce que leur grand couvent était rue Saint-Jacques — pendant la Révolution française, Robespierre et son club ont loué leur ancienne bibliothèque… donnant le nom politique de « Jacobins » !",
+        "Le système d'élections internes et d'assemblées représentatives des Dominicains (1220) a influencé les premiers parlements européens !",
+        "Le frère dominicain Bartolomé de Las Casas a mené au XVIe siècle la célèbre Controverse de Valladolid pour faire reconnaître la pleine humanité et les droits des Amérindiens."
+      ],
+      "related": ["franciscains", "jesuites", "cathares"],
+      "sample_questions": [
+        "Comment le couvent parisien des Dominicains a-t-il donné son nom aux « Jacobins » de la Révolution ?",
+        "Comment fonctionne le système démocratique d'élections chez les Dominicains depuis 1220 ?",
+        "Qui était Bartolomé de Las Casas, le dominicain défenseur des Indiens d'Amérique ?"
+      ]
+    },
+    {
+      "id": "carmes",
+      "category_id": "monastic",
+      "name": "Carmes & Carmélites",
+      "monogram": "Cm",
+      "icon": "⛰",
+      "dates": "XIIe s. (Mont Carmel) · Réforme 1562",
+      "founder": "Ermites du Mont Carmel · Thérèse d'Avila & Jean de la Croix",
+      "motto": "Silence, oraison du cœur & mystique de l'intériorité",
+      "tagline": "Nés chez des ermites en Terre Sainte, réinventés en Espagne par Thérèse d'Avila — le haut lieu de la mystique intérieure",
+      "story_paragraphs": [
+        "L'ordre du Carmel a l'origine la plus romanesque : au XIIe siècle, d'anciens croisés et pèlerins fatigués des combats s'installent en ermites dans les grottes du Mont Carmel (près de Haïfa en Israël), sur les traces du prophète Élie. Chassés par la fin des croisades, ils arrivent en Europe au XIIIe siècle.",
+        "Au XVIe siècle, Thérèse d'Avila et Jean de la Croix relancent la flamme avec les « Carmes déchaux » (en sandales simples, plus sobres et plus silencieux). L'ordre devient alors le laboratoire le plus incandescent de la mystique européenne : Thérèse d'Avila, Jean de la Croix, Thérèse de Lisieux, Édith Stein !",
+        "Leur pratique centrale ? L'« oraison » — une méditation silencieuse d'amitié intérieure, sans formules compliquées."
+      ],
+      "key_diff": "Mystique contemplative centrée sur le silence, l'oraison intérieure et la poésie spirituelle ; célèbre pour ses grandes figures féminines (Avila, Lisieux, Édith Stein).",
+      "juicy_facts": [
+        "C'est au couvent des Carmes de la rue de Vaugirard à Paris (6e arr.) que les moines ont inventé en 1611 la célèbre « Eau de Mélisse des Carmes » (toujours vendue en pharmacie !) — et le lieu porte aussi la mémoire tragique des massacres de septembre 1792.",
+        "L'expression « déchaux » (Carmes déchaussés) venait simplement du fait qu'ils portaient des sandales de corde plutôt que des chaussures de cuir !",
+        "Le Carmel compte à lui seul trois femmes « Docteurs de l'Église » sur seulement quatre dans toute l'histoire !"
+      ],
+      "related": ["chartreux", "franciscains", "catholiques"],
+      "sample_questions": [
+        "D'où vient l'ordre du Carmel et pourquoi dit-on « Carmes déchaux » ?",
+        "C'est quoi l'« oraison silencieuse » pratiquée au Carmel ?",
+        "Quelle est l'histoire de l'Eau de Mélisse inventée par les Carmes à Paris ?"
+      ]
+    },
+    {
+      "id": "jesuites",
+      "category_id": "monastic",
+      "name": "Les Jésuites (Compagnie de Jésus)",
+      "monogram": "SJ",
+      "icon": "🧭",
+      "dates": "1540 – Aujourd'hui",
+      "founder": "Saint Ignace de Loyola (Montmartre · Rome)",
+      "motto": "Ad Majorem Dei Gloriam (Pour la plus grande gloire de Dieu)",
+      "tagline": "Les « commandos intellectuels » du catholicisme : astronomes, éducateurs de Voltaire et Descartes, diplomates en Chine… et bête noire des rois !",
+      "story_paragraphs": [
+        "Fondée à Montmartre en 1534 et approuvée par Rome en 1540, la Compagnie de Jésus casse tous les codes monastiques : pas de robe de bure, pas de cloître, pas d'offices chantés à 3h du matin — les Jésuites vivent en costume de ville pour être mobiles, étudient pendant 12 à 15 ans et font un 4e vœu spécial d'obéissance au Pape pour partir au bout du monde !",
+        "Ils deviennent vite l'élite éducative et scientifique d'Europe : leurs collèges gratuits et modernes forment Descartes, Molière, Voltaire et Diderot ! En parallèle, Matteo Ricci apprend le chinois classique à Pékin et dialogue avec les lettrés confucéens, tandis que des dizaines d'astronomes jésuites cartographient la Lune (35 cratères lunaires portent le nom de jésuites !).",
+        "Trop influents, trop indépendants des rois et accusés de « casuistique » souple (ridiculisée par Blaise Pascal !), ils sont même dissous par le pape sous pression des rois de France et d'Espagne en 1773… avant d'être rétablis en 1814. Le pape François (2013–2025) fut le premier pape jésuite de l'histoire !"
+      ],
+      "key_diff": "Formation intellectuelle record (souvent 12+ ans d'études), présence forte dans les sciences, l'éducation et les cultures lointaines, spiritualité de l'action (Exercices spirituels) plutôt que du cloître.",
+      "juicy_facts": [
+        "Voltaire et Descartes ont tous deux été formés dans des collèges jésuites — les Jésuites enseignaient même le théâtre et la danse à leurs élèves !",
+        "35 cratères de la Lune portent des noms de savants jésuites (Clavius, Riccioli, Grimaldi…), et le Vatican possède toujours un observatoire astronomique dirigé par des Jésuites !",
+        "En Amérique du Sud au XVIIe siècle, les Jésuites ont bâti les « Réductions » du Paraguay : des villes autonomes pour protéger les Indiens Guaranis contre les marchands d'esclaves (le film Mission avec Robert De Niro !)."
+      ],
+      "related": ["dominicains", "jansenistes", "catholiques"],
+      "sample_questions": [
+        "Pourquoi les rois d'Europe ont-ils fait interdire les Jésuites en 1773 ?",
+        "Raconte-moi l'aventure incroyable du jésuite Matteo Ricci à la cour de l'empereur de Chine",
+        "Pourquoi les Jésuites et les Jansénistes (Blaise Pascal) se détestaient-ils autant ?"
+      ]
+    },
+    {
+      "id": "augustins",
+      "category_id": "monastic",
+      "name": "Augustins & Chanoines",
+      "monogram": "Au",
+      "icon": "❤️",
+      "dates": "Ve s. · Ordre constitué en 1256",
+      "founder": "Inspirés par la Règle de saint Augustin",
+      "motto": "Un seul cœur et une seule âme",
+      "tagline": "L'ordre discret de la vie communautaire et de l'étude… d'où sont sortis Martin Luther ET Gregor Mendel (la génétique) !",
+      "story_paragraphs": [
+        "S'appuyant sur la lettre que saint Augustin avait écrite au Ve siècle pour organiser la vie fraternelle, les Augustins (Ermites de saint Augustin et Chanoines réguliers) forment l'un des quatre grands ordres mendiants du Moyen Âge, aux côtés des Franciscains, Dominicains et Carmes.",
+        "Moins médiatisés que les Jésuites ou les Franciscains, ils ont pourtant laissé une empreinte surprenante sur l'histoire mondiale : c'est un moine augustin allemand, Martin Luther, qui a déclenché la Réforme protestante en 1517 !",
+        "Et trois siècles plus tard, c'est un autre moine augustin, Gregor Mendel, qui dans le jardin de son abbaye de Brno (Tchéquie) a croisé 29 000 plants de petits pois pour fonder toute la génétique moderne !"
+      ],
+      "key_diff": "Centrés sur la vie fraternelle en commun, l'amitié, l'étude et le service des paroisses urbaines ; leur emblème est un cœur enflammé transpercé d'une flèche posé sur un livre.",
+      "juicy_facts": [
+        "À Paris, le Quai des Grands-Augustins (6e arr.) et le quartier des Petits-Augustins rappellent l'immense couvent augustin qui bordait la Seine !",
+        "Le moine augustin Gregor Mendel (1822–1884) est le père officiel de la génétique moderne — son abbé avait accepté qu'il transforme le potager du monastère en laboratoire scientifique !",
+        "Le nouveau pape Léon XIV (Robert Prevost, élu en 2025) est le tout premier pape issu de l'ordre de Saint-Augustin !"
+      ],
+      "related": ["lutheriens", "dominicains", "benedictins"],
+      "sample_questions": [
+        "Comment le moine augustin Gregor Mendel a-t-il inventé la génétique dans son couvent ?",
+        "Pourquoi Martin Luther était-il moine augustin avant de rompre avec Rome ?",
+        "D'où vient le nom du Quai des Grands-Augustins à Paris ?"
+      ]
+    },
+    {
+      "id": "filles-charite",
+      "category_id": "monastic",
+      "name": "Ordres Hospitaliers & Filles de la Charité",
+      "monogram": "🫶",
+      "icon": "🏥",
+      "dates": "1633 – Aujourd'hui",
+      "founder": "Saint Vincent de Paul & Sainte Louise de Marillac",
+      "motto": "La charité du Christ nous presse · Hors du cloître !",
+      "tagline": "Les pionnières qui ont brisé la clôture des couvents pour inventer le métier d'infirmière moderne",
+      "story_paragraphs": [
+        "Jusqu'au XVIIe siècle, l'Église imposait une règle stricte aux religieuses : rester enfermées derrière les grilles d'un cloître. En 1633 à Paris, Vincent de Paul et Louise de Marillac réussissent une ruse juridique géniale : ils créent les Filles de la Charité comme une « compagnie » à vœux annuels renouvelables pour qu'elles puissent sortir librement soigner les malades dans les taudis !",
+        "Vêtues de la tenue des paysannes d'Île-de-France (qui deviendra la fameuse cornette blanche ailée !), elles inventent les soins infirmiers organisés, dirigent l'Hôtel-Dieu, créent des écoles gratuites pour les filles et soignent les blessés sur les champs de bataille — Florence Nightingale elle-même est venue se former chez elles à Paris !",
+        "Cette révolution a inspiré des centaines de congrégations féminines actives (jusqu'aux Missionnaires de la Charité de Mère Teresa au XXe siècle)."
+      ],
+      "key_diff": "Vie apostolique 100 % sur le terrain (hôpitaux, écoles, rue) sans clôture monastique, avec des vœux renouvelés chaque année.",
+      "juicy_facts": [
+        "La célèbre « cornette » blanche aux grandes ailes amidonnées des Filles de la Charité était à l'origine un simple bonnet de paysanne du XVIIe siècle — elles l'ont portée jusqu'en 1964 !",
+        "La fameuse Chapelle de la Médaille Miraculeuse (rue du Bac, Paris 7e — l'un des lieux les plus visités de Paris !) est la maison-mère des Filles de la Charité !",
+        "Florence Nightingale, fondatrice des soins infirmiers modernes en Angleterre, a étudié l'organisation des Filles de la Charité à Paris en 1853."
+      ],
+      "related": ["franciscains", "malte", "catholiques"],
+      "sample_questions": [
+        "Comment Vincent de Paul et Louise de Marillac ont-ils contourné l'obligation du cloître pour les femmes ?",
+        "Quel est le lien entre la chapelle de la rue du Bac à Paris et les Filles de la Charité ?",
+        "Comment ces religieuses ont-elles inventé le métier moderne d'infirmière ?"
+      ]
+    },
+    {
+      "id": "templiers",
+      "category_id": "esoteric",
+      "name": "Les Templiers (Ordre du Temple)",
+      "monogram": "⚔️",
+      "icon": "🛡",
+      "dates": "1119 – 1312",
+      "founder": "Hugues de Payns (Jérusalem) · Règle de saint Bernard",
+      "motto": "Non nobis, Domine (Pas pour nous, Seigneur)",
+      "tagline": "Moines-soldats, inventeurs du chèque de voyage, écrasés un vendredi 13… et héros éternels des légendes ésotériques",
+      "story_paragraphs": [
+        "Créés en 1119 par neuf chevaliers français pour protéger les pèlerins sur les routes dangereuses vers Jérusalem, les « Pauvres Chevaliers du Temple » deviennent en un siècle une superpuissance militaire, immobilière et bancaire qui ne répond qu'au Pape !",
+        "Leur invention géniale ? Grâce à leurs milliers de commanderies reliées de Paris à Jérusalem, un pèlerin pouvait déposer son or à Paris (au quartier du Temple !) et recevoir une « lettre de change » chiffrée pour retirer son argent à Jérusalem sans se faire détrousser — l'ancêtre direct de la banque internationale !",
+        "Endetté jusqu'au cou envers eux, le roi de France Philippe le Bel frappe un coup d'État le vendredi 13 octobre 1307 : arrestation simultanée de tous les Templiers de France, tortures, accusations folles (Baphomet, cracher sur la croix) et bûcher du dernier Grand Maître Jacques de Molay sur l'île de la Cité en 1314."
+      ],
+      "key_diff": "Historiquement : ordre militaire et financier ultra-puissant aboli en 1312. Ésotériquement : à partir du XVIIIe siècle, la franc-maçonnerie et les romans ont greffé sur eux tous les mythes du Graal et de sociétés secrètes.",
+      "juicy_facts": [
+        "La malédiction célèbre de Jacques de Molay sur le bûcher (« Pape Clément, roi Philippe, je vous convoque au tribunal de Dieu avant un an ! ») a été suivie de la mort des deux hommes… dans l'année ! (Même si la formule exacte a sans doute été romancée après coup !)",
+        "En 2001, une chercheuse a retrouvé aux archives du Vatican le « Parchemin de Chinon » (1308) prouvant que le pape Clément V avait secrètement absous les chefs templiers avant de céder à la pression du roi de France !",
+        "À Paris, la station de métro Temple et le Square du Temple marquent l'emplacement exact de leur forteresse-banque parisienne."
+      ],
+      "related": ["malte", "franc-maconnerie", "rose-croix", "cisterciens"],
+      "sample_questions": [
+        "Que révèle le fameux « Parchemin de Chinon » retrouvé au Vatican en 2001 sur les Templiers ?",
+        "D'où vient vraiment le mythe du trésor des Templiers et du Baphomet ?",
+        "Comment les Templiers ont-ils inventé le système bancaire et les chèques de voyage ?"
+      ]
+    },
+    {
+      "id": "malte",
+      "category_id": "esoteric",
+      "name": "Chevaliers de Malte (Hospitaliers)",
+      "monogram": "✠",
+      "icon": "⛵",
+      "dates": "1099 – Aujourd'hui (925 ans !)",
+      "founder": "Frère Gérard (Hôpital Saint-Jean de Jérusalem)",
+      "motto": "Tuitio Fidei et Obsequium Pauperum (Défense de la foi et service des pauvres)",
+      "tagline": "Les grands rivaux des Templiers qui leur ont survécu — et forment encore aujourd'hui un micro-État souverain sans territoire !",
+      "story_paragraphs": [
+        "Plus vieux encore que les Templiers (fondés en 1099 autour d'un hôpital à Jérusalem pour soigner les pèlerins de toutes religions !), les Chevaliers Hospitaliers de Saint-Jean portaient la célèbre croix blanche à 8 pointes sur fond rouge. Quand les Templiers furent dissous en 1312, ce sont d'ailleurs les Hospitaliers qui héritèrent de la plupart de leurs biens !",
+        "Chassés de Terre Sainte, ils s'installent à Rhodes puis sur l'île de Malte (en 1530, offerte par Charles Quint contre un loyer symbolique d'UN faucon par an !) où ils repoussent le gigantesque Grand Siège ottoman de 1565, jusqu'à ce que Napoléon Bonaparte les chasse de l'île en 1798.",
+        "Le plus fou ? L'Ordre souverain de Malte existe TOUJOURS aujourd'hui à Rome comme organisation humanitaire internationale, avec ses propres passeports diplomatiques, ses timbres, ses plaques d'immatriculation et un siège d'observateur à l'ONU !"
+      ],
+      "key_diff": "Contrairement aux Templiers disparus en 1312, les Hospitaliers/Chevaliers de Malte n'ont jamais disparu : ils sont redevenus un grand ordre médical et humanitaire reconnu en droit international.",
+      "juicy_facts": [
+        "L'Ordre de Malte émet aujourd'hui environ 500 passeports diplomatiques — c'est le passeport le plus rare de la planète !",
+        "Le fameux « Faucon maltais » du film noir avec Humphrey Bogart vient du vrai loyer annuel d'un faucon que les chevaliers payaient au roi d'Espagne pour l'île de Malte !",
+        "À Rome sur la colline de l'Aventin, si vous regardez par le trou de la serrure de la porte de leur villa, vous voyez parfaitement alignés 3 États en un coup d'œil : l'Ordre de Malte, l'Italie et le dôme du Vatican !"
+      ],
+      "related": ["templiers", "filles-charite", "catholiques"],
+      "sample_questions": [
+        "Comment l'Ordre de Malte peut-il être un État souverain à l'ONU sans posséder de territoire ?",
+        "Pourquoi les Chevaliers de Malte ont-ils survécu alors que les Templiers ont été écrasés ?",
+        "Que fait concrètement l'Ordre de Malte aujourd'hui en France et dans le monde ?"
+      ]
+    },
+    {
+      "id": "cathares",
+      "category_id": "esoteric",
+      "name": "Les Cathares (Bons Hommes)",
+      "monogram": "🔥",
+      "icon": "🏔",
+      "dates": "XIIe – XIVe siècle",
+      "founder": "Mouvement occitan & bogomile",
+      "motto": "Esprit pur vs Matière corruptible · Le Consolamentum",
+      "tagline": "Les rebelles végétariens et anti-Rome du Languedoc, anéantis par la Croisade des Albigeois et le drame de Montségur",
+      "story_paragraphs": [
+        "Entre 1150 et 1250, en Occitanie (Albi, Carcassonne, Toulouse, Foix), un christianisme alternatif explose : ses fidèles ne s'appelaient même pas « Cathares » (un surnom donné par leurs ennemis signifiant « les purs »), mais simplement les « Bons Hommes » et « Bonnes Femmes » (ou Parfaits).",
+        "Leur vision dualiste est radicale : le Dieu bon a créé le monde spirituel invisible, mais le monde matériel (guerre, maladie, mort, chair) est l'œuvre d'un principe mauvais ! Ils rejettent les églises en pierre, la croix (instrument de torture), le pape, les serments, la guerre et mangent végétarien (du poisson uniquement).",
+        "Rome lance contre eux la terrible Croisade des Albigeois (1209–1229, sac de Béziers), invente l'Inquisition pour les traquer et fait tomber leur dernier nid d'aigle, le château de Montségur, en mars 1244 où plus de 200 Parfaits montent librement au bûcher."
+      ],
+      "key_diff": "Dualisme radical (esprit bon / matière mauvaise), rejet total de l'Église romaine et de la croix, égalité spirituelle des femmes (« Bonnes Femmes ») et un seul sacrement : le Consolamentum (imposition des mains).",
+      "juicy_facts": [
+        "Lors du sac de Béziers en 1209, on attribue au légat du pape la phrase effroyable « Tuez-les tous, Dieu reconnaîtra les siens » (phrase sans doute inventée quelques années plus tard par un moine allemand, mais le massacre fut bien réel !).",
+        "Ils ne croyaient pas à l'enfer éternel : pour eux, les âmes se réincarnaient jusqu'à trouver la libération spirituelle !",
+        "Les légendes sur le « trésor cathare » ou le Graal caché à Montségur sont nées au XXe siècle (notamment avec Otto Rahn) — les historiens parlent surtout de leurs textes sacrés et de l'argent de la communauté évacué la nuit avant la chute."
+      ],
+      "related": ["vaudois", "dominicains", "franciscains", "templiers"],
+      "sample_questions": [
+        "Que croyaient vraiment les Cathares (et pourquoi rejetaient-ils la croix) ?",
+        "Que s'est-il vraiment passé lors du siège de Montségur en 1244 ?",
+        "Le « trésor des Cathares » et le Graal à Montségur : réalité historique ou mythe moderne ?"
+      ]
+    },
+    {
+      "id": "vaudois",
+      "category_id": "esoteric",
+      "name": "Les Vaudois (Pauvres de Lyon)",
+      "monogram": "Va",
+      "icon": "📖",
+      "dates": "1173 – Aujourd'hui",
+      "founder": "Pierre Valdo (marchand de Lyon)",
+      "motto": "Lux lucet in tenebris (La lumière brille dans les ténèbres)",
+      "tagline": "Les « proto-protestants » nés à Lyon 340 ans avant Luther — qui ont survécu dans les Alpes jusqu'à aujourd'hui !",
+      "story_paragraphs": [
+        "En 1173, trente ans avant saint François d'Assise, un riche marchand de Lyon nommé Pierre Valdo fait un geste fou : il distribue toute sa fortune aux pauvres et fait traduire la Bible en langue quotidienne (franco-provençal) pour la prêcher librement dans les rues !",
+        "Contrairement aux Cathares, les Vaudois ne sont pas dualistes : ils veulent juste vivre simplement l'Évangile, sans riches évêques, sans indulgences, sans purgatoire et avec des femmes autorisées à prêcher ! Excommuniés par Rome, ils se réfugient dans les vallées reculées du Piémont et du Luberon.",
+        "Malgré des massacres terribles au XVIe siècle (dans le Luberon), ils rallient la Réforme protestante en 1532 et existent TOUJOURS aujourd'hui : l'Église évangélique vaudoise d'Italie (très progressiste et engagée dans l'accueil des réfugiés) !"
+      ],
+      "key_diff": "Contrairement aux Cathares, les Vaudois sont des chrétiens évangéliques très proches du futur protestantisme — et ils ont survécu plus de 850 ans jusqu'au XXIe siècle !",
+      "juicy_facts": [
+        "En 2015, le pape François est venu en personne au temple vaudois de Turin pour demander officiellement pardon au nom de l'Église catholique pour des siècles de persécutions !",
+        "La magnifique région du Luberon en Provence (Mérindol, Cabrières-d'Avignon) porte encore partout la mémoire des villages vaudois rasés en 1545.",
+        "On appelle Pierre Valdo et ses disciples les « Pauvres de Lyon » : ils avaient déjà eu l'idée de Luther (la Bible traduite pour le peuple) trois siècles et demi avant lui !"
+      ],
+      "related": ["cathares", "calvinistes", "lutheriens", "franciscains"],
+      "sample_questions": [
+        "Quelle est la différence entre les Vaudois et les Cathares au Moyen Âge ?",
+        "Comment les Vaudois ont-ils réussi à survivre 850 ans jusqu'à aujourd'hui en Italie ?",
+        "Pourquoi l'histoire des Vaudois est-elle liée à Lyon et au Luberon ?"
+      ]
+    },
+    {
+      "id": "jansenistes",
+      "category_id": "esoteric",
+      "name": "Les Jansénistes (Port-Royal)",
+      "monogram": "PR",
+      "icon": "🔥",
+      "dates": "XVIIe – XVIIIe siècle",
+      "founder": "Cornelius Jansen · Mère Angélique Arnauld · Blaise Pascal",
+      "motto": "Grâce souveraine, austérité & résistance au pouvoir absolu",
+      "tagline": "Les « protestants à l'intérieur du catholicisme » qui ont inspiré Pascal et Racine et rendu Louis XIV fou de rage !",
+      "story_paragraphs": [
+        "Au XVIIe siècle, une querelle intellectuelle hallucinante secoue toute la France : les Jansénistes (rassemblés autour de l'abbaye de Port-Royal, près de Versailles) prônent un retour ultra-rigoureux à saint Augustin, une morale sans compromis et une souveraineté totale de la grâce divine — tout l'inverse des Jésuites, qu'ils accusent de complaisance envers les rois et les puissants !",
+        "Blaise Pascal (qui écrit ses hilarantes Lettres Provinciales contre les Jésuites !) et le dramaturge Jean Racine sont les stars de Port-Royal. Leurs « Petites Écoles » révolutionnent même la pédagogie en apprenant à lire aux enfants en français plutôt qu'en latin.",
+        "Louis XIV voit dans ces religieuses têtues un dangereux foyer d'esprits libres : en 1709–1711, il fait disperser les sœurs, raser l'abbaye pierre par pierre et labourer le cimetière ! Mais l'esprit janséniste (anti-absolutiste) continuera d'infuser jusqu'à la Révolution française."
+      ],
+      "key_diff": "Courant interne au catholicisme français, ultra-rigoureux sur la morale et la grâce, farouchement opposé aux Jésuites et à l'absolutisme royal.",
+      "juicy_facts": [
+        "À Paris au XVIIIe siècle, les derniers jansénistes populaires (les « Convulsionnaires de Saint-Médard », dans le 5e arr.) entraient en transe et se faisaient frapper sur le ventre sur la tombe du diacre Pâris — jusqu'à ce que Louis XV ferme le cimetière ! Un plaisantin écrivit sur la grille : « De par le Roi, défense à Dieu de faire miracle en ce lieu ! »",
+        "Les ruines émouvantes de Port-Royal des Champs se visitent aujourd'hui à 40 minutes de Paris dans la vallée de Chevreuse.",
+        "L'église Saint-Médard (bas de la rue Mouffetard, Paris 5e) est dans notre carte Paris Sacré !"
+      ],
+      "related": ["jesuites", "calvinistes", "catholiques"],
+      "sample_questions": [
+        "C'était quoi l'affaire dingue des « Convulsionnaires de Saint-Médard » à Paris au XVIIIe siècle ?",
+        "Pourquoi Louis XIV a-t-il fait raser jusqu'au cimetière de Port-Royal des Champs ?",
+        "Comment Blaise Pascal a-t-il ridiculisé les Jésuites dans Les Provinciales ?"
+      ]
+    },
+    {
+      "id": "rose-croix",
+      "category_id": "esoteric",
+      "name": "Les Rose-Croix (Rosicruciens)",
+      "monogram": "🌹",
+      "icon": "⚗️",
+      "dates": "1614 – Aujourd'hui",
+      "founder": "Cercle de Tübingen (J. V. Andreae) · Mythe de Christian Rosenkreutz",
+      "motto": "Réforme universelle du savoir, alchimie spirituelle & fraternité invisible",
+      "tagline": "Le plus grand « buzz » mystérieux du XVIIe siècle : trois manifestes anonymes qui ont enflammé toute l'Europe !",
+      "story_paragraphs": [
+        "Entre 1614 et 1616, trois petits livres anonymes paraissent en Allemagne (Fama Fraternitatis, Confessio, et les Noces Chymiques de Christian Rosenkreutz). Ils annoncent qu'une fraternité secrète de savants-guérisseurs soigne gratuitement les malades, maîtrise l'alchimie spirituelle et prépare une réforme générale du monde — et invite tous les savants d'Europe à les contacter !",
+        "Effet immédiat : toute l'Europe intellectuelle devient dingue ! En 1623, des affiches mystérieuses apparaissent sur les murs de Paris (« Nous, députés du Collège principal des Frères de la Rose-Croix, faisons séjour visible et invisible dans cette ville… »), et même le jeune René Descartes cherche à les rencontrer !",
+        "Le twist génial ? Le principal auteur, le jeune pasteur luthérien Johann Valentin Andreae, a fini par avouer que c'était un « ludibrium » (un jeu littéraire / manifeste utopique)… mais l'idée était si puissante que de vrais ordres rosicruciens (Golden Dawn, AMORC, Lectorium) se sont créés dès le XVIIIe–XXe siècle !"
+      ],
+      "key_diff": "Né non pas comme une secte antique mais comme un manifeste utopique luthérien-hermétique de 1614 unissant science nouvelle, médecine, alchimie et christianisme intérieur.",
+      "juicy_facts": [
+        "René Descartes fut soupçonné à Paris d'être un membre secret des Rose-Croix tant il se faisait discret — il a dû se montrer en public dans les salons pour prouver qu'il n'était pas « invisible » !",
+        "Le symbole de la Rose (l'âme qui s'épanouit, le secret : sub rosa) sur la Croix (la matière et les 4 éléments) est devenu l'un des emblèmes majeurs de tout l'ésotérisme européen.",
+        "L'ordre moderne AMORC (fondé en 1915 en Californie) et la Golden Dawn britannique (fin XIXe s.) sont les héritiers directs de ce mythe fascinant."
+      ],
+      "related": ["franc-maconnerie", "martinistes", "templiers"],
+      "sample_questions": [
+        "Les Rose-Croix de 1614 ont-ils vraiment existé ou était-ce un canular génial d'étudiants allemands ?",
+        "Que s'est-il passé avec les affiches mystérieuses des Rose-Croix à Paris en 1623 ?",
+        "Quel est le lien entre les Rose-Croix, la Franc-Maçonnerie et l'AMORC moderne ?"
+      ]
+    },
+    {
+      "id": "franc-maconnerie",
+      "category_id": "esoteric",
+      "name": "La Franc-Maçonnerie",
+      "monogram": "📐",
+      "icon": "🏛",
+      "dates": "1717 (Londres) – Aujourd'hui",
+      "founder": "Grande Loge de Londres (1717) · Constitutions d'Anderson (1723)",
+      "motto": "Tailler sa pierre brute · Liberté, Égalité, Fraternité",
+      "tagline": "Des syndicats médiévaux de bâtisseurs de cathédrales au laboratoire secret des Lumières (Mozart, Voltaire, Franklin)",
+      "story_paragraphs": [
+        "Au Moyen Âge, les « maçons francs » (libres de circuler d'un chantier de cathédrale à l'autre) gardaient leurs secrets de géométrie et de taille de pierre dans des cabanes appelées « loges ». Au XVIIe siècle, les chantiers diminuent et les loges commencent à accepter des membres honoraires (savants, philosophes, nobles) : les « maçons acceptés ».",
+        "Le 24 juin 1717, quatre loges de Londres fusionnent pour créer la Grande Loge moderne. Les vieux outils de chantier deviennent des symboles philosophiques : l'Équerre (droiture), le Compas (esprit), la Pierre Brute (soi-même à polir) et le « Grand Architecte de l'Univers » — permettant à des catholiques, protestants, juifs et déistes de dialoguer en paix !",
+        "Voltaire, Montesquieu, Mozart (La Flûte enchantée est un opéra 100 % maçonnique !), Benjamin Franklin, Lafayette et George Washington étaient tous francs-maçons."
+      ],
+      "key_diff": "Ordre initiatique symbolique et philosophique (pas une religion) : la branche anglo-saxonne exige la croyance en un principe supérieur, tandis que le Grand Orient de France (1877) défend une liberté absolue de conscience (athées inclus).",
+      "juicy_facts": [
+        "Le célèbre opéra « La Flûte enchantée » de Mozart est rempli de codes maçonniques (les 3 accords d'ouverture, les épreuves du feu et de l'eau, Sarastro) !",
+        "À Paris, le Musée de la Franc-Maçonnerie (rue Cadet, 9e arr.) est ouvert à tout le public et expose le tablier de Voltaire et de vrais temples reconstitués !",
+        "La division entre la franc-maçonnerie française laïque (Grand Orient) et la franc-maçonnerie anglo-saxonne (plus spiritualiste et déiste) date de 1877."
+      ],
+      "related": ["rose-croix", "templiers", "martinistes"],
+      "sample_questions": [
+        "Quelle est la différence entre le Grand Orient de France et la Grande Loge de France / anglaise ?",
+        "Quels sont les symboles maçonniques cachés dans « La Flûte enchantée » de Mozart ?",
+        "Comment les tailleurs de pierre du Moyen Âge sont-ils devenus la franc-maçonnerie moderne en 1717 ?"
+      ]
+    },
+    {
+      "id": "martinistes",
+      "category_id": "esoteric",
+      "name": "Les Martinistes (Voie du Cœur)",
+      "monogram": "❤️",
+      "icon": "🕯",
+      "dates": "XVIIIe s. · Ordre structuré en 1891 (Papus)",
+      "founder": "Louis-Claude de Saint-Martin (« Le Philosophe Inconnu »)",
+      "motto": "La Voie Cardiaque · Réveiller l'Homme de Désir",
+      "tagline": "L'ésotérisme chrétien à la française : pas de magie spectaculaire, mais un chemin silencieux du cœur en pleines Lumières",
+      "story_paragraphs": [
+        "En plein XVIIIe siècle rationnel, un ancien officier doux et brillant, Louis-Claude de Saint-Martin (1743–1803), fréquente d'abord les rituels théurgiques impressionnants de Martines de Pasqually (qui prétendait faire apparaître des éclairs lumineux angéliques à Bordeaux !), avant de s'en détacher complètement.",
+        "Sa découverte décisive ? Pas besoin de cérémonies magiques lourdes ni d'invocations extérieures ! En traduisant en français le cordonnier mystique allemand Jacob Böhme, Saint-Martin propose la « Voie cardiaque » (la voie du cœur) : une méditation chrétienne intérieure, libre et sans dogme, pour « réveiller l'Homme de Désir ».",
+        "Un siècle plus tard, en 1891 à Paris, le célèbre médecin occultiste Papus (Gérard Encausse) regroupe ses lecteurs dans l'Ordre Martiniste — qui deviendra un pilier de l'ésotérisme français moderne."
+      ],
+      "key_diff": "Beaucoup plus intériorisé et chrétien-mystique que la franc-maçonnerie rationnelle ou l'occultisme magique : centré sur la contemplation du cœur et la lecture de Jacob Böhme.",
+      "juicy_facts": [
+        "Saint-Martin signait tous ses livres du mystérieux pseudonyme « Le Philosophe Inconnu » — un immense succès dans les salons de Paris et jusqu'à la cour de Russie !",
+        "En pleine Terreur révolutionnaire (1793), ce noble mystique est resté sereinement à Paris… et a survécu sans être guillotiné !",
+        "Il a inspiré Balzac (Séraphîta), Sainte-Beuve et toute la vague romantique française du XIXe siècle."
+      ],
+      "related": ["rose-croix", "franc-maconnerie", "cathares"],
+      "sample_questions": [
+        "C'est quoi la « Voie cardiaque » de Louis-Claude de Saint-Martin ?",
+        "Qui était le mystérieux Martines de Pasqually et ses rituels des « Élus Coëns » ?",
+        "Comment Papus a-t-il relancé le Martinisme à Paris à la Belle Époque ?"
+      ]
+    }
+  ]
+}

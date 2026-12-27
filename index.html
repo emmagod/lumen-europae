@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0e0f12" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <title>Lumen Europae — 2 000 ans de Foi, Philosophie, Rites &amp; Ésotérisme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Mobile Top Bar -->
+  <header class="mobile-topbar">
+    <div class="mobile-brand">
+      <span class="brand-mark small">✶</span>
+      <span class="mobile-brand-title">Lumen Europae</span>
+    </div>
+    <div class="mobile-topbar-actions">
+      <button id="mobile-search-btn" class="icon-btn" aria-label="Rechercher">⌕</button>
+      <button id="mobile-theme-btn" class="icon-btn" aria-label="Changer de thème">☀</button>
+      <button id="mobile-menu-btn" class="icon-btn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+  <div id="mobile-sidebar-backdrop" class="mobile-backdrop hidden"></div>
+
+  <div class="app-shell">
+    <!-- Persistent Left Navigation Rail -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">✶</div>
+        <div>
+          <h1>Lumen Europae</h1>
+          <p class="brand-sub">Foi, Philosophie &amp; Ésotérisme</p>
+        </div>
+      </div>
+
+      <button id="open-search-btn" class="search-trigger" title="Recherche globale (⌘K)">
+        <span class="search-icon">⌕</span>
+        <span>Rechercher un lieu, rite, thème…</span>
+        <kbd>⌘K</kbd>
+      </button>
+
+      <nav class="nav-menu">
+        <button class="nav-item active" data-view="paris">
+          <span class="nav-icon">⛪</span>
+          <span class="nav-label">Paris Sacré</span>
+          <span class="nav-badge" id="badge-paris">89</span>
+        </button>
+        <button class="nav-item nav-item-featured" data-view="philosophy">
+          <span class="nav-icon">🏛</span>
+          <span class="nav-label">Philosophes</span>
+          <span class="nav-badge" id="badge-figures">45</span>
+        </button>
+        <button class="nav-item nav-item-featured" data-view="mystics">
+          <span class="nav-icon">✨</span>
+          <span class="nav-label">Saints &amp; Mystiques</span>
+          <span class="nav-badge" id="badge-saints">24</span>
+        </button>
+        <button class="nav-item nav-item-featured" data-view="families">
+          <span class="nav-icon">⚜️</span>
+          <span class="nav-label">Branches &amp; Ordres</span>
+          <span class="nav-badge" id="badge-families">26</span>
+        </button>
+        <button class="nav-item nav-item-featured" data-view="orders">
+          <span class="nav-icon">🔮</span>
+          <span class="nav-label">Blavatsky, Kardec &amp; Brésil</span>
+          <span class="nav-badge">16+</span>
+        </button>
+        <button class="nav-item nav-item-featured" data-view="symbols">
+          <span class="nav-icon">🃏</span>
+          <span class="nav-label">Tarot (1701) &amp; Nombres</span>
+          <span class="nav-badge">22</span>
+        </button>
+        <button class="nav-item nav-item-featured" data-view="apocrypha">
+          <span class="nav-icon">📜</span>
+          <span class="nav-label">Bible &amp; Apocryphes</span>
+          <span class="nav-badge" id="badge-bible">32</span>
+        </button>
+        <button class="nav-item nav-item-featured" data-view="atlas">
+          <span class="nav-icon">🗺</span>
+          <span class="nav-label">Atlas Abbayes &amp; Lieux</span>
+          <span class="nav-badge" id="badge-europe">56</span>
+        </button>
+        <button class="nav-item" data-view="epopee">
+          <span class="nav-icon">⚡</span>
+          <span class="nav-label">Abbayes, Duels &amp; Histoire</span>
+          <span class="nav-badge">FR·EU</span>
+        </button>
+        <button class="nav-item" data-view="rites">
+          <span class="nav-icon">🕯</span>
+          <span class="nav-label">Rites &amp; Symboles</span>
+          <span class="nav-badge">30 sec</span>
+        </button>
+        <button class="nav-item" data-view="quiz">
+          <span class="nav-icon">🎯</span>
+          <span class="nav-label">Quiz &amp; Défis</span>
+          <span class="nav-badge">2 jeux</span>
+        </button>
+        <button class="nav-item" data-view="favorites">
+          <span class="nav-icon">★</span>
+          <span class="nav-label">Favoris</span>
+          <span class="nav-badge" id="badge-favorites">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-section">
+        <div class="section-label">Accès rapide par courant</div>
+        <div id="sidebar-traditions" class="tradition-pills"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="corpus-stats">
+          <div><strong>2 000 ans</strong> décodés sans jargon</div>
+          <div><strong id="stat-paris-gems">65</strong> pépites discrètes à Paris</div>
+          <div class="stance-note">Approche ludique &amp; historique — sans prosélytisme</div>
+        </div>
+        <button id="theme-toggle" class="theme-btn" title="Mode Nuit d'Encre / Parchemin">
+          ☀ Mode Parchemin
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Widescreen Workspace -->
+    <main class="main-stage">
+
+      <!-- VIEW 1: ATLAS FRANCE & EUROPE — ABBAYES, MONASTÈRES & CATHÉDRALES (SANS TRAITS) -->
+      <section id="view-atlas" class="view">
+        <div class="atlas-layout">
+          <div class="map-container-wrap">
+            <div class="map-toolbar">
+              <div class="map-title-block">
+                <h2>Atlas France &amp; Europe — Abbayes, Monastères &amp; Cathédrales</h2>
+                <p>56 monastères anciens, couvents, cathédrales et hauts lieux historiques — cliquez sur un repère pour lire son histoire et poser vos questions</p>
+              </div>
+              <div class="atlas-filter-rows">
+                <div class="route-toggles" id="atlas-zone-pills"></div>
+                <div class="route-toggles" id="atlas-type-pills"></div>
+              </div>
+            </div>
+            <div id="europe-map"></div>
+          </div>
+
+          <aside class="atlas-drawer" id="atlas-drawer">
+            <div id="atlas-drawer-content"></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- VIEW 2: PARIS SACRÉ (DEFAULT HOME) -->
+      <section id="view-paris" class="view active">
+        <div class="paris-layout">
+          <div class="paris-controls-panel">
+            <div class="paris-header">
+              <div>
+                <h2>Paris Sacré — Lieux de Culte &amp; Pépites</h2>
+                <p id="paris-count-label">Base statique pré-chargée (0 appel API) · Tri par étoiles et découverte des petites églises discrètes</p>
+              </div>
+            </div>
+
+            <div class="paris-filters-box">
+              <div class="paris-search-row">
+                <input id="paris-search" type="text" class="text-input" placeholder="Chercher une église, chapelle, style, Delacroix, Art Déco…" />
+                <select id="paris-sort" class="select-input">
+                  <option value="rating_desc">★ Tri : Meilleure note (étoiles)</option>
+                  <option value="gems_first">💎 Tri : Pépites discrètes d'abord</option>
+                  <option value="reviews_desc">💬 Tri : Plus grand nombre d'avis</option>
+                  <option value="reviews_asc">🤫 Tri : Plus confidentiels</option>
+                  <option value="arr_asc">📍 Tri : Arrondissement (1er → 20e)</option>
+                </select>
+              </div>
+
+              <div class="paris-sliders-row">
+                <label class="slider-control">
+                  <span>Seuil d'étoiles : <strong id="paris-min-rating-val">4.5 ★</strong></span>
+                  <input id="paris-min-rating" type="range" min="4.0" max="4.9" step="0.1" value="4.5" />
+                </label>
+
+                <label class="toggle-pill" id="paris-gems-toggle-wrap">
+                  <input id="paris-gems-only" type="checkbox" />
+                  <span>💎 Mode Pépites Discrètes (masquer les géants touristiques)</span>
+                </label>
+              </div>
+
+              <div class="paris-selects-row">
+                <select id="paris-cat-filter" class="select-input">
+                  <option value="all">Tous les types de lieux</option>
+                </select>
+                <select id="paris-arr-filter" class="select-input">
+                  <option value="all">Tous les arrondissements (1er–20e)</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="paris-list" class="paris-list"></div>
+          </div>
+
+          <div class="paris-map-stage">
+            <div id="paris-map"></div>
+            <div id="paris-detail-card" class="paris-detail-card hidden"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: 2 000 ANS, GRANDS SCHISMES & ABBAYES DE FRANCE -->
+      <section id="view-epopee" class="view">
+        <div class="view-header">
+          <div>
+            <h2>2 000 ans d'Histoire, Grands Duels &amp; Abbayes de France</h2>
+            <p>Cliquez sur « Lire l'histoire complète » sur chaque carte pour découvrir les coulisses croustillantes</p>
+          </div>
+          <div class="filter-bar" id="epopee-mode-tabs">
+            <button class="pill active" data-epomode="abbeys">🏰 Abbayes &amp; Couvents de France (16)</button>
+            <button class="pill" data-epomode="duels">⚔️ Grands Duels &amp; Schismes (3)</button>
+            <button class="pill" data-epomode="acts">📜 L'Épopée en 8 Actes</button>
+          </div>
+        </div>
+        <div id="epopee-country-strip" class="sub-filter-strip hidden">
+          <button class="pill active" data-country="all">🌍 Toute l'Europe</button>
+          <button class="pill" data-country="France">🇫🇷 France</button>
+          <button class="pill" data-country="Italie">🇮🇹 Italie</button>
+          <button class="pill" data-country="Espagne">🇪🇸 Espagne</button>
+        </div>
+        <div id="epopee-content" class="scroll-stage"></div>
+      </section>
+
+      <!-- VIEW 3B: SAINTS, « MIRACLES » & MYSTIQUES (24 TUILES PAR ÉPOQUE) -->
+      <section id="view-mystics" class="view">
+        <div class="view-header">
+          <div>
+            <h2>Saints, Mystiques &amp; « Miracles » d'Europe</h2>
+            <p>24 grandes figures des origines au XXe siècle — cliquez sur une tuile pour lire l'histoire vraie, les phénomènes et poser vos questions</p>
+          </div>
+          <div class="filter-bar" id="mystics-tabs">
+            <button class="pill active" data-mysttab="wall">✨ Les 24 Saints &amp; Mystiques</button>
+            <button class="pill" data-mysttab="criteria">🔬 Enquête « Miracles » (7 critères)</button>
+          </div>
+        </div>
+        <div id="mystics-panel-wall" class="philo-panel active">
+          <div class="philo-toolbar">
+            <div class="philo-toolbar-top">
+              <div class="philo-search-wrap">
+                <span class="philo-search-icon">⌕</span>
+                <input id="saints-search-input" type="text" class="text-input philo-search-input" placeholder="Chercher un saint, un lieu, un phénomène (ex : Assise, Pio, Jeanne d'Arc, stigmates, Lourdes, Noël…)" />
+                <button id="saints-search-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
+              </div>
+              <div class="philo-toolbar-actions">
+                <button id="btn-random-saint" class="btn-accent">🎲 Saint au hasard</button>
+              </div>
+            </div>
+            <div id="saints-era-pills" class="philo-era-pills"></div>
+          </div>
+          <div id="mystics-content" class="scroll-stage philo-tiles-stage"></div>
+        </div>
+        <div id="mystics-panel-criteria" class="philo-panel scroll-stage"></div>
+      </section>
+
+      <!-- VIEW 3C-BIS: BRANCHES DU CHRISTIANISME, ORDRES & SOCIÉTÉS ÉSOTÉRIQUES (26 TUILES) -->
+      <section id="view-families" class="view">
+        <div class="view-header">
+          <div>
+            <h2>Branches du Christianisme, Ordres &amp; Sociétés Ésotériques</h2>
+            <p>Catholiques, Orthodoxes, Protestants, Baptistes, Franciscains, Jésuites, Dominicains, Templiers, Rose-Croix… tout décodé en un clic</p>
+          </div>
+          <div class="filter-bar" id="families-tabs">
+            <button class="pill active" data-famtab="wall">⚜️ Les 26 Branches &amp; Ordres</button>
+            <button class="pill" data-famtab="compare">⚔️ Comparer 2 Ordres / Branches</button>
+            <button class="pill" data-famtab="masonry">📐 Symboles Francs-Maçons</button>
+          </div>
+        </div>
+        <div id="families-panel-wall" class="philo-panel active">
+          <div class="philo-toolbar">
+            <div class="philo-toolbar-top">
+              <div class="philo-search-wrap">
+                <span class="philo-search-icon">⌕</span>
+                <input id="families-search-input" type="text" class="text-input philo-search-input" placeholder="Chercher : Jésuites, Franciscains, Baptistes, Orthodoxes, Templiers, Rose-Croix, Cathares, Chartreux…" />
+                <button id="families-search-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
+              </div>
+              <div class="philo-toolbar-actions">
+                <button id="btn-random-family" class="btn-accent">🎲 Au hasard</button>
+                <button id="btn-open-fam-compare" class="btn-ghost">⚔️ Comparer 2</button>
+              </div>
+            </div>
+            <div id="families-cat-pills" class="philo-era-pills"></div>
+          </div>
+          <div id="families-content" class="scroll-stage philo-tiles-stage"></div>
+        </div>
+        <div id="families-panel-compare" class="philo-panel scroll-stage"></div>
+        <div id="families-panel-masonry" class="philo-panel scroll-stage"></div>
+      </section>
+
+      <!-- VIEW 3C: BLAVATSKY, SPIRITISME, ALLAN KARDEC & BRÉSIL -->
+      <section id="view-orders" class="view">
+        <div class="view-header">
+          <div>
+            <h2>Blavatsky, Spiritistes, Allan Kardec &amp; Phénomène Brésilien</h2>
+            <p>Les vraies théories folles tirées de vos 9 livres sur Blavatsky, l'épopée du spiritisme de Paris au Brésil, et les grands aventuriers d'Europe</p>
+          </div>
+          <div class="filter-bar" id="orders-tabs">
+            <button class="pill active" data-ordtab="blavatsky">🪷 Helena Blavatsky (8 théories)</button>
+            <button class="pill" data-ordtab="spiritism">🇧🇷 Spiritisme, Kardec &amp; Brésil (8)</button>
+            <button class="pill" data-ordtab="dossiers">🎭 Aventuriers &amp; Errances (9)</button>
+          </div>
+        </div>
+        <div id="orders-content" class="scroll-stage"></div>
+      </section>
+
+      <!-- VIEW 4: LA BIBLE (ANCIEN & NOUVEAU TESTAMENT) & LES APOCRYPHES -->
+      <section id="view-apocrypha" class="view">
+        <div class="view-header">
+          <div>
+            <h2>La Bible &amp; les Textes Apocryphes</h2>
+            <p>22 grandes histoires &amp; acteurs de l'Ancien et du Nouveau Testament (dont l'Apocalypse) + 10 textes apocryphes (Énoch, Thomas, Judas, Éthiopie…)</p>
+          </div>
+          <div class="filter-bar" id="apocrypha-tabs">
+            <button class="pill active" data-apotab="bible">📖 Histoires &amp; Acteurs (22)</button>
+            <button class="pill" data-apotab="cards">📜 Apocryphes &amp; Oubliés (10)</button>
+            <button class="pill" data-apotab="compare">⚖️ Officiel vs Apocryphes</button>
+          </div>
+        </div>
+        <div id="bible-toolbar" class="philo-toolbar">
+          <div class="philo-toolbar-top">
+            <div class="philo-search-wrap">
+              <span class="philo-search-icon">⌕</span>
+              <input id="bible-search-input" type="text" class="text-input philo-search-input" placeholder="Chercher : Moïse, David, Salomon, Job, Apocalypse, 666, Pilate, Énoch, Judas, Lilith…" />
+              <button id="bible-search-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
+            </div>
+            <div class="philo-toolbar-actions">
+              <button id="btn-random-bible" class="btn-accent">🎲 Récit au hasard</button>
+            </div>
+          </div>
+          <div id="bible-section-pills" class="philo-era-pills"></div>
+        </div>
+        <div id="apocrypha-content" class="scroll-stage philo-tiles-stage"></div>
+      </section>
+
+      <!-- VIEW 5: RITES, SYMBOLES & COUTUMES (FLIP CARDS 30 SEC) -->
+      <section id="view-rites" class="view">
+        <div class="view-header">
+          <div>
+            <h2>Rites, Symboles &amp; Coutumes — Cartes « En 30 secondes »</h2>
+            <p>Cliquez sur une carte pour la retourner et découvrir l'origine surprenante de nos rituels, fêtes et symboles</p>
+          </div>
+          <div class="filter-bar" id="rites-filters"></div>
+        </div>
+        <div id="rites-content" class="scroll-stage"></div>
+      </section>
+
+      <!-- VIEW 6: TAROT DE MARSEILLE (1701 · CAMOIN) & NUMÉROLOGIE -->
+      <section id="view-symbols" class="view">
+        <div class="view-header">
+          <div>
+            <h2>Tarot de Marseille (Cartes 1701 · Méthode Camoin) &amp; Numérologie</h2>
+            <p>Vraies gravures historiques de Jean Dodal (1701, BnF), tirages interactifs, codes cachés Camoin/Jodorowsky et décodeur pythagoricien</p>
+          </div>
+          <div class="filter-bar" id="symbols-tabs">
+            <button class="pill active" data-symtab="tarot">🃏 Tirage &amp; 22 Arcanes (1701)</button>
+            <button class="pill" data-symtab="tarot_history">👁 Histoire &amp; Clés Camoin</button>
+            <button class="pill" data-symtab="numerology">🔢 Décodeur Numérologie</button>
+          </div>
+        </div>
+        <div id="symbols-content" class="symbols-stage"></div>
+      </section>
+
+      <!-- VIEW 7: LES GRANDS PHILOSOPHES, CAFÉ PHILO, COURANTS & FILIATIONS -->
+      <section id="view-philosophy" class="view">
+        <div class="view-header">
+          <div>
+            <h2>Les Grands Philosophes d'Europe</h2>
+            <p>De Pythagore et Socrate jusqu'à Camus, Arendt et Hadot — cliquez sur une tuile pour ouvrir le sujet et poser vos questions</p>
+          </div>
+          <div class="filter-bar" id="philo-subtabs">
+            <button class="pill active" data-philotab="tiles">🏛 Philosophes (45)</button>
+            <button class="pill" data-philotab="debate">⚔️ Café Philo</button>
+            <button class="pill" data-philotab="currents">💡 8 Courants</button>
+            <button class="pill" data-philotab="timeline">⏳ Chronologie</button>
+            <button class="pill" data-philotab="lineages">🌿 Filiations</button>
+          </div>
+        </div>
+
+        <div id="philo-panel-tiles" class="philo-panel active">
+          <div class="philo-toolbar">
+            <div class="philo-toolbar-top">
+              <div class="philo-search-wrap">
+                <span class="philo-search-icon">⌕</span>
+                <input id="philo-search-input" type="text" class="text-input philo-search-input" placeholder="Chercher un philosophe, une époque, une école, un thème (ex : Spinoza, bonheur, stoïcisme, liberté…)" />
+                <button id="philo-search-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
+              </div>
+              <div class="philo-toolbar-actions">
+                <button id="btn-random-philo" class="btn-accent" title="Ouvrir un philosophe au hasard">🎲 Au hasard</button>
+                <button id="btn-open-debate-tab" class="btn-ghost" title="Faire débattre 2 philosophes">⚔️ Duel d'idées</button>
+              </div>
+            </div>
+            <div id="philo-era-pills" class="philo-era-pills"></div>
+          </div>
+          <div id="philo-tiles-stage" class="scroll-stage philo-tiles-stage"></div>
+        </div>
+
+        <div id="philo-panel-debate" class="philo-panel scroll-stage"></div>
+
+        <div id="philo-panel-currents" class="philo-panel scroll-stage"></div>
+
+        <div id="philo-panel-timeline" class="philo-panel">
+          <div class="sub-filter-strip" id="timeline-filters"></div>
+          <div class="timeline-stage">
+            <div class="timeline-scroll" id="timeline-scroll"></div>
+            <aside class="timeline-detail" id="timeline-detail">
+              <div class="inspector-placeholder">
+                Cliquez sur un penseur, un ordre ou un courant dans la chronologie pour découvrir sa fiche éclair et poser vos questions.
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div id="philo-panel-lineages" class="philo-panel">
+          <div class="sub-filter-strip" id="lineage-filters"></div>
+          <div class="lineage-workspace">
+            <div class="lineage-canvas-wrap" id="lineage-canvas-wrap">
+              <svg id="lineage-svg"></svg>
+            </div>
+            <aside class="lineage-inspector" id="lineage-inspector">
+              <div class="inspector-placeholder">
+                Cliquez sur un nœud de l'arbre pour surligner ses racines et sa postérité.
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 8: QUIZ & DÉFIS LUDIQUES -->
+      <section id="view-quiz" class="view">
+        <div class="view-header">
+          <div>
+            <h2>Quiz &amp; Défis — Apprendre en jouant</h2>
+            <p>Testez vos intuitions entre histoire vraie, mythes tenaces et citations célèbres</p>
+          </div>
+          <div class="filter-bar" id="quiz-mode-tabs">
+            <button class="pill active" data-quizmode="tf">⚡ Vrai ou Mythe ? (10)</button>
+            <button class="pill" data-quizmode="who">💬 Qui a dit ça ? (8)</button>
+          </div>
+        </div>
+        <div id="quiz-content" class="scroll-stage"></div>
+      </section>
+
+      <!-- VIEW 9: FAVORIS -->
+      <section id="view-favorites" class="view">
+        <div class="view-header">
+          <div>
+            <h2>Mes Favoris &amp; Repères</h2>
+            <p>Lieux parisiens, sanctuaires européens et figures enregistrés localement sur cet appareil</p>
+          </div>
+        </div>
+        <div id="favorites-content" class="favorites-stage"></div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Deep-Dive Story Reader Modal -->
+  <div id="deepdive-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="deepdive-backdrop"></div>
+    <div class="modal-box deepdive-box">
+      <div class="deepdive-header">
+        <div>
+          <div class="drawer-kicker" id="deepdive-kicker">DOSSIER COMPLET</div>
+          <h3 id="deepdive-title"></h3>
+        </div>
+        <div class="deepdive-header-actions">
+          <button id="deepdive-fav-btn" class="btn-fav hidden" aria-label="Favori">☆ Favori</button>
+          <button id="close-deepdive-btn" class="icon-btn" aria-label="Fermer">✕</button>
+        </div>
+      </div>
+      <div id="deepdive-body" class="deepdive-body"></div>
+    </div>
+  </div>
+
+  <!-- Global Search Modal (⌘K) -->
+  <div id="search-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="search-backdrop"></div>
+    <div class="modal-box">
+      <div class="modal-search-bar">
+        <span>⌕</span>
+        <input id="global-search-input" type="text" placeholder="Rechercher : Socrate, Diogène, Spinoza, Nietzsche, Camus, Montaigne, Énoch, Tarot, Cathares…" autocomplete="off" />
+        <button id="close-search-btn" class="icon-btn">✕</button>
+      </div>
+      <div id="global-search-results" class="modal-results"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2081 @@
+{
+  "traditions": [
+    {
+      "id": "antiquite",
+      "name": "Philosophie Antique & Stoïcisme",
+      "short": "Antiquité",
+      "color": "#6ea8fe",
+      "icon": "🏛",
+      "era": "VIe s. av. J.-C. – Ve s.",
+      "description": "La philosophie comme art de vivre et exercice spirituel : Socrate, Platon, Aristote, Épicure, le Stoïcisme impérial de Marc Aurèle et le Néoplatonisme de Plotin."
+    },
+    {
+      "id": "christianisme",
+      "name": "Christianisme, Ordres & Mystique",
+      "short": "Christianisme",
+      "color": "#d99b43",
+      "icon": "✟",
+      "era": "Ier s. – XXe s.",
+      "description": "De la naissance du christianisme aux grands ordres monastiques (Bénédictins, Cisterciens, Franciscains, Jésuites), aux croisades et aux grandes figures mystiques jusqu'à Padre Pio."
+    },
+    {
+      "id": "christianisme_esoterique",
+      "name": "Christianisme Ésotérique & Dissidences",
+      "short": "Ésot. Chrétien",
+      "color": "#c96b8c",
+      "icon": "🌹",
+      "era": "IIe s. – XIXe s.",
+      "description": "Gnose antique, Cathares du Languedoc, Ordre du Temple, manifestes Rose-Croix, théosophie chrétienne de Jacob Böhme et martinisme."
+    },
+    {
+      "id": "hermetisme_occultisme",
+      "name": "Hermétisme, Occultisme & Symboles",
+      "short": "Hermétisme",
+      "color": "#a78bfa",
+      "icon": "✶",
+      "era": "IIe s. – XXe s.",
+      "description": "Corpus Hermeticum, alchimie, kabbale chrétienne, franc-maçonnerie spéculative, Tarot de Marseille, numérologie, occultisme du XIXe et Société Théosophique de Blavatsky."
+    },
+    {
+      "id": "lumieres",
+      "name": "Philosophie des Lumières & Raison",
+      "short": "Lumières",
+      "color": "#4ecdc4",
+      "icon": "☀",
+      "era": "XVIIe s. – XXe s.",
+      "description": "L'émancipation de la raison et la redéfinition du sens de la vie : Descartes, Spinoza, Pascal, Voltaire, Rousseau, Emmanuel Kant (« Sapere aude ! ») et la modernité européenne."
+    },
+    {
+      "id": "pelerinages",
+      "name": "Lieux Saints & Géographie Sacrée",
+      "short": "Lieux Saints",
+      "color": "#e08e5a",
+      "icon": "⛪",
+      "era": "Antiquité – Aujourd'hui",
+      "description": "Sanctuaires, cathédrales gothiques, abbayes et chemins de pèlerinage qui structurent la mémoire spirituelle de l'Europe."
+    }
+  ],
+  "figures": [
+    {
+      "id": "pythagore",
+      "name": "Pythagore de Samos",
+      "years": "v. 580 – v. 495 av. J.-C.",
+      "year_num": -530,
+      "tradition_id": "antiquite",
+      "place": "Samos & Crotone (Grande-Grèce)",
+      "lat": 39.0808,
+      "lng": 17.1271,
+      "parents": [],
+      "role": "Philosophe, mathématicien et fondateur d'une communauté initiatique",
+      "summary": "Fondateur d'une fraternité philosophique et mystique à Crotone où les nombres sont conçus comme la trame invisible du cosmos (Tétraktys, harmonie des sphères).",
+      "key_ideas": [
+        "Tout est nombre",
+        "Harmonie des sphères",
+        "Métempsycose et purification de l'âme",
+        "Tétraktys sacrée (1+2+3+4=10)"
+      ],
+      "works": [
+        "Enseignement oral transmis par Philolaos, Platon et Jamblique"
+      ],
+      "linked_books": [
+        "hadot-philosophie-antique",
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "socrate",
+      "name": "Socrate",
+      "years": "v. 470 – 399 av. J.-C.",
+      "year_num": -430,
+      "tradition_id": "antiquite",
+      "place": "Athènes",
+      "lat": 37.9755,
+      "lng": 23.7225,
+      "parents": [],
+      "role": "Figure fondatrice de la philosophie occidentale",
+      "summary": "N'ayant rien écrit, Socrate fait du dialogue et de l'examen de soi (« Connais-toi toi-même ») une discipline spirituelle radicale : la valeur absolue de l'intention morale prime sur toute richesse ou pouvoir.",
+      "key_ideas": [
+        "Maïeutique (accouchement des âmes)",
+        "Non-savoir socratique",
+        "Souci de soi (epimeleia heautou)",
+        "Le daïmôn intérieur"
+      ],
+      "works": [
+        "Dialogues de Platon (Apologie, Banquet, Phédon)",
+        "Mémorables de Xénophon"
+      ],
+      "linked_books": [
+        "hadot-exercices",
+        "hadot-philosophie-antique"
+      ]
+    },
+    {
+      "id": "platon",
+      "name": "Platon",
+      "years": "v. 428 – 348 av. J.-C.",
+      "year_num": -387,
+      "tradition_id": "antiquite",
+      "place": "Athènes (L'Académie)",
+      "lat": 37.9922,
+      "lng": 23.7082,
+      "parents": [
+        "socrate",
+        "pythagore"
+      ],
+      "role": "Fondateur de l'Académie d'Athènes",
+      "summary": "Pour Platon, philosopher c'est « s'exercer à mourir » aux illusions sensibles pour contempler les Idées éternelles (le Bien, le Beau, le Vrai). Son œuvre irrigue autant le christianisme que l'ésotérisme occidental.",
+      "key_ideas": [
+        "Allégorie de la Caverne",
+        "Monde intelligible des Formes",
+        "Éros comme élan vers le Beau (Le Banquet)",
+        "L'Académie comme communauté de vie"
+      ],
+      "works": [
+        "La République",
+        "Le Banquet",
+        "Phédon",
+        "Timée"
+      ],
+      "linked_books": [
+        "hadot-philosophie-antique",
+        "hadot-selected-writings"
+      ]
+    },
+    {
+      "id": "aristote",
+      "name": "Aristote",
+      "years": "384 – 322 av. J.-C.",
+      "year_num": -335,
+      "tradition_id": "antiquite",
+      "place": "Athènes (Le Lycée)",
+      "lat": 37.9742,
+      "lng": 23.7435,
+      "parents": [
+        "platon"
+      ],
+      "role": "Fondateur du Lycée et penseur de la vie contemplative",
+      "summary": "Discipline de Platon puis fondateur du Lycée, Aristote associe l'observation rigoureuse du monde naturel à l'idéal de la vie théorétique (contemplative) et de l'éthique de la vertu (juste milieu).",
+      "key_ideas": [
+        "Eudaimonia (vie accomplie)",
+        "Éthique de la vertu",
+        "Vie contemplative (bios theôrêtikos)",
+        "Premier Moteur immobile"
+      ],
+      "works": [
+        "Éthique à Nicomaque",
+        "Métaphysique",
+        "De l'âme"
+      ],
+      "linked_books": [
+        "hadot-philosophie-antique"
+      ]
+    },
+    {
+      "id": "epicure",
+      "name": "Épicure",
+      "years": "341 – 270 av. J.-C.",
+      "year_num": -306,
+      "tradition_id": "antiquite",
+      "place": "Athènes (Le Jardin)",
+      "lat": 37.981,
+      "lng": 23.719,
+      "parents": [
+        "socrate"
+      ],
+      "role": "Fondateur du Jardin",
+      "summary": "Contrairement à sa caricature moderne, Épicure prône une sobriété lumineuse : guérir les quatre peurs de l'âme (dieux, mort, douleur, désir illimité) pour atteindre l'ataraxie (paix intérieure) dans l'amitié.",
+      "key_ideas": [
+        "Quadruple remède (Tetrapharmakos)",
+        "Ataraxie (absence de trouble)",
+        "Gratitude pour l'instant présent",
+        "Amitié philosophique"
+      ],
+      "works": [
+        "Lettre à Ménécée",
+        "Maximes capitales"
+      ],
+      "linked_books": [
+        "hadot-philosophie-antique",
+        "hadot-exercices"
+      ]
+    },
+    {
+      "id": "epictete",
+      "name": "Épictète",
+      "years": "v. 50 – v. 125",
+      "year_num": 90,
+      "tradition_id": "antiquite",
+      "place": "Hiérapolis, Rome & Nicopolis",
+      "lat": 39.0094,
+      "lng": 20.7336,
+      "parents": [
+        "socrate"
+      ],
+      "role": "Maître stoïcien, ancien esclave",
+      "summary": "Affranchi devenu l'un des plus grands maîtres du stoïcisme, Épictète formule la distinction décisive entre ce qui dépend de nous (nos jugements, désirs, actions) et ce qui n'en dépend pas.",
+      "key_ideas": [
+        "Dichotomie du contrôle",
+        "Les trois disciplines : désir, action, assentiment",
+        "Liberté intérieure inaliénable"
+      ],
+      "works": [
+        "Entretiens",
+        "Manuel (Enchiridion)"
+      ],
+      "linked_books": [
+        "hadot-citadelle",
+        "hadot-exercices"
+      ]
+    },
+    {
+      "id": "marc-aurele",
+      "name": "Marc Aurèle",
+      "years": "121 – 180",
+      "year_num": 170,
+      "tradition_id": "antiquite",
+      "place": "Rome & Front du Danube",
+      "lat": 41.8902,
+      "lng": 12.4922,
+      "parents": [
+        "epictete"
+      ],
+      "role": "Empereur romain et philosophe stoïcien",
+      "summary": "Sous sa tente militaire, l'empereur rédige pour lui-même ses Pensées (Ta eis heauton) : non pas un traité théorique, mais des exercices spirituels quotidiens pour bâtir sa « citadelle intérieure ».",
+      "key_ideas": [
+        "La Citadelle intérieure",
+        "Le regard d'en haut sur le cosmos",
+        "Consentement au destin (Amor Fati)",
+        "Attention au moment présent (Prosochê)"
+      ],
+      "works": [
+        "Pensées pour moi-même (Méditations)"
+      ],
+      "linked_books": [
+        "hadot-citadelle",
+        "hadot-exercices",
+        "gallo-marc-aurele"
+      ]
+    },
+    {
+      "id": "plotin",
+      "name": "Plotin",
+      "years": "205 – 270",
+      "year_num": 250,
+      "tradition_id": "antiquite",
+      "place": "Alexandrie & Rome",
+      "lat": 31.2001,
+      "lng": 29.9187,
+      "parents": [
+        "platon"
+      ],
+      "role": "Fondateur du Néoplatonisme",
+      "summary": "Sommet de la mystique philosophique antique, Plotin décrit l'émanation du réel depuis l'Un ineffable et propose une conversion intérieure pour « sculpter sa propre statue » et retrouver l'union contemplative.",
+      "key_ideas": [
+        "L'Un, l'Intellect et l'Âme du Monde",
+        "Émanation et retour (épistrophê)",
+        "Sculpter sa propre statue intérieure"
+      ],
+      "works": [
+        "Ennéades (éditées par Porphyre)"
+      ],
+      "linked_books": [
+        "hadot-philosophie-antique",
+        "hadot-selected-writings"
+      ]
+    },
+    {
+      "id": "hermes-trismegiste",
+      "name": "Corpus Hermeticum (Hermès Trismégiste)",
+      "years": "Ier – IIIe siècle",
+      "year_num": 150,
+      "tradition_id": "hermetisme_occultisme",
+      "place": "Alexandrie (Égypte)",
+      "lat": 31.2156,
+      "lng": 29.9553,
+      "parents": [
+        "platon",
+        "pythagore"
+      ],
+      "role": "Textes fondateurs de l'hermétisme occidental",
+      "summary": "Écrits grecs d'Alexandrie attribués à la figure mythique d'Hermès Trismégiste, mêlant platonisme, stoïcisme et spiritualité égyptienne. Leur redécouverte à Florence en 1460 déclenche tout l'ésotérisme de la Renaissance.",
+      "key_ideas": [
+        "Correspondance Macrocosme / Microcosme (« Ce qui est en haut est comme ce qui est en bas »)",
+        "Nature vivante et animée",
+        "Régénération spirituelle (Poimandrès)"
+      ],
+      "works": [
+        "Corpus Hermeticum",
+        "Asclépios",
+        "Table d'Émeraude"
+      ],
+      "linked_books": [
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "gnostiques",
+      "name": "Courants Gnostiques",
+      "years": "IIe – IVe siècle",
+      "year_num": 180,
+      "tradition_id": "christianisme_esoterique",
+      "place": "Alexandrie, Syrie & Bassin méditerranéen",
+      "lat": 30.0444,
+      "lng": 31.2357,
+      "parents": [
+        "platon",
+        "paul-de-tarse"
+      ],
+      "role": "Christianismes alternatifs de la connaissance intérieure",
+      "summary": "Valentin, Basilide et les auteurs des manuscrits de Nag Hammadi enseignent que l'étincelle divine en l'homme est prisonnière du monde matériel et se libère par la Gnose (connaissance illuminatrice).",
+      "key_ideas": [
+        "Étincelle divine intérieure",
+        "Dualisme entre le Dieu suprême et le Démiurge",
+        "Salut par la Gnose (connaissance directe)"
+      ],
+      "works": [
+        "Évangile selon Thomas",
+        "Évangile de Vérité (Nag Hammadi)"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme",
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "paul-de-tarse",
+      "name": "Paul de Tarse (Saint Paul)",
+      "years": "v. 5 – v. 67",
+      "year_num": 55,
+      "tradition_id": "christianisme",
+      "place": "Tarse, Antioche, Corinthe & Rome",
+      "lat": 36.9165,
+      "lng": 34.8952,
+      "parents": [],
+      "role": "Architecte de l'universalisation du christianisme",
+      "summary": "Juif hellénisé et citoyen romain, Paul ouvre le message de Jésus de Nazareth aux non-Juifs du bassin méditerranéen, articulant foi, grâce et communauté universelle (ekklêsia).",
+      "key_ideas": [
+        "Universalisme au-delà des origines",
+        "La charité (Agapê)",
+        "Corps mystique et liberté de l'Esprit"
+      ],
+      "works": [
+        "Épîtres aux Romains, aux Corinthiens, aux Galates"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "augustin",
+      "name": "Saint Augustin d'Hippone",
+      "years": "354 – 430",
+      "year_num": 397,
+      "tradition_id": "christianisme",
+      "place": "Hippone (Algérie), Milan & Rome",
+      "lat": 36.8825,
+      "lng": 7.746,
+      "parents": [
+        "paul-de-tarse",
+        "plotin"
+      ],
+      "role": "Père de l'Église et pont entre Néoplatonisme et Christianisme",
+      "summary": "Nourri de Plotin avant sa conversion à Milan, Augustin invente l'autobiographie intérieure avec ses Confessions et façonne la théologie occidentale de la mémoire, du temps et de la grâce.",
+      "key_ideas": [
+        "Intériorité : « Dieu plus intime à moi-même que moi-même »",
+        "Philosophie du temps et de la mémoire",
+        "La Cité de Dieu"
+      ],
+      "works": [
+        "Les Confessions",
+        "La Cité de Dieu"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme",
+        "hadot-exercices"
+      ]
+    },
+    {
+      "id": "benoit-de-nursie",
+      "name": "Saint Benoît de Nursie",
+      "years": "v. 480 – 547",
+      "year_num": 529,
+      "tradition_id": "christianisme",
+      "place": "Mont-Cassin (Italie)",
+      "lat": 41.49,
+      "lng": 13.8139,
+      "parents": [
+        "augustin"
+      ],
+      "role": "Père du monachisme occidental (Bénédictins)",
+      "summary": "Fondateur du Mont-Cassin, Benoît rédige la Règle bénédictine (« Ora et Labora » — Prie et Travaille) qui va structurer toute l'Europe médiévale, préserver les manuscrits antiques et engendrer Cluny et Cîteaux.",
+      "key_ideas": [
+        "Ora et Labora (équilibre prière / travail)",
+        "Stabilité, hospitalité et mesure",
+        "Copie et sauvegarde des textes antiques"
+      ],
+      "works": [
+        "Règle de Saint Benoît (Regula Benedicti)"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "hildegarde",
+      "name": "Sainte Hildegarde de Bingen",
+      "years": "1098 – 1179",
+      "year_num": 1150,
+      "tradition_id": "christianisme",
+      "place": "Bingen-am-Rhein (Allemagne)",
+      "lat": 49.9669,
+      "lng": 7.895,
+      "parents": [
+        "benoit-de-nursie"
+      ],
+      "role": "Abbesse bénédictine, mystique, compositrice et naturaliste",
+      "summary": "Visionnaire exceptionnelle du XIIe siècle, Hildegarde relie cosmos, corps humain, plantes médicinales et musique sacrée autour de la « viriditas » (force verte de vie qui anime la création).",
+      "key_ideas": [
+        "Viriditas (force vitale du cosmos)",
+        "Harmonie microcosme / macrocosme",
+        "Médecine holistique et musique visionnaire"
+      ],
+      "works": [
+        "Scivias",
+        "Physica",
+        "Symphonia armonie celestium revelationum"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "templiers",
+      "name": "Ordre du Temple (Templiers)",
+      "years": "1119 – 1312",
+      "year_num": 1129,
+      "tradition_id": "christianisme_esoterique",
+      "place": "Jérusalem, Troyes & Paris",
+      "lat": 48.865,
+      "lng": 2.361,
+      "parents": [
+        "benoit-de-nursie"
+      ],
+      "role": "Ordre religieux et militaire des Croisades",
+      "summary": "Fondés à Jérusalem pour protéger les pèlerins et soutenus par Bernard de Clairvaux, les Templiers bâtissent un réseau financier et architectural européen avant leur arrestation brutale par Philippe le Bel en 1307. Leur mémoire nourrira l'imaginaire maçonnique et ésotérique dès le XVIIIe siècle.",
+      "key_ideas": [
+        "Moines-soldats des Croisades",
+        "Réseau de commanderies et lettres de change",
+        "Mythe templier dans la franc-maçonnerie moderne"
+      ],
+      "works": [
+        "Règle primitive du Temple (Concile de Troyes, 1129)"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme",
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "cathares",
+      "name": "Les Cathares (Bons Hommes)",
+      "years": "XIIe – XIVe siècle",
+      "year_num": 1209,
+      "tradition_id": "christianisme_esoterique",
+      "place": "Languedoc (Albi, Carcassonne, Montségur)",
+      "lat": 42.8756,
+      "lng": 1.8325,
+      "parents": [
+        "gnostiques"
+      ],
+      "role": "Christianisme dualiste médiéval",
+      "summary": "Implantés en Occitanie et en Italie du Nord, les « Bons Hommes » et « Bonnes Femmes » pratiquent un christianisme ascétique et dualiste rejetant la hiérarchie romaine. Écrasés par la Croisade des Albigeois et la chute de Montségur (1244).",
+      "key_ideas": [
+        "Dualisme esprit / matière",
+        "Consolamentum (baptême de l'Esprit)",
+        "Pauvreté évangélique et non-violence"
+      ],
+      "works": [
+        "Rituel cathare de Lyon",
+        "Livre des deux principes"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "francois-assise",
+      "name": "Saint François d'Assise",
+      "years": "1181 – 1226",
+      "year_num": 1210,
+      "tradition_id": "christianisme",
+      "place": "Assise (Ombrie, Italie)",
+      "lat": 43.0707,
+      "lng": 12.6196,
+      "parents": [
+        "benoit-de-nursie"
+      ],
+      "role": "Fondateur des Franciscains, mystique de la fraternité cosmique",
+      "summary": "Fils de riche marchand qui renonce à tout pour épouser « Dame Pauvreté », François renouvelle le christianisme par la joie, l'humilité et l'amour de toute la création (Frère Soleil, Sœur Lune).",
+      "key_ideas": [
+        "Fraternité universelle avec la nature",
+        "Pauvreté joyeuse et paix",
+        "Rencontre pacifique avec le sultan Al-Kâmil (1219)"
+      ],
+      "works": [
+        "Cantique des Créatures (Cantique de Frère Soleil)",
+        "Testament"
+      ],
+      "linked_books": [
+        "vauchez-francis-assisi",
+        "francis-writings",
+        "francis-life-prayers",
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "thomas-daquin",
+      "name": "Saint Thomas d'Aquin",
+      "years": "1225 – 1274",
+      "year_num": 1265,
+      "tradition_id": "christianisme",
+      "place": "Naples, Cologne & Paris",
+      "lat": 48.8486,
+      "lng": 2.3435,
+      "parents": [
+        "aristote",
+        "augustin"
+      ],
+      "role": "Sommet de la scolastique dominicaine",
+      "summary": "Théologien dominicain qui réconcilie la raison philosophique d'Aristote et la foi chrétienne, affirmant que la raison et la révélation ne peuvent se contredire. En fin de vie, après une expérience mystique, il cesse d'écrire : « Tout ce que j'ai écrit me paraît de la paille. »",
+      "key_ideas": [
+        "Harmonie de la Foi et de la Raison",
+        "Les cinq voies",
+        "Loi naturelle et bien commun"
+      ],
+      "works": [
+        "Somme théologique",
+        "Somme contre les Gentils"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme",
+        "hadot-philosophie-antique"
+      ]
+    },
+    {
+      "id": "maitre-eckhart",
+      "name": "Maître Eckhart",
+      "years": "v. 1260 – 1328",
+      "year_num": 1310,
+      "tradition_id": "christianisme",
+      "place": "Erfurt, Strasbourg & Cologne",
+      "lat": 50.9375,
+      "lng": 6.9603,
+      "parents": [
+        "thomas-daquin",
+        "plotin"
+      ],
+      "role": "Maître de la mystique rhénane",
+      "summary": "Dominicain allemand dont la prédication audacieuse enseigne le détachement radical (Gelassenheit) : vider l'âme de toute image pour laisser naître le Divin dans le « fond sans fond » de l'âme.",
+      "key_ideas": [
+        "Gelassenheit (détachement / laisser-être)",
+        "La Déité au-delà de Dieu",
+        "Vivre « sans pourquoi »"
+      ],
+      "works": [
+        "Sermons allemands",
+        "Traités"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "marsile-ficin",
+      "name": "Marsile Ficin & Pic de la Mirandole",
+      "years": "1433 – 1499",
+      "year_num": 1463,
+      "tradition_id": "hermetisme_occultisme",
+      "place": "Florence (Académie platonicienne)",
+      "lat": 43.7696,
+      "lng": 11.2558,
+      "parents": [
+        "platon",
+        "hermes-trismegiste",
+        "plotin"
+      ],
+      "role": "Architectes de la Philosophia Perennis et de la Kabbale chrétienne",
+      "summary": "À la demande de Cosme de Médicis, Ficin traduit Platon, Plotin et le Corpus Hermeticum. Pic de la Mirandole y joint la Kabbale juive : c'est la naissance de l'ésotérisme occidental moderne comme synthèse des sagesses.",
+      "key_ideas": [
+        "Philosophia Perennis (sagesse pérenne)",
+        "Kabbale chrétienne",
+        "Dignité et liberté créatrice de l'homme"
+      ],
+      "works": [
+        "Théologie platonicienne (Ficin)",
+        "Discours sur la dignité de l'homme (Pic)"
+      ],
+      "linked_books": [
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "paracelse",
+      "name": "Paracelse",
+      "years": "1493 – 1541",
+      "year_num": 1530,
+      "tradition_id": "hermetisme_occultisme",
+      "place": "Bâle & Salzbourg",
+      "lat": 47.5596,
+      "lng": 7.5886,
+      "parents": [
+        "marsile-ficin"
+      ],
+      "role": "Médecin, alchimiste et philosophe de la Nature",
+      "summary": "Médecin itinérant et rebelle, Paracelse lie médecine, alchimie (tria prima : Soufre, Mercure, Sel) et lecture des « signatures » de la Nature vivante.",
+      "key_ideas": [
+        "Le Livre de la Nature",
+        "Théorie des signatures",
+        "Alchimie médicale (spagyrie)"
+      ],
+      "works": [
+        "Opus Paramirum",
+        "La Grande Astronomie"
+      ],
+      "linked_books": [
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "ignace-de-loyola",
+      "name": "Saint Ignace de Loyola (Jésuites)",
+      "years": "1491 – 1556",
+      "year_num": 1540,
+      "tradition_id": "christianisme",
+      "place": "Loyola, Paris & Rome",
+      "lat": 43.1744,
+      "lng": -2.2828,
+      "parents": [
+        "benoit-de-nursie",
+        "hadot-bridge"
+      ],
+      "role": "Fondateur de la Compagnie de Jésus",
+      "summary": "Ancien soldat basque converti, Ignace fonde à Paris puis Rome la Compagnie de Jésus (1540) et compose les Exercices spirituels — une méthode psychologique et contemplative de discernement héritière lointaine des exercices antiques.",
+      "key_ideas": [
+        "Exercices spirituels & discernement des esprits",
+        "Contemplatif dans l'action",
+        "Éducation, sciences et missions mondiales"
+      ],
+      "works": [
+        "Exercices spirituels (1548)"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme",
+        "hadot-exercices"
+      ]
+    },
+    {
+      "id": "therese-avila",
+      "name": "Sainte Thérèse d'Avila & Saint Jean de la Croix",
+      "years": "1515 – 1591",
+      "year_num": 1577,
+      "tradition_id": "christianisme",
+      "place": "Ávila & Ségovie (Espagne)",
+      "lat": 40.6567,
+      "lng": -4.6812,
+      "parents": [
+        "maitre-eckhart"
+      ],
+      "role": "Sommets de la mystique carmélitaine",
+      "summary": "Réformateurs du Carmel, Thérèse décrit l'âme comme un « Château intérieur » aux sept demeures, tandis que Jean de la Croix chante la « Nuit obscure » où l'âme se dépouille pour rencontrer la lumière.",
+      "key_ideas": [
+        "Le Château intérieur (7 demeures)",
+        "La Nuit obscure de l'âme",
+        "Union mystique et poésie"
+      ],
+      "works": [
+        "Le Château intérieur",
+        "La Nuit obscure",
+        "Cantique spirituel"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "jacob-bohme",
+      "name": "Jacob Böhme",
+      "years": "1575 – 1624",
+      "year_num": 1612,
+      "tradition_id": "christianisme_esoterique",
+      "place": "Görlitz (Silésie)",
+      "lat": 51.1506,
+      "lng": 14.9687,
+      "parents": [
+        "paracelse",
+        "maitre-eckhart"
+      ],
+      "role": "Fondateur de la théosophie chrétienne",
+      "summary": "Cordonnier luthérien illuminé en 1600 par un reflet sur un plat d'étain, Böhme élabore une cosmologie visionnaire du Divin (Ungrund), de la Sophia et de la Nature qui influencera Hegel, Schelling et William Blake.",
+      "key_ideas": [
+        "L'Ungrund (Abîme originel)",
+        "La Sophia (Sagesse divine)",
+        "Théosophie chrétienne"
+      ],
+      "works": [
+        "Aurora (L'Aurore naissante)",
+        "De la signature des choses"
+      ],
+      "linked_books": [
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "rose-croix",
+      "name": "Les Manifestes Rose-Croix",
+      "years": "1614 – 1616",
+      "year_num": 1614,
+      "tradition_id": "christianisme_esoterique",
+      "place": "Cassel & Tübingen (Allemagne)",
+      "lat": 48.5216,
+      "lng": 9.0576,
+      "parents": [
+        "paracelse",
+        "marsile-ficin"
+      ],
+      "role": "Mythe fondateur d'une fraternité invisible de réforme spirituelle",
+      "summary": "La Fama Fraternitatis (1614), la Confessio (1615) et les Noces Chymiques de Christian Rosenkreutz (1616) annoncent une fraternité secrète unissant science nouvelle, alchimie spirituelle et christianisme intérieur. L'Europe entière s'enflamme.",
+      "key_ideas": [
+        "Réforme générale du savoir et de l'âme",
+        "Alchimie spirituelle (Noces Chymiques)",
+        "Fraternité invisible"
+      ],
+      "works": [
+        "Fama Fraternitatis (1614)",
+        "Noces Chymiques de Christian Rosenkreutz (1616)"
+      ],
+      "linked_books": [
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "descartes",
+      "name": "René Descartes",
+      "years": "1596 – 1650",
+      "year_num": 1637,
+      "tradition_id": "lumieres",
+      "place": "La Haye, Pays-Bas & Stockholm",
+      "lat": 52.0705,
+      "lng": 4.3007,
+      "parents": [
+        "augustin",
+        "rose-croix"
+      ],
+      "role": "Père de la philosophie moderne",
+      "summary": "À travers le doute méthodique et le Cogito (« Je pense, donc je suis »), Descartes fonde l'autonomie du sujet pensant — tout en donnant à ses Méditations la forme d'exercices spirituels intérieurs.",
+      "key_ideas": [
+        "Doute méthodique et Cogito",
+        "Raison universelle",
+        "Méditations comme exercice de l'esprit"
+      ],
+      "works": [
+        "Discours de la méthode (1637)",
+        "Méditations métaphysiques (1641)"
+      ],
+      "linked_books": [
+        "hadot-philosophie-antique",
+        "dupront-lumieres"
+      ]
+    },
+    {
+      "id": "pascal",
+      "name": "Blaise Pascal",
+      "years": "1623 – 1662",
+      "year_num": 1654,
+      "tradition_id": "lumieres",
+      "place": "Clermont, Paris & Port-Royal",
+      "lat": 48.7444,
+      "lng": 2.0169,
+      "parents": [
+        "descartes",
+        "augustin"
+      ],
+      "role": "Mathématicien, physicien et penseur du cœur",
+      "summary": "Génie scientifique saisi par la « Nuit de Feu » (1654), Pascal explore la grandeur et la fragilité de l'homme (« roseau pensant ») entre les deux infinis, distinguant l'esprit de géométrie et la logique du cœur.",
+      "key_ideas": [
+        "« Le cœur a ses raisons que la raison ne connaît point »",
+        "L'homme entre deux infinis",
+        "Le divertissement et la quête de sens"
+      ],
+      "works": [
+        "Pensées",
+        "Les Provinciales"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme",
+        "dupront-lumieres"
+      ]
+    },
+    {
+      "id": "spinoza",
+      "name": "Baruch Spinoza",
+      "years": "1632 – 1677",
+      "year_num": 1677,
+      "tradition_id": "lumieres",
+      "place": "Amsterdam & La Haye",
+      "lat": 52.3676,
+      "lng": 4.9041,
+      "parents": [
+        "descartes",
+        "marc-aurele"
+      ],
+      "role": "Philosophe de la joie rationnelle et de l'immanence",
+      "summary": "Polisseur de lentilles excommunié, Spinoza identifie Dieu et la Nature (Deus sive Natura). Son Éthique est un chemin de libération des passions tristes vers la joie active et l'amour intellectuel du monde.",
+      "key_ideas": [
+        "Deus sive Natura (Dieu, c'est-à-dire la Nature)",
+        "Conatus (persévérer dans son être)",
+        "Joie comme passage à une plus grande perfection",
+        "Liberté de penser"
+      ],
+      "works": [
+        "Éthique (1677)",
+        "Traité théologico-politique (1670)"
+      ],
+      "linked_books": [
+        "dupront-lumieres",
+        "hadot-philosophie-antique"
+      ]
+    },
+    {
+      "id": "franc-maconnerie",
+      "name": "Franc-Maçonnerie Spéculative",
+      "years": "1717 – Aujourd'hui",
+      "year_num": 1717,
+      "tradition_id": "hermetisme_occultisme",
+      "place": "Londres (Grande Loge, 1717) & Paris",
+      "lat": 51.5155,
+      "lng": -0.1207,
+      "parents": [
+        "rose-croix",
+        "templiers"
+      ],
+      "role": "Ordre initiatique et laboratoire des Lumières",
+      "summary": "Née à Londres en 1717 à partir des guildes de bâtisseurs de cathédrales, la franc-maçonnerie allie symbolisme géométrique (équerre, compas, pierre brute), fraternité universelle et tolérance des Lumières.",
+      "key_ideas": [
+        "Tailler sa pierre brute",
+        "Tolérance, fraternité et perfectionnement moral",
+        "Symbolisme des bâtisseurs et du Temple"
+      ],
+      "works": [
+        "Constitutions d'Anderson (1723)"
+      ],
+      "linked_books": [
+        "faivre-esoterisme",
+        "dupront-lumieres"
+      ]
+    },
+    {
+      "id": "voltaire-rousseau",
+      "name": "Voltaire & Jean-Jacques Rousseau",
+      "years": "1694 – 1778",
+      "year_num": 1762,
+      "tradition_id": "lumieres",
+      "place": "Paris, Ferney & Genève",
+      "lat": 46.2044,
+      "lng": 6.1432,
+      "parents": [
+        "spinoza",
+        "descartes"
+      ],
+      "role": "Voix majeures des Lumières européennes",
+      "summary": "Voltaire combat le fanatisme au nom de la tolérance et d'un déisme rationnel (« Grand Horloger »), tandis que Rousseau réhabilite le sentiment intérieur, la conscience morale et la communion avec la Nature.",
+      "key_ideas": [
+        "Tolérance religieuse et liberté de conscience",
+        "Déisme rationnel vs religion du cœur",
+        "Revenir à la conscience naturelle"
+      ],
+      "works": [
+        "Traité sur la tolérance (Voltaire)",
+        "Profession de foi du vicaire savoyard (Rousseau)"
+      ],
+      "linked_books": [
+        "dupront-lumieres"
+      ]
+    },
+    {
+      "id": "saint-martin",
+      "name": "Louis-Claude de Saint-Martin",
+      "years": "1743 – 1803",
+      "year_num": 1775,
+      "tradition_id": "christianisme_esoterique",
+      "place": "Amboise, Lyon & Paris",
+      "lat": 47.4126,
+      "lng": 0.9826,
+      "parents": [
+        "jacob-bohme",
+        "franc-maconnerie"
+      ],
+      "role": "« Le Philosophe Inconnu » — Voie cardiaque du Martinisme",
+      "summary": "En plein siècle des Lumières, Saint-Martin traduit Jacob Böhme et propose la « voie cardiaque » : une spiritualité intérieure silencieuse, sans rituels lourds, pour réveiller l'homme de désir.",
+      "key_ideas": [
+        "La Voie cardiaque (du cœur)",
+        "L'Homme de Désir",
+        "Réintégration spirituelle"
+      ],
+      "works": [
+        "Des erreurs et de la vérité (1775)",
+        "L'Homme de désir (1790)"
+      ],
+      "linked_books": [
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "kant",
+      "name": "Emmanuel Kant",
+      "years": "1724 – 1804",
+      "year_num": 1784,
+      "tradition_id": "lumieres",
+      "place": "Königsberg (Prusse)",
+      "lat": 54.7104,
+      "lng": 20.4522,
+      "parents": [
+        "descartes",
+        "voltaire-rousseau"
+      ],
+      "role": "Philosophe des Lumières et de l'autonomie morale",
+      "summary": "Dans son célèbre texte de 1784, Kant définit les Lumières comme « la sortie de l'homme hors de l'état de tutelle » : Sapere aude ! Il distingue savoir scientifique, devoir moral et espérance spirituelle.",
+      "key_ideas": [
+        "Sapere aude ! (Ose savoir)",
+        "Usage public de la raison",
+        "« Le ciel étoilé au-dessus de moi et la loi morale en moi »"
+      ],
+      "works": [
+        "Qu'est-ce que les Lumières ? (1784)",
+        "Critique de la raison pure",
+        "Critique de la raison pratique"
+      ],
+      "linked_books": [
+        "kant-lumieres",
+        "dupront-lumieres"
+      ]
+    },
+    {
+      "id": "eliphas-levi",
+      "name": "Éliphas Lévi & l'Occultisme français",
+      "years": "1810 – 1875",
+      "year_num": 1856,
+      "tradition_id": "hermetisme_occultisme",
+      "place": "Paris",
+      "lat": 48.8534,
+      "lng": 2.3488,
+      "parents": [
+        "marsile-ficin",
+        "franc-maconnerie"
+      ],
+      "role": "Père de l'occultisme moderne et de la lecture kabbalistique du Tarot",
+      "summary": "Ancien séminariste devenu écrivain érudit, Éliphas Lévi synthétise Kabbale, alchimie et les 22 Arcanes du Tarot de Marseille, lançant la grande vague occultiste européenne du XIXe siècle (suivie par Papus).",
+      "key_ideas": [
+        "Correspondance entre les 22 Arcanes du Tarot et les 22 lettres hébraïques",
+        "Lumière astrale",
+        "Synthèse des traditions hermétiques"
+      ],
+      "works": [
+        "Dogme et Rituel de la Haute Magie (1856)",
+        "Histoire de la magie (1860)"
+      ],
+      "linked_books": [
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "blavatsky",
+      "name": "Helena Petrovna Blavatsky (Théosophie)",
+      "years": "1831 – 1891",
+      "year_num": 1875,
+      "tradition_id": "hermetisme_occultisme",
+      "place": "New York, Adyar (Inde) & Londres",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "parents": [
+        "eliphas-levi",
+        "hermes-trismegiste"
+      ],
+      "role": "Cofondatrice de la Société Théosophique (1875)",
+      "summary": "Voyageuse infatigable, Blavatsky fonde la Société Théosophique (1875) puis s'installe en Inde (Adyar), opérant la première grande jonction moderne entre ésotérisme européen, hindouisme et bouddhisme.",
+      "key_ideas": [
+        "Synthèse Orient / Occident (karma, réincarnation, hermétisme)",
+        "Fraternité universelle sans distinction",
+        "Étude comparée des religions et sciences"
+      ],
+      "works": [
+        "Isis Dévoilée (1877)",
+        "La Doctrine Secrète (1888)",
+        "La Clef de la Théosophie (1889)",
+        "La Voix du Silence (1889)"
+      ],
+      "linked_books": [
+        "blavatsky-secret-doctrine",
+        "blavatsky-studies-occultism",
+        "blavatsky-egyptian-magic",
+        "blavatsky-qabbalah",
+        "blavatsky-enoch",
+        "blavatsky-dreams",
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "rudolf-steiner",
+      "name": "Rudolf Steiner (Anthroposophie)",
+      "years": "1861 – 1925",
+      "year_num": 1913,
+      "tradition_id": "hermetisme_occultisme",
+      "place": "Vienne, Berlin & Dornach (Suisse)",
+      "lat": 47.4864,
+      "lng": 7.6203,
+      "parents": [
+        "blavatsky",
+        "jacob-bohme"
+      ],
+      "role": "Fondateur de l'Anthroposophie",
+      "summary": "D'abord secrétaire de la Société Théosophique en Allemagne, Steiner fonde l'Anthroposophie centrée sur la culture européenne (Goethe, Rose-Croix) et inspire la pédagogie Waldorf et l'agriculture biodynamique.",
+      "key_ideas": [
+        "Science de l'esprit",
+        "Goetheanum de Dornach",
+        "Applications concrètes (éducation, art, agriculture)"
+      ],
+      "works": [
+        "La Philosophie de la liberté",
+        "La Science de l'occulte"
+      ],
+      "linked_books": [
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "therese-lisieux",
+      "name": "Sainte Thérèse de Lisieux",
+      "years": "1873 – 1897",
+      "year_num": 1895,
+      "tradition_id": "christianisme",
+      "place": "Lisieux (Normandie)",
+      "lat": 49.146,
+      "lng": 0.2292,
+      "parents": [
+        "therese-avila"
+      ],
+      "role": "Carmélite et docteur de l'Église — la « Petite Voie »",
+      "summary": "Morte à 24 ans dans l'anonymat d'un carmel normand, Thérèse laisse un journal spirituel d'une simplicité désarmante : la sainteté n'est pas l'exploit héroïque, mais la confiance et l'amour dans les plus petits gestes du quotidien.",
+      "key_ideas": [
+        "La Petite Voie de confiance et d'amour",
+        "Spiritualité du quotidien",
+        "Traversée du doute dans la foi"
+      ],
+      "works": [
+        "Histoire d'une âme (1898)"
+      ],
+      "linked_books": [
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "padre-pio",
+      "name": "Padre Pio de Pietrelcina",
+      "years": "1887 – 1968",
+      "year_num": 1918,
+      "tradition_id": "christianisme",
+      "place": "San Giovanni Rotondo (Pouilles, Italie)",
+      "lat": 41.7069,
+      "lng": 15.7277,
+      "parents": [
+        "francois-assise"
+      ],
+      "role": "Frère capucin mystique du XXe siècle",
+      "summary": "Figure populaire et fascinante du catholicisme du XXe siècle, Padre Pio marque l'Europe par sa vie ascétique, ses phénomènes mystiques (stigmates dès 1918), ses confessions incessantes et la fondation d'un grand hôpital (Casa Sollievo della Sofferenza).",
+      "key_ideas": [
+        "Mystique franciscaine contemporaine",
+        "Prière, humilité et compassion active",
+        "L'un des plus grands sanctuaires modernes d'Europe"
+      ],
+      "works": [
+        "Correspondance spirituelle (Epistolario)"
+      ],
+      "linked_books": [
+        "amorth-confessions",
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "pierre-hadot",
+      "name": "Pierre Hadot",
+      "years": "1922 – 2010",
+      "year_num": 1981,
+      "tradition_id": "antiquite",
+      "place": "Paris (Collège de France)",
+      "lat": 48.8491,
+      "lng": 2.3456,
+      "parents": [
+        "marc-aurele",
+        "plotin",
+        "socrate"
+      ],
+      "role": "Historien et philosophe des exercices spirituels",
+      "summary": "Professeur au Collège de France, Pierre Hadot révolutionne notre lecture de l'Antiquité en montrant que la philosophie européenne originelle n'était pas un système abstrait, mais une pratique concrète de transformation de soi.",
+      "key_ideas": [
+        "La philosophie comme manière de vivre",
+        "Exercices spirituels antiques et chrétiens",
+        "Présence au monde et sentiment océanique"
+      ],
+      "works": [
+        "Exercices spirituels et philosophie antique",
+        "La Citadelle intérieure",
+        "Qu'est-ce que la philosophie antique ?"
+      ],
+      "linked_books": [
+        "hadot-citadelle",
+        "hadot-exercices",
+        "hadot-philosophie-antique",
+        "hadot-selected-writings"
+      ]
+    },
+    {
+      "id": "constantin",
+      "name": "Constantin le Grand",
+      "years": "v. 272 – 337",
+      "year_num": 313,
+      "tradition_id": "christianisme",
+      "place": "Milan, Nicée & Constantinople",
+      "lat": 41.0082,
+      "lng": 28.9784,
+      "parents": [
+        "paul-de-tarse"
+      ],
+      "role": "Empereur romain — Édit de Milan (313) & Concile de Nicée (325)",
+      "summary": "En accordant la liberté de culte par l'Édit de Milan (313) puis en convoquant le concile de Nicée (325), Constantin fait basculer le christianisme du statut de minorité persécutée à celui de pilier de l'Empire romain.",
+      "key_ideas": [
+        "Édit de Milan (313) — tolérance religieuse",
+        "Concile de Nicée (325) et définition de l'orthodoxie",
+        "Fondation de Constantinople"
+      ],
+      "works": [
+        "Histoire ecclésiastique d'Eusèbe de Césarée"
+      ],
+      "linked_books": [
+        "gallo-constantin",
+        "gallo-croix-occident-1",
+        "corbin-histoire-christianisme"
+      ]
+    },
+    {
+      "id": "saint-germain-cagliostro",
+      "name": "Saint-Germain & Cagliostro",
+      "years": "XVIIIe siècle",
+      "year_num": 1770,
+      "tradition_id": "hermetisme_occultisme",
+      "place": "Paris, Venise & Cours d'Europe",
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "parents": [
+        "rose-croix",
+        "franc-maconnerie"
+      ],
+      "role": "Figures légendaires de l'alchimie et de la maçonnerie égyptienne",
+      "summary": "En plein siècle des Lumières, le Comte de Saint-Germain et Cagliostro fascinent les cours européennes en mêlant alchimie, rituels initiatiques et légendes d'immortalité, devenant des figures clés de la littérature théosophique de Blavatsky.",
+      "key_ideas": [
+        "Maçonnerie égyptienne",
+        "Mythe alchimique du XVIIIe siècle",
+        "L'envers ésotérique du siècle des Lumières"
+      ],
+      "works": [
+        "Rituels de la Maçonnerie Égyptienne",
+        "Essais de Blavatsky sur Saint-Germain & Cagliostro"
+      ],
+      "linked_books": [
+        "blavatsky-saint-germain",
+        "blavatsky-cagliostro",
+        "faivre-esoterisme"
+      ]
+    },
+    {
+      "id": "nietzsche",
+      "name": "Friedrich Nietzsche",
+      "years": "1844 – 1900",
+      "year_num": 1883,
+      "tradition_id": "lumieres",
+      "place": "Bâle, Sils-Maria & Turin",
+      "lat": 46.4288,
+      "lng": 9.7641,
+      "parents": [
+        "kant",
+        "spinoza",
+        "socrate"
+      ],
+      "role": "Philosophe de la transvaluation des valeurs et du sens de la vie",
+      "summary": "Constatant l'effondrement des certitudes métaphysiques traditionnelles (« la mort de Dieu »), Nietzsche appelle à surmonter le nihilisme par l'affirmation joyeuse de la vie (Amor Fati) et la création de soi.",
+      "key_ideas": [
+        "Amor Fati (aimer le destin)",
+        "Dépassement du nihilisme",
+        "Éternel retour et souveraineté de l'esprit"
+      ],
+      "works": [
+        "Ainsi parlait Zarathoustra (1883)",
+        "Par-delà le bien et le mal (1886)"
+      ],
+      "linked_books": [
+        "nietzsche-zarathoustra",
+        "nietzsche-par-dela"
+      ]
+    },
+    {
+      "id": "gabriele-amorth",
+      "name": "Père Gabriele Amorth",
+      "years": "1925 – 2016",
+      "year_num": 1986,
+      "tradition_id": "christianisme",
+      "place": "Rome (Italie)",
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "parents": [
+        "padre-pio"
+      ],
+      "role": "Exorciste du diocèse de Rome et disciple de Padre Pio",
+      "summary": "Prêtre paulinien ayant côtoyé Padre Pio pendant 26 ans, le Père Amorth a fondé l'Association internationale des exorcistes et documenté le regard de la tradition catholique contemporaine sur le mal et le discernement.",
+      "key_ideas": [
+        "Tradition catholique du discernement spirituel",
+        "Lien direct avec Padre Pio",
+        "Histoire moderne de l'exorcisme"
+      ],
+      "works": [
+        "Confessions",
+        "An Exorcist Explains the Demonic",
+        "My Battle Against Satan"
+      ],
+      "linked_books": [
+        "amorth-confessions",
+        "amorth-exorcist-explains",
+        "amorth-battle"
+      ]
+    }
+  ],
+  "europe_sites": [
+    {
+      "id": "chartres",
+      "name": "Cathédrale de Chartres",
+      "country": "France",
+      "lat": 48.4478,
+      "lng": 1.4878,
+      "tradition_id": "pelerinages",
+      "era": "XIIe – XIIIe s.",
+      "category": "Cathédrale & Géométrie sacrée",
+      "summary": "Chef-d'œuvre du gothique, célèbre pour son « bleu de Chartres », sa crypte antique, son labyrinthe de pierre au sol (parcours méditatif vers Jérusalem) et son école philosophique platonicienne du XIIe siècle.",
+      "highlights": [
+        "Labyrinthe de 261 m de parcours",
+        "176 vitraux médiévaux d'origine",
+        "École néoplatonicienne de Chartres"
+      ]
+    },
+    {
+      "id": "reims",
+      "name": "Cathédrale Notre-Dame de Reims",
+      "country": "France",
+      "lat": 49.2539,
+      "lng": 4.034,
+      "tradition_id": "pelerinages",
+      "era": "XIIIe s.",
+      "category": "Cathédrale royale",
+      "summary": "Lieu du baptême de Clovis (496) et du sacre des rois de France, joyau de sculpture gothique (l'Ange au Sourire) incarnant l'alliance médiévale du spirituel et du politique en Europe.",
+      "highlights": [
+        "2 303 statues sculptées",
+        "Vitraux de Marc Chagall",
+        "Haut lieu de la Via Francigena"
+      ]
+    },
+    {
+      "id": "rocamadour",
+      "name": "Sanctuaire de Rocamadour",
+      "country": "France",
+      "lat": 44.7995,
+      "lng": 1.6177,
+      "tradition_id": "pelerinages",
+      "era": "XIIe s.",
+      "category": "Sanctuaire & Pèlerinage",
+      "summary": "Cité vertigineuse accrochée à la falaise du Quercy, étape majeure vers Compostelle abritant la célèbre Vierge Noire et 7 sanctuaires superposés accessibles par un grand escalier de 216 marches.",
+      "highlights": [
+        "Vierge Noire en bois de noyer (XIIe s.)",
+        "Escalier des pèlerins",
+        "Étape mythique vers Compostelle"
+      ]
+    },
+    {
+      "id": "lourdes",
+      "name": "Sanctuaire de Lourdes",
+      "country": "France",
+      "lat": 43.0975,
+      "lng": -0.0584,
+      "tradition_id": "pelerinages",
+      "era": "1858",
+      "category": "Sanctuaire marial",
+      "summary": "Au pied des Pyrénées, la grotte de Massabielle où Bernadette Soubirous rapporte 18 apparitions en 1858 est devenue l'un des plus grands lieux de pèlerinage et d'accueil des malades au monde.",
+      "highlights": [
+        "Grotte de Massabielle",
+        "Processions aux flambeaux",
+        "Phénomène majeur de la piété européenne moderne"
+      ]
+    },
+    {
+      "id": "mont-saint-michel",
+      "name": "Abbaye du Mont-Saint-Michel",
+      "country": "France",
+      "lat": 48.6361,
+      "lng": -1.5115,
+      "tradition_id": "christianisme",
+      "era": "VIIIe – XVIe s.",
+      "category": "Abbaye bénédictine",
+      "summary": "« La Merveille » dressée entre ciel et marées, dédiée à l'archange Saint Michel. Grand foyer bénédictin médiéval sur la ligne symbolique des sanctuaires dédiés à Michel à travers l'Europe.",
+      "highlights": [
+        "Abbaye bénédictine millénaire",
+        "Architecture romane et gothique",
+        "Axe sacré de Saint-Michel"
+      ]
+    },
+    {
+      "id": "vezelay",
+      "name": "Basilique Sainte-Marie-Madeleine de Vézelay",
+      "country": "France",
+      "lat": 47.4664,
+      "lng": 3.7486,
+      "tradition_id": "pelerinages",
+      "era": "XIIe s.",
+      "category": "Basilique romane & Pèlerinage",
+      "summary": "Colline éternelle de Bourgogne, point de départ historique vers Compostelle et lieu où Saint Bernard prêcha la deuxième Croisade en 1146. Célèbre pour ses jeux de lumière solsticiaux dans la nef.",
+      "highlights": [
+        "Lumière du solstice d'été sur l'axe de la nef",
+        "Départ de la Via Lemovicensis",
+        "Chef-d'œuvre de l'art roman"
+      ]
+    },
+    {
+      "id": "cluny",
+      "name": "Abbaye de Cluny",
+      "country": "France",
+      "lat": 46.4345,
+      "lng": 4.6594,
+      "tradition_id": "christianisme",
+      "era": "910",
+      "category": "Abbaye bénédictine",
+      "summary": "Fondée en 910, Cluny fut pendant des siècles le cœur spirituel et intellectuel de l'Europe bénédictine, à la tête d'un réseau de plus de 1 000 monastères et d'une immense bibliothèque.",
+      "highlights": [
+        "Plus grande église de la chrétienté jusqu'à Saint-Pierre de Rome",
+        "Réforme monastique européenne"
+      ]
+    },
+    {
+      "id": "citeaux",
+      "name": "Abbaye de Cîteaux",
+      "country": "France",
+      "lat": 47.1286,
+      "lng": 5.0933,
+      "tradition_id": "christianisme",
+      "era": "1098",
+      "category": "Abbaye cistercienne",
+      "summary": "Berceau de l'ordre cistercien (1098), prônant le retour à la simplicité austère de la Règle de Saint Benoît, la lumière pure et le travail manuel. Bernard de Clairvaux en assurera le rayonnement européen.",
+      "highlights": [
+        "Origine des Cisterciens",
+        "Architecture épurée et acoustique",
+        "Lien historique avec l'Ordre du Temple"
+      ]
+    },
+    {
+      "id": "montsegur",
+      "name": "Château de Montségur",
+      "country": "France",
+      "lat": 42.8756,
+      "lng": 1.8325,
+      "tradition_id": "christianisme_esoterique",
+      "era": "XIIIe s. (1244)",
+      "category": "Haut lieu cathare",
+      "summary": "Citadelle perchée sur un pog pyrénéen à 1 207 m, ultime refuge de l'Église cathare. En mars 1244, plus de 200 « Parfaits » refusèrent d'abjurer leur foi au pied de la montagne.",
+      "highlights": [
+        "Mémoire tragique du catharisme",
+        "Vue panoramique sur les Pyrénées",
+        "Symbole de liberté de conscience"
+      ]
+    },
+    {
+      "id": "conques",
+      "name": "Abbatiale Sainte-Foy de Conques",
+      "country": "France",
+      "lat": 44.5993,
+      "lng": 2.3982,
+      "tradition_id": "pelerinages",
+      "era": "XIe – XIIe s.",
+      "category": "Abbatiale romane",
+      "summary": "Perle romane nichée dans un vallon de l'Aveyron sur la voie du Puy vers Compostelle, célèbre pour son tympan du Jugement Dernier et les vitraux contemporains translucides de Pierre Soulages.",
+      "highlights": [
+        "Tympan roman du Jugement Dernier",
+        "Vitraux de Pierre Soulages",
+        "Trésor d'orfèvrerie médiévale"
+      ]
+    },
+    {
+      "id": "lisieux",
+      "name": "Lisieux (Carmel & Basilique)",
+      "country": "France",
+      "lat": 49.1394,
+      "lng": 0.2367,
+      "tradition_id": "christianisme",
+      "era": "XIXe – XXe s.",
+      "category": "Sanctuaire mystique",
+      "summary": "Ville de Sainte Thérèse de l'Enfant-Jésus, deuxième lieu de pèlerinage de France après Lourdes, incarnant une spiritualité moderne de douceur et d'attention au quotidien.",
+      "highlights": [
+        "Carmel de Lisieux",
+        "Basilique Sainte-Thérèse"
+      ]
+    },
+    {
+      "id": "taize",
+      "name": "Communauté de Taizé",
+      "country": "France",
+      "lat": 46.5133,
+      "lng": 4.6772,
+      "tradition_id": "christianisme",
+      "era": "1940",
+      "category": "Communauté œcuménique",
+      "summary": "Fondée par Frère Roger en 1940 près de Cluny, cette communauté monastique œcuménique rassemble des dizaines de milliers de jeunes de toute l'Europe autour du silence, du dialogue et de chants méditatifs.",
+      "highlights": [
+        "Dialogue entre confessions chrétiennes",
+        "Chants méditatifs et silence"
+      ]
+    },
+    {
+      "id": "paris-notre-dame",
+      "name": "Paris — Notre-Dame, Sainte-Chapelle & 85 lieux",
+      "country": "France",
+      "lat": 48.853,
+      "lng": 2.3499,
+      "tradition_id": "pelerinages",
+      "era": "XIIe – XXIe s.",
+      "category": "Métropole sacrée (voir Module Paris)",
+      "summary": "Cœur spirituel et intellectuel de l'Europe : de l'Île de la Cité (Notre-Dame, Sainte-Chapelle) aux universités médiévales, des Lumières aux chapelles discrètes. Explorez les 85 lieux détaillés dans l'onglet « Paris Sacré » !",
+      "highlights": [
+        "Module dédié Paris Sacré avec notes & pépites",
+        "Notre-Dame & Sainte-Chapelle",
+        "Berceau des Lumières et de l'occultisme du XIXe"
+      ]
+    },
+    {
+      "id": "rome-vatican",
+      "name": "Rome & Cité du Vatican",
+      "country": "Italie",
+      "lat": 41.9022,
+      "lng": 12.4539,
+      "tradition_id": "christianisme",
+      "era": "Antiquité – Aujourd'hui",
+      "category": "Capitale historique",
+      "summary": "Du Panthéon antique et du Forum de Marc Aurèle aux catacombes paléochrétiennes et à Saint-Pierre de Rome : trois millénaires de stratification entre sagesse romaine, christianisme et Renaissance.",
+      "highlights": [
+        "Panthéon d'Agrippa",
+        "Basilique Saint-Pierre",
+        "Catacombes & Via Appia"
+      ]
+    },
+    {
+      "id": "assise",
+      "name": "Assise (Basilique Saint-François)",
+      "country": "Italie",
+      "lat": 43.0748,
+      "lng": 12.6056,
+      "tradition_id": "christianisme",
+      "era": "XIIIe s.",
+      "category": "Sanctuaire franciscain",
+      "summary": "Cité ombrienne de Saint François et Sainte Claire, ornée des fresques de Giotto, devenue un symbole mondial de paix et de dialogue interreligieux (rencontres d'Assise).",
+      "highlights": [
+        "Fresques de Giotto",
+        "Ermitage des Carceri",
+        "Esprit d'Assise pour la paix"
+      ]
+    },
+    {
+      "id": "mont-cassin",
+      "name": "Abbaye du Mont-Cassin",
+      "country": "Italie",
+      "lat": 41.49,
+      "lng": 13.8139,
+      "tradition_id": "christianisme",
+      "era": "529",
+      "category": "Abbaye fondatrice",
+      "summary": "Fondée par Saint Benoît en 529 sur un ancien temple d'Apollon, c'est le berceau du monachisme occidental qui a sauvé une part immense de la culture antique.",
+      "highlights": [
+        "Berceau de la Règle bénédictine",
+        "Bibliothèque historique"
+      ]
+    },
+    {
+      "id": "san-giovanni-rotondo",
+      "name": "San Giovanni Rotondo (Padre Pio)",
+      "country": "Italie",
+      "lat": 41.7069,
+      "lng": 15.7277,
+      "tradition_id": "christianisme",
+      "era": "XXe s.",
+      "category": "Sanctuaire contemporain",
+      "summary": "Dans le massif du Gargano, le couvent où vécut Padre Pio pendant 50 ans attire aujourd'hui des millions de visiteurs, avec la vaste église contemporaine dessinée par Renzo Piano.",
+      "highlights": [
+        "Couvent Santa Maria delle Grazie",
+        "Sanctuaire de Renzo Piano",
+        "Hôpital Casa Sollievo della Sofferenza"
+      ]
+    },
+    {
+      "id": "florence",
+      "name": "Florence — Académie Platonicienne",
+      "country": "Italie",
+      "lat": 43.7731,
+      "lng": 11.256,
+      "tradition_id": "hermetisme_occultisme",
+      "era": "XVe s.",
+      "category": "Foyer humaniste & hermétique",
+      "summary": "À la Villa Careggi des Médicis, Marsile Ficin et Pic de la Mirandole traduisent Platon et le Corpus Hermeticum, faisant de Florence le creuset de l'humanisme et de l'ésotérisme de la Renaissance.",
+      "highlights": [
+        "Traduction du Corpus Hermeticum (1463)",
+        "Duomo de Brunelleschi",
+        "Naissance de la Kabbale chrétienne"
+      ]
+    },
+    {
+      "id": "athenes",
+      "name": "Athènes (Académie, Lycée, Stoa)",
+      "country": "Grèce",
+      "lat": 37.9715,
+      "lng": 23.7257,
+      "tradition_id": "antiquite",
+      "era": "Ve – IVe s. av. J.-C.",
+      "category": "Berceau de la philosophie",
+      "summary": "Là où Socrate interrogeait les passants sur l'Agora, où Platon fonda l'Académie, Aristote le Lycée, Épicure le Jardin et Zénon le Portique (Stoa) qui donna son nom au Stoïcisme.",
+      "highlights": [
+        "Agora & Portique peint (Stoa Poikilè)",
+        "Académie de Platon",
+        "Acropole & Parthénon"
+      ]
+    },
+    {
+      "id": "delphes",
+      "name": "Sanctuaire de Delphes",
+      "country": "Grèce",
+      "lat": 38.4824,
+      "lng": 22.501,
+      "tradition_id": "antiquite",
+      "era": "VIIIe s. av. J.-C.",
+      "category": "Sanctuaire antique",
+      "summary": "Considéré comme l'omphalos (nombril) du monde antique, le temple d'Apollon portait à son fronton la maxime qui guida Socrate et toute la philosophie européenne : « Connais-toi toi-même » (Gnôthi seauton).",
+      "highlights": [
+        "Maxime « Connais-toi toi-même »",
+        "Oracle d'Apollon",
+        "Site montagneux du Parnasse"
+      ]
+    },
+    {
+      "id": "eleusis",
+      "name": "Éleusis (Mystères d'Éleusis)",
+      "country": "Grèce",
+      "lat": 38.0411,
+      "lng": 23.5372,
+      "tradition_id": "antiquite",
+      "era": "XVe s. av. J.-C. – IVe s.",
+      "category": "Sanctuaire initiatique",
+      "summary": "Pendant près de deux millénaires, les Mystères de Déméter et Perséphone y initièrent des générations de Grecs et de Romains (dont Platon, Cicéron et Marc Aurèle) à une vision apaisée de la vie et de la mort.",
+      "highlights": [
+        "Plus célèbres mystères initiatiques antiques",
+        "Initiation de Marc Aurèle en 176"
+      ]
+    },
+    {
+      "id": "mont-athos",
+      "name": "Mont Athos (République Monastique)",
+      "country": "Grèce",
+      "lat": 40.1575,
+      "lng": 24.3264,
+      "tradition_id": "christianisme",
+      "era": "Xe s. – Aujourd'hui",
+      "category": "Monachisme orthodoxe",
+      "summary": "Presqu'île autonome abritant vingt monastères orthodoxes millénaires, conservatoire vivant de la prière du cœur (hésychasme) et de l'iconographie byzantine.",
+      "highlights": [
+        "Tradition de l'hésychasme",
+        "20 monastères millénaires",
+        "Bibliothèques de manuscrits byzantins"
+      ]
+    },
+    {
+      "id": "alexandrie",
+      "name": "Alexandrie (Hermétisme & Gnose)",
+      "country": "Égypte (Monde méditerranéen)",
+      "lat": 31.2001,
+      "lng": 29.9187,
+      "tradition_id": "hermetisme_occultisme",
+      "era": "IIIe s. av. J.-C. – Ve s.",
+      "category": "Carrefour philosophique & hermétique",
+      "summary": "Carrefour unique des cultures grecque, égyptienne, juive et chrétienne : Grande Bibliothèque, Philon, Plotin, naissance de l'alchimie occidentale, du Corpus Hermeticum et des grands courants gnostiques.",
+      "highlights": [
+        "Berceau du Corpus Hermeticum",
+        "Origines de l'alchimie occidentale",
+        "École néoplatonicienne"
+      ]
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jérusalem",
+      "country": "Proche-Orient",
+      "lat": 31.7784,
+      "lng": 35.2296,
+      "tradition_id": "pelerinages",
+      "era": "Antiquité – Aujourd'hui",
+      "category": "Ville sainte des trois monothéismes",
+      "summary": "Point de départ du christianisme, horizon des Croisades et lieu de naissance de l'Ordre du Temple (1119), qui inspira aussi la géométrie symbolique des cathédrales et de la franc-maçonnerie.",
+      "highlights": [
+        "Saint-Sépulcre",
+        "Origine des Templiers",
+        "Horizon symbolique des labyrinthes de cathédrales"
+      ]
+    },
+    {
+      "id": "compostelle",
+      "name": "Saint-Jacques-de-Compostelle",
+      "country": "Espagne",
+      "lat": 42.8806,
+      "lng": -8.5446,
+      "tradition_id": "pelerinages",
+      "era": "IXe s. – Aujourd'hui",
+      "category": "Grand pèlerinage européen",
+      "summary": "Aboutissement du réseau de chemins qui a littéralement tissé la culture européenne au Moyen Âge. Aujourd'hui encore parcouru par des centaines de milliers de marcheurs en quête de sens, croyants ou non.",
+      "highlights": [
+        "Premier itinéraire culturel européen",
+        "Cathédrale & Botafumeiro",
+        "Expérience universelle de la marche"
+      ]
+    },
+    {
+      "id": "toledo",
+      "name": "Tolède — École des Traducteurs",
+      "country": "Espagne",
+      "lat": 39.8628,
+      "lng": -4.0273,
+      "tradition_id": "hermetisme_occultisme",
+      "era": "XIIe – XIIIe s.",
+      "category": "Pont des savoirs",
+      "summary": "Cité des trois cultures (chrétienne, juive et musulmane) où furent traduits en latin Aristote, Avicenne, Averroès et les premiers grands traités d'alchimie et d'astronomie qui fécondèrent toute l'Europe.",
+      "highlights": [
+        "Transmission d'Aristote à l'Europe",
+        "Traités alchimiques & kabbale séfarade"
+      ]
+    },
+    {
+      "id": "avila",
+      "name": "Ávila (Sainte Thérèse)",
+      "country": "Espagne",
+      "lat": 40.6567,
+      "lng": -4.6812,
+      "tradition_id": "christianisme",
+      "era": "XVIe s.",
+      "category": "Cité mystique",
+      "summary": "Cité fortifiée de Castille, patrie de Sainte Thérèse d'Avila et haut lieu de la mystique carmélitaine du Siècle d'or espagnol.",
+      "highlights": [
+        "Couvent de l'Incarnation",
+        "Remparts médiévaux"
+      ]
+    },
+    {
+      "id": "montserrat",
+      "name": "Abbaye de Montserrat",
+      "country": "Espagne",
+      "lat": 41.5934,
+      "lng": 1.8375,
+      "tradition_id": "pelerinages",
+      "era": "XIe s.",
+      "category": "Monastère bénédictin",
+      "summary": "Monastère bénédictin niché dans un massif rocheux spectaculaire près de Barcelone, abritant la Vierge Noire (La Moreneta). Ignace de Loyola y veilla ses armes en 1522 avant de fonder les Jésuites.",
+      "highlights": [
+        "Vierge Noire (La Moreneta)",
+        "Veillée spirituelle d'Ignace de Loyola",
+        "Chœur d'enfants (Escolania)"
+      ]
+    },
+    {
+      "id": "fatima",
+      "name": "Sanctuaire de Fátima",
+      "country": "Portugal",
+      "lat": 39.6319,
+      "lng": -8.6731,
+      "tradition_id": "pelerinages",
+      "era": "1917",
+      "category": "Sanctuaire marial",
+      "summary": "L'un des plus grands sanctuaires contemporains d'Europe, né des récits des trois jeunes bergers en 1917 en pleine Première Guerre mondiale.",
+      "highlights": [
+        "Chapelle des Apparitions",
+        "Esplanade de prière"
+      ]
+    },
+    {
+      "id": "prague",
+      "name": "Prague — Cour Alchimique de Rodolphe II",
+      "country": "République tchèque",
+      "lat": 50.0909,
+      "lng": 14.4005,
+      "tradition_id": "hermetisme_occultisme",
+      "era": "XVIe – XVIIe s.",
+      "category": "Capitale hermétique",
+      "summary": "Sous l'empereur Rodolphe II, Prague réunit astronomes (Tycho Brahe, Johannes Kepler), alchimistes, kabbalistes (le Maharal) et hermétistes (John Dee) dans une effervescence unique en Europe.",
+      "highlights": [
+        "Ruelle d'Or & Château de Prague",
+        "Kepler, Tycho Brahe & John Dee",
+        "Synagogue Vieille-Nouvelle (Maharal)"
+      ]
+    },
+    {
+      "id": "wittenberg",
+      "name": "Wittenberg (Berceau de la Réforme)",
+      "country": "Allemagne",
+      "lat": 51.8661,
+      "lng": 12.6497,
+      "tradition_id": "christianisme",
+      "era": "1517",
+      "category": "Réforme protestante",
+      "summary": "Là où Martin Luther formule ses 95 thèses en 1517, ouvrant la Réforme protestante, la traduction de la Bible en langues vivantes et une transformation durable de la conscience religieuse européenne.",
+      "highlights": [
+        "95 thèses (1517)",
+        "Traduction de la Bible en allemand",
+        "Liberté du chrétien"
+      ]
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam — Refuge des Lumières & Spinoza",
+      "country": "Pays-Bas",
+      "lat": 52.3676,
+      "lng": 4.9041,
+      "tradition_id": "lumieres",
+      "era": "XVIIe – XVIIIe s.",
+      "category": "Foyer de liberté de pensée",
+      "summary": "Ville de Spinoza et terre d'accueil de Descartes et des imprimeurs libres des Lumières, Amsterdam incarne l'émergence de la tolérance religieuse et de la liberté philosophique en Europe.",
+      "highlights": [
+        "Ville natale de Spinoza",
+        "Imprimeries libres des Lumières"
+      ]
+    },
+    {
+      "id": "londres-loge",
+      "name": "Londres — Grande Loge de 1717",
+      "country": "Royaume-Uni",
+      "lat": 51.5155,
+      "lng": -0.1207,
+      "tradition_id": "hermetisme_occultisme",
+      "era": "1717",
+      "category": "Berceau de la Franc-Maçonnerie",
+      "summary": "Le 24 juin 1717, quatre loges londoniennes s'unissent pour fonder la première Grande Loge, acte de naissance de la franc-maçonnerie moderne qui essaimera rapidement dans toute l'Europe des Lumières.",
+      "highlights": [
+        "Freemasons' Hall",
+        "Constitutions d'Anderson (1723)",
+        "Siège européen de Blavatsky en 1887"
+      ]
+    },
+    {
+      "id": "konigsberg",
+      "name": "Königsberg (Emmanuel Kant)",
+      "country": "Prusse / Kaliningrad",
+      "lat": 54.7104,
+      "lng": 20.4522,
+      "tradition_id": "lumieres",
+      "era": "XVIIIe s.",
+      "category": "Sommet des Lumières",
+      "summary": "Sans jamais quitter sa ville natale, Emmanuel Kant y rédige ses trois Critiques et « Qu'est-ce que les Lumières ? » (1784), redéfinissant la liberté, la morale et les limites de la connaissance humaine.",
+      "highlights": [
+        "Tombeau de Kant près de la cathédrale",
+        "Manifeste Sapere aude ! (1784)"
+      ]
+    },
+    {
+      "id": "rosslyn",
+      "name": "Chapelle de Rosslyn",
+      "country": "Écosse",
+      "lat": 55.8554,
+      "lng": -3.1602,
+      "tradition_id": "christianisme_esoterique",
+      "era": "1446",
+      "category": "Architecture symbolique",
+      "summary": "Chapelle écossaise du XVe siècle célèbre pour sa profusion vertigineuse de sculptures symboliques (Pilier de l'Apprenti, Hommes Verts, géométrie musicale), souvent associée aux légendes templières et maçonniques.",
+      "highlights": [
+        "Pilier de l'Apprenti",
+        "Plus de 100 sculptures d'Hommes Verts",
+        "Patrimoine symbolique écossais"
+      ]
+    },
+    {
+      "id": "dornach",
+      "name": "Dornach — Le Goetheanum",
+      "country": "Suisse",
+      "lat": 47.4864,
+      "lng": 7.6203,
+      "tradition_id": "hermetisme_occultisme",
+      "era": "1913 / 1928",
+      "category": "Centre de l'Anthroposophie",
+      "summary": "Siège mondial de la Société anthroposophique fondée par Rudolf Steiner, remarquable par son architecture organique sculpturale inspirée des recherches morphologiques de Goethe.",
+      "highlights": [
+        "Architecture organique en béton sculpté",
+        "Héritage de Goethe et Steiner"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "compostelle",
+      "name": "Chemins de Saint-Jacques-de-Compostelle",
+      "tradition_id": "pelerinages",
+      "color": "#e08e5a",
+      "era": "IXe s. – Aujourd'hui",
+      "description": "Grand réseau de routes de pèlerinage reliant Paris, Vézelay, Conques et Rocamadour jusqu'à la Galice, véritable colonne vertébrale culturelle de l'Europe médiévale.",
+      "points": [
+        [
+          48.853,
+          2.3499
+        ],
+        [
+          47.4664,
+          3.7486
+        ],
+        [
+          44.7995,
+          1.6177
+        ],
+        [
+          44.5993,
+          2.3982
+        ],
+        [
+          43.0975,
+          -0.0584
+        ],
+        [
+          42.8806,
+          -8.5446
+        ]
+      ]
+    },
+    {
+      "id": "hermetisme",
+      "name": "Route de la Philosophie & de l'Hermétisme",
+      "tradition_id": "hermetisme_occultisme",
+      "color": "#a78bfa",
+      "era": "Antiquité – Renaissance – XVIIe s.",
+      "description": "De la Grèce antique et d'Alexandrie à Tolède, Florence et Prague : la transmission des textes platoniciens, hermétiques, alchimiques et kabbalistiques à travers l'Europe.",
+      "points": [
+        [
+          31.2001,
+          29.9187
+        ],
+        [
+          37.9715,
+          23.7257
+        ],
+        [
+          41.9022,
+          12.4539
+        ],
+        [
+          43.7731,
+          11.256
+        ],
+        [
+          39.8628,
+          -4.0273
+        ],
+        [
+          50.0909,
+          14.4005
+        ],
+        [
+          51.5155,
+          -0.1207
+        ]
+      ]
+    },
+    {
+      "id": "monastique",
+      "name": "Route Monastique (Bénédictins & Cisterciens)",
+      "tradition_id": "christianisme",
+      "color": "#d99b43",
+      "era": "VIe – XIIe s.",
+      "description": "Du Mont-Cassin fondé par Saint Benoît jusqu'à Cluny, Cîteaux, Bingen et le Mont-Saint-Michel : le maillage d'abbayes qui a préservé les manuscrits et structuré la vie contemplative européenne.",
+      "points": [
+        [
+          41.49,
+          13.8139
+        ],
+        [
+          43.0748,
+          12.6056
+        ],
+        [
+          46.4345,
+          4.6594
+        ],
+        [
+          47.1286,
+          5.0933
+        ],
+        [
+          49.9669,
+          7.895
+        ],
+        [
+          48.6361,
+          -1.5115
+        ]
+      ]
+    },
+    {
+      "id": "croisades",
+      "name": "Routes des Croisades & des Templiers",
+      "tradition_id": "christianisme_esoterique",
+      "color": "#c96b8c",
+      "era": "1095 – 1312",
+      "description": "De Vézelay et Reims à travers l'Italie jusqu'à Jérusalem : expéditions médiévales qui provoquèrent autant de conflits que de rencontres intellectuelles et symboliques entre Orient et Occident.",
+      "points": [
+        [
+          49.2539,
+          4.034
+        ],
+        [
+          47.4664,
+          3.7486
+        ],
+        [
+          45.4408,
+          12.3155
+        ],
+        [
+          41.0082,
+          28.9784
+        ],
+        [
+          31.7784,
+          35.2296
+        ]
+      ]
+    },
+    {
+      "id": "cathares",
+      "name": "Route des Cathares (Occitanie)",
+      "tradition_id": "christianisme_esoterique",
+      "color": "#e57399",
+      "era": "XIIe – XIIIe s.",
+      "description": "Au cœur du Languedoc médiéval : d'Albi à Carcassonne jusqu'à la citadelle vertigineuse de Montségur.",
+      "points": [
+        [
+          43.9289,
+          2.148
+        ],
+        [
+          43.213,
+          2.3491
+        ],
+        [
+          42.8756,
+          1.8325
+        ]
+      ]
+    },
+    {
+      "id": "lumieres",
+      "name": "Route des Lumières & des Loges",
+      "tradition_id": "lumieres",
+      "color": "#4ecdc4",
+      "era": "XVIIe – XVIIIe s.",
+      "description": "L'Europe cosmopolite des idées : Londres (1717), Amsterdam (Spinoza), Paris (Encyclopédie), Genève (Rousseau) et Königsberg (Kant).",
+      "points": [
+        [
+          51.5155,
+          -0.1207
+        ],
+        [
+          52.3676,
+          4.9041
+        ],
+        [
+          48.853,
+          2.3499
+        ],
+        [
+          46.2044,
+          6.1432
+        ],
+        [
+          52.52,
+          13.405
+        ],
+        [
+          54.7104,
+          20.4522
+        ]
+      ]
+    },
+    {
+      "id": "via-francigena",
+      "name": "Via Francigena (Route de Rome)",
+      "tradition_id": "pelerinages",
+      "color": "#f0b469",
+      "era": "Xe s. – Aujourd'hui",
+      "description": "Ancienne voie de pèlerinage reliant l'Europe du Nord, Reims et les Alpes jusqu'à Rome et aux Pouilles (San Giovanni Rotondo).",
+      "points": [
+        [
+          51.2802,
+          1.0789
+        ],
+        [
+          49.2539,
+          4.034
+        ],
+        [
+          46.5197,
+          6.6323
+        ],
+        [
+          43.7731,
+          11.256
+        ],
+        [
+          41.9022,
+          12.4539
+        ],
+        [
+          41.7069,
+          15.7277
+        ]
+      ]
+    }
+  ],
+  "timeline_eras": [
+    {
+      "id": "antiquite_era",
+      "label": "Antiquité Gréco-Romaine",
+      "range": "VIe s. av. J.-C. – Ve s."
+    },
+    {
+      "id": "moyen_age",
+      "label": "Moyen Âge, Monachisme & Dissidences",
+      "range": "VIe – XIVe s."
+    },
+    {
+      "id": "renaissance",
+      "label": "Renaissance, Réforme & Hermétisme",
+      "range": "XVe – XVIIe s."
+    },
+    {
+      "id": "lumieres_era",
+      "label": "Lumières, Loges & Raison",
+      "range": "XVIIe – XVIIIe s."
+    },
+    {
+      "id": "moderne",
+      "label": "Occultisme, Théosophie & Spiritualité Moderne",
+      "range": "XIXe – XXe s."
+    }
+  ]
+}
