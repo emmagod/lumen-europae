@@ -1401,11 +1401,14 @@ function openDeepDive(title, kicker, dd, color = "#d99b43", opts = {}) {
   $("#deepdive-body").scrollTop = 0;
 }
 
+const FEMALE_PHILOSOPHERS = new Set(["hypatie", "arendt", "simone-weil", "beauvoir"]);
+
 function openPhilosopherModal(id) {
   const p = getPhilosopher(id);
   if (!p) return;
   const era = getEraObj(p.era_id);
   const relatedPhilosophers = (p.related || []).map((rid) => getPhilosopher(rid)).filter(Boolean);
+  const pronoun = p.gender === "f" || FEMALE_PHILOSOPHERS.has(p.id) ? "elle" : "il";
   openDeepDive(
     p.name,
     `${p.icon} ${p.era_label.toUpperCase()} · ${p.school.toUpperCase()}`,
@@ -1423,7 +1426,7 @@ function openPhilosopherModal(id) {
       works: p.works,
       relatedPhilosophers,
       sampleQuestions: p.sample_questions,
-      takeawayLabel: "✨ Pourquoi il/elle compte encore aujourd'hui :",
+      takeawayLabel: `✨ Pourquoi ${pronoun} compte encore aujourd'hui :`,
     }
   );
 }
