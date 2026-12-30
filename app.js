@@ -73,6 +73,8 @@ const state = {
   bibleInitialized: false,
   // Prayers
   prayersQuery: "",
+  prayerLang: "fr", // "fr" | "la" | "it" | "all"
+  prayerCardLangOverrides: {},
   prayerSize: 17.5,
   // Zarathoustra Studio (Tales of Wisdom style)
   zaraQuery: "",
@@ -236,6 +238,7 @@ function loadStore() {
       if (parsed.bibleSize) state.bibleSize = Number(parsed.bibleSize) || 18;
       if (parsed.zaraSize) state.zaraSize = Number(parsed.zaraSize) || 18.5;
       if (parsed.prayerSize) state.prayerSize = Number(parsed.prayerSize) || 17.5;
+      if (parsed.prayerLang) state.prayerLang = parsed.prayerLang;
     }
   } catch (e) {
     console.warn("localStorage error", e);
@@ -259,6 +262,7 @@ function saveStore() {
       bibleSize: state.bibleSize,
       zaraSize: state.zaraSize,
       prayerSize: state.prayerSize,
+      prayerLang: state.prayerLang,
     }));
   } catch (e) {
     console.warn("localStorage save error", e);
@@ -3414,9 +3418,42 @@ function renderBibleGlossary() {
   `;
 }
 
-/* ================= VIEW 4B: PRIÈRES TRADITIONNELLES (TOUTES ENSEMBLE) ================= */
+/* ================= VIEW 4B: PRIÈRES TRADITIONNELLES (FR / LATIN / ITALIANO) ================= */
+function getEffectivePrayerLang(prayerId) {
+  if (state.prayerLang === "all") return "all";
+  return state.prayerCardLangOverrides[prayerId] || state.prayerLang || "fr";
+}
+
+function getPrayerTitleForLang(p, lang) {
+  if (lang === "la") return p.latin_title || p.title;
+  if (lang === "it") return p.it_title || p.title;
+  return p.title;
+}
+
+function getPrayerTextForLang(p, lang) {
+  if (lang === "la") return p.text_la || p.text;
+  if (lang === "it") return p.text_it || p.text;
+  return p.text;
+}
+
 function setupPrayersView() {
   if (!state.prayersData) return;
+  const syncLangBtns = () => {
+    $$("#prayers-lang-switch .trans-btn").forEach((b) =>
+      b.classList.toggle("active", b.dataset.plang === state.prayerLang)
+    );
+  };
+  syncLangBtns();
+  $$("#prayers-lang-switch .trans-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.prayerLang = btn.dataset.plang;
+      state.prayerCardLangOverrides = {};
+      syncLangBtns();
+      saveStore();
+      renderPrayersView();
+    });
+  });
+
   const inp = $("#prayers-search-input");
   const clr = $("#prayers-search-clear");
   inp?.addEventListener("input", (e) => {
@@ -3451,20 +3488,34 @@ function setupPrayersView() {
 
 function openPrayerModal(p) {
   if (!p) return;
+  const lang = getEffectivePrayerLang(p.id);
+  const paras =
+    lang === "all"
+      ? [
+          `🇫🇷 FRANÇAIS — ${p.title}`,
+          ...p.text.split(/\n\n+/).map((b) => b.trim()).filter(Boolean),
+          `🏛 LATIN — ${p.latin_title || p.title}`,
+          ...(p.text_la || p.text).split(/\n\n+/).map((b) => b.trim()).filter(Boolean),
+          `🇮🇹 ITALIANO — ${p.it_title || p.title}`,
+          ...(p.text_it || p.text).split(/\n\n+/).map((b) => b.trim()).filter(Boolean),
+        ]
+      : getPrayerTextForLang(p, lang).split(/\n\n+/).map((blk) => blk.trim()).filter(Boolean);
+
+  const langTag = lang === "la" ? "🏛 Latin" : lang === "it" ? "🇮🇹 Italiano" : lang === "all" ? "✦ FR · Latin · Italiano" : "🇫🇷 Français";
   openDeepDive(
-    p.title,
+    getPrayerTitleForLang(p, lang === "all" ? "fr" : lang),
     `${p.icon} PRIÈRE TRADITIONNELLE · ${p.addressed_to.toUpperCase()}`,
     {
-      story_paragraphs: p.text.split(/\n\n+/).map((blk) => blk.trim()).filter(Boolean),
+      story_paragraphs: paras,
       mystic_vs_intellect: p.origin,
     },
     "#d99b43",
     {
-      metaTags: [p.latin_title ? `📜 ${p.latin_title}` : "", `🙏 ${p.addressed_to}`].filter(Boolean),
+      metaTags: [langTag, p.latin_title ? `🏛 ${p.latin_title}` : "", p.it_title ? `🇮🇹 ${p.it_title}` : "", `🙏 ${p.addressed_to}`].filter(Boolean),
       takeawayLabel: "📜 Origine & tradition :",
       sampleQuestions: [
         `Quelle est l'histoire et la signification spirituelle de la prière « ${p.title} » ?`,
-        `Comment cette prière (« ${p.title} ») est-elle née dans la tradition chrétienne ?`,
+        `Explique-moi les nuances entre les versions française, latine et italienne de « ${p.title} »`,
       ],
     }
   );
@@ -3476,7 +3527,9 @@ function renderPrayersView() {
   const q = state.prayersQuery;
   const list = state.prayersData.prayers.filter((p) => {
     if (!q) return true;
-    return `${p.title} ${p.latin_title || ""} ${p.addressed_to} ${p.origin} ${p.text}`.toLowerCase().includes(q);
+    return `${p.title} ${p.latin_title || ""} ${p.it_title || ""} ${p.addressed_to} ${p.origin} ${p.text} ${p.text_la || ""} ${p.text_it || ""}`
+      .toLowerCase()
+      .includes(q);
   });
 
   const tag = $("#prayers-count-tag");
@@ -3492,24 +3545,51 @@ function renderPrayersView() {
       ${list
         .map((p) => {
           const saved = isFav("prayers", p.id);
+          const lang = getEffectivePrayerLang(p.id);
+          const displayTitle = getPrayerTitleForLang(p, lang === "all" ? "fr" : lang);
+          const subtitleLine =
+            lang === "fr"
+              ? [p.latin_title, p.it_title].filter(Boolean).join(" · ")
+              : lang === "la"
+              ? [p.title, p.it_title].filter(Boolean).join(" · ")
+              : lang === "it"
+              ? [p.title, p.latin_title].filter(Boolean).join(" · ")
+              : [p.latin_title, p.it_title].filter(Boolean).join(" · ");
+
+          const bodyHtml =
+            lang === "all"
+              ? `<div class="prayer-trilingual-stack">
+                  <div class="prayer-body">
+                    <div class="prayer-lang-block-label">🇫🇷 Français</div>${esc(p.text)}
+                  </div>
+                  ${p.text_la ? `<div class="prayer-body is-latin"><div class="prayer-lang-block-label">🏛 Latin</div>${esc(p.text_la)}</div>` : ""}
+                  ${p.text_it ? `<div class="prayer-body"><div class="prayer-lang-block-label">🇮🇹 Italiano</div>${esc(p.text_it)}</div>` : ""}
+                </div>`
+              : `<div class="prayer-body ${lang === "la" ? "is-latin" : ""}">${esc(getPrayerTextForLang(p, lang))}</div>`;
+
           return `
             <article class="prayer-card" data-prayer-card="${p.id}">
               <div class="prayer-card-head">
                 <div class="prayer-title-wrap">
                   <div class="prayer-icon">${p.icon}</div>
                   <div>
-                    <h3 class="prayer-title">${esc(p.title)}</h3>
-                    ${p.latin_title ? `<div class="prayer-latin">${esc(p.latin_title)}</div>` : ""}
+                    <h3 class="prayer-title">${esc(displayTitle)}</h3>
+                    ${subtitleLine ? `<div class="prayer-latin">${esc(subtitleLine)}</div>` : ""}
                   </div>
                 </div>
                 <span class="prayer-to-badge">${esc(p.addressed_to)}</span>
               </div>
-              <div class="prayer-body">${esc(p.text)}</div>
+              ${bodyHtml}
               <div class="prayer-origin">📜 ${esc(p.origin)}</div>
               <div class="prayer-actions">
                 <div class="prayer-actions-left">
+                  <div class="prayer-card-lang-bar" role="group" aria-label="Langue de cette prière">
+                    <button class="prayer-lang-chip ${lang === "fr" ? "active" : ""}" data-card-plang="${p.id}" data-lang="fr" title="Français">FR</button>
+                    <button class="prayer-lang-chip ${lang === "la" ? "active" : ""}" data-card-plang="${p.id}" data-lang="la" title="Latin liturgique">LA</button>
+                    <button class="prayer-lang-chip ${lang === "it" ? "active" : ""}" data-card-plang="${p.id}" data-lang="it" title="Italiano">IT</button>
+                  </div>
                   <button class="btn-ghost compact" data-copy-prayer="${p.id}">⧉ Copier</button>
-                  <button class="btn-fav ${saved ? "saved" : ""}" data-fav-prayer="${p.id}">${saved ? "★ Favori" : "☆ Favori"}</button>
+                  <button class="btn-fav ${saved ? "saved" : ""}" data-fav-prayer="${p.id}">${saved ? "★" : "☆"}</button>
                 </div>
                 <button class="btn-ghost compact" data-open-prayer="${p.id}">📖 Grand format</button>
               </div>
@@ -3520,11 +3600,31 @@ function renderPrayersView() {
     </div>
   `;
 
+  el.querySelectorAll("[data-card-plang]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const pid = btn.dataset.cardPlang;
+      const targetLang = btn.dataset.lang;
+      if (state.prayerLang === "all") {
+        state.prayerLang = "fr";
+        $$("#prayers-lang-switch .trans-btn").forEach((b) =>
+          b.classList.toggle("active", b.dataset.plang === "fr")
+        );
+      }
+      state.prayerCardLangOverrides[pid] = targetLang;
+      renderPrayersView();
+    });
+  });
+
   el.querySelectorAll("[data-copy-prayer]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const p = state.prayersData.prayers.find((x) => x.id === btn.dataset.copyPrayer);
       if (!p) return;
-      copyTextSafe(`${p.title}\n\n${p.text}`);
+      const lang = getEffectivePrayerLang(p.id);
+      const copyPayload =
+        lang === "all"
+          ? `${p.title}\n\n[Français]\n${p.text}\n\n[Latin]\n${p.text_la || ""}\n\n[Italiano]\n${p.text_it || ""}`
+          : `${getPrayerTitleForLang(p, lang)}\n\n${getPrayerTextForLang(p, lang)}`;
+      copyTextSafe(copyPayload);
       btn.textContent = "✓ Copié !";
       setTimeout(() => { btn.textContent = "⧉ Copier"; }, 1500);
     });
@@ -3534,7 +3634,7 @@ function renderPrayersView() {
     btn.addEventListener("click", () => {
       const saved = toggleFav("prayers", btn.dataset.favPrayer);
       btn.classList.toggle("saved", saved);
-      btn.textContent = saved ? "★ Favori" : "☆ Favori";
+      btn.textContent = saved ? "★" : "☆";
     });
   });
 
@@ -5668,10 +5768,10 @@ function runGlobalSearch(raw) {
       }
     });
   });
-  // Prayers
+  // Prayers (FR / Latin / Italiano)
   (state.prayersData?.prayers || []).forEach((p) => {
-    if (`${p.title} ${p.latin_title || ""} ${p.addressed_to} ${p.origin} ${p.text} priere prière`.toLowerCase().includes(q)) {
-      hits.push({ kind: "prayer", badge: `🙏 ${p.addressed_to}`, title: p.title, sub: p.origin, obj: p });
+    if (`${p.title} ${p.latin_title || ""} ${p.it_title || ""} ${p.addressed_to} ${p.origin} ${p.text} ${p.text_la || ""} ${p.text_it || ""} priere prière latin italien`.toLowerCase().includes(q)) {
+      hits.push({ kind: "prayer", badge: `🙏 ${p.addressed_to}`, title: p.title, sub: `${p.latin_title || ""} · ${p.it_title || ""}`, obj: p });
     }
   });
   // Zarathoustra chapters

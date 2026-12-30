@@ -1,350 +1,464 @@
 {
   "meta": {
     "title": "Recueil de Prières Traditionnelles",
-    "subtitle": "Prières à Dieu, à Jésus, à la Vierge Marie, aux Anges, aux Archanges et aux Saints — rassemblées en un seul espace de lecture simple et recueilli."
+    "subtitle": "Prières à Dieu, à Jésus, à la Vierge Marie, aux Anges, aux Archanges et aux Saints — en Français, en Latin liturgique et en Italien (comme à Lourdes et à Rome)."
   },
   "prayers": [
     {
       "id": "notre-pere",
       "title": "Notre Père",
       "latin_title": "Pater Noster",
+      "it_title": "Padre Nostro",
       "addressed_to": "Dieu le Père",
       "icon": "✝️",
       "origin": "Évangile selon Matthieu 6, 9-13 · Enseignée par Jésus à ses disciples",
-      "text": "Notre Père, qui es aux cieux,\nque ton nom soit sanctifié,\nque ton règne vienne,\nque ta volonté soit faite sur la terre comme au ciel.\n\nDonne-nous aujourd'hui notre pain de ce jour.\nPardonne-nous nos offenses,\ncomme nous pardonnons aussi à ceux qui nous ont offensés.\nEt ne nous laisse pas entrer en tentation,\nmais délivre-nous du Mal.\n\nAmen."
+      "text": "Notre Père, qui es aux cieux,\nque ton nom soit sanctifié,\nque ton règne vienne,\nque ta volonté soit faite sur la terre comme au ciel.\n\nDonne-nous aujourd'hui notre pain de ce jour.\nPardonne-nous nos offenses,\ncomme nous pardonnons aussi à ceux qui nous ont offensés.\nEt ne nous laisse pas entrer en tentation,\nmais délivre-nous du Mal.\n\nAmen.",
+      "text_la": "Pater noster, qui es in caelis,\nsanctificetur nomen tuum.\nAdveniat regnum tuum.\nFiat voluntas tua, sicut in caelo et in terra.\n\nPanem nostrum quotidianum da nobis hodie,\net dimitte nobis debita nostra,\nsicut et nos dimittimus debitoribus nostris.\nEt ne nos inducas in tentationem,\nsed libera nos a malo.\n\nAmen.",
+      "text_it": "Padre nostro, che sei nei cieli,\nsia santificato il tuo nome,\nvenga il tuo regno,\nsia fatta la tua volontà, come in cielo così in terra.\n\nDacci oggi il nostro pane quotidiano,\ne rimetti a noi i nostri debiti\ncome anche noi li rimettiamo ai nostri debitori,\ne non abbandonarci alla tentazione,\nma liberaci dal male.\n\nAmen."
     },
     {
       "id": "je-vous-salue-marie",
       "title": "Je vous salue Marie",
       "latin_title": "Ave Maria",
+      "it_title": "Ave, o Maria",
       "addressed_to": "Marie",
       "icon": "🌹",
-      "origin": "Salutation de l'archange Gabriel et d'Élisabeth (Luc 1, 28 & 42), complétée au Moyen Âge",
-      "text": "Je vous salue, Marie, pleine de grâce ;\nle Seigneur est avec vous.\nVous êtes bénie entre toutes les femmes\net Jésus, le fruit de vos entrailles, est béni.\n\nSainte Marie, Mère de Dieu,\npriez pour nous, pauvres pécheurs,\nmaintenant et à l'heure de notre mort.\n\nAmen."
+      "origin": "Salutation de l'archange Gabriel et d'Élisabeth (Luc 1, 28 & 42) · Récitée en toutes langues à Lourdes",
+      "text": "Je vous salue, Marie, pleine de grâce ;\nle Seigneur est avec vous.\nVous êtes bénie entre toutes les femmes\net Jésus, le fruit de vos entrailles, est béni.\n\nSainte Marie, Mère de Dieu,\npriez pour nous, pauvres pécheurs,\nmaintenant et à l'heure de notre mort.\n\nAmen.",
+      "text_la": "Ave Maria, gratia plena,\nDominus tecum.\nBenedicta tu in mulieribus,\net benedictus fructus ventris tui, Iesus.\n\nSancta Maria, Mater Dei,\nora pro nobis peccatoribus,\nnunc et in hora mortis nostrae.\n\nAmen.",
+      "text_it": "Ave, o Maria, piena di grazia,\nil Signore è con te.\nTu sei benedetta fra le donne\ne benedetto è il frutto del tuo seno, Gesù.\n\nSanta Maria, Madre di Dio,\nprega per noi peccatori,\nadesso e nell'ora della nostra morte.\n\nAmen."
     },
     {
       "id": "gloire-au-pere",
       "title": "Gloire au Père",
       "latin_title": "Gloria Patri",
+      "it_title": "Gloria al Padre",
       "addressed_to": "Sainte Trinité",
       "icon": "✨",
       "origin": "Doxologie chrétienne ancienne (IVe siècle)",
-      "text": "Gloire au Père, et au Fils, et au Saint-Esprit,\ncomme il était au commencement,\nmaintenant et toujours,\ndans les siècles des siècles.\n\nAmen."
+      "text": "Gloire au Père, et au Fils, et au Saint-Esprit,\ncomme il était au commencement,\nmaintenant et toujours,\ndans les siècles des siècles.\n\nAmen.",
+      "text_la": "Gloria Patri, et Filio,\net Spiritui Sancto.\nSicut erat in principio,\net nunc, et semper,\net in saecula saeculorum.\n\nAmen.",
+      "text_it": "Gloria al Padre e al Figlio\ne allo Spirito Santo.\nCome era nel principio,\ne ora e sempre,\nnei secoli dei secoli.\n\nAmen."
     },
     {
       "id": "symbole-des-apotres",
       "title": "Je crois en Dieu",
-      "latin_title": "Symbole des Apôtres (Credo)",
+      "latin_title": "Symbolum Apostolorum (Credo)",
+      "it_title": "Credo degli Apostoli",
       "addressed_to": "Sainte Trinité",
       "icon": "🕊",
       "origin": "Profession de foi baptismale de l'Église de Rome (IIe–IVe siècles)",
-      "text": "Je crois en Dieu, le Père tout-puissant,\nCréateur du ciel et de la terre ;\net en Jésus-Christ, son Fils unique, notre Seigneur,\nqui a été conçu du Saint-Esprit, est né de la Vierge Marie,\na souffert sous Ponce Pilate, a été crucifié,\nest mort et a été enseveli, est descendu aux enfers ;\nle troisième jour est ressuscité des morts,\nest monté aux cieux, est assis à la droite de Dieu le Père tout-puissant,\nd'où il viendra juger les vivants et les morts.\n\nJe crois en l'Esprit Saint,\nà la sainte Église catholique,\nà la communion des saints,\nà la rémission des péchés,\nà la résurrection de la chair,\nà la vie éternelle.\n\nAmen."
+      "text": "Je crois en Dieu, le Père tout-puissant,\nCréateur du ciel et de la terre ;\net en Jésus-Christ, son Fils unique, notre Seigneur,\nqui a été conçu du Saint-Esprit, est né de la Vierge Marie,\na souffert sous Ponce Pilate, a été crucifié,\nest mort et a été enseveli, est descendu aux enfers ;\nle troisième jour est ressuscité des morts,\nest monté aux cieux, est assis à la droite de Dieu le Père tout-puissant,\nd'où il viendra juger les vivants et les morts.\n\nJe crois en l'Esprit Saint,\nà la sainte Église catholique,\nà la communion des saints,\nà la rémission des péchés,\nà la résurrection de la chair,\nà la vie éternelle.\n\nAmen.",
+      "text_la": "Credo in Deum Patrem omnipotentem,\nCreatorem caeli et terrae,\net in Iesum Christum, Filium eius unicum, Dominum nostrum,\nqui conceptus est de Spiritu Sancto, natus ex Maria Virgine,\npassus sub Pontio Pilato, crucifixus, mortuus, et sepultus,\ndescendit ad inferos,\ntertia die resurrexit a mortuis,\nascendit ad caelos, sedet ad dexteram Dei Patris omnipotentis,\ninde venturus est iudicare vivos et mortuos.\n\nCredo in Spiritum Sanctum,\nsanctam Ecclesiam catholicam,\nsanctorum communionem,\nremissionem peccatorum,\ncarnis resurrectionem,\nvitam aeternam.\n\nAmen.",
+      "text_it": "Io credo in Dio, Padre onnipotente,\nCreatore del cielo e della terra,\ne in Gesù Cristo, suo unico Figlio, nostro Signore,\nil quale fu concepito di Spirito Santo, nacque da Maria Vergine,\npatì sotto Ponzio Pilato, fu crocifisso, morì e fu sepolto,\ndiscese agli inferi,\nil terzo giorno risuscitò da morte,\nsalì al cielo, siede alla destra di Dio Padre onnipotente:\ndi là verrà a giudicare i vivi e i morti.\n\nCredo nello Spirito Santo,\nla santa Chiesa cattolica,\nla comunione dei santi,\nla remissione dei peccati,\nla risurrezione della carne,\nla vita eterna.\n\nAmen."
     },
     {
       "id": "saint-michel-archange",
       "title": "Prière à saint Michel Archange",
       "latin_title": "Sancte Michael Archangele",
+      "it_title": "Preghiera a San Michele Arcangelo",
       "addressed_to": "Saint Michel Archange",
       "icon": "⚔️",
-      "origin": "Composée par le pape Léon XIII en 1886 pour la protection spirituelle",
-      "text": "Saint Michel Archange,\ndéfendez-nous dans le combat ;\nsoyez notre secours contre la malice et les embûches du démon.\n\nQue Dieu exerce sur lui son empire, nous vous en supplions ;\net vous, Prince de la milice céleste,\npar la puissance divine,\nrepoussez en enfer Satan et les autres esprits mauvais\nqui rôdent dans le monde pour la perte des âmes.\n\nAmen."
+      "origin": "Composée en latin par le pape Léon XIII en 1886 pour la protection spirituelle",
+      "text": "Saint Michel Archange,\ndéfendez-nous dans le combat ;\nsoyez notre secours contre la malice et les embûches du démon.\n\nQue Dieu exerce sur lui son empire, nous vous en supplions ;\net vous, Prince de la milice céleste,\npar la puissance divine,\nrepoussez en enfer Satan et les autres esprits mauvais\nqui rôdent dans le monde pour la perte des âmes.\n\nAmen.",
+      "text_la": "Sancte Michael Archangele,\ndefende nos in proelio;\ncontra nequitiam et insidias diaboli esto praesidium.\n\nImperet illi Deus, supplices deprecamur;\ntuque, Princeps militiae caelestis,\nSatanam aliosque spiritus malignos,\nqui ad perditionem animarum pervagantur in mundo,\ndivina virtute, in infernum detrude.\n\nAmen.",
+      "text_it": "San Michele Arcangelo,\ndifendici nella lotta:\nsii il nostro aiuto contro la malvagità e le insidie del demonio.\n\nSupplichevoli preghiamo che Dio lo domini\ne tu, Principe della milizia celeste,\ncon il potere che ti viene da Dio,\nincatena nell'inferno Satana e gli altri spiriti maligni,\nche si aggirano per il mondo per perdere le anime.\n\nAmen."
     },
     {
       "id": "ange-gardien",
       "title": "Prière à l'Ange Gardien",
       "latin_title": "Angele Dei",
+      "it_title": "Angelo di Dio",
       "addressed_to": "Ange Gardien",
       "icon": "🪽",
-      "origin": "Prière traditionnelle occidentale attribuée au XIIe siècle (tradition de Réginald de Cantorbéry)",
-      "text": "Ange de Dieu,\nqui êtes mon gardien,\nvous à qui la bonté divine m'a confié,\néclairez-moi, protégez-moi,\nconduisez-moi et gouvernez-moi.\n\nVeillez sur mes pas tout au long de ce jour et de cette nuit,\nécartez de moi tout danger de l'âme et du corps,\net guidez-moi sur le chemin de la paix.\n\nAmen."
+      "origin": "Prière traditionnelle occidentale (XIIe siècle) — très populaire en Italie sous le nom « Angelo di Dio »",
+      "text": "Ange de Dieu,\nqui êtes mon gardien,\nvous à qui la bonté divine m'a confié,\néclairez-moi, protégez-moi,\nconduisez-moi et gouvernez-moi.\n\nVeillez sur mes pas tout au long de ce jour et de cette nuit,\nécartez de moi tout danger de l'âme et du corps,\net guidez-moi sur le chemin de la paix.\n\nAmen.",
+      "text_la": "Angele Dei,\nqui custos es mei,\nme, tibi commissum pietate superna,\nillumina, custodi,\nrege et guberna.\n\nAmen.",
+      "text_it": "Angelo di Dio,\nche sei il mio custode,\nillumina, custodisci,\nreggi e governa me,\nche ti fui affidato dalla pietà celeste.\n\nAmen."
     },
     {
       "id": "saint-gabriel-archange",
       "title": "Prière à saint Gabriel Archange",
-      "latin_title": "Messager de Dieu",
+      "latin_title": "Sancte Gabriel Archangele",
+      "it_title": "Preghiera a San Gabriele Arcangelo",
       "addressed_to": "Saint Gabriel Archange",
       "icon": "🎺",
       "origin": "Archange de l'Annonciation (Luc 1, 26) et des visions de Daniel — patron des messagers et du discernement",
-      "text": "Ô saint Gabriel Archange,\nvous dont le nom signifie « Force de Dieu »,\nvous qui vous tenez devant la face du Seigneur\net qui avez porté à la Vierge Marie la plus grande nouvelle de l'histoire,\nvenez éclairer mon esprit et fortifier mon cœur.\n\nAidez-moi à reconnaître la vérité avec clarté,\nà accueillir avec confiance ce que la vie me confie,\net à porter autour de moi des paroles de lumière, de justice et d'espérance.\n\nSaint Gabriel Archange, priez pour nous.\n\nAmen."
+      "text": "Ô saint Gabriel Archange,\nvous dont le nom signifie « Force de Dieu »,\nvous qui vous tenez devant la face du Seigneur\net qui avez porté à la Vierge Marie la plus grande nouvelle de l'histoire,\nvenez éclairer mon esprit et fortifier mon cœur.\n\nAidez-moi à reconnaître la vérité avec clarté,\nà accueillir avec confiance ce que la vie me confie,\net à porter autour de moi des paroles de lumière, de justice et d'espérance.\n\nSaint Gabriel Archange, priez pour nous.\n\nAmen.",
+      "text_la": "Sancte Gabriel Archangele,\nqui nomen habes « Fortitudo Dei »,\nqui astas ante Deum\net Beatae Mariae Virgini nuntium salutis attulisti,\nmentem nostram illumina et corda nostra conforta.\n\nFac nos veritatem cognoscere,\nvoluntatem Domini cum fiducia suscipere,\net lucem atque spem in mundo ferre.\n\nSancte Gabriel Archangele, ora pro nobis.\n\nAmen.",
+      "text_it": "O San Gabriele Arcangelo,\nil cui nome significa « Forza di Dio »,\ntu che stai davanti al trono del Signore\ne hai portato alla Vergine Maria il più grande annuncio della storia,\nvieni a illuminare la nostra mente e a fortificare il nostro cuore.\n\nAiutaci a riconoscere la verità con chiarezza,\nad accogliere con fiducia il dono della vita\ne a portare attorno a noi parole di luce, giustizia e speranza.\n\nSan Gabriele Arcangelo, prega per noi.\n\nAmen."
     },
     {
       "id": "saint-raphael-archange",
       "title": "Prière à saint Raphaël Archange",
-      "latin_title": "Dieu guérit",
+      "latin_title": "Sancte Raphael Archangele",
+      "it_title": "Preghiera a San Raffaele Arcangelo",
       "addressed_to": "Saint Raphaël Archange",
       "icon": "🌿",
       "origin": "Archange du Livre de Tobit (Tobie) — guide des voyageurs et protecteur de la guérison",
-      "text": "Glorieux Archange saint Raphaël,\nvous dont le nom signifie « Dieu guérit »,\ncompagnon fidèle du jeune Tobie sur les routes périlleuses,\nsoyez mon guide dans tous mes voyages et mes passages difficiles.\n\nPortez devant Dieu nos prières et nos souffrances,\nveillez sur la santé du corps, la paix de l'esprit et la guérison du cœur,\net conduisez ceux que j'aime sains et saufs sous la protection du Très-Haut.\n\nSaint Raphaël Archange, priez pour nous.\n\nAmen."
+      "text": "Glorieux Archange saint Raphaël,\nvous dont le nom signifie « Dieu guérit »,\ncompagnon fidèle du jeune Tobie sur les routes périlleuses,\nsoyez mon guide dans tous mes voyages et mes passages difficiles.\n\nPortez devant Dieu nos prières et nos souffrances,\nveillez sur la santé du corps, la paix de l'esprit et la guérison du cœur,\net conduisez ceux que j'aime sains et saufs sous la protection du Très-Haut.\n\nSaint Raphaël Archange, priez pour nous.\n\nAmen.",
+      "text_la": "Gloriose Archangele Sancte Raphael,\nqui nomen habes « Medicina Dei »,\ncomes fidelis Tobiae in via,\nesto dux noster in omnibus itineribus et angustiis.\n\nOffer preces nostras in conspectu Domini,\nsana aegritudines corporis et animae,\net deduc nos incolumes ad portum pacis.\n\nSancte Raphael Archangele, ora pro nobis.\n\nAmen.",
+      "text_it": "Glorioso Arcangelo San Raffaele,\nil cui nome significa « Dio guarisce »,\ncompagno fedele del giovane Tobia lungo i sentieri difficili,\nsii nostra guida in tutti i viaggi e nei passaggi della vita.\n\nPorta davanti a Dio le nostre preghiere e le nostre sofferenze,\nveglia sulla salute del corpo, sulla pace della mente e sulla guarigione del cuore,\ne conduci sani e salvi coloro che amiamo sotto la protezione dell'Altissimo.\n\nSan Raffaele Arcangelo, prega per noi.\n\nAmen."
     },
     {
       "id": "saints-anges-archanges",
       "title": "Prière aux saints Anges et Archanges",
-      "latin_title": "Les Neuf Chœurs Angéliques",
+      "latin_title": "Oratio ad Sanctos Angelos",
+      "it_title": "Preghiera ai Santi Angeli e Arcangeli",
       "addressed_to": "Anges & Archanges",
       "icon": "🌟",
-      "origin": "Invocation traditionnelle aux esprits célestes (Séraphins, Chérubins, Trônes, Dominations, Vertus, Puissances, Principautés, Archanges et Anges)",
-      "text": "Saints Anges du Ciel, serviteurs et messagers du Dieu vivant,\nArchanges Michel, Gabriel et Raphaël,\net vous tous, esprits bienheureux qui contemplez la face du Père,\nveuillez nous entourer de votre présence lumineuse.\n\nProtégez nos demeures, nos familles et ceux qui traversent l'épreuve ;\ninspirez-nous de bonnes pensées,\npréservez-nous de la peur, du découragement et du mal,\net apprenez-nous à marcher dans la confiance et la gratitude.\n\nAmen."
+      "origin": "Invocation traditionnelle aux neuf chœurs angéliques (Séraphins, Chérubins, Trônes, Dominations, Vertus, Puissances, Principautés, Archanges et Anges)",
+      "text": "Saints Anges du Ciel, serviteurs et messagers du Dieu vivant,\nArchanges Michel, Gabriel et Raphaël,\net vous tous, esprits bienheureux qui contemplez la face du Père,\nveuillez nous entourer de votre présence lumineuse.\n\nProtégez nos demeures, nos familles et ceux qui traversent l'épreuve ;\ninspirez-nous de bonnes pensées,\npréservez-nous de la peur, du découragement et du mal,\net apprenez-nous à marcher dans la confiance et la gratitude.\n\nAmen.",
+      "text_la": "Sancti Angeli caeli, ministri et nuntii Dei vivi,\nArchangeli Michael, Gabriel et Raphael,\net vos omnes spiritus beati qui faciem Patris contemplamini,\npraesentia vestra luminosa nos circumdate.\n\nCustodite domos et familias nostras,\ninspirate nobis cogitationes rectas,\nliberate nos a timore et ab omni malo,\net docete nos in pace ac fiducia ambulare.\n\nAmen.",
+      "text_it": "Santi Angeli del Cielo, servitori e messaggeri del Dio vivente,\nArcangeli Michele, Gabriele e Raffaele,\ne voi tutti, spiriti beati che contemplate il volto del Padre,\navvolgeteci con la vostra presenza luminosa.\n\nProteggete le nostre case, le nostre famiglie e quanti vivono nella prova;\nispirateci pensieri buoni,\npreservateci dalla paura, dallo scoraggiamento e dal male,\ne insegnateci a camminare nella fiducia e nella gratitudine.\n\nAmen."
     },
     {
       "id": "anima-christi",
       "title": "Âme du Christ",
       "latin_title": "Anima Christi",
+      "it_title": "Anima di Cristo",
       "addressed_to": "Jésus",
       "icon": "🕯",
-      "origin": "Prière médiévale du XIVe siècle, popularisée par saint Ignace de Loyola",
-      "text": "Âme du Christ, sanctifie-moi.\nCorps du Christ, sauve-moi.\nSang du Christ, enivre-moi.\nEau du côté du Christ, lave-moi.\nPassion du Christ, fortifie-moi.\n\nÔ bon Jésus, exauce-moi.\nDans tes blessures, cache-moi.\nNe permets pas que je sois séparé de toi.\nDe l'ennemi, défends-moi.\nÀ l'heure de ma mort, appelle-moi.\n\nOrdonne-moi de venir à toi,\npour qu'avec tes saints je te loue\ndans les siècles des siècles.\n\nAmen."
+      "origin": "Prière médiévale du XIVe siècle écrite en latin, popularisée par saint Ignace de Loyola",
+      "text": "Âme du Christ, sanctifie-moi.\nCorps du Christ, sauve-moi.\nSang du Christ, enivre-moi.\nEau du côté du Christ, lave-moi.\nPassion du Christ, fortifie-moi.\n\nÔ bon Jésus, exauce-moi.\nDans tes blessures, cache-moi.\nNe permets pas que je sois séparé de toi.\nDe l'ennemi, défends-moi.\nÀ l'heure de ma mort, appelle-moi.\n\nOrdonne-moi de venir à toi,\npour qu'avec tes saints je te loue\ndans les siècles des siècles.\n\nAmen.",
+      "text_la": "Anima Christi, sanctifica me.\nCorpus Christi, salva me.\nSanguis Christi, inebria me.\nAqua lateris Christi, lava me.\nPassio Christi, conforta me.\n\nO bone Iesu, exaudi me.\nIntra tua vulnera absconde me.\nNe permittas me separari a te.\nAb hoste maligno defende me.\nIn hora mortis meae voca me.\n\nEt iube me venire ad te,\nut cum Sanctis tuis laudem te\nin saecula saeculorum.\n\nAmen.",
+      "text_it": "Anima di Cristo, santificami.\nCorpo di Cristo, salvami.\nSangue di Cristo, inebriami.\nAcqua del costato di Cristo, lavami.\nPassione di Cristo, confortami.\n\nO buon Gesù, esaudiscimi.\nDentro le tue ferite nascondimi.\nNon permettere che io mi separi da te.\nDal nemico maligno difendimi.\nNell'ora della mia morte chiamami.\n\nComandami di venire a te,\naffinché con i tuoi santi io ti lodi\nnei secoli dei secoli.\n\nAmen."
     },
     {
       "id": "priere-de-jesus",
       "title": "La Prière de Jésus (Prière du Cœur)",
-      "latin_title": "Tradition hésychaste & orientale",
+      "latin_title": "Oratio Iesu",
+      "it_title": "Preghiera di Gesù (Preghiera del Cuore)",
       "addressed_to": "Jésus",
       "icon": "❤️",
-      "origin": "Prière contemplative des Pères du Désert et de la tradition orthodoxe (IVe–XIVe siècles), récitée au rythme du souffle",
-      "text": "Seigneur Jésus-Christ, Fils du Dieu vivant,\nprends pitié de moi, pécheur.\n\n(Forme brève récitée dans le silence du cœur, au rythme de la respiration :\nÀ l'inspiration : « Seigneur Jésus-Christ, Fils de Dieu… »\nÀ l'expiration : « …prends pitié de moi. »)"
+      "origin": "Prière contemplative des Pères du Désert et de la tradition orientale (IVe–XIVe siècles), récitée au rythme du souffle",
+      "text": "Seigneur Jésus-Christ, Fils du Dieu vivant,\nprends pitié de moi, pécheur.\n\n(Forme brève récitée dans le silence du cœur, au rythme de la respiration :\nÀ l'inspiration : « Seigneur Jésus-Christ, Fils de Dieu… »\nÀ l'expiration : « …prends pitié de moi. »)",
+      "text_la": "Domine Iesu Christe, Fili Dei vivi,\nmiserere mei peccatoris.\n\n(En grec originel :\nΚύριε Ἰησοῦ Χριστέ, Υἱὲ τοῦ Θεοῦ, ἐλέησόν με τὸν ἁμαρτωλόν.)",
+      "text_it": "Signore Gesù Cristo, Figlio del Dio vivente,\nabbi pietà di me peccatore.\n\n(Recitata nel silenzio del cuore, al ritmo del respiro :\nInspirando : « Signore Gesù Cristo, Figlio di Dio… »\nEspirando : « …abbi pietà di me. »)"
     },
     {
       "id": "souvenez-vous",
       "title": "Souvenez-vous",
       "latin_title": "Memorare",
+      "it_title": "Ricordati, o piissima Vergine Maria",
       "addressed_to": "Marie",
       "icon": "💠",
-      "origin": "Prière du XVe siècle, traditionnellement attribuée à saint Bernard de Clairvaux",
-      "text": "Souvenez-vous, ô très miséricordieuse Vierge Marie,\nqu'on n'a jamais entendu dire qu'aucun de ceux qui ont eu recours à votre protection,\nimploré votre assistance ou réclamé vos suffrages, ait été abandonné.\n\nAnimé d'une pareille confiance, ô Vierge des vierges, ô ma Mère,\nje cours vers vous, et gémissant sous le poids de mes péchés,\nje me prosterne à vos pieds.\n\nÔ Mère du Verbe incarné, ne méprisez pas mes prières,\nmais écoutez-les favorablement et daignez les exaucer.\n\nAmen."
+      "origin": "Prière latine du XVe siècle, traditionnellement attribuée à saint Bernard de Clairvaux",
+      "text": "Souvenez-vous, ô très miséricordieuse Vierge Marie,\nqu'on n'a jamais entendu dire qu'aucun de ceux qui ont eu recours à votre protection,\nimploré votre assistance ou réclamé vos suffrages, ait été abandonné.\n\nAnimé d'une pareille confiance, ô Vierge des vierges, ô ma Mère,\nje cours vers vous, et gémissant sous le poids de mes péchés,\nje me prosterne à vos pieds.\n\nÔ Mère du Verbe incarné, ne méprisez pas mes prières,\nmais écoutez-les favorablement et daignez les exaucer.\n\nAmen.",
+      "text_la": "Memorare, o piissima Virgo Maria,\nnon esse auditum a saeculo,\nquemquam ad tua currentem praesidia,\ntua implorantem auxilia,\ntua petentem suffragia, esse derelictum.\n\nEgo tali animatus confidentia,\nad te, Virgo virginum, Mater, curro,\nad te venio, coram te gemens peccator assisto.\n\nNoli, Mater Verbi, verba mea despicere,\nsed audi propitia et exaudi.\n\nAmen.",
+      "text_it": "Ricordati, o piissima Vergine Maria,\nche non si è mai udito al mondo che alcuno abbia ricorso al tuo patrocinio,\nimplorato il tuo aiuto, chiesto la tua protezione\ne sia stato abbandonato.\n\nAnimato da tale fiducia, a te ricorro,\no Madre, Vergine delle vergini,\na te vengo e, peccatore contrito, innanzi a te mi prostro.\n\nNon volere, o Madre del Verbo, disprezzare le mie preghiere,\nma ascoltami propizia ed esaudiscimi.\n\nAmen."
     },
     {
       "id": "sub-tuum",
       "title": "Sous l'abri de ta miséricorde",
       "latin_title": "Sub tuum praesidium",
+      "it_title": "Sotto la tua protezione",
       "addressed_to": "Marie",
       "icon": "📜",
       "origin": "Papyrus égyptien du IIIe siècle (vers 250) — la plus ancienne prière adressée à la Vierge Marie jamais retrouvée",
-      "text": "Sous l'abri de ta miséricorde,\nnous nous réfugions, sainte Mère de Dieu.\n\nNe méprise pas nos prières quand nous sommes dans l'épreuve,\nmais de tous les dangers délivre-nous toujours,\nVierge glorieuse et bénie.\n\nAmen."
+      "text": "Sous l'abri de ta miséricorde,\nnous nous réfugions, sainte Mère de Dieu.\n\nNe méprise pas nos prières quand nous sommes dans l'épreuve,\nmais de tous les dangers délivre-nous toujours,\nVierge glorieuse et bénie.\n\nAmen.",
+      "text_la": "Sub tuum praesidium confugimus,\nsancta Dei Genetrix.\n\nNostras deprecationes ne despicias in necessitatibus,\nsed a periculis cunctis libera nos semper,\nVirgo gloriosa et benedicta.\n\nAmen.",
+      "text_it": "Sotto la tua protezione cerchiamo rifugio,\nsanta Madre di Dio.\n\nNon disprezzare le suppliche di noi che siamo nella prova,\nma liberaci da ogni pericolo,\no Vergine gloriosa e benedetta.\n\nAmen."
     },
     {
       "id": "salve-regina",
       "title": "Salut, ô Reine",
       "latin_title": "Salve Regina",
+      "it_title": "Salve, o Regina",
       "addressed_to": "Marie",
       "icon": "👑",
-      "origin": "Antienne mariale du XIe siècle (Hermann Contract / Adhémar de Monteil), chantée aux Complies",
-      "text": "Salut, ô Reine, Mère de miséricorde,\nnotre vie, notre douceur et notre espérance, salut !\nEnfants d'Ève, malheureux exilés, nous élevons nos cris vers vous ;\nnous soupirons vers vous, gémissant et pleurant dans cette vallée de larmes.\n\nÔ vous, notre avocate,\ntournez donc vers nous vos regards miséricordieux ;\net, après cet exil, montrez-nous Jésus,\nle fruit béni de vos entrailles.\n\nÔ clémente, ô miséricordieuse, ô douce Vierge Marie !"
+      "origin": "Antienne mariale latine du XIe siècle — chantée chaque soir en latin lors de la procession de Lourdes",
+      "text": "Salut, ô Reine, Mère de miséricorde,\nnotre vie, notre douceur et notre espérance, salut !\nEnfants d'Ève, malheureux exilés, nous élevons nos cris vers vous ;\nnous soupirons vers vous, gémissant et pleurant dans cette vallée de larmes.\n\nÔ vous, notre avocate,\ntournez donc vers nous vos regards miséricordieux ;\net, après cet exil, montrez-nous Jésus,\nle fruit béni de vos entrailles.\n\nÔ clémente, ô miséricordieuse, ô douce Vierge Marie !",
+      "text_la": "Salve, Regina, Mater misericordiae,\nvita, dulcedo, et spes nostra, salve.\nAd te clamamus, exsules filii Hevae.\nAd te suspiramus, gementes et flentes\nin hac lacrimarum valle.\n\nEia, ergo, advocata nostra,\nillos tuos misericordes oculos ad nos converte.\nEt Iesum, benedictum fructum ventris tui,\nnobis post hoc exsilium ostende.\n\nO clemens, o pia, o dulcis Virgo Maria.",
+      "text_it": "Salve, o Regina, Madre di misericordia,\nvita, dolcezza e speranza nostra, salve.\nA te ricorriamo, noi esuli figli di Eva;\na te sospiriamo, gementi e piangenti\nin questa valle di lacrime.\n\nOrsù dunque, avvocata nostra,\nrivolgi a noi gli occhi tuoi misericordiosi.\nE mostraci, dopo questo esilio, Gesù,\nil frutto benedetto del tuo seno.\n\nO clemente, o pia, o dolce Vergine Maria."
     },
     {
       "id": "magnificat",
       "title": "Le Magnificat (Cantique de Marie)",
-      "latin_title": "Luc 1, 46-55",
+      "latin_title": "Magnificat (Luc 1, 46-55)",
+      "it_title": "Magnificat (Cantico di Maria)",
       "addressed_to": "Marie & Dieu",
       "icon": "🎶",
       "origin": "Évangile selon Luc 1, 46-55 · Chant de louange prononcé par Marie lors de la Visitation",
-      "text": "Mon âme exalte le Seigneur,\nexulte mon esprit en Dieu, mon Sauveur !\nIl s'est penché sur son humble servante ;\ndésormais, tous les âges me diront bienheureuse.\n\nLe Puissant fit pour moi des merveilles ;\nSaint est son nom !\nSon amour s'étend d'âge en âge\nsur ceux qui le craignent.\n\nDéployant la force de son bras,\nil disperse les superbes.\nIl renverse les puissants de leurs trônes,\nil élève les humbles.\nIl comble de biens les affamés,\nrenvoie les riches les mains vides.\n\nIl relève Israël, son serviteur,\nil se souvient de son amour,\nde la promesse faite à nos pères,\nen faveur d'Abraham et de sa race, à jamais."
+      "text": "Mon âme exalte le Seigneur,\nexulte mon esprit en Dieu, mon Sauveur !\nIl s'est penché sur son humble servante ;\ndésormais, tous les âges me diront bienheureuse.\n\nLe Puissant fit pour moi des merveilles ;\nSaint est son nom !\nSon amour s'étend d'âge en âge\nsur ceux qui le craignent.\n\nDéployant la force de son bras,\nil disperse les superbes.\nIl renverse les puissants de leurs trônes,\nil élève les humbles.\nIl comble de biens les affamés,\nrenvoie les riches les mains vides.\n\nIl relève Israël, son serviteur,\nil se souvient de son amour,\nde la promesse faite à nos pères,\nen faveur d'Abraham et de sa race, à jamais.",
+      "text_la": "Magnificat anima mea Dominum,\net exsultavit spiritus meus in Deo salvatore meo,\nquia respexit humilitatem ancillae suae.\nEcce enim ex hoc beatam me dicent omnes generationes,\n\nquia fecit mihi magna, qui potens est,\net sanctum nomen eius,\net misericordia eius in progenies et progenies\ntimentibus eum.\n\nFecit potentiam in brachio suo,\ndispersit superbos mente cordis sui;\ndeposuit potentes de sede\net exaltavit humiles;\nesurientes implevit bonis\net divites dimisit inanes.\n\nSuscepit Israel puerum suum,\nrecordatus misericordiae suae,\nsicut locutus est ad patres nostros,\nAbraham et semini eius in saecula.",
+      "text_it": "L'anima mia magnifica il Signore\ne il mio spirito esulta in Dio, mio salvatore,\nperché ha guardato l'umiltà della sua serva.\nD'ora in poi tutte le generazioni mi chiameranno beata.\n\nGrandi cose ha fatto in me l'Onnipotente\ne Santo è il suo nome:\ndi generazione in generazione la sua misericordia\nsi stende su quelli che lo temono.\n\nHa spiegato la potenza del suo braccio,\nha disperso i superbi nei pensieri del loro cuore;\nha rovesciato i potenti dai troni,\nha innalzato gli umili;\nha ricolmato di beni gli affamati,\nha rimandato i ricchi a mani vuote.\n\nHa soccorso Israele, suo servo,\nricordandosi della sua misericordia,\ncome aveva promesso ai nostri padri,\nad Abramo e alla sua discendenza, per sempre."
     },
     {
       "id": "angelus",
       "title": "L'Angélus",
       "latin_title": "Angelus Domini",
+      "it_title": "L'Angelus",
       "addressed_to": "Marie & Jésus",
       "icon": "🔔",
-      "origin": "Prière traditionnelle récitée matin, midi et soir au son des cloches (méditation de l'Incarnation)",
-      "text": "L'Ange du Seigneur porta l'annonce à Marie,\net elle conçut du Saint-Esprit.\n(Je vous salue, Marie…)\n\nVoici la servante du Seigneur :\nqu'il me soit fait selon ta parole.\n(Je vous salue, Marie…)\n\nEt le Verbe s'est fait chair,\net il a habité parmi nous.\n(Je vous salue, Marie…)\n\nPrie pour nous, sainte Mère de Dieu,\nafin que nous devenions dignes des promesses du Christ.\n\nPrions : Que ta grâce, Seigneur notre Père, se répande en nos cœurs. Par le message de l'Ange, tu nous as fait connaître l'Incarnation de ton Fils bien-aimé ; conduis-nous, par sa Passion et par sa Croix, jusqu'à la gloire de la Résurrection. Par le Christ notre Seigneur. Amen."
+      "origin": "Prière traditionnelle récitée matin, midi et soir au son des cloches (et chaque dimanche place Saint-Pierre à Rome)",
+      "text": "L'Ange du Seigneur porta l'annonce à Marie,\net elle conçut du Saint-Esprit.\n(Je vous salue, Marie…)\n\nVoici la servante du Seigneur :\nqu'il me soit fait selon ta parole.\n(Je vous salue, Marie…)\n\nEt le Verbe s'est fait chair,\net il a habité parmi nous.\n(Je vous salue, Marie…)\n\nPrie pour nous, sainte Mère de Dieu,\nafin que nous devenions dignes des promesses du Christ.\n\nPrions : Que ta grâce, Seigneur notre Père, se répande en nos cœurs. Par le message de l'Ange, tu nous as fait connaître l'Incarnation de ton Fils bien-aimé ; conduis-nous, par sa Passion et par sa Croix, jusqu'à la gloire de la Résurrection. Par le Christ notre Seigneur. Amen.",
+      "text_la": "Angelus Domini nuntiavit Mariae,\net concepit de Spiritu Sancto.\n(Ave Maria…)\n\nEcce ancilla Domini:\nfiat mihi secundum verbum tuum.\n(Ave Maria…)\n\nEt Verbum caro factum est,\net habitavit in nobis.\n(Ave Maria…)\n\nOra pro nobis, sancta Dei Genetrix,\nut digni efficiamur promissionibus Christi.\n\nOremus: Gratiam tuam, quaesumus, Domine, mentibus nostris infunde; ut qui, Angelo nuntiante, Christi Filii tui incarnationem cognovimus, per passionem eius et crucem ad resurrectionis gloriam perducamur. Per eundem Christum Dominum nostrum. Amen.",
+      "text_it": "L'Angelo del Signore portò l'annuncio a Maria,\ned ella concepì per opera dello Spirito Santo.\n(Ave, o Maria…)\n\nEccomi, sono la serva del Signore:\navvenga di me quello che hai detto.\n(Ave, o Maria…)\n\nE il Verbo si fece carne,\ne venne ad abitare in mezzo a noi.\n(Ave, o Maria…)\n\nPrega per noi, santa Madre di Dio,\naffinché siamo fatti degni delle promesse di Cristo.\n\nPreghiamo: Infondi nel nostro spirito la tua grazia, o Padre; tu che nell'annuncio dell'angelo ci hai rivelato l'incarnazione del tuo Figlio, per la sua passione e la sua croce guidaci alla gloria della risurrezione. Per Cristo nostro Signore. Amen."
     },
     {
       "id": "regina-caeli",
       "title": "Reine du Ciel",
       "latin_title": "Regina Caeli",
+      "it_title": "Regina dei Cieli",
       "addressed_to": "Marie",
       "icon": "🌅",
-      "origin": "Antienne mariale du XIIe siècle, chantée pendant le temps pascal (de Pâques à la Pentecôte)",
-      "text": "Reine du Ciel, réjouis-toi, Alléluia !\nCar Celui que tu as mérité de porter dans ton sein, Alléluia !\nEst ressuscité comme il l'avait dit, Alléluia !\nPrie Dieu pour nous, Alléluia !\n\nSois dans la joie et l'allégresse, Vierge Marie, Alléluia !\nParce que le Seigneur est vraiment ressuscité, Alléluia !\n\nPrions : Dieu qui as bien voulu réjouir le monde par la Résurrection de ton Fils, notre Seigneur Jésus-Christ, fais que, par sa Mère, la Vierge Marie, nous obtenions les joies de la vie éternelle. Par le Christ notre Seigneur. Amen."
+      "origin": "Antienne mariale latine du XIIe siècle, chantée pendant le temps pascal (de Pâques à la Pentecôte)",
+      "text": "Reine du Ciel, réjouis-toi, Alléluia !\nCar Celui que tu as mérité de porter dans ton sein, Alléluia !\nEst ressuscité comme il l'avait dit, Alléluia !\nPrie Dieu pour nous, Alléluia !\n\nSois dans la joie et l'allégresse, Vierge Marie, Alléluia !\nParce que le Seigneur est vraiment ressuscité, Alléluia !\n\nPrions : Dieu qui as bien voulu réjouir le monde par la Résurrection de ton Fils, notre Seigneur Jésus-Christ, fais que, par sa Mère, la Vierge Marie, nous obtenions les joies de la vie éternelle. Par le Christ notre Seigneur. Amen.",
+      "text_la": "Regina caeli, laetare, alleluia.\nQuia quem meruisti portare, alleluia.\nResurrexit, sicut dixit, alleluia.\nOra pro nobis Deum, alleluia.\n\nGaude et laetare, Virgo Maria, alleluia.\nQuia surrexit Dominus vere, alleluia.\n\nOremus: Deus, qui per resurrectionem Filii tui, Domini nostri Iesu Christi, mundum laetificare dignatus es: praesta, quaesumus, ut per eius Genetricem Virginem Mariam, perpetuae capiamus gaudia vitae. Per eundem Christum Dominum nostrum. Amen.",
+      "text_it": "Regina dei cieli, rallegrati, alleluia:\nCristo, che hai portato nel grembo, alleluia,\nè risorto, come aveva promesso, alleluia.\nPrega il Signore per noi, alleluia.\n\nRallegrati, Vergine Maria, alleluia.\nIl Signore è veramente risorto, alleluia.\n\nPreghiamo: O Dio, che nella gloriosa risurrezione del tuo Figlio hai ridato la gioia al mondo intero, per intercessione di Maria Vergine concedi a noi di godere la gioia della vita senza fine. Per Cristo nostro Signore. Amen."
     },
     {
       "id": "medaille-miraculeuse",
       "title": "Prière de la Médaille Miraculeuse",
-      "latin_title": "Chapelle de la Rue du Bac, Paris (1830)",
+      "latin_title": "O Maria, sine labe concepta",
+      "it_title": "Preghiera della Medaglia Miracolosa",
       "addressed_to": "Marie",
       "icon": "🏅",
-      "origin": "Invocation liée aux apparitions de la Vierge Marie à sainte Catherine Labouré, rue du Bac à Paris (1830)",
-      "text": "Ô Marie conçue sans péché,\npriez pour nous qui avons recours à vous.\n\nVierge Immaculée, Mère de Dieu et notre Mère,\nregardez avec bonté ceux qui se tournent vers vous avec confiance.\nObtenez-nous la lumière dans le doute,\nla force dans l'épreuve,\nla paix dans le cœur et la protection pour ceux que nous aimons.\n\nÔ Marie conçue sans péché,\npriez pour nous qui avons recours à vous.\n\nAmen."
+      "origin": "Apparitions de la Vierge Marie à sainte Catherine Labouré, chapelle de la Rue du Bac à Paris (1830)",
+      "text": "Ô Marie conçue sans péché,\npriez pour nous qui avons recours à vous.\n\nVierge Immaculée, Mère de Dieu et notre Mère,\nregardez avec bonté ceux qui se tournent vers vous avec confiance.\nObtenez-nous la lumière dans le doute,\nla force dans l'épreuve,\nla paix dans le cœur et la protection pour ceux que nous aimons.\n\nÔ Marie conçue sans péché,\npriez pour nous qui avons recours à vous.\n\nAmen.",
+      "text_la": "O Maria, sine labe concepta,\nora pro nobis qui confugimus ad te.\n\nVirgo Immaculata, Mater Dei et Mater nostra,\nrespice benigne super omnes qui ad te cum fiducia recurrunt.\nImpetra nobis lucem in dubiis,\nfortitudinem in tribulationibus,\npacem in cordibus nostris et tutelam pro caris nostris.\n\nO Maria, sine labe concepta,\nora pro nobis qui confugimus ad te.\n\nAmen.",
+      "text_it": "O Maria, concepita senza peccato,\nprega per noi che ricorriamo a te.\n\nVergine Immacolata, Madre di Dio e Madre nostra,\nguarda con bontà quanti si rivolgono a te con fiducia.\nOttienici la luce nel dubbio,\nla forza nella prova,\nla pace nel cuore e la protezione per le persone che amiamo.\n\nO Maria, concepita senza peccato,\nprega per noi che ricorriamo a te.\n\nAmen."
     },
     {
       "id": "notre-dame-de-lourdes",
       "title": "Prière à Notre-Dame de Lourdes",
-      "latin_title": "Sanctuaire de Massabielle (1858)",
+      "latin_title": "Beata Maria Virgo de Lourdes",
+      "it_title": "Preghiera alla Madonna di Lourdes",
       "addressed_to": "Marie",
       "icon": "💧",
-      "origin": "Prière mariale pour les malades, les cœurs éprouvés et la consolation",
-      "text": "Ô Vierge Marie, Notre-Dame de Lourdes,\nvous qui êtes apparue à sainte Bernadette dans le creux du rocher,\nvous avez fait jaillir une source d'eau vive pour le soulagement des corps et des âmes.\n\nTournez votre regard maternel vers tous ceux qui souffrent,\nvers les malades, les personnes seules et les cœurs inquiets.\nApprenez-nous la simplicité, l'espérance et la prière fidèle,\net conduisez-nous toujours vers Jésus, votre Fils.\n\nNotre-Dame de Lourdes, priez pour nous.\nSainte Bernadette, priez pour nous.\n\nAmen."
+      "origin": "Sanctuaire de Massabielle (1858) · Avec le célèbre refrain chanté en chœur lors de la procession aux flambeaux",
+      "text": "Ave, Ave, Ave Maria !\n\nÔ Vierge Marie, Notre-Dame de Lourdes,\nvous qui êtes apparue à sainte Bernadette dans le creux du rocher,\nvous avez fait jaillir une source d'eau vive pour le soulagement des corps et des âmes.\n\nTournez votre regard maternel vers tous ceux qui souffrent,\nvers les malades, les personnes seules et les cœurs inquiets.\nApprenez-nous la simplicité, l'espérance et la prière fidèle,\net conduisez-nous toujours vers Jésus, votre Fils.\n\nNotre-Dame de Lourdes, priez pour nous.\nSainte Bernadette, priez pour nous.\n\nAmen.",
+      "text_la": "Ave, Ave, Ave Maria!\n\nO Virgo Immaculata, Domina Nostra de Lourdes,\nquae sanctae Bernadettae in specu Massabielle apparuisti\net fontem aquae vivae ad solacium infirmorum aperuisti,\nconverte oculos tuos maternos ad omnes qui dolent.\n\nDoce nos simplicitatem, spem et orationem fidelem,\net duc nos semper ad Iesum, Filium tuum.\n\nBeata Virgo Maria de Lourdes, ora pro nobis.\nSancta Bernadetta, ora pro nobis.\n\nAmen.",
+      "text_it": "Ave, Ave, Ave Maria!\n\nO Vergine Maria, Madonna di Lourdes,\ntu che sei apparsa a santa Bernadette nella grotta di Massabielle\ne hai fatto scaturire una sorgente di acqua viva per il sollievo dei corpi e delle anime,\nrivolgi il tuo sguardo materno verso tutti coloro che soffrono.\n\nVeglia sugli ammalati, sulle persone sole e sui cuori inquieti;\ninsegnaci la semplicità, la speranza e la preghiera fedele,\ne conducici sempre verso Gesù, tuo Figlio.\n\nNostra Signora di Lourdes, prega per noi.\nSanta Bernadette, prega per noi.\n\nAmen."
     },
     {
       "id": "francois-crucifix",
       "title": "Prière devant le Crucifix de Saint-Damien",
-      "latin_title": "Saint François d'Assise (1205)",
+      "latin_title": "Oratio ante Crucifixum (Sanctus Franciscus)",
+      "it_title": "Preghiera davanti al Crocifisso di San Damiano",
       "addressed_to": "Jésus & Dieu",
       "icon": "🔥",
-      "origin": "Première prière connue de saint François d'Assise, prononcée dans la petite église en ruine de San Damiano",
-      "text": "Dieu très haut et glorieux,\nviens éclairer les ténèbres de mon cœur.\n\nDonne-moi une foi droite,\nune espérance solide,\net une charité parfaite.\n\nDonne-moi, Seigneur, le sens et la connaissance,\nafin que j'accomplisse ton saint et véritable commandement.\n\nAmen."
+      "origin": "Première prière connue de saint François d'Assise (1205), prononcée dans la chapelle de San Damiano en Ombrie",
+      "text": "Dieu très haut et glorieux,\nviens éclairer les ténèbres de mon cœur.\n\nDonne-moi une foi droite,\nune espérance solide,\net une charité parfaite.\n\nDonne-moi, Seigneur, le sens et la connaissance,\nafin que j'accomplisse ton saint et véritable commandement.\n\nAmen.",
+      "text_la": "Summe, gloriose Deus,\nillumina tenebras cordis mei.\n\nDa mihi fidem rectam,\nspem certam,\net caritatem perfectam,\n\nsensum et cognitionem, Domine,\nut faciam tuum sanctum et verax mandatum.\n\nAmen.",
+      "text_it": "O alto e glorioso Dio,\nillumina le tenebre del cuore mio.\n\nDammi una fede retta,\nsperanza certa\ne carità perfetta,\n\nsenno e conoscenza, Signore,\nperché io compia il tuo santo e verace comandamento.\n\nAmen."
     },
     {
       "id": "priere-pour-la-paix",
       "title": "Prière pour la paix",
-      "latin_title": "Dans l'esprit de saint François d'Assise",
+      "latin_title": "Oratio pro Pace",
+      "it_title": "Preghiera semplice (Signore, fa di me uno strumento della tua pace)",
       "addressed_to": "Dieu & Jésus",
       "icon": "🕊",
-      "origin": "Publiée en France en 1912 (« La Clochette »), universellement associée à la spiritualité franciscaine",
-      "text": "Seigneur, fais de moi un instrument de ta paix.\nLà où est la haine, que je mette l'amour.\nLà où est l'offense, que je mette le pardon.\nLà où est la discorde, que je mette l'union.\nLà où est l'erreur, que je mette la vérité.\nLà où est le doute, que je mette la foi.\nLà où est le désespoir, que je mette l'espérance.\nLà où sont les ténèbres, que je mette la lumière.\nLà où est la tristesse, que je mette la joie.\n\nÔ Seigneur, que je ne cherche pas tant\nà être consolé qu'à consoler,\nà être compris qu'à comprendre,\nà être aimé qu'à aimer.\n\nCar c'est en se donnant qu'on reçoit,\nc'est en s'oubliant qu'on se retrouve,\nc'est en pardonnant qu'on est pardonné,\nc'est en mourant qu'on ressuscite à l'éternelle vie.\n\nAmen."
+      "origin": "Publiée en France en 1912 (« La Clochette »), universellement associée à saint François d'Assise",
+      "text": "Seigneur, fais de moi un instrument de ta paix.\nLà où est la haine, que je mette l'amour.\nLà où est l'offense, que je mette le pardon.\nLà où est la discorde, que je mette l'union.\nLà où est l'erreur, que je mette la vérité.\nLà où est le doute, que je mette la foi.\nLà où est le désespoir, que je mette l'espérance.\nLà où sont les ténèbres, que je mette la lumière.\nLà où est la tristesse, que je mette la joie.\n\nÔ Seigneur, que je ne cherche pas tant\nà être consolé qu'à consoler,\nà être compris qu'à comprendre,\nà être aimé qu'à aimer.\n\nCar c'est en se donnant qu'on reçoit,\nc'est en s'oubliant qu'on se retrouve,\nc'est en pardonnant qu'on est pardonné,\nc'est en mourant qu'on ressuscite à l'éternelle vie.\n\nAmen.",
+      "text_la": "Domine, fac me instrumentum pacis tuae.\nUbi odium, feram amorem.\nUbi iniuria, veniam.\nUbi dubium, fidem.\nUbi desperatio, spem.\nUbi tenebrae, lucem.\nUbi tristitia, gaudium.\n\nO Divine Magister, concede ut non tam quaeram\nconsolari quam consolari,\nintellegi quam intellegere,\namari quam amare.\n\nQuia dando accipimus,\nignoscendo nobis ignoscitur,\net moriendo nascimur ad vitam aeternam.\n\nAmen.",
+      "text_it": "O Signore, fa di me uno strumento della tua pace:\ndove è odio, fa ch'io porti amore,\ndove è offesa, ch'io porti il perdono,\ndove è discordia, ch'io porti l'unione,\ndove è dubbio, ch'io porti la fede,\ndove è l'errore, ch'io porti la verità,\ndove è la disperazione, ch'io porti la speranza,\ndove sono le tenebre, ch'io porti la luce,\ndove è la tristezza, ch'io porti la gioia.\n\nO Maestro, fa che io non cerchi tanto:\ndi essere compreso, quanto di comprendere;\ndi essere consolato, quanto di consolare;\ndi essere amato, quanto di amare.\n\nPoiché è dando che si riceve,\nperdonando che si è perdonati,\nmorendo che si risuscita a vita eterna.\n\nAmen."
     },
     {
       "id": "cantique-des-creatures",
       "title": "Cantique des Créatures (Frère Soleil)",
-      "latin_title": "Saint François d'Assise (1225)",
+      "latin_title": "Canticum Fratris Solis",
+      "it_title": "Cantico delle Creature (Cantico di Frate Sole)",
       "addressed_to": "Dieu Créateur",
       "icon": "☀️",
-      "origin": "Composé par saint François d'Assise presque aveugle à Saint-Damien — un des plus anciens poèmes en langue italienne",
-      "text": "Très-Haut, tout-puissant et bon Seigneur,\nà toi louange, gloire, honneur et toute bénédiction.\n\nLoué sois-tu, mon Seigneur, avec toutes tes créatures,\nspécialement messire frère Soleil,\npar qui tu nous donnes le jour, la lumière :\nil est beau, rayonnant d'une grande splendeur,\net de toi, le Très-Haut, il nous offre le symbole.\n\nLoué sois-tu, mon Seigneur, pour sœur Lune et les étoiles ;\ndans le ciel tu les as formées, claires, précieuses et belles.\n\nLoué sois-tu, mon Seigneur, pour frère Vent,\net pour l'air et pour les nuages, pour l'azur calme et tous les temps.\n\nLoué sois-tu, mon Seigneur, pour sœur Eau,\nqui est très utile et très humble, précieuse et chaste.\n\nLoué sois-tu, mon Seigneur, pour frère Feu,\npar qui tu éclaires la nuit : il est beau et joyeux, indomptable et fort.\n\nLoué sois-tu, mon Seigneur, pour sœur notre mère la Terre,\nqui nous porte et nous nourrit, qui produit la diversité des fruits avec les fleurs diaprées et les herbes.\n\nLoué sois-tu, mon Seigneur, pour ceux qui pardonnent par amour pour toi,\nqui supportent épreuves et maladies : heureux s'ils conservent la paix !\n\nLouez et bénissez mon Seigneur, rendez-lui grâce et servez-le en toute humilité."
+      "origin": "Composé par saint François d'Assise en langue italienne ombrienne (1225) — premier chef-d'œuvre de la poésie italienne !",
+      "text": "Très-Haut, tout-puissant et bon Seigneur,\nà toi louange, gloire, honneur et toute bénédiction.\n\nLoué sois-tu, mon Seigneur, avec toutes tes créatures,\nspécialement messire frère Soleil,\npar qui tu nous donnes le jour, la lumière :\nil est beau, rayonnant d'une grande splendeur,\net de toi, le Très-Haut, il nous offre le symbole.\n\nLoué sois-tu, mon Seigneur, pour sœur Lune et les étoiles ;\ndans le ciel tu les as formées, claires, précieuses et belles.\n\nLoué sois-tu, mon Seigneur, pour frère Vent,\net pour l'air et pour les nuages, pour l'azur calme et tous les temps.\n\nLoué sois-tu, mon Seigneur, pour sœur Eau,\nqui est très utile et très humble, précieuse et chaste.\n\nLoué sois-tu, mon Seigneur, pour frère Feu,\npar qui tu éclaires la nuit : il est beau et joyeux, indomptable et fort.\n\nLoué sois-tu, mon Seigneur, pour sœur notre mère la Terre,\nqui nous porte et nous nourrit, qui produit la diversité des fruits avec les fleurs diaprées et les herbes.\n\nLoué sois-tu, mon Seigneur, pour ceux qui pardonnent par amour pour toi,\nqui supportent épreuves et maladies : heureux s'ils conservent la paix !\n\nLouez et bénissez mon Seigneur, rendez-lui grâce et servez-le en toute humilité.",
+      "text_la": "Altissime, omnipotens, bone Domine,\ntuae sunt laudes, gloria et honor et omnis benedictio.\n\nLaudatus sis, mi Domine, cum omnibus creaturis tuis,\npraesertim domino fratre Sole,\nqui diem facit et per quem nos illuminas:\net ipse pulcher est et radians cum magno splendore;\nde te, Altissime, signum praefert.\n\nLaudatus sis, mi Domine, propter sororem Lunam et stellas;\nin caelo formasti eas claras et pretiosas et pulchras.\n\nLaudatus sis, mi Domine, propter fratrem Ventum,\net propter aerem et nubes et serenum et omne tempus.\n\nLaudatus sis, mi Domine, propter sororem Aquam,\nquae est valde utilis et humilis et pretiosa et casta.\n\nLaudatus sis, mi Domine, propter fratrem Ignem,\nper quem illuminas noctem: et ipse est pulcher et iucundus et robustus et fortis.\n\nLaudatus sis, mi Domine, propter sororem matrem nostram Terram,\nquae nos sustentat et gubernat, et producit diversos fructus cum coloratis floribus et herbis.\n\nLaudate et benedicite Dominum meum, et gratias agite et servite ei cum magna humilitate.",
+      "text_it": "Altissimo, onnipotente, buon Signore,\ntue sono le lodi, la gloria e l'onore ed ogni benedizione.\n\nLaudato sii, o mio Signore, con tutte le tue creature,\nspecialmente messer frate Sole,\nil quale è giorno, e tu ci illumini per lui.\nEd egli è bello e raggiante con grande splendore:\ndi te, Altissimo, porta significazione.\n\nLaudato sii, o mio Signore, per sora Luna e le stelle:\nin cielo le hai formate chiare e preziose e belle.\n\nLaudato sii, o mio Signore, per frate Vento,\ne per l'aria e le nubi e il sereno e ogni tempo.\n\nLaudato sii, o mio Signore, per sora Acqua,\nla quale è molto utile e umile e preziosa e casta.\n\nLaudato sii, o mio Signore, per frate Fuoco,\nper il quale illumini la notte: ed egli è bello e giocondo e robusto e forte.\n\nLaudato sii, o mio Signore, per sora nostra madre Terra,\nla quale ci sostenta e governa, e produce diversi frutti con coloriti fiori ed erba.\n\nLaudato sii, o mio Signore, per quelli che perdonano per il tuo amore,\ne sostengono infermità e tribolazione: beati quelli che le sosterranno in pace!\n\nLodate e benedite il mio Signore, e ringraziate e servitelo con grande umiltà."
     },
     {
       "id": "veni-creator",
       "title": "Viens, Esprit Créateur",
       "latin_title": "Veni Creator Spiritus",
+      "it_title": "Vieni, o Spirito Creatore",
       "addressed_to": "Esprit Saint",
       "icon": "🌬",
-      "origin": "Hymne liturgique du IXe siècle attribuée à Raban Maur, chantée pour invoquer l'inspiration et la sagesse",
-      "text": "Viens, Esprit Créateur, nous visiter,\nviens éclairer l'âme de tes fils ;\nemplis nos cœurs de grâce et de lumière,\ntoi qui créas toute chose avec amour.\n\nToi le Don, l'envoyé du Dieu Très-Haut,\ntu t'es fait pour nous le Défenseur ;\ntu es l'Amour, le Feu, la source vive,\nforce et douceur de la grâce du Seigneur.\n\nDonne-nous les sept dons de ton amour,\ntoi le doigt qui œuvres au Nom du Père ;\ntoi dont il nous promit le règne et la venue,\ntoi qui inspires nos langues pour chanter.\n\nMets en nous ta clarté, embrase-nous,\nen nos cœurs, répands l'amour du Père ;\nviens fortifier nos corps dans leur faiblesse,\net donne-nous ta vigueur éternelle.\n\nChasse au loin l'ennemi qui nous menace,\nhâte-toi de nous donner la paix ;\nafin que nous marchions sous ta conduite,\net que nos vies soient lavées de tout péché.\n\nAmen."
+      "origin": "Hymne liturgique latine du IXe siècle attribuée à Raban Maur",
+      "text": "Viens, Esprit Créateur, nous visiter,\nviens éclairer l'âme de tes fils ;\nemplis nos cœurs de grâce et de lumière,\ntoi qui créas toute chose avec amour.\n\nToi le Don, l'envoyé du Dieu Très-Haut,\ntu t'es fait pour nous le Défenseur ;\ntu es l'Amour, le Feu, la source vive,\nforce et douceur de la grâce du Seigneur.\n\nDonne-nous les sept dons de ton amour,\ntoi le doigt qui œuvres au Nom du Père ;\ntoi dont il nous promit le règne et la venue,\ntoi qui inspires nos langues pour chanter.\n\nMets en nous ta clarté, embrase-nous,\nen nos cœurs, répands l'amour du Père ;\nviens fortifier nos corps dans leur faiblesse,\net donne-nous ta vigueur éternelle.\n\nChasse au loin l'ennemi qui nous menace,\nhâte-toi de nous donner la paix ;\nafin que nous marchions sous ta conduite,\net que nos vies soient lavées de tout péché.\n\nAmen.",
+      "text_la": "Veni, Creator Spiritus,\nmentes tuorum visita,\nimple superna gratia,\nquae tu creasti pectora.\n\nQui diceris Paraclitus,\naltissimi donum Dei,\nfons vivus, ignis, caritas,\net spiritalis unctio.\n\nTu septiformis munere,\ndigitus paternae dexterae,\ntu rite promissum Patris,\nsermone ditans guttura.\n\nAccende lumen sensibus,\ninfunde amorem cordibus,\ninfirma nostri corporis\nvirtute firmans perpeti.\n\nHostem repellas longius,\npacemque dones protinus;\nductore sic te praevio\nvitemus omne noxium.\n\nAmen.",
+      "text_it": "Vieni, o Spirito Creatore,\nvisita le nostre menti,\nriempi della tua grazia\ni cuori che hai creato.\n\nO dolce Consolatore,\ndono del Padre altissimo,\nacqua viva, fuoco, amore,\nsanto crisma dell'anima.\n\nDito della mano di Dio,\npromesso dal Salvatore,\nirradia i tuoi sette doni,\nsuscita in noi la parola.\n\nSii luce all'intelletto,\nfiamma ardente nel cuore;\nsana le nostre ferite\ncol balsamo del tuo amore.\n\nDifendici dal nemico,\nreca in dono la pace,\nla tua guida invincibile\nci preservi dal male.\n\nAmen."
     },
     {
       "id": "viens-esprit-saint",
       "title": "Viens, Esprit Saint (Séquence de Pentecôte)",
       "latin_title": "Veni Sancte Spiritus",
+      "it_title": "Vieni, Santo Spirito",
       "addressed_to": "Esprit Saint",
       "icon": "🔥",
-      "origin": "Séquence médiévale du XIIe siècle (attribuée à Étienne Langton), dite « Séquence d'or »",
-      "text": "Viens, Esprit Saint, en nos cœurs,\net envoie du haut du ciel un rayon de ta lumière.\nViens en nous, père des pauvres ;\nviens, dispensateur des dons ;\nviens, lumière de nos cœurs.\n\nConsolateur souverain, hôte très doux de nos âmes,\nadoucissante fraîcheur.\nDans le labeur, le repos ;\ndans la fièvre, la fraîcheur ;\ndans les pleurs, le réconfort.\n\nÔ lumière bienheureuse,\nviens remplir jusqu'à l'intime le cœur de tous tes fidèles.\nSans ta puissance divine,\nil n'est rien en aucun homme, rien qui ne soit perverti.\n\nLave ce qui est souillé, baigne ce qui est aride,\nguéris ce qui est blessé.\nAssouplis ce qui est raide, réchauffe ce qui est froid,\nrends droit ce qui est faussé.\n\nÀ tous ceux qui ont la foi et qui en toi se confient,\ndonne tes sept dons sacrés.\nDonne mérite et vertu, donne le salut final,\ndonne la joie éternelle.\n\nAmen."
+      "origin": "Séquence latine médiévale du XIIe siècle (« Séquence d'or »), attribuée à Étienne Langton",
+      "text": "Viens, Esprit Saint, en nos cœurs,\net envoie du haut du ciel un rayon de ta lumière.\nViens en nous, père des pauvres ;\nviens, dispensateur des dons ;\nviens, lumière de nos cœurs.\n\nConsolateur souverain, hôte très doux de nos âmes,\nadoucissante fraîcheur.\nDans le labeur, le repos ;\ndans la fièvre, la fraîcheur ;\ndans les pleurs, le réconfort.\n\nÔ lumière bienheureuse,\nviens remplir jusqu'à l'intime le cœur de tous tes fidèles.\nSans ta puissance divine,\nil n'est rien en aucun homme, rien qui ne soit perverti.\n\nLave ce qui est souillé, baigne ce qui est aride,\nguéris ce qui est blessé.\nAssouplis ce qui est raide, réchauffe ce qui est froid,\nrends droit ce qui est faussé.\n\nÀ tous ceux qui ont la foi et qui en toi se confient,\ndonne tes sept dons sacrés.\nDonne mérite et vertu, donne le salut final,\ndonne la joie éternelle.\n\nAmen.",
+      "text_la": "Veni, Sancte Spiritus,\net emitte caelitus\nlucis tuae radium.\nVeni, pater pauperum,\nveni, dator munerum,\nveni, lumen cordium.\n\nConsolator optime,\ndulcis hospes animae,\ndulce refrigerium.\nIn labore requies,\nin aestu temperies,\nin fletu solacium.\n\nO lux beatissima,\nreple cordis intima\ntuorum fidelium.\nSine tuo numine,\nnihil est in homine,\nnihil est innoxium.\n\nLava quod est sordidum,\nriga quod est aridum,\nsana quod est saucium.\nFlecte quod est rigidum,\nfove quod est frigidum,\nrege quod est devium.\n\nDa tuis fidelibus,\nin te confidentibus,\nsacrum septenarium.\nDa virtutis meritum,\nda salutis exitum,\nda perenne gaudium.\n\nAmen.",
+      "text_it": "Vieni, Santo Spirito,\nmanda a noi dal cielo\nun raggio della tua luce.\nVieni, padre dei poveri,\nvieni, datore dei doni,\nvieni, luce dei cuori.\n\nConsolatore perfetto,\nospite dolce dell'anima,\ndolcissimo sollievo.\nNella fatica, riposo,\nnella calura, riparo,\nnel pianto, conforto.\n\nO luce beatissima,\ninvadi nell'intimo\nil cuore dei tuoi fedeli.\nSenza la tua forza,\nnulla è nell'uomo,\nnulla senza colpa.\n\nLava ciò che è sordido,\nbagna ciò che è arido,\nsana ciò che sanguina.\nPiega ciò che è rigido,\nscalda ciò che è gelido,\ndrizza ciò che è sviato.\n\nDona ai tuoi fedeli\nche solo in te confidano\ni tuoi santi doni.\nDona virtù e premio,\ndona morte santa,\ndona gioia eterna.\n\nAmen."
     },
     {
       "id": "priere-abandon-foucauld",
       "title": "Prière d'abandon",
-      "latin_title": "Saint Charles de Foucauld (1896)",
+      "latin_title": "Oratio Abandonamenti (Carolus de Foucauld)",
+      "it_title": "Preghiera di abbandono (Charles de Foucauld)",
       "addressed_to": "Dieu le Père",
       "icon": "🏜",
-      "origin": "Méditation écrite par Charles de Foucauld sur les dernières paroles de Jésus sur la Croix (« Père, entre tes mains je remets mon esprit »)",
-      "text": "Mon Père,\nje m'abandonne à toi,\nfais de moi ce qu'il te plaira.\n\nQuoi que tu fasses de moi, je te remercie.\nJe suis prêt à tout, j'accepte tout.\nPourvu que ta volonté se fasse en moi, en toutes tes créatures,\nje ne désire rien d'autre, mon Dieu.\n\nJe remets mon âme entre tes mains.\nJe te la donne, mon Dieu, avec tout l'amour de mon cœur,\nparce que je t'aime,\net que ce m'est un besoin d'amour de me donner,\nde me remettre entre tes mains sans mesure,\navec une infinie confiance,\ncar tu es mon Père.\n\nAmen."
+      "origin": "Méditation de saint Charles de Foucauld (1896) sur les dernières paroles de Jésus sur la Croix",
+      "text": "Mon Père,\nje m'abandonne à toi,\nfais de moi ce qu'il te plaira.\n\nQuoi que tu fasses de moi, je te remercie.\nJe suis prêt à tout, j'accepte tout.\nPourvu que ta volonté se fasse en moi, en toutes tes créatures,\nje ne désire rien d'autre, mon Dieu.\n\nJe remets mon âme entre tes mains.\nJe te la donne, mon Dieu, avec tout l'amour de mon cœur,\nparce que je t'aime,\net que ce m'est un besoin d'amour de me donner,\nde me remettre entre tes mains sans mesure,\navec une infinie confiance,\ncar tu es mon Père.\n\nAmen.",
+      "text_la": "Pater mi,\ntibi me commendo:\nfac de me quidquid tibi placuerit.\n\nQuidquid de me feceris, gratias tibi ago.\nAd omnia paratus sum, omnia accipio.\nDummodo voluntas tua fiat in me et in omnibus creaturis tuis,\nnihil aliud desidero, Deus meus.\n\nIn manus tuas commendo spiritum meum;\ntibi illum dono cum omni amore cordis mei,\nquia te amo,\net amore cogor me ipsum tibi sine mensura tradere,\ncum infinita fiducia,\nquia Pater meus es.\n\nAmen.",
+      "text_it": "Padre mio,\nio mi abbandono a te,\nfa di me ciò che ti piace.\n\nQualunque cosa tu faccia di me, ti ringrazio.\nSono pronto a tutto, accetto tutto.\nPurché la tua volontà si compia in me e in tutte le tue creature,\nnon desidero altro, mio Dio.\n\nRimetto la mia anima nelle tue mani,\nte la dono, mio Dio, con tutto l'amore del mio cuore,\nperché ti amo,\ned è per me una necessità d'amore il donarmi,\nil rimettermi nelle tue mani senza misura,\ncon infinita fiducia,\nperché tu sei mio Padre.\n\nAmen."
     },
     {
       "id": "suscipe-ignace",
       "title": "Prends, Seigneur, et reçois",
-      "latin_title": "Suscipe — Saint Ignace de Loyola",
+      "latin_title": "Suscipe (Sanctus Ignatius de Loyola)",
+      "it_title": "Prendi, Signore, e accetta",
       "addressed_to": "Jésus & Dieu",
       "icon": "⚡",
-      "origin": "Exercices spirituels de saint Ignace de Loyola (XVIe siècle), contemplation pour parvenir à l'amour",
-      "text": "Prends, Seigneur, et reçois toute ma liberté,\nma mémoire, mon intelligence et toute ma volonté,\ntout ce que j'ai et tout ce que je possède.\n\nC'est toi qui m'as tout donné ;\nà toi, Seigneur, je le rends.\nTout est à toi : disposes-en selon ton entière volonté.\n\nDonne-moi seulement ton amour et ta grâce,\ncar cela me suffit.\n\nAmen."
+      "origin": "Exercices spirituels de saint Ignace de Loyola (XVIe siècle)",
+      "text": "Prends, Seigneur, et reçois toute ma liberté,\nma mémoire, mon intelligence et toute ma volonté,\ntout ce que j'ai et tout ce que je possède.\n\nC'est toi qui m'as tout donné ;\nà toi, Seigneur, je le rends.\nTout est à toi : disposes-en selon ton entière volonté.\n\nDonne-moi seulement ton amour et ta grâce,\ncar cela me suffit.\n\nAmen.",
+      "text_la": "Suscipe, Domine, universam meam libertatem.\nAccipe memoriam, intellectum atque voluntatem omnem.\nQuidquid habeo vel possideo,\n\nmihi largitus es;\nid tibi totum restituo,\nac tuae prorsus voluntati trado gubernandum.\n\nAmorem tui solum cum gratia tua mihi dones,\net dives sum satis, nec aliud quidquam ultra posco.\n\nAmen.",
+      "text_it": "Prendi, Signore, e accetta tutta la mia libertà,\nla mia memoria, il mio intelletto e tutta la mia volontà,\ntutto ciò che ho e possiedo.\n\nTu me lo hai dato,\na te, Signore, lo ridono.\nTutto è tuo: disponine secondo la tua piena volontà.\n\nDammi soltanto il tuo amore e la tua grazia,\ne questo mi basta.\n\nAmen."
     },
     {
       "id": "therese-avila",
       "title": "Que rien ne te trouble",
-      "latin_title": "Nada te turbe — Sainte Thérèse d'Avila",
+      "latin_title": "Nihil te turbet (Sancta Teresia Abulensis)",
+      "it_title": "Nulla ti turbi (Santa Teresa d'Avila)",
       "addressed_to": "Dieu",
       "icon": "🪷",
       "origin": "Poème retrouvé dans le bréviaire de sainte Thérèse d'Avila (XVIe siècle)",
-      "text": "Que rien ne te trouble,\nque rien ne t'épouvante ;\ntout passe,\nDieu ne change pas.\n\nLa patience obtient tout ;\ncelui qui possède Dieu ne manque de rien :\nDieu seul suffit."
+      "text": "Que rien ne te trouble,\nque rien ne t'épouvante ;\ntout passe,\nDieu ne change pas.\n\nLa patience obtient tout ;\ncelui qui possède Dieu ne manque de rien :\nDieu seul suffit.",
+      "text_la": "Nihil te turbet,\nnihil te terreat;\nomnia transeunt,\nDeus non mutatur.\n\nPatientia omnia obtinet;\nqui Deum habet, nihil ei deest:\nsolus Deus sufficit.",
+      "text_it": "Nulla ti turbi,\nnulla ti spaventi;\ntutto passa,\nDio non cambia.\n\nLa pazienza ottiene tutto;\nchi ha Dio nulla gli manca:\nsolo Dio basta."
     },
     {
       "id": "saint-augustin-beaute",
       "title": "Tard je t'ai aimée",
-      "latin_title": "Les Confessions, X, 27 — Saint Augustin (vers 398)",
+      "latin_title": "Sero te amavi (Confessiones X, 27 — S. Augustinus)",
+      "it_title": "Tardi ti ho amata (Sant'Agostino)",
       "addressed_to": "Dieu",
       "icon": "🌅",
-      "origin": "Prière célèbre tirée du Livre X des Confessions de saint Augustin d'Hippone",
-      "text": "Tard je t'ai aimée, ô Beauté si ancienne et si nouvelle,\ntard je t'ai aimée !\n\nEt voici que tu étais au-dedans, et moi au-dehors,\net c'est là que je te cherchais ;\net sur la grâce de ces choses que tu as faites,\npauvre laid, je me ruais.\nTu étais avec moi, et je n'étais pas avec toi.\n\nTu as appelé, tu as crié, et tu as brisé ma surdité.\nTu as brillé, tu as resplendi, et tu as dissipé ma cécité.\nTu as exhalé ton parfum, j'ai respiré, et voici que je soupire après toi.\nJ'ai goûté, et j'ai faim et soif.\nTu m'as touché, et j'ai brûlé pour ta paix."
+      "origin": "Texte latin original des Confessions de saint Augustin d'Hippone (vers 398)",
+      "text": "Tard je t'ai aimée, ô Beauté si ancienne et si nouvelle,\ntard je t'ai aimée !\n\nEt voici que tu étais au-dedans, et moi au-dehors,\net c'est là que je te cherchais ;\net sur la grâce de ces choses que tu as faites,\npauvre laid, je me ruais.\nTu étais avec moi, et je n'étais pas avec toi.\n\nTu as appelé, tu as crié, et tu as brisé ma surdité.\nTu as brillé, tu as resplendi, et tu as dissipé ma cécité.\nTu as exhalé ton parfum, j'ai respiré, et voici que je soupire après toi.\nJ'ai goûté, et j'ai faim et soif.\nTu m'as touché, et j'ai brûlé pour ta paix.",
+      "text_la": "Sero te amavi, pulchritudo tam antiqua et tam nova,\nsero te amavi!\n\nEt ecce intus eras et ego foris,\net ibi te quaerebam,\net in ista formosa, quae fecisti,\ndeformis inruebam.\nMecum eras, et tecum non eram.\n\nVocasti et clamasti et rupisti surditatem meam;\ncoruscasti, splenduisti et fugasti caecitatem meam;\nfragrasti, et duxi spiritum et anhelo tibi;\ngustavi, et esurio et sitio;\ntetigisti me, et exarsi in pacem tuam.",
+      "text_it": "Tardi ti ho amata, bellezza tanto antica e tanto nuova,\ntardi ti ho amata!\n\nEd ecco, tu eri dentro di me e io ero fuori,\ne là ti cercavo;\ne sulle belle forme delle tue creature\nio, deforme, mi gettavo.\nTu eri con me, ma io non ero con te.\n\nMi hai chiamato, hai gridato e hai squarciato la mia sordità.\nHai balenato, hai risplenduto e hai fugato la mia cecità.\nHai diffuso il tuo profumo, ho respirato e ora anelo a te.\nTi ho gustato e ora ho fame e sete di te.\nMi hai toccato e ora ardo dal desiderio della tua pace."
     },
     {
       "id": "sacre-coeur",
       "title": "Prière au Sacré-Cœur de Jésus",
-      "latin_title": "Cœur de Jésus, source de miséricorde",
+      "latin_title": "Oratio ad Sacratissimum Cor Iesu",
+      "it_title": "Preghiera al Sacro Cuore di Gesù",
       "addressed_to": "Jésus",
       "icon": "❤️‍🔥",
       "origin": "Tradition spirituelle de Paray-le-Monial et de la basilique du Sacré-Cœur de Montmartre",
-      "text": "Cœur de Jésus, brûlant d'amour pour nous,\nembrase nos cœurs de ton amour.\n\nSeigneur Jésus, tu as dit : « Venez à moi, vous tous qui peinez sous le poids du fardeau, et moi je vous procurerai le repos. »\nJe dépose dans ton Cœur mes inquiétudes, mes fatigues, mes proches et mes espérances.\n\nRends mon cœur semblable au tien :\ndoux, humble, courageux et fidèle.\n\nJésus, doux et humble de cœur,\nrends notre cœur semblable au tien.\n\nAmen."
+      "text": "Cœur de Jésus, brûlant d'amour pour nous,\nembrase nos cœurs de ton amour.\n\nSeigneur Jésus, tu as dit : « Venez à moi, vous tous qui peinez sous le poids du fardeau, et moi je vous procurerai le repos. »\nJe dépose dans ton Cœur mes inquiétudes, mes fatigues, mes proches et mes espérances.\n\nRends mon cœur semblable au tien :\ndoux, humble, courageux et fidèle.\n\nJésus, doux et humble de cœur,\nrends notre cœur semblable au tien.\n\nAmen.",
+      "text_la": "Cor Iesu, fornax ardens caritatis,\ninflamma corda nostra amore tuo.\n\nDomine Iesu, qui dixisti: « Venite ad me omnes qui laboratis et onerati estis, et ego reficiam vos »,\nin Corde tuo depono sollicitudines, labores et spes meas.\n\nIesu, mitis et humilis corde,\nfac cor nostrum secundum Cor tuum.\n\nAmen.",
+      "text_it": "Cuore di Gesù, fornace ardente di carità,\ninfiamma i nostri cuori del tuo amore.\n\nSignore Gesù, tu hai detto: « Venite a me, voi tutti che siete stanchi e oppressi, e io vi darò ristoro ».\nDepongo nel tuo Cuore le mie inquietudini, le mie fatiche, i miei cari e le mie speranze.\n\nGesù, mite e umile di cuore,\nrendi il nostro cuore simile al tuo.\n\nAmen."
     },
     {
       "id": "priere-serenite",
       "title": "Prière de la Sérénité",
-      "latin_title": "Sérénité, courage et sagesse",
+      "latin_title": "Oratio Serenitatis",
+      "it_title": "Preghiera della Serenità",
       "addressed_to": "Dieu",
       "icon": "⚖️",
-      "origin": "Formule attribuée au théologien Reinhold Niebuhr (XXe siècle), d'inspiration stoïcienne et chrétienne",
-      "text": "Mon Dieu,\ndonne-moi la sérénité d'accepter les choses que je ne puis changer,\nle courage de changer les choses que je peux,\net la sagesse d'en connaître la différence.\n\nApprends-moi à vivre un jour à la fois,\nà apprécier un instant à la fois,\net à accueillir les épreuves comme un chemin vers la paix.\n\nAmen."
+      "origin": "Formule d'inspiration stoïcienne et chrétienne attribuée à Reinhold Niebuhr (XXe siècle)",
+      "text": "Mon Dieu,\ndonne-moi la sérénité d'accepter les choses que je ne puis changer,\nle courage de changer les choses que je peux,\net la sagesse d'en connaître la différence.\n\nApprends-moi à vivre un jour à la fois,\nà apprécier un instant à la fois,\net à accueillir les épreuves comme un chemin vers la paix.\n\nAmen.",
+      "text_la": "Deus,\nda mihi serenitatem accipiendi ea quae mutare non possum,\nfortitudinem mutandi ea quae possum,\net sapientiam distinguendi inter utraque.\n\nDoce me in pace unum diem post alium vivere.\n\nAmen.",
+      "text_it": "O Dio,\nconcedimi la serenità di accettare le cose che non posso cambiare,\nil coraggio di cambiare le cose che posso,\ne la saggezza per conoscerne la differenza.\n\nInsegnami a vivere un giorno alla volta,\nad apprezzare un istante alla volta,\ne ad accogliere le prove come un cammino verso la pace.\n\nAmen."
     },
     {
       "id": "saint-joseph",
       "title": "Prière à saint Joseph",
-      "latin_title": "Ad te, beate Ioseph — Pape Léon XIII (1889)",
+      "latin_title": "Ad te, beate Ioseph (Leo XIII, 1889)",
+      "it_title": "A te, o beato Giuseppe",
       "addressed_to": "Saint Joseph",
       "icon": "🪵",
-      "origin": "Encyclique Quamquam Pluries (1889) — saint Joseph, protecteur de la famille, des travailleurs et des artisans",
-      "text": "Nous recourons à vous dans notre tribulation, ô bienheureux Joseph,\net après avoir imploré le secours de votre très sainte Épouse,\nnous sollicitons aussi avec confiance votre patronage.\n\nPar l'affection qui vous a uni à la Vierge Immaculée, Mère de Dieu,\npar l'amour paternel dont vous avez entouré l'Enfant Jésus,\nnous vous supplions de regarder avec bonté l'héritage que Jésus-Christ a conquis au prix de son sang,\net de nous assister de votre puissance et de votre secours dans nos besoins.\n\nProtégez nos familles, veillez sur notre travail,\néloignez de nous toute erreur et toute corruption,\net accompagnez-nous jusqu'au terme de notre chemin.\n\nAmen."
+      "origin": "Encyclique Quamquam Pluries du pape Léon XIII (1889) — saint Joseph, protecteur des familles et du travail",
+      "text": "Nous recourons à vous dans notre tribulation, ô bienheureux Joseph,\net après avoir imploré le secours de votre très sainte Épouse,\nnous sollicitons aussi avec confiance votre patronage.\n\nPar l'affection qui vous a uni à la Vierge Immaculée, Mère de Dieu,\npar l'amour paternel dont vous avez entouré l'Enfant Jésus,\nnous vous supplions de regarder avec bonté l'héritage que Jésus-Christ a conquis au prix de son sang,\net de nous assister de votre puissance et de votre secours dans nos besoins.\n\nProtégez nos familles, veillez sur notre travail,\néloignez de nous toute erreur et toute corruption,\net accompagnez-nous jusqu'au terme de notre chemin.\n\nAmen.",
+      "text_la": "Ad te, beate Ioseph, in tribulatione nostra confugimus,\natque, implorato Sponsae tuae sanctissimae auxilio,\npatrocinium quoque tuum fidenter exposcimus.\n\nPer eam, quaesumus, quae te cum immaculata Virgine Dei Genetrice coniunxit, caritatem,\nperque paternum, quo Puerum Iesum amplexus es, amorem,\nsupplices deprecamur, ut ad hereditatem, quam Iesus Christus acquisivit Sanguine suo, benignus respicias,\nac necessitatibus nostris tua virtute et ope succurras.\n\nAmen.",
+      "text_it": "A te, o beato Giuseppe, stretti dalla tribolazione ricorriamo,\ne fiduciosi invochiamo il tuo patrocinio,\ndopo quello della tua santissima Sposa.\n\nDeh! Per quel sacro vincolo di carità che ti strinse all'Immacolata Vergine Madre di Dio,\ne per l'amore paterno che portasti al fanciullo Gesù,\nriguarda, te ne preghiamo, con occhio benigno la cara eredità che Gesù Cristo acquistò col suo sangue,\ne col tuo potere ed aiuto sovvieni ai nostri bisogni.\n\nProteggi le nostre famiglie, veglia sul nostro lavoro\ne accompagnaci fino al termine del nostro cammino.\n\nAmen."
     },
     {
       "id": "sainte-rita",
       "title": "Prière à sainte Rita de Cascia",
-      "latin_title": "Avocate des causes désespérées",
+      "latin_title": "Oratio ad Sanctam Ritam de Cascia",
+      "it_title": "Preghiera a Santa Rita da Cascia",
       "addressed_to": "Sainte Rita",
       "icon": "🥀",
-      "origin": "Dévotion populaire italienne et française à sainte Rita de Cascia (1381–1457), religieuse augustine",
-      "text": "Ô sainte Rita, patronne des causes difficiles et désespérées,\nvous qui avez connu les plus grandes douleurs familiales et les épreuves les plus lourdes,\nmais qui n'avez jamais perdu la confiance ni le pardon,\ntournez vers moi votre regard bienveillant.\n\nPrésentez au Seigneur ma détresse et mon espérance ;\nobtenez-moi la force de traverser cette épreuve sans amertume,\nla lumière pour trouver une issue juste,\net, si telle est la volonté de Dieu, la grâce que j'implore aujourd'hui.\n\nSainte Rita, priez pour nous.\n\nAmen."
+      "origin": "Dévotion italienne et française à sainte Rita de Cascia (1381–1457), religieuse augustine en Ombrie",
+      "text": "Ô sainte Rita, patronne des causes difficiles et désespérées,\nvous qui avez connu les plus grandes douleurs familiales et les épreuves les plus lourdes,\nmais qui n'avez jamais perdu la confiance ni le pardon,\ntournez vers moi votre regard bienveillant.\n\nPrésentez au Seigneur ma détresse et mon espérance ;\nobtenez-moi la force de traverser cette épreuve sans amertume,\nla lumière pour trouver une issue juste,\net, si telle est la volonté de Dieu, la grâce que j'implore aujourd'hui.\n\nSainte Rita, priez pour nous.\n\nAmen.",
+      "text_la": "O Sancta Rita, patrona causarum difficilium et desperatarum,\nquae gravissimos dolores in vita tolerasti\nneque umquam fidem aut misericordiam amisisti,\nrespice benigne super me.\n\nOffer Domino angustias et spem meam,\nimpetra mihi fortitudinem in tribulatione\net lucem in via pacis.\n\nSancta Rita, ora pro nobis.\n\nAmen.",
+      "text_it": "O Santa Rita da Cascia, avvocata dei casi impossibili e disperati,\ntu che hai conosciuto i più grandi dolori familiari e le prove più dure,\nma non hai mai perduto la fiducia né il perdono,\nrivolgi verso di me il tuo sguardo benevolo.\n\nPresenta al Signore la mia pena e la mia speranza;\nottienimi la forza di attraversare questa prova senza amarezza,\nla luce per trovare una via giusta\ne, se è volontà di Dio, la grazia che oggi imploro.\n\nSanta Rita, prega per noi.\n\nAmen."
     },
     {
       "id": "saint-antoine-padoue",
       "title": "Prière à saint Antoine de Padoue",
-      "latin_title": "Docteur évangélique (1195–1231)",
+      "latin_title": "Oratio ad Sanctum Antonium Patavinum",
+      "it_title": "Preghiera a Sant'Antonio di Padova",
       "addressed_to": "Saint Antoine de Padoue",
       "icon": "🪷",
-      "origin": "Prière franciscaine à saint Antoine, invoqué pour retrouver ce qui est perdu — objets, paix ou chemin intérieur",
-      "text": "Saint Antoine, fidèle disciple de saint François\net ami des pauvres et des cœurs égarés,\nvous qui avez porté l'Enfant Jésus dans vos bras,\nvenez à mon secours dans ce que je cherche aujourd'hui.\n\nAidez-moi à retrouver non seulement ce qui m'échappe matériellement,\nmais surtout la clarté de l'esprit, la paix du cœur et le sens de mon chemin.\n\nSaint Antoine de Padoue, priez pour nous.\n\nAmen."
+      "origin": "Prière franciscaine à saint Antoine de Padoue (1195–1231)",
+      "text": "Saint Antoine, fidèle disciple de saint François\net ami des pauvres et des cœurs égarés,\nvous qui avez porté l'Enfant Jésus dans vos bras,\nvenez à mon secours dans ce que je cherche aujourd'hui.\n\nAidez-moi à retrouver non seulement ce qui m'échappe matériellement,\nmais surtout la clarté de l'esprit, la paix du cœur et le sens de mon chemin.\n\nSaint Antoine de Padoue, priez pour nous.\n\nAmen.",
+      "text_la": "Sancte Antoni, fidelis discipule Sancti Francisci,\namice pauperum et errantium,\nqui Puerum Iesum in ulnis tuis portasti,\nsuccurre mihi in eo quod hodie quaero.\n\nImpetra mihi claritatem mentis,\npacem cordis et rectam viam vitae.\n\nSancte Antoni Patavine, ora pro nobis.\n\nAmen.",
+      "text_it": "Sant'Antonio di Padova, fedele discepolo di san Francesco,\namico dei poveri e dei cuori smarriti,\ntu che hai stretto tra le braccia Gesù Bambino,\nvieni in mio aiuto in ciò che oggi cerco.\n\nAiutami a ritrovare non solo ciò che mi sfugge,\nma soprattutto la chiarezza della mente, la pace del cuore e il senso del mio cammino.\n\nSant'Antonio di Padova, prega per noi.\n\nAmen."
     },
     {
       "id": "saint-benoit",
       "title": "Prière de la Médaille de saint Benoît",
       "latin_title": "Crux Sacra Sit Mihi Lux",
+      "it_title": "Preghiera della Medaglia di San Benedetto",
       "addressed_to": "Jésus & Saint Benoît",
       "icon": "🛡️",
-      "origin": "Inscriptions latines traditionnelles de la Médaille de saint Benoît (monachisme bénédictin), prière de protection contre le mal",
-      "text": "Que la Croix sainte soit ma lumière !\nQue le dragon ne soit jamais mon guide !\nRetire-toi, Satan !\nNe me conseille jamais tes vanités.\nCe que tu m'offres est mauvais ;\nbois toi-même ton venin.\n\nPaix !\n\n(En latin sur la médaille :\nCrux Sacra Sit Mihi Lux — Non Draco Sit Mihi Dux — Vade Retro Satana — Nunquam Suade Mihi Vana — Sunt Mala Quae Libas — Ipse Venena Bibas — PAX.)"
+      "origin": "Inscriptions latines originales de la Médaille de saint Benoît (monachisme bénédictin), prière de protection",
+      "text": "Que la Croix sainte soit ma lumière !\nQue le dragon ne soit jamais mon guide !\nRetire-toi, Satan !\nNe me conseille jamais tes vanités.\nCe que tu m'offres est mauvais ;\nbois toi-même ton venin.\n\nPaix !",
+      "text_la": "Crux Sacra sit mihi lux!\nNon draco sit mihi dux!\nVade retro, Satana!\nNunquam suade mihi vana!\nSunt mala quae libas.\nIpse venena bibas!\n\nPAX.",
+      "text_it": "La Croce Santa sia la mia luce!\nNon sia mai il dragone il mio duce!\nVattene indietro, Satana!\nNon consigliarmi mai cose vane!\nSono mali quelli che offri.\nBevi tu stesso il tuo veleno!\n\nPACE."
     },
     {
       "id": "cuirasse-saint-patrick",
       "title": "La Cuirasse de saint Patrick",
       "latin_title": "Lorica Sancti Patricii (Ve–VIIIe s.)",
+      "it_title": "La Corazza di San Patrizio",
       "addressed_to": "Jésus & Trinité",
       "icon": "☘️",
       "origin": "Célèbre prière celtique de protection attribuée à saint Patrick, apôtre de l'Irlande",
-      "text": "Je m'enveloppe aujourd'hui de la force puissante de l'invocation de la Trinité,\nde la foi en les Trois Personnes,\nde la confession de l'Unité du Créateur du monde.\n\nChrist avec moi, Christ devant moi, Christ derrière moi,\nChrist en moi, Christ au-dessous de moi, Christ au-dessus de moi,\nChrist à ma droite, Christ à ma gauche,\nChrist quand je me couche, Christ quand je m'assieds, Christ quand je me lève.\n\nChrist dans le cœur de tout homme qui pense à moi,\nChrist dans la bouche de tout homme qui parle de moi,\nChrist dans tout œil qui me voit,\nChrist dans toute oreille qui m'entend.\n\nAmen."
+      "text": "Je m'enveloppe aujourd'hui de la force puissante de l'invocation de la Trinité,\nde la foi en les Trois Personnes,\nde la confession de l'Unité du Créateur du monde.\n\nChrist avec moi, Christ devant moi, Christ derrière moi,\nChrist en moi, Christ au-dessous de moi, Christ au-dessus de moi,\nChrist à ma droite, Christ à ma gauche,\nChrist quand je me couche, Christ quand je m'assieds, Christ quand je me lève.\n\nChrist dans le cœur de tout homme qui pense à moi,\nChrist dans la bouche de tout homme qui parle de moi,\nChrist dans tout œil qui me voit,\nChrist dans toute oreille qui m'entend.\n\nAmen.",
+      "text_la": "Ligo mihi hodie virtutem potentem invocationis Trinitatis,\nfidei in Trino,\nconfessionis Unius Creatoris universi.\n\nChristus mecum, Christus ante me, Christus retro me,\nChristus in me, Christus sub me, Christus super me,\nChristus ad dexteram meam, Christus ad sinistram meam,\nChristus cum iaceo, Christus cum sedeo, Christus cum surgo.\n\nChristus in corde omnis hominis qui de me cogitat,\nChristus in ore omnis hominis qui de me loquitur,\nChristus in omni oculo qui me videt,\nChristus in omni aure quae me audit.\n\nAmen.",
+      "text_it": "Mi avvolgo oggi nella forza potente dell'invocazione della Trinità,\nnella fede nelle Tre Persone,\nnella confessione dell'Unità del Creatore del mondo.\n\nCristo con me, Cristo davanti a me, Cristo dietro di me,\nCristo in me, Cristo sotto di me, Cristo sopra di me,\nCristo alla mia destra, Cristo alla mia sinistra,\nCristo quando mi corico, Cristo quando siedo, Cristo quando mi alzo.\n\nCristo nel cuore di ogni uomo che pensa a me,\nCristo sulla bocca di ogni uomo che parla di me,\nCristo in ogni occhio che mi guarda,\nCristo in ogni orecchio che mi ascolta.\n\nAmen."
     },
     {
       "id": "psaume-23",
       "title": "Psaume 23 — Le Seigneur est mon berger",
-      "latin_title": "Dominus regit me",
+      "latin_title": "Psalmus 23 (22) — Dominus regit me",
+      "it_title": "Salmo 23 — Il Signore è il mio pastore",
       "addressed_to": "Dieu (Psaume)",
       "icon": "🐑",
       "origin": "Livre des Psaumes, ch. 23 · L'une des prières de confiance les plus récitées de toute la Bible",
-      "text": "Le Seigneur est mon berger :\nje ne manque de rien.\nSur des prés d'herbe fraîche,\nil me fait reposer.\nIl me mène vers les eaux tranquilles\net me fait revivre ;\nil me conduit par le juste chemin\npour l'honneur de son nom.\n\nSi je traverse les ravins de la mort,\nje ne crains aucun mal,\ncar tu es avec moi :\nton bâton me guide et me rassure.\n\nTu prépares la table pour moi\ndevant mes ennemis ;\ntu répands le parfum sur ma tête,\nma coupe est débordante.\n\nGrâce et bonheur m'accompagnent\ntous les jours de ma vie ;\nj'habiterai la maison du Seigneur\npour la durée de mes jours."
+      "text": "Le Seigneur est mon berger :\nje ne manque de rien.\nSur des prés d'herbe fraîche,\nil me fait reposer.\nIl me mène vers les eaux tranquilles\net me fait revivre ;\nil me conduit par le juste chemin\npour l'honneur de son nom.\n\nSi je traverse les ravins de la mort,\nje ne crains aucun mal,\ncar tu es avec moi :\nton bâton me guide et me rassure.\n\nTu prépares la table pour moi\ndevant mes ennemis ;\ntu répands le parfum sur ma tête,\nma coupe est débordante.\n\nGrâce et bonheur m'accompagnent\ntous les jours de ma vie ;\nj'habiterai la maison du Seigneur\npour la durée de mes jours.",
+      "text_la": "Dominus pascit me, et nihil mihi deerit:\nin pascuis virentibus me collocavit,\nsuper aquas quietis eduxit me,\nanimam meam refecit.\nDeduxit me super semitas iustitiae\npropter nomen suum.\n\nNam et si ambulavero in valle umbrae mortis,\nnon timebo mala, quoniam tu mecum es.\nVirga tua et baculus tuus,\nipsa me consolata sunt.\n\nParasti in conspectu meo mensam\nadversus eos qui tribulant me;\nimpinguasti in oleo caput meum,\net calix meus redundat.\n\nEtenim benignitas et misericordia subsequetur me\nomnibus diebus vitae meae,\net inhabitabo in domo Domini\nin longitudinem dierum.",
+      "text_it": "Il Signore è il mio pastore:\nnon manco di nulla.\nSu pascoli erbosi mi fa riposare,\nad acque tranquille mi conduce.\nRinfranca l'anima mia,\nmi guida per il giusto cammino\na motivo del suo nome.\n\nAnche se vado per una valle oscura,\nnon temo alcun male, perché tu sei con me.\nIl tuo bastone e il tuo vincastro\nmi danno sicurezza.\n\nDavanti a me tu prepari una mensa\nsotto gli occhi dei miei nemici.\nUngi di olio il mio capo;\nil mio calice trabocca.\n\nSì, bontà e fedeltà mi saranno compagne\ntutti i giorni della mia vita,\nabiterò ancora nella casa del Signore\nper lunghi giorni."
     },
     {
       "id": "psaume-91",
       "title": "Psaume 91 — Sous les ailes du Très-Haut",
-      "latin_title": "Qui habitat in adjutorio Altissimi",
+      "latin_title": "Psalmus 91 (90) — Qui habitat in adiutorio Altissimi",
+      "it_title": "Salmo 91 — Al riparo dell'Altissimo",
       "addressed_to": "Dieu & Anges (Psaume)",
       "icon": "🦅",
-      "origin": "Livre des Psaumes, ch. 91 · Grand psaume de protection nocturne, récitée aux Complies (mentionne les anges gardiens au v. 11)",
-      "text": "Quand je me tiens sous l'abri du Très-Haut\net repose à l'ombre du Puissant,\nje dis au Seigneur : « Mon refuge, mon rempart,\nmon Dieu, dont je suis sûr ! »\n\nC'est lui qui te sauve des filets du chasseur\net de la peste maléfique ;\nil te couvre et te protège.\nTu trouves sous son aile un refuge :\nsa fidélité est une armure, un bouclier.\n\nTu ne craindras ni les terreurs de la nuit,\nni la flèche qui vole au grand jour,\nni la peste qui rôde dans le noir,\nni le fléau qui frappe à midi.\n\nCar il donne mission à ses anges\nde te garder sur tous tes chemins.\nIls te porteront sur leurs mains,\npour que ton pied ne heurte les pierres.\n\n« Puisqu'il s'attache à moi, je le délivre ;\nje le défends, car il connaît mon nom.\nIl m'appelle, et moi, je lui réponds ;\nje suis avec lui dans son épreuve. »"
+      "origin": "Livre des Psaumes, ch. 91 · Grand psaume de protection nocturne, récité aux Complies (mentionne les anges gardiens au v. 11)",
+      "text": "Quand je me tiens sous l'abri du Très-Haut\net repose à l'ombre du Puissant,\nje dis au Seigneur : « Mon refuge, mon rempart,\nmon Dieu, dont je suis sûr ! »\n\nC'est lui qui te sauve des filets du chasseur\net de la peste maléfique ;\nil te couvre et te protège.\nTu trouves sous son aile un refuge :\nsa fidélité est une armure, un bouclier.\n\nTu ne craindras ni les terreurs de la nuit,\nni la flèche qui vole au grand jour,\nni la peste qui rôde dans le noir,\nni le fléau qui frappe à midi.\n\nCar il donne mission à ses anges\nde te garder sur tous tes chemins.\nIls te porteront sur leurs mains,\npour que ton pied ne heurte les pierres.\n\n« Puisqu'il s'attache à moi, je le délivre ;\nje le défends, car il connaît mon nom.\nIl m'appelle, et moi, je lui réponds ;\nje suis avec lui dans son épreuve. »",
+      "text_la": "Qui habitat in adiutorio Altissimi,\nin protectione Dei caeli commorabitur.\nDicet Domino: « Refugium meum et fortitudo mea,\nDeus meus, sperabo in eum ».\n\nQuoniam ipse liberabit te de laqueo venantium\net a verbo aspero.\nScapulis suis obumbrabit tibi,\net sub pennis eius sperabis;\nscutum et lorica veritas eius.\n\nNon timebis a timore nocturno,\na sagitta volante in die,\na peste perambulante in tenebris,\nab incursu et daemonio meridiano.\n\nQuoniam angelis suis mandavit de te,\nut custodiant te in omnibus viis tuis.\nIn manibus portabunt te,\nne forte offendas ad lapidem pedem tuum.\n\n« Quoniam in me speravit, liberabo eum;\nprotegam eum, quoniam cognovit nomen meum.\nClamabit ad me, et ego exaudiam eum;\ncum ipso sum in tribulatione ».",
+      "text_it": "Tu che abiti al riparo dell'Altissimo\ne passi la notte all'ombra dell'Onnipotente,\ndi' al Signore: « Mio rifugio e mia fortezza,\nmio Dio in cui confido ».\n\nEgli ti libererà dal laccio del cacciatore,\ndalla peste che distrugge.\nTi coprirà con le sue penne,\nsotto le sue ali troverai rifugio;\nla sua fedeltà ti sarà scudo e corazza.\n\nNon temerai il terrore della notte\nné la freccia che vola di giorno,\nla peste che vaga nelle tenebre,\nlo sterminio che devasta a mezzogiorno.\n\nEgli per te darà ordine ai suoi angeli\ndi custodirti in tutte le tue vie.\nSulle loro mani ti porteranno,\nperché il tuo piede non inciampi nella pietra.\n\n« Lo libererò, perché a me si è legato,\nlo porrò al sicuro, perché ha conosciuto il mio nome.\nMi invocherà e io gli darò risposta;\nnel tempo dell'angoscia sarò con lui »."
     },
     {
       "id": "de-profundis",
       "title": "Psaume 130 — Des profondeurs (De Profundis)",
-      "latin_title": "De profundis clamavi",
+      "latin_title": "Psalmus 130 (129) — De profundis clamavi",
+      "it_title": "Salmo 130 — Dal profondo a te grido",
       "addressed_to": "Dieu (Psaume)",
       "icon": "🕯",
       "origin": "Livre des Psaumes, ch. 130 · Prière de supplication, de pardon et de mémoire pour les défunts",
-      "text": "Des profondeurs je crie vers toi, Seigneur,\nSeigneur, écoute mon appel !\nQue ton oreille se fasse attentive\nau cri de ma prière !\n\nSi tu retiens les fautes, Seigneur,\nSeigneur, qui subsistera ?\nMais près de toi se trouve le pardon\npour que l'homme te craigne.\n\nJ'espère le Seigneur de toute mon âme ;\nje l'espère, et j'attends sa parole.\nMon âme attend le Seigneur\nplus qu'un veilleur ne guette l'aurore.\n\nOui, près du Seigneur est l'amour ;\nprès de lui, abonde le rachat."
+      "text": "Des profondeurs je crie vers toi, Seigneur,\nSeigneur, écoute mon appel !\nQue ton oreille se fasse attentive\nau cri de ma prière !\n\nSi tu retiens les fautes, Seigneur,\nSeigneur, qui subsistera ?\nMais près de toi se trouve le pardon\npour que l'homme te craigne.\n\nJ'espère le Seigneur de toute mon âme ;\nje l'espère, et j'attends sa parole.\nMon âme attend le Seigneur\nplus qu'un veilleur ne guette l'aurore.\n\nOui, près du Seigneur est l'amour ;\nprès de lui, abonde le rachat.",
+      "text_la": "De profundis clamavi ad te, Domine;\nDomine, exaudi vocem meam.\nFiant aures tuae intendentes\nin vocem deprecationis meae.\n\nSi iniquitates observaveris, Domine,\nDomine, quis sustinebit?\nQuia apud te propitiatio est,\net propter legem tuam sustinui te, Domine.\n\nSustinuit anima mea in verbo eius;\nsperavit anima mea in Domino\na custodia matutina usque ad noctem.\n\nQuia apud Dominum misericordia,\net copiosa apud eum redemptio.",
+      "text_it": "Dal profondo a te grido, o Signore;\nSignore, ascolta la mia voce.\nSiano i tuoi orecchi attenti\nalla voce della mia supplica.\n\nSe consideri le colpe, Signore,\nSignore, chi ti può resistere?\nMa con te è il perdono:\ncosì avremo il tuo timore.\n\nIo spero, Signore.\nSpera l'anima mia,\nattendo la sua parola.\nL'anima mia è rivolta al Signore\npiù che le sentinelle all'aurora.\n\nPerché con il Signore è la misericordia\ne grande è con lui la redenzione."
     }
   ]
 }

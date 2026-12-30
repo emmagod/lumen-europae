@@ -472,26 +472,32 @@
         </div>
       </section>
 
-      <!-- VIEW 4B: PRIÈRES TRADITIONNELLES (TOUTES ENSEMBLE) -->
+      <!-- VIEW 4B: PRIÈRES TRADITIONNELLES (TOUTES ENSEMBLE · FR / LATIN / ITALIANO) -->
       <section id="view-prayers" class="view">
         <div class="view-header">
           <div>
             <h2>Prières Traditionnelles</h2>
-            <p>À Dieu, à Jésus, à la Vierge Marie, aux Anges, aux Archanges et aux Saints — toutes rassemblées ensemble dans un recueil simple et apaisé</p>
+            <p>À Dieu, à Jésus, à Marie, aux Anges, aux Archanges et aux Saints — en Français, Latin liturgique et Italien (comme à Lourdes et à Rome)</p>
           </div>
           <div class="prayers-header-actions">
+            <div class="bible-trans-switch" id="prayers-lang-switch" role="group" aria-label="Langue des prières">
+              <button class="trans-btn active" data-plang="fr">🇫🇷 Français</button>
+              <button class="trans-btn" data-plang="la">🏛 Latin</button>
+              <button class="trans-btn" data-plang="it">🇮🇹 Italiano</button>
+              <button class="trans-btn" data-plang="all">✦ 3 langues</button>
+            </div>
             <div class="font-controls" aria-label="Taille des prières">
               <button id="prayers-font-dec" title="Réduire le texte">A−</button>
               <button id="prayers-font-inc" title="Agrandir le texte">A+</button>
             </div>
-            <button id="btn-random-prayer" class="btn-accent">🎲 Prière au hasard</button>
+            <button id="btn-random-prayer" class="btn-accent">🎲 Au hasard</button>
           </div>
         </div>
         <div class="philo-toolbar">
           <div class="philo-toolbar-top">
             <div class="philo-search-wrap">
               <span class="philo-search-icon">⌕</span>
-              <input id="prayers-search-input" type="text" class="text-input philo-search-input" placeholder="Filtrer librement : Jésus, Marie, Michel, Gabriel, Raphaël, ange, paix, François, Joseph, psaume…" />
+              <input id="prayers-search-input" type="text" class="text-input philo-search-input" placeholder="Filtrer : Jésus, Marie, Ave Maria, Padre Nostro, Angelo di Dio, Michel, Lourdes, Salve Regina…" />
               <button id="prayers-search-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
             </div>
             <div class="philo-toolbar-actions">
