@@ -12,6 +12,11 @@ const state = {
   blavatskySpiritismData: null,
   tarotData: null,
   bibleData: null,
+  bibleIndex: null,
+  bibleBookCache: {},
+  bibleGlossary: null,
+  prayersData: null,
+  zaraData: null,
   sacredAtlasData: null,
   activeView: "paris",
   theme: "dark",
@@ -50,9 +55,39 @@ const state = {
   compareFamA: "franciscains",
   compareFamB: "jesuites",
   ordersTab: "blavatsky",
-  apoTab: "bible",
+  apoTab: "reader",
   bibleSection: "all",
   bibleQuery: "",
+  // Complete Bible Studio (NFC & Jérusalem)
+  bibleTestament: "all",
+  bibleNavQuery: "",
+  bibleExpandedBookId: "genese",
+  bibleCurrentBookId: "genese",
+  bibleCurrentChapterNum: 1,
+  bibleTranslation: "nfc", // "nfc" | "jer" | "both"
+  bibleShowIntro: false,
+  bibleGlossaryQuery: "",
+  bibleHideBrowser: false,
+  bibleFocus: false,
+  bibleSize: 18,
+  bibleInitialized: false,
+  // Prayers
+  prayersQuery: "",
+  prayerSize: 17.5,
+  // Zarathoustra Studio (Tales of Wisdom style)
+  zaraQuery: "",
+  zaraExpandedPartId: "ouverture",
+  zaraCurrentChapterId: "prologue",
+  zaraHideBrowser: false,
+  zaraFocus: false,
+  zaraSize: 18.5,
+  zaraInitialized: false,
+  hideSidebar: false,
+  // Red Reading Anchors
+  anchors: {
+    bible: null,
+    zarathoustra: null,
+  },
   ritesCategory: "all",
   flippedRites: {},
   // Philosophy / Tiles / Debate / Timeline / Lineages
@@ -85,6 +120,9 @@ const state = {
     figures: [],
     philosophers: [],
     saints: [],
+    bibleChapters: [],
+    prayers: [],
+    zaraChapters: [],
   },
 };
 
@@ -179,12 +217,36 @@ function loadStore() {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (parsed.favs) state.favs = { paris: [], sites: [], figures: [], philosophers: [], saints: [], ...parsed.favs };
+      if (parsed.favs) {
+        state.favs = {
+          paris: [],
+          sites: [],
+          figures: [],
+          philosophers: [],
+          saints: [],
+          bibleChapters: [],
+          prayers: [],
+          zaraChapters: [],
+          ...parsed.favs,
+        };
+      }
       if (parsed.theme) state.theme = parsed.theme;
+      if (parsed.anchors) state.anchors = { bible: null, zarathoustra: null, ...parsed.anchors };
+      if (parsed.bibleTranslation) state.bibleTranslation = parsed.bibleTranslation;
+      if (parsed.bibleSize) state.bibleSize = Number(parsed.bibleSize) || 18;
+      if (parsed.zaraSize) state.zaraSize = Number(parsed.zaraSize) || 18.5;
+      if (parsed.prayerSize) state.prayerSize = Number(parsed.prayerSize) || 17.5;
     }
   } catch (e) {
     console.warn("localStorage error", e);
   }
+  applyReaderFontVars();
+}
+
+function applyReaderFontVars() {
+  document.documentElement.style.setProperty("--bible-size", `${state.bibleSize}px`);
+  document.documentElement.style.setProperty("--zara-size", `${state.zaraSize}px`);
+  document.documentElement.style.setProperty("--prayer-size", `${state.prayerSize}px`);
 }
 
 function saveStore() {
@@ -192,11 +254,17 @@ function saveStore() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify({
       favs: state.favs,
       theme: state.theme,
+      anchors: state.anchors,
+      bibleTranslation: state.bibleTranslation,
+      bibleSize: state.bibleSize,
+      zaraSize: state.zaraSize,
+      prayerSize: state.prayerSize,
     }));
   } catch (e) {
     console.warn("localStorage save error", e);
   }
   updateFavBadge();
+  renderSidebarAnchors();
 }
 
 function toggleFav(kind, id) {
@@ -220,9 +288,66 @@ function updateFavBadge() {
     (state.favs.sites?.length || 0) +
     (state.favs.figures?.length || 0) +
     (state.favs.philosophers?.length || 0) +
-    (state.favs.saints?.length || 0);
+    (state.favs.saints?.length || 0) +
+    (state.favs.bibleChapters?.length || 0) +
+    (state.favs.prayers?.length || 0) +
+    (state.favs.zaraChapters?.length || 0);
   const el = $("#badge-favorites");
   if (el) el.textContent = total;
+}
+
+function renderSidebarAnchors() {
+  const sec = $("#sidebar-anchors-section");
+  const wrap = $("#sidebar-anchors");
+  if (!sec || !wrap) return;
+  const items = [];
+  if (state.anchors?.bible) items.push({ kind: "bible", ...state.anchors.bible });
+  if (state.anchors?.zarathoustra) items.push({ kind: "zarathoustra", ...state.anchors.zarathoustra });
+  if (!items.length) {
+    sec.classList.add("hidden");
+    wrap.innerHTML = "";
+    return;
+  }
+  sec.classList.remove("hidden");
+  wrap.innerHTML = items
+    .map((a) => {
+      const title = a.kind === "bible" ? `📖 ${a.bookName}` : "🦅 Zarathoustra";
+      const sub = a.kind === "bible"
+        ? `Ch. ${a.chapterNum}${a.verse ? ` · v. ${a.verse}` : ""}`
+        : `${a.chapterLabel} · ${a.pct || 0}%`;
+      return `
+        <div class="anchor-pill" data-jump-sidebar-anchor="${a.kind}" title="Reprendre la lecture">
+          <span class="anchor-pill-dot"></span>
+          <div class="anchor-pill-info">
+            <div class="anchor-pill-book">${esc(title)}</div>
+            <div class="anchor-pill-sub">${esc(sub)}</div>
+          </div>
+          <button class="anchor-pill-remove" data-del-sidebar-anchor="${a.kind}" title="Retirer le marque-page">✕</button>
+        </div>
+      `;
+    })
+    .join("");
+  wrap.querySelectorAll("[data-jump-sidebar-anchor]").forEach((el) => {
+    el.addEventListener("click", () => {
+      if (el.dataset.jumpSidebarAnchor === "bible") jumpToBibleAnchor();
+      else jumpToZaraAnchor();
+    });
+  });
+  wrap.querySelectorAll("[data-del-sidebar-anchor]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      state.anchors[btn.dataset.delSidebarAnchor] = null;
+      saveStore();
+      if (btn.dataset.delSidebarAnchor === "bible") {
+        renderBibleBooksList();
+        renderBibleChapter();
+      } else {
+        renderZaraChapterList();
+        renderZaraChapter();
+      }
+      if (state.activeView === "favorites") renderFavoritesView();
+    });
+  });
 }
 
 /* ================= THEME & TILES (NO API KEY) ================= */
@@ -284,6 +409,9 @@ function switchView(viewId) {
     if (isTarget) v.scrollTop = 0;
   });
   $$(".nav-item").forEach((b) => b.classList.toggle("active", b.dataset.view === viewId));
+  if (viewId !== "apocrypha") {
+    $$(".nav-subitem").forEach((b) => b.classList.remove("active"));
+  }
   closeMobileSidebar();
   $("#paris-controls-panel")?.classList.remove("sheet-open");
   $("#atlas-drawer")?.classList.remove("sheet-open");
@@ -296,8 +424,22 @@ function switchView(viewId) {
     initParisMapIfNeeded();
     setTimeout(() => state.parisMap?.invalidateSize(), 80);
   }
+  if (viewId === "apocrypha" && state.apoTab === "reader" && !state.bibleInitialized) {
+    state.bibleInitialized = true;
+    openBibleChapter(state.bibleCurrentBookId, state.bibleCurrentChapterNum, false);
+  }
+  if (viewId === "zarathoustra") {
+    ensureZaraLoadedAndRender();
+  }
   if (viewId === "favorites") {
     renderFavoritesView();
+  }
+  // Exit sidebar-hidden focus mode when leaving reader views
+  if (viewId !== "apocrypha" && viewId !== "zarathoustra" && state.hideSidebar) {
+    state.hideSidebar = false;
+    state.bibleFocus = false;
+    state.zaraFocus = false;
+    document.body.classList.remove("hide-sidebar");
   }
 }
 
@@ -308,7 +450,19 @@ function closeMobileSidebar() {
 
 function setupNavigation() {
   $$(".nav-item").forEach((btn) => {
-    btn.addEventListener("click", () => switchView(btn.dataset.view));
+    btn.addEventListener("click", () => {
+      if (btn.dataset.view === "apocrypha") {
+        $$(".nav-subitem").forEach((s) => s.classList.remove("active"));
+      }
+      switchView(btn.dataset.view);
+    });
+  });
+  $$(".nav-subitem[data-bible-shortcut]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const target = btn.dataset.bibleShortcut; // "psaumes" | "cantique"
+      switchView("apocrypha");
+      switchBibleSubtab(target);
+    });
   });
   $("#theme-toggle").addEventListener("click", () => applyTheme(state.theme === "dark" ? "light" : "dark"));
   $("#mobile-theme-btn")?.addEventListener("click", () => applyTheme(state.theme === "dark" ? "light" : "dark"));
@@ -2431,15 +2585,54 @@ function openApocryphaModal(t) {
   );
 }
 
+function syncBibleShortcutNav(activeShortcut) {
+  $$(".nav-subitem[data-bible-shortcut]").forEach((b) =>
+    b.classList.toggle("active", state.activeView === "apocrypha" && b.dataset.bibleShortcut === activeShortcut)
+  );
+}
+
+function switchBibleSubtab(tab) {
+  state.apoTab = tab;
+  const isReaderTab = tab === "reader" || tab === "psaumes" || tab === "cantique";
+  $$("#apocrypha-tabs .pill").forEach((p) => p.classList.toggle("active", p.dataset.apotab === tab));
+  $("#bible-studio-panel")?.classList.toggle("active", isReaderTab);
+  $("#bible-glossary-panel")?.classList.toggle("active", tab === "glossary");
+  const isLegacy = tab === "bible" || tab === "cards" || tab === "compare";
+  $("#bible-legacy-panel")?.classList.toggle("active", isLegacy);
+
+  if (tab === "psaumes" || tab === "cantique") {
+    state.bibleInitialized = true;
+    state.bibleTestament = "all";
+    state.bibleNavQuery = "";
+    if ($("#bible-nav-search")) $("#bible-nav-search").value = "";
+    $("#bible-nav-clear")?.classList.add("hidden");
+    $$("#bible-testament-pills .pill").forEach((p) => p.classList.toggle("active", p.dataset.btest === "all"));
+    syncBibleShortcutNav(tab);
+    const keepCh = state.bibleCurrentBookId === tab ? state.bibleCurrentChapterNum : 1;
+    openBibleChapter(tab, keepCh, false).then(() => {
+      const targetBtn = $(`#bible-books-list [data-toggle-bbook="${tab}"]`);
+      targetBtn?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  } else if (tab === "reader") {
+    syncBibleShortcutNav(state.bibleCurrentBookId === "psaumes" || state.bibleCurrentBookId === "cantique" ? state.bibleCurrentBookId : null);
+    if (!state.bibleInitialized) {
+      state.bibleInitialized = true;
+      openBibleChapter(state.bibleCurrentBookId, state.bibleCurrentChapterNum, false);
+    }
+  } else if (tab === "glossary") {
+    syncBibleShortcutNav(null);
+    ensureBibleGlossaryAndRender();
+  } else {
+    syncBibleShortcutNav(null);
+    $("#bible-toolbar")?.classList.toggle("hidden", tab === "compare");
+    $("#bible-section-pills")?.classList.toggle("hidden", tab !== "bible");
+    renderApocryphaView();
+  }
+}
+
 function setupApocryphaView() {
   $$("#apocrypha-tabs .pill").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.apoTab = btn.dataset.apotab;
-      $$("#apocrypha-tabs .pill").forEach((p) => p.classList.toggle("active", p === btn));
-      $("#bible-toolbar")?.classList.toggle("hidden", state.apoTab === "compare");
-      $("#bible-section-pills")?.classList.toggle("hidden", state.apoTab !== "bible");
-      renderApocryphaView();
-    });
+    btn.addEventListener("click", () => switchBibleSubtab(btn.dataset.apotab));
   });
 
   const inp = $("#bible-search-input");
@@ -2468,8 +2661,1286 @@ function setupApocryphaView() {
     }
   });
 
+  setupBibleStudio();
   renderBibleSectionPills();
   renderApocryphaView();
+  switchBibleSubtab(state.apoTab);
+}
+
+/* ================= COMPLETE BIBLE STUDIO (NFC & BIBLE DE JÉRUSALEM) ================= */
+async function getBibleBookData(bookId) {
+  if (!state.bibleBookCache[bookId]) {
+    state.bibleBookCache[bookId] = await fetchJson(`./data/bible/${bookId}.json`);
+  }
+  return state.bibleBookCache[bookId];
+}
+
+function getBibleBookMeta(bookId) {
+  return state.bibleIndex?.books.find((b) => b.id === bookId);
+}
+
+function setBibleMobilePanel(panel) {
+  const studio = $("#bible-studio");
+  if (!studio) return;
+  studio.dataset.mobilePanel = panel;
+  $$("#bible-mobile-tabs .subtab").forEach((b) => b.classList.toggle("active", b.dataset.panel === panel));
+}
+
+function syncBiblePaneClasses() {
+  document.body.classList.toggle("hide-sidebar", state.hideSidebar);
+  $("#bible-studio")?.classList.toggle("hide-browser", state.bibleHideBrowser);
+  $("#btn-bible-toggle-sidebar")?.classList.toggle("is-hidden-pane", state.hideSidebar);
+  $("#btn-bible-toggle-browser")?.classList.toggle("is-hidden-pane", state.bibleHideBrowser);
+  $("#btn-bible-toggle-focus")?.classList.toggle("active", state.bibleFocus);
+}
+
+function setupBibleStudio() {
+  if (!state.bibleIndex) return;
+
+  // Mobile subtabs
+  $$("#bible-mobile-tabs .subtab").forEach((btn) => {
+    btn.addEventListener("click", () => setBibleMobilePanel(btn.dataset.panel));
+  });
+
+  // Testament pills
+  $$("#bible-testament-pills .pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.bibleTestament = btn.dataset.btest;
+      $$("#bible-testament-pills .pill").forEach((p) => p.classList.toggle("active", p === btn));
+      renderBibleBooksList();
+    });
+  });
+
+  // Book & chapter search
+  const navInp = $("#bible-nav-search");
+  const navClr = $("#bible-nav-clear");
+  navInp?.addEventListener("input", (e) => {
+    state.bibleNavQuery = e.target.value.trim().toLowerCase();
+    navClr?.classList.toggle("hidden", !state.bibleNavQuery);
+    renderBibleBooksList();
+  });
+  navClr?.addEventListener("click", () => {
+    if (navInp) navInp.value = "";
+    state.bibleNavQuery = "";
+    navClr.classList.add("hidden");
+    renderBibleBooksList();
+    navInp?.focus();
+  });
+
+  // Translation switcher
+  const syncTransBtns = () => {
+    $$("#bible-trans-switch .trans-btn").forEach((b) =>
+      b.classList.toggle("active", b.dataset.btrans === state.bibleTranslation)
+    );
+  };
+  syncTransBtns();
+  $$("#bible-trans-switch .trans-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.bibleTranslation = btn.dataset.btrans;
+      syncTransBtns();
+      saveStore();
+      renderBibleChapter();
+    });
+  });
+
+  // Pane & Focus toggles
+  $("#btn-bible-toggle-sidebar")?.addEventListener("click", () => {
+    state.hideSidebar = !state.hideSidebar;
+    state.bibleFocus = state.hideSidebar && state.bibleHideBrowser;
+    syncBiblePaneClasses();
+  });
+  $("#btn-bible-toggle-browser")?.addEventListener("click", () => {
+    state.bibleHideBrowser = !state.bibleHideBrowser;
+    state.bibleFocus = state.hideSidebar && state.bibleHideBrowser;
+    syncBiblePaneClasses();
+  });
+  $("#btn-bible-toggle-focus")?.addEventListener("click", () => {
+    state.bibleFocus = !state.bibleFocus;
+    state.hideSidebar = state.bibleFocus;
+    state.bibleHideBrowser = state.bibleFocus;
+    syncBiblePaneClasses();
+  });
+
+  // Font size controls
+  $("#bible-font-dec")?.addEventListener("click", () => {
+    state.bibleSize = Math.max(13, state.bibleSize - 1.5);
+    applyReaderFontVars();
+    saveStore();
+  });
+  $("#bible-font-inc")?.addEventListener("click", () => {
+    state.bibleSize = Math.min(30, state.bibleSize + 1.5);
+    applyReaderFontVars();
+    saveStore();
+  });
+
+  // Anchor / Bookmark buttons
+  $("#btn-bible-anchor")?.addEventListener("click", () => {
+    const firstVis = getVisibleBibleVerse();
+    setBibleAnchor(state.bibleCurrentBookId, state.bibleCurrentChapterNum, firstVis);
+  });
+  $("#btn-bible-jump-anchor")?.addEventListener("click", () => jumpToBibleAnchor());
+
+  // Favorite chapter
+  $("#btn-bible-fav")?.addEventListener("click", () => {
+    const key = `${state.bibleCurrentBookId}:${state.bibleCurrentChapterNum}`;
+    toggleFav("bibleChapters", key);
+    updateBibleHeaderButtons();
+  });
+
+  // Copy chapter
+  $("#btn-bible-copy")?.addEventListener("click", () => copyCurrentBibleChapter());
+
+  // Prev / Next chapter
+  $("#btn-bible-prev")?.addEventListener("click", () => stepBibleChapter(-1));
+  $("#btn-bible-next")?.addEventListener("click", () => stepBibleChapter(1));
+
+  // Glossary search
+  const glInp = $("#bible-glossary-search");
+  const glClr = $("#bible-glossary-clear");
+  glInp?.addEventListener("input", (e) => {
+    state.bibleGlossaryQuery = e.target.value.trim().toLowerCase();
+    glClr?.classList.toggle("hidden", !state.bibleGlossaryQuery);
+    renderBibleGlossary();
+  });
+  glClr?.addEventListener("click", () => {
+    if (glInp) glInp.value = "";
+    state.bibleGlossaryQuery = "";
+    glClr.classList.add("hidden");
+    renderBibleGlossary();
+    glInp?.focus();
+  });
+
+  renderBibleBooksList();
+}
+
+function getVisibleBibleVerse() {
+  const rows = $$("#bible-chapter-body [data-bverse]");
+  if (!rows.length) return "1";
+  const bar = $("#bible-sticky-bar");
+  const cutoff = (bar ? bar.getBoundingClientRect().bottom : 90) + 12;
+  for (const r of rows) {
+    if (r.getBoundingClientRect().bottom > cutoff) return r.dataset.bverse;
+  }
+  return rows[0].dataset.bverse || "1";
+}
+
+function setBibleAnchor(bookId, chapterNum, verse) {
+  const meta = getBibleBookMeta(bookId);
+  if (!meta) return;
+  state.anchors.bible = {
+    bookId,
+    bookName: meta.name,
+    chapterNum,
+    verse: verse || "1",
+    ts: Date.now(),
+  };
+  saveStore();
+  renderBibleBooksList();
+  renderBibleChapter(false);
+  const btn = $("#btn-bible-anchor");
+  if (btn) {
+    if (btn._t) clearTimeout(btn._t);
+    btn.classList.add("marked");
+    btn.textContent = "🔖 Marqué !";
+    btn._t = setTimeout(() => {
+      btn.classList.remove("marked");
+      btn.textContent = "🔖 Marquer";
+    }, 1500);
+  }
+  if (verse) {
+    const el = $(`#bible-chapter-body [data-bverse="${CSS.escape(String(verse))}"]`);
+    if (el) {
+      el.classList.remove("anchor-pulse");
+      void el.offsetWidth;
+      el.classList.add("anchor-pulse");
+    }
+  }
+}
+
+async function jumpToBibleAnchor() {
+  const a = state.anchors?.bible;
+  if (!a) return;
+  switchView("apocrypha");
+  switchBibleSubtab("reader");
+  state.bibleExpandedBookId = a.bookId;
+  await openBibleChapter(a.bookId, a.chapterNum, true);
+  setTimeout(() => {
+    const el = $(`#bible-chapter-body [data-bverse="${CSS.escape(String(a.verse || "1"))}"]`);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.classList.remove("anchor-pulse");
+      void el.offsetWidth;
+      el.classList.add("anchor-pulse");
+    }
+  }, 120);
+}
+
+function renderBibleBooksList() {
+  const listEl = $("#bible-books-list");
+  const metaEl = $("#bible-browser-meta");
+  if (!listEl || !state.bibleIndex) return;
+
+  const q = state.bibleNavQuery;
+  const books = state.bibleIndex.books.filter((b) => {
+    if (state.bibleTestament === "at" && b.testament !== "at") return false;
+    if (state.bibleTestament === "nt" && b.testament !== "nt") return false;
+    if (state.bibleTestament === "deutero" && !b.deuterocanonical) return false;
+    return true;
+  });
+
+  if (q) {
+    const bookHits = books.filter((b) =>
+      `${b.name} ${b.short_name} ${b.summary}`.toLowerCase().includes(q)
+    );
+    const chapterHits = [];
+    books.forEach((b) => {
+      (b.chapters || []).forEach((ch) => {
+        const hay = `${b.name} ${ch.num} ${ch.title} ${(ch.all_headings || []).join(" ")}`.toLowerCase();
+        if (hay.includes(q)) {
+          const matchTitle = (ch.all_headings || []).find((h) => h.toLowerCase().includes(q)) || ch.title || `Chapitre ${ch.num}`;
+          chapterHits.push({ book: b, num: ch.num, title: matchTitle });
+        }
+      });
+    });
+
+    if (metaEl) metaEl.textContent = `${bookHits.length} livre(s) · ${chapterHits.length} chapitre(s) trouvé(s)`;
+    if (!bookHits.length && !chapterHits.length) {
+      listEl.innerHTML = `<p class="muted" style="padding:14px;">Aucun livre ou titre de chapitre pour « ${esc(q)} ».</p>`;
+      return;
+    }
+
+    listEl.innerHTML = `
+      ${bookHits.length ? `<div class="bible-group-hdr">Livres (${bookHits.length})</div>` : ""}
+      ${bookHits
+        .map(
+          (b) => `
+        <button class="bible-search-hit" data-jump-bible-book="${b.id}" data-jump-bible-ch="1">
+          <div class="bible-search-hit-ref">${b.testament === "at" ? "Ancien Testament" : "Nouveau Testament"} · ${b.chapter_count} ch.</div>
+          <div class="bible-search-hit-title">${esc(b.name)}</div>
+        </button>
+      `
+        )
+        .join("")}
+      ${chapterHits.length ? `<div class="bible-group-hdr" style="margin-top:8px;">Chapitres &amp; péricopes (${chapterHits.length})</div>` : ""}
+      ${chapterHits
+        .slice(0, 60)
+        .map(
+          (h) => `
+        <button class="bible-search-hit" data-jump-bible-book="${h.book.id}" data-jump-bible-ch="${esc(h.num)}">
+          <div class="bible-search-hit-ref">${esc(h.book.name)} · Ch. ${esc(h.num)}</div>
+          <div class="bible-search-hit-title">${esc(h.title)}</div>
+        </button>
+      `
+        )
+        .join("")}
+    `;
+
+    listEl.querySelectorAll("[data-jump-bible-book]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const bid = btn.dataset.jumpBibleBook;
+        const cnum = /^\d+$/.test(btn.dataset.jumpBibleCh) ? Number(btn.dataset.jumpBibleCh) : btn.dataset.jumpBibleCh;
+        state.bibleExpandedBookId = bid;
+        openBibleChapter(bid, cnum, true);
+      });
+    });
+    return;
+  }
+
+  const totalCh = books.reduce((acc, b) => acc + b.chapter_count, 0);
+  if (metaEl) metaEl.textContent = `${books.length} livres · ${fmtNum(totalCh)} chapitres`;
+
+  const anchor = state.anchors?.bible;
+
+  listEl.innerHTML = state.bibleIndex.groups
+    .map((g) => {
+      const gBooks = books.filter((b) => b.group_id === g.id);
+      if (!gBooks.length) return "";
+      return `
+        <div class="bible-group-block">
+          <div class="bible-group-hdr">
+            <span>${g.icon} ${esc(g.label)} (${gBooks.length})</span>
+            ${g.intro?.length ? `<button class="bible-group-info-btn" data-bible-group-info="${g.id}" title="Lire l'introduction de cette section">ⓘ Intro</button>` : ""}
+          </div>
+          ${gBooks
+            .map((b) => {
+              const isExp = state.bibleExpandedBookId === b.id;
+              const isCurBook = state.bibleCurrentBookId === b.id;
+              const hasBookAnchor = anchor && anchor.bookId === b.id;
+              return `
+                <div class="book-acc-item ${isExp ? "expanded" : ""}">
+                  <button class="book-acc-header" data-toggle-bbook="${b.id}">
+                    <span class="book-acc-dot" style="background:${g.color}"></span>
+                    <div class="book-acc-info">
+                      <div class="book-acc-title">
+                        <span>${esc(b.name)}</span>
+                        ${b.deuterocanonical ? `<span class="book-deut-tag">Deutéro.</span>` : ""}
+                        ${hasBookAnchor ? `<span class="book-anchor-badge">🔖 Ch. ${esc(anchor.chapterNum)}</span>` : ""}
+                      </div>
+                      <div class="book-acc-sub">${b.chapter_count} chapitre${b.chapter_count > 1 ? "s" : ""}${b.has_jerusalem ? " · NFC & Jérusalem" : " · NFC"}</div>
+                    </div>
+                    <span class="book-acc-chevron">${isExp ? "▾" : "▸"}</span>
+                  </button>
+                  ${
+                    isExp
+                      ? `<div class="bible-ch-grid">
+                          <button class="bible-ch-btn bible-ch-intro-btn" data-open-bintro="${b.id}">📘 Présentation du livre (NFC)</button>
+                          ${(b.chapters || [])
+                            .map((ch) => {
+                              const isAct = isCurBook && String(state.bibleCurrentChapterNum) === String(ch.num) && !state.bibleShowIntro;
+                              const isAnch = hasBookAnchor && String(anchor.chapterNum) === String(ch.num);
+                              return `<button class="bible-ch-btn ${isAct ? "active" : ""} ${isAnch ? "has-anchor" : ""}" data-open-bch="${b.id}" data-bchnum="${esc(ch.num)}" title="${esc(ch.title || `Chapitre ${ch.num}`)}">${esc(ch.num)}</button>`;
+                            })
+                            .join("")}
+                        </div>`
+                      : ""
+                  }
+                </div>
+              `;
+            })
+            .join("")}
+        </div>
+      `;
+    })
+    .join("");
+
+  listEl.querySelectorAll("[data-bible-group-info]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const g = state.bibleIndex.groups.find((x) => x.id === btn.dataset.bibleGroupInfo);
+      if (!g || !g.intro?.length) return;
+      const paras = g.intro.flatMap((sec) => [`— ${sec.heading} —`, ...sec.paragraphs]);
+      openDeepDive(g.label, `${g.icon} INTRODUCTION BIBLIQUE (NFC)`, { story_paragraphs: paras }, g.color);
+    });
+  });
+
+  listEl.querySelectorAll("[data-toggle-bbook]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const bid = btn.dataset.toggleBbook;
+      if (state.bibleExpandedBookId === bid) {
+        state.bibleExpandedBookId = null;
+        renderBibleBooksList();
+      } else {
+        state.bibleExpandedBookId = bid;
+        const firstCh = getBibleBookMeta(bid)?.chapters?.[0]?.num ?? 1;
+        const anchorCh = anchor && anchor.bookId === bid ? anchor.chapterNum : firstCh;
+        openBibleChapter(bid, anchorCh, false);
+      }
+    });
+  });
+
+  listEl.querySelectorAll("[data-open-bintro]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const bid = btn.dataset.openBintro;
+      state.bibleShowIntro = true;
+      state.bibleCurrentBookId = bid;
+      await getBibleBookData(bid);
+      renderBibleBooksList();
+      renderBibleChapter(true);
+      setBibleMobilePanel("reader");
+    });
+  });
+
+  listEl.querySelectorAll("[data-open-bch]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const bid = btn.dataset.openBch;
+      const raw = btn.dataset.bchnum;
+      const cnum = /^\d+$/.test(raw) ? Number(raw) : raw;
+      state.bibleShowIntro = false;
+      openBibleChapter(bid, cnum, true);
+    });
+  });
+}
+
+async function openBibleChapter(bookId, chapterNum, switchMobile = false) {
+  const bodyEl = $("#bible-chapter-body");
+  if (!state.bibleBookCache[bookId] && bodyEl) {
+    bodyEl.innerHTML = `<div class="empty-reader"><p>Chargement du livre…</p></div>`;
+  }
+  const book = await getBibleBookData(bookId);
+  if (!book) return;
+  const found = book.chapters.find((c) => String(c.num) === String(chapterNum)) || book.chapters[0];
+  state.bibleCurrentBookId = book.id;
+  state.bibleExpandedBookId = book.id;
+  state.bibleCurrentChapterNum = found.num;
+  state.bibleShowIntro = false;
+  if (state.apoTab === "reader" || state.apoTab === "psaumes" || state.apoTab === "cantique") {
+    const activeTab = book.id === "psaumes" ? "psaumes" : book.id === "cantique" ? "cantique" : "reader";
+    state.apoTab = activeTab;
+    $$("#apocrypha-tabs .pill").forEach((p) => p.classList.toggle("active", p.dataset.apotab === activeTab));
+    syncBibleShortcutNav(activeTab === "reader" ? null : activeTab);
+  }
+  renderBibleBooksList();
+  renderBibleChapter(true);
+  if (switchMobile) setBibleMobilePanel("reader");
+}
+
+function getAdjacentBibleTarget(delta) {
+  const books = state.bibleIndex?.books || [];
+  const bIdx = books.findIndex((b) => b.id === state.bibleCurrentBookId);
+  if (bIdx < 0) return null;
+  const curMeta = books[bIdx];
+  const chs = curMeta.chapters || [];
+  const cIdx = chs.findIndex((c) => String(c.num) === String(state.bibleCurrentChapterNum));
+  if (cIdx < 0) return null;
+  const nextCIdx = cIdx + delta;
+  if (nextCIdx >= 0 && nextCIdx < chs.length) {
+    return { bookId: curMeta.id, chapterNum: chs[nextCIdx].num, label: `${curMeta.short_name} ${chs[nextCIdx].num}` };
+  }
+  const nextBIdx = bIdx + delta;
+  if (nextBIdx >= 0 && nextBIdx < books.length) {
+    const nb = books[nextBIdx];
+    const targetCh = delta > 0 ? nb.chapters[0] : nb.chapters[nb.chapters.length - 1];
+    if (targetCh) return { bookId: nb.id, chapterNum: targetCh.num, label: `${nb.short_name} ${targetCh.num}` };
+  }
+  return null;
+}
+
+function stepBibleChapter(delta) {
+  const t = getAdjacentBibleTarget(delta);
+  if (t) openBibleChapter(t.bookId, t.chapterNum, false);
+}
+
+function updateBibleHeaderButtons() {
+  const prevT = getAdjacentBibleTarget(-1);
+  const nextT = getAdjacentBibleTarget(1);
+  const prevBtn = $("#btn-bible-prev");
+  const nextBtn = $("#btn-bible-next");
+  if (prevBtn) {
+    prevBtn.disabled = !prevT;
+    prevBtn.title = prevT ? `Précédent : ${prevT.label}` : "Début de la Bible";
+  }
+  if (nextBtn) {
+    nextBtn.disabled = !nextT;
+    nextBtn.title = nextT ? `Suivant : ${nextT.label}` : "Fin de la Bible";
+  }
+  const favKey = `${state.bibleCurrentBookId}:${state.bibleCurrentChapterNum}`;
+  const faved = isFav("bibleChapters", favKey);
+  const favBtn = $("#btn-bible-fav");
+  if (favBtn) {
+    favBtn.classList.toggle("saved", faved);
+    favBtn.textContent = faved ? "★ Favori" : "☆ Favori";
+  }
+  const jumpBtn = $("#btn-bible-jump-anchor");
+  const a = state.anchors?.bible;
+  if (jumpBtn) {
+    if (!a) {
+      jumpBtn.classList.add("hidden");
+    } else {
+      jumpBtn.classList.remove("hidden");
+      jumpBtn.textContent =
+        a.bookId === state.bibleCurrentBookId && String(a.chapterNum) === String(state.bibleCurrentChapterNum)
+          ? `↵ v. ${a.verse}`
+          : `↵ ${getBibleBookMeta(a.bookId)?.short_name || a.bookName} ${a.chapterNum}`;
+    }
+  }
+}
+
+function renderBibleChapter(scrollTop = false) {
+  const book = state.bibleBookCache[state.bibleCurrentBookId];
+  const topEl = $("#bible-reader-topbar");
+  const bodyEl = $("#bible-chapter-body");
+  if (!book || !topEl || !bodyEl) return;
+
+  const group = state.bibleIndex.groups.find((g) => g.id === book.group_id);
+  const ch = book.chapters.find((c) => String(c.num) === String(state.bibleCurrentChapterNum)) || book.chapters[0];
+  const anchor = state.anchors?.bible;
+  const isAnchorCh = anchor && anchor.bookId === book.id && String(anchor.chapterNum) === String(ch.num);
+
+  // Sync translation buttons availability
+  const hasJer = ch.jer && ch.jer.length > 0;
+  const effTrans = !hasJer && state.bibleTranslation !== "nfc" ? "nfc" : state.bibleTranslation;
+
+  updateBibleHeaderButtons();
+
+  // Topbar with chapter dropdown & Book Intro toggle
+  const chOptions = book.chapters
+    .map(
+      (c) =>
+        `<option value="${esc(c.num)}" ${String(c.num) === String(ch.num) ? "selected" : ""}>Ch. ${esc(c.num)}${c.title ? ` — ${esc(c.title.slice(0, 42))}` : ""}</option>`
+    )
+    .join("");
+
+  topEl.innerHTML = `
+    <div>
+      <div class="reader-kicker">${group ? `${group.icon} ${esc(group.label)}` : "LA BIBLE"}${book.deuterocanonical ? " · DEUTÉROCANONIQUE" : ""}</div>
+      <h2>${esc(book.name)}${state.bibleShowIntro ? " — Présentation" : ` · Chapitre ${esc(ch.num)}`}</h2>
+      <div class="reader-submeta">
+        ${
+          state.bibleShowIntro
+            ? "Introduction historique, littéraire et théologique (édition NFC)"
+            : `${ch.title ? `<strong>${esc(ch.title)}</strong> · ` : ""}${effTrans === "nfc" ? "Nouvelle Français Courant (NFC)" : effTrans === "jer" ? "Bible de Jérusalem" : "Comparaison NFC ↔ Bible de Jérusalem"}${ch.notes?.length ? ` · ${ch.notes.length} note${ch.notes.length > 1 ? "s" : ""}` : ""}`
+        }
+      </div>
+    </div>
+    <div class="reader-topbar-actions">
+      <select id="bible-ch-select" class="select-input" style="max-width:240px; font-size:12px;">${chOptions}</select>
+      ${
+        book.intro?.length
+          ? `<button id="btn-toggle-book-intro" class="${state.bibleShowIntro ? "btn-accent" : "btn-ghost compact"}">${state.bibleShowIntro ? "📖 Lire le chapitre" : "📘 Intro du livre"}</button>`
+          : ""
+      }
+    </div>
+  `;
+
+  $("#bible-ch-select")?.addEventListener("change", (e) => {
+    const v = e.target.value;
+    state.bibleShowIntro = false;
+    openBibleChapter(book.id, /^\d+$/.test(v) ? Number(v) : v, false);
+  });
+  $("#btn-toggle-book-intro")?.addEventListener("click", () => {
+    state.bibleShowIntro = !state.bibleShowIntro;
+    renderBibleBooksList();
+    renderBibleChapter(true);
+  });
+
+  // Render Book Introduction view if requested
+  if (state.bibleShowIntro) {
+    bodyEl.innerHTML = `
+      <div class="reader-inner">
+        <div class="bible-intro-card">
+          ${(book.intro || [])
+            .map(
+              (sec) => `
+            <h3>${esc(sec.heading)}</h3>
+            ${(sec.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join("")}
+          `
+            )
+            .join("")}
+        </div>
+        <div class="reader-chapter-footer">
+          <button class="btn-accent" id="btn-start-reading-ch">📖 Lire ${esc(book.name)} — Chapitre ${esc(ch.num)} →</button>
+        </div>
+      </div>
+    `;
+    $("#btn-start-reading-ch")?.addEventListener("click", () => {
+      state.bibleShowIntro = false;
+      renderBibleBooksList();
+      renderBibleChapter(true);
+    });
+    if (scrollTop) bodyEl.scrollTop = 0;
+    return;
+  }
+
+  // Build heading map by verse number
+  const headingsByV = {};
+  (ch.headings || []).forEach((h) => {
+    const key = String(h.v);
+    if (!headingsByV[key]) headingsByV[key] = [];
+    headingsByV[key].push(h.text);
+  });
+
+  let versesHtml = "";
+  if (!hasJer && state.bibleTranslation !== "nfc") {
+    versesHtml += `<div class="intro-banner" style="margin-bottom:14px;">Ce texte deutérocanonique grec est issu de l'édition <strong>NFC</strong> (non présent séparément dans la Bible de Jérusalem). Affichage en NFC.</div>`;
+  }
+
+  if (effTrans === "both") {
+    // Side-by-side aligned by verse number
+    const nfcMap = {};
+    const jerMap = {};
+    const order = [];
+    const seen = new Set();
+    (ch.nfc || []).forEach((v) => {
+      if (v.v === "0" && /^\(\d+\)$/.test(v.t.trim())) return; // skip bare Septuagint psalm number
+      const k = String(v.v);
+      nfcMap[k] = nfcMap[k] ? `${nfcMap[k]} ${v.t}` : v.t;
+      if (!seen.has(k)) { seen.add(k); order.push(k); }
+    });
+    (ch.jer || []).forEach((v) => {
+      const k = String(v.v);
+      jerMap[k] = jerMap[k] ? `${jerMap[k]} ${v.t}` : v.t;
+      if (!seen.has(k)) { seen.add(k); order.push(k); }
+    });
+
+    versesHtml += `
+      <div class="bible-parallel-head">
+        <div>Nouvelle Français Courant (NFC)</div>
+        <div>La Bible de Jérusalem</div>
+      </div>
+    `;
+    order.forEach((vk) => {
+      if (headingsByV[vk]) {
+        headingsByV[vk].forEach((ht) => {
+          versesHtml += `<h3 class="bible-pericope">${esc(ht)}</h3>`;
+        });
+      }
+      const marked = isAnchorCh && String(anchor.verse) === vk;
+      versesHtml += `
+        <div class="bible-parallel-row ${marked ? "has-anchor" : ""}" data-bverse="${esc(vk)}">
+          <div class="bible-parallel-cell">
+            <span class="bible-parallel-v" data-pin-bverse="${esc(vk)}" title="Marquer le verset ${esc(vk)}">${vk === "0" ? "✦" : esc(vk)}</span>
+            <span>${nfcMap[vk] ? esc(nfcMap[vk]) : `<span class="muted">—</span>`}</span>
+          </div>
+          <div class="bible-parallel-cell">
+            <span class="bible-parallel-v" data-pin-bverse="${esc(vk)}" title="Marquer le verset ${esc(vk)}">${vk === "0" ? "✦" : esc(vk)}</span>
+            <span>${jerMap[vk] ? esc(jerMap[vk]) : `<span class="muted">—</span>`}</span>
+          </div>
+        </div>
+      `;
+    });
+  } else {
+    const list = effTrans === "jer" ? ch.jer : ch.nfc;
+    (list || []).forEach((v, idx) => {
+      const vk = String(v.v);
+      if (vk === "0" && /^\(\d+\)$/.test(v.t.trim())) return;
+      if (headingsByV[vk]) {
+        headingsByV[vk].forEach((ht) => {
+          versesHtml += `<h3 class="bible-pericope">${esc(ht)}</h3>`;
+        });
+        // Prevent duplicate printing if two verses share key
+        delete headingsByV[vk];
+      }
+      // Also attach any heading placed before "0" onto verse 1 if no verse 0 exists
+      if (idx === 0 && headingsByV["0"]) {
+        headingsByV["0"].forEach((ht) => {
+          versesHtml += `<h3 class="bible-pericope">${esc(ht)}</h3>`;
+        });
+        delete headingsByV["0"];
+      }
+      const marked = isAnchorCh && String(anchor.verse) === vk;
+      versesHtml += `
+        <div class="bible-verse-row ${marked ? "has-anchor" : ""}" data-bverse="${esc(vk)}">
+          <span class="bible-verse-num" data-pin-bverse="${esc(vk)}" title="Cliquer pour marquer ce verset (🔖)">${vk === "0" ? "✦" : esc(vk)}</span>
+          <div class="${vk === "0" ? "bible-verse-sup" : ""}">
+            ${marked ? `<div class="anchor-ribbon-tag">🔖 Marque-page</div>` : ""}
+            ${esc(v.t)}
+          </div>
+        </div>
+      `;
+    });
+  }
+
+  // Explanatory notes attached to this chapter (NFC)
+  const notesHtml = ch.notes?.length
+    ? `
+      <section class="bible-notes-box">
+        <h3>📝 Notes explicatives &amp; contexte (${ch.notes.length})</h3>
+        <div class="bible-notes-list">
+          ${ch.notes
+            .map(
+              (n) => `
+            <div class="bible-note-item">
+              <div class="bible-note-ref">v. ${esc(n.ref)}</div>
+              <div>${esc(n.text)}</div>
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      </section>
+    `
+    : "";
+
+  const prevT = getAdjacentBibleTarget(-1);
+  const nextT = getAdjacentBibleTarget(1);
+
+  bodyEl.innerHTML = `
+    <div class="reader-inner ${effTrans === "both" ? "wide" : ""}">
+      ${versesHtml}
+      ${notesHtml}
+      <div class="reader-chapter-footer">
+        <button class="btn-ghost" id="btn-bfoot-prev" ${prevT ? "" : "disabled"}>← ${prevT ? esc(prevT.label) : "Début"}</button>
+        <button class="btn-accent" id="btn-bfoot-gemini">✨ Approfondir ${esc(book.short_name)} ${esc(ch.num)} avec Gemini →</button>
+        <button class="btn-ghost" id="btn-bfoot-next" ${nextT ? "" : "disabled"}>${nextT ? esc(nextT.label) : "Fin"} →</button>
+        <div id="bible-gemini-status" class="reader-gemini-status"></div>
+      </div>
+    </div>
+  `;
+
+  bodyEl.querySelectorAll("[data-pin-bverse]").forEach((el) => {
+    el.addEventListener("click", () => setBibleAnchor(book.id, ch.num, el.dataset.pinBverse));
+  });
+  $("#btn-bfoot-prev")?.addEventListener("click", () => stepBibleChapter(-1));
+  $("#btn-bfoot-next")?.addEventListener("click", () => stepBibleChapter(1));
+  $("#btn-bfoot-gemini")?.addEventListener("click", () => {
+    const prompt = `Je viens de lire ${book.name}, chapitre ${ch.num}${ch.title ? ` (« ${ch.title} »)` : ""} dans la Bible (NFC et Bible de Jérusalem). Peux-tu m'aider à bien comprendre ce chapitre de manière sérieuse, nuancée et fidèle au texte : contexte historique, sens profond, images ou expressions hébraïques/grecques clés, et ce qu'il faut en retenir ?`;
+    triggerGeminiAsk(prompt, $("#bible-gemini-status"), true);
+  });
+
+  if (scrollTop) bodyEl.scrollTop = 0;
+}
+
+function copyCurrentBibleChapter() {
+  const book = state.bibleBookCache[state.bibleCurrentBookId];
+  if (!book) return;
+  const ch = book.chapters.find((c) => String(c.num) === String(state.bibleCurrentChapterNum));
+  if (!ch) return;
+  const list = state.bibleTranslation === "jer" && ch.jer?.length ? ch.jer : ch.nfc;
+  const label = state.bibleTranslation === "jer" && ch.jer?.length ? "Bible de Jérusalem" : "NFC";
+  const text = `${book.name} — Chapitre ${ch.num} (${label})\n\n` + list.map((v) => `${v.v} ${v.t}`).join("\n");
+  copyTextSafe(text);
+  const btn = $("#btn-bible-copy");
+  if (btn) {
+    btn.textContent = "✓ Copié !";
+    setTimeout(() => { btn.textContent = "⧉ Copier"; }, 1600);
+  }
+}
+
+async function ensureBibleGlossaryAndRender() {
+  if (!state.bibleGlossary) {
+    const el = $("#bible-glossary-content");
+    if (el) el.innerHTML = `<div class="empty-reader"><p>Chargement du glossaire biblique…</p></div>`;
+    state.bibleGlossary = await fetchJson("./data/bible_glossary.json");
+  }
+  renderBibleGlossary();
+}
+
+function renderBibleGlossary() {
+  const el = $("#bible-glossary-content");
+  if (!el || !state.bibleGlossary) return;
+  const q = state.bibleGlossaryQuery;
+  const entries = state.bibleGlossary.entries.filter((e) => {
+    if (!q) return true;
+    return `${e.term} ${e.definition}`.toLowerCase().includes(q);
+  });
+  const countEl = $("#bible-glossary-count");
+  if (countEl) countEl.textContent = `${entries.length} terme${entries.length > 1 ? "s" : ""}`;
+  if (!entries.length) {
+    el.innerHTML = `<div class="empty-reader"><p>Aucun terme trouvé pour « ${esc(q)} ».</p></div>`;
+    return;
+  }
+  el.innerHTML = `
+    <div class="glossary-grid">
+      ${entries
+        .map(
+          (e) => `
+        <article class="glossary-card">
+          <h3 class="glossary-term">${esc(e.term)}</h3>
+          <p class="glossary-def">${esc(e.definition)}</p>
+        </article>
+      `
+        )
+        .join("")}
+    </div>
+  `;
+}
+
+/* ================= VIEW 4B: PRIÈRES TRADITIONNELLES (TOUTES ENSEMBLE) ================= */
+function setupPrayersView() {
+  if (!state.prayersData) return;
+  const inp = $("#prayers-search-input");
+  const clr = $("#prayers-search-clear");
+  inp?.addEventListener("input", (e) => {
+    state.prayersQuery = e.target.value.trim().toLowerCase();
+    clr?.classList.toggle("hidden", !state.prayersQuery);
+    renderPrayersView();
+  });
+  clr?.addEventListener("click", () => {
+    if (inp) inp.value = "";
+    state.prayersQuery = "";
+    clr.classList.add("hidden");
+    renderPrayersView();
+    inp?.focus();
+  });
+  $("#prayers-font-dec")?.addEventListener("click", () => {
+    state.prayerSize = Math.max(13, state.prayerSize - 1.5);
+    applyReaderFontVars();
+    saveStore();
+  });
+  $("#prayers-font-inc")?.addEventListener("click", () => {
+    state.prayerSize = Math.min(28, state.prayerSize + 1.5);
+    applyReaderFontVars();
+    saveStore();
+  });
+  $("#btn-random-prayer")?.addEventListener("click", () => {
+    const list = state.prayersData.prayers;
+    if (!list.length) return;
+    openPrayerModal(list[Math.floor(Math.random() * list.length)]);
+  });
+  renderPrayersView();
+}
+
+function openPrayerModal(p) {
+  if (!p) return;
+  openDeepDive(
+    p.title,
+    `${p.icon} PRIÈRE TRADITIONNELLE · ${p.addressed_to.toUpperCase()}`,
+    {
+      story_paragraphs: p.text.split(/\n\n+/).map((blk) => blk.trim()).filter(Boolean),
+      mystic_vs_intellect: p.origin,
+    },
+    "#d99b43",
+    {
+      metaTags: [p.latin_title ? `📜 ${p.latin_title}` : "", `🙏 ${p.addressed_to}`].filter(Boolean),
+      takeawayLabel: "📜 Origine & tradition :",
+      sampleQuestions: [
+        `Quelle est l'histoire et la signification spirituelle de la prière « ${p.title} » ?`,
+        `Comment cette prière (« ${p.title} ») est-elle née dans la tradition chrétienne ?`,
+      ],
+    }
+  );
+}
+
+function renderPrayersView() {
+  const el = $("#prayers-content");
+  if (!el || !state.prayersData) return;
+  const q = state.prayersQuery;
+  const list = state.prayersData.prayers.filter((p) => {
+    if (!q) return true;
+    return `${p.title} ${p.latin_title || ""} ${p.addressed_to} ${p.origin} ${p.text}`.toLowerCase().includes(q);
+  });
+
+  const tag = $("#prayers-count-tag");
+  if (tag) tag.textContent = `${list.length} prière${list.length > 1 ? "s" : ""}`;
+
+  if (!list.length) {
+    el.innerHTML = `<div class="empty-reader"><p>Aucune prière ne correspond à « ${esc(q)} ».</p></div>`;
+    return;
+  }
+
+  el.innerHTML = `
+    <div class="prayers-grid">
+      ${list
+        .map((p) => {
+          const saved = isFav("prayers", p.id);
+          return `
+            <article class="prayer-card" data-prayer-card="${p.id}">
+              <div class="prayer-card-head">
+                <div class="prayer-title-wrap">
+                  <div class="prayer-icon">${p.icon}</div>
+                  <div>
+                    <h3 class="prayer-title">${esc(p.title)}</h3>
+                    ${p.latin_title ? `<div class="prayer-latin">${esc(p.latin_title)}</div>` : ""}
+                  </div>
+                </div>
+                <span class="prayer-to-badge">${esc(p.addressed_to)}</span>
+              </div>
+              <div class="prayer-body">${esc(p.text)}</div>
+              <div class="prayer-origin">📜 ${esc(p.origin)}</div>
+              <div class="prayer-actions">
+                <div class="prayer-actions-left">
+                  <button class="btn-ghost compact" data-copy-prayer="${p.id}">⧉ Copier</button>
+                  <button class="btn-fav ${saved ? "saved" : ""}" data-fav-prayer="${p.id}">${saved ? "★ Favori" : "☆ Favori"}</button>
+                </div>
+                <button class="btn-ghost compact" data-open-prayer="${p.id}">📖 Grand format</button>
+              </div>
+            </article>
+          `;
+        })
+        .join("")}
+    </div>
+  `;
+
+  el.querySelectorAll("[data-copy-prayer]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const p = state.prayersData.prayers.find((x) => x.id === btn.dataset.copyPrayer);
+      if (!p) return;
+      copyTextSafe(`${p.title}\n\n${p.text}`);
+      btn.textContent = "✓ Copié !";
+      setTimeout(() => { btn.textContent = "⧉ Copier"; }, 1500);
+    });
+  });
+
+  el.querySelectorAll("[data-fav-prayer]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const saved = toggleFav("prayers", btn.dataset.favPrayer);
+      btn.classList.toggle("saved", saved);
+      btn.textContent = saved ? "★ Favori" : "☆ Favori";
+    });
+  });
+
+  el.querySelectorAll("[data-open-prayer]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const p = state.prayersData.prayers.find((x) => x.id === btn.dataset.openPrayer);
+      if (p) openPrayerModal(p);
+    });
+  });
+}
+
+/* ================= VIEW 4C: AINSI PARLAIT ZARATHOUSTRA (TALES OF WISDOM STYLE) ================= */
+function setZaraMobilePanel(panel) {
+  const studio = $("#zara-studio");
+  if (!studio) return;
+  studio.dataset.mobilePanel = panel;
+  $$("#zara-mobile-tabs .subtab").forEach((b) => b.classList.toggle("active", b.dataset.panel === panel));
+}
+
+function syncZaraPaneClasses() {
+  document.body.classList.toggle("hide-sidebar", state.hideSidebar);
+  $("#zara-studio")?.classList.toggle("hide-browser", state.zaraHideBrowser);
+  $("#btn-zara-toggle-sidebar")?.classList.toggle("is-hidden-pane", state.hideSidebar);
+  $("#btn-zara-toggle-browser")?.classList.toggle("is-hidden-pane", state.zaraHideBrowser);
+  $("#btn-zara-toggle-focus")?.classList.toggle("active", state.zaraFocus);
+}
+
+async function ensureZaraData() {
+  if (!state.zaraData) {
+    state.zaraData = await fetchJson("./data/zarathoustra.json");
+  }
+  return state.zaraData;
+}
+
+async function ensureZaraLoadedAndRender() {
+  if (!state.zaraData) {
+    const bodyEl = $("#zara-chapter-body");
+    if (bodyEl) bodyEl.innerHTML = `<div class="empty-reader"><p>Chargement d'<em>Ainsi parlait Zarathoustra</em>…</p></div>`;
+    await ensureZaraData();
+  }
+  if (!state.zaraInitialized) {
+    state.zaraInitialized = true;
+    setupZaraStudioControls();
+  }
+  renderZaraChapterList();
+  renderZaraChapter(false);
+}
+
+function setupZaraStudioControls() {
+  $$("#zara-mobile-tabs .subtab").forEach((btn) => {
+    btn.addEventListener("click", () => setZaraMobilePanel(btn.dataset.panel));
+  });
+
+  const inp = $("#zara-chapter-search");
+  const clr = $("#zara-search-clear");
+  inp?.addEventListener("input", (e) => {
+    state.zaraQuery = e.target.value.trim().toLowerCase();
+    clr?.classList.toggle("hidden", !state.zaraQuery);
+    renderZaraChapterList();
+  });
+  clr?.addEventListener("click", () => {
+    if (inp) inp.value = "";
+    state.zaraQuery = "";
+    clr.classList.add("hidden");
+    renderZaraChapterList();
+    inp?.focus();
+  });
+
+  $("#btn-zara-toggle-sidebar")?.addEventListener("click", () => {
+    state.hideSidebar = !state.hideSidebar;
+    state.zaraFocus = state.hideSidebar && state.zaraHideBrowser;
+    syncZaraPaneClasses();
+  });
+  $("#btn-zara-toggle-browser")?.addEventListener("click", () => {
+    state.zaraHideBrowser = !state.zaraHideBrowser;
+    state.zaraFocus = state.hideSidebar && state.zaraHideBrowser;
+    syncZaraPaneClasses();
+  });
+  $("#btn-zara-toggle-focus")?.addEventListener("click", () => {
+    state.zaraFocus = !state.zaraFocus;
+    state.hideSidebar = state.zaraFocus;
+    state.zaraHideBrowser = state.zaraFocus;
+    syncZaraPaneClasses();
+  });
+
+  $("#zara-font-dec")?.addEventListener("click", () => {
+    state.zaraSize = Math.max(13, state.zaraSize - 1.5);
+    applyReaderFontVars();
+    saveStore();
+  });
+  $("#zara-font-inc")?.addEventListener("click", () => {
+    state.zaraSize = Math.min(32, state.zaraSize + 1.5);
+    applyReaderFontVars();
+    saveStore();
+  });
+
+  $("#btn-zara-anchor")?.addEventListener("click", () => {
+    setZaraAnchor(state.zaraCurrentChapterId, getVisibleZaraParaIndex());
+  });
+  $("#btn-zara-jump-anchor")?.addEventListener("click", () => jumpToZaraAnchor());
+
+  $("#btn-zara-fav")?.addEventListener("click", () => {
+    toggleFav("zaraChapters", state.zaraCurrentChapterId);
+    updateZaraHeaderButtons();
+    renderZaraChapterList();
+  });
+
+  $("#btn-zara-copy")?.addEventListener("click", () => {
+    const ch = state.zaraData?.chapters.find((c) => c.id === state.zaraCurrentChapterId);
+    if (!ch) return;
+    copyTextSafe(`Ainsi parlait Zarathoustra — ${ch.title}\n\n${ch.paragraphs.join("\n\n")}`);
+    const btn = $("#btn-zara-copy");
+    if (btn) {
+      btn.textContent = "✓ Copié !";
+      setTimeout(() => { btn.textContent = "⧉ Copier"; }, 1600);
+    }
+  });
+
+  $("#btn-zara-prev")?.addEventListener("click", () => stepZaraChapter(-1));
+  $("#btn-zara-next")?.addEventListener("click", () => stepZaraChapter(1));
+}
+
+function getVisibleZaraParaIndex() {
+  const paras = $$("#zara-chapter-body .zara-para");
+  if (!paras.length) return 0;
+  const bar = $("#zara-sticky-bar");
+  const cutoff = (bar ? bar.getBoundingClientRect().bottom : 90) + 12;
+  for (let i = 0; i < paras.length; i++) {
+    if (paras[i].getBoundingClientRect().bottom > cutoff) return i;
+  }
+  return paras.length - 1;
+}
+
+function setZaraAnchor(chapterId, paraIdx) {
+  const ch = state.zaraData?.chapters.find((c) => c.id === chapterId);
+  if (!ch) return;
+  const safeIdx = Math.max(0, Math.min(ch.paragraphs.length - 1, Number(paraIdx) || 0));
+  const pct = ch.paragraphs.length ? Math.round(((safeIdx + 1) / ch.paragraphs.length) * 100) : 0;
+  const raw = ch.paragraphs[safeIdx] || "";
+  state.anchors.zarathoustra = {
+    chapterId: ch.id,
+    chapterLabel: ch.label,
+    chapterTitle: ch.title,
+    partId: ch.part_id,
+    paraIndex: safeIdx,
+    totalParas: ch.paragraphs.length,
+    pct,
+    excerpt: raw.length > 130 ? `${raw.slice(0, 127).trim()}…` : raw,
+    ts: Date.now(),
+  };
+  saveStore();
+  renderZaraChapterList();
+  renderZaraChapter(false);
+
+  const btn = $("#btn-zara-anchor");
+  if (btn) {
+    if (btn._t) clearTimeout(btn._t);
+    btn.classList.add("marked");
+    btn.textContent = "🔖 Marqué !";
+    btn._t = setTimeout(() => {
+      btn.classList.remove("marked");
+      btn.textContent = "🔖 Marquer";
+    }, 1500);
+  }
+  const el = $(`#zara-chapter-body .zara-para[data-zpara="${safeIdx}"]`);
+  if (el) {
+    el.classList.remove("anchor-pulse");
+    void el.offsetWidth;
+    el.classList.add("anchor-pulse");
+  }
+}
+
+async function jumpToZaraAnchor() {
+  const a = state.anchors?.zarathoustra;
+  if (!a) return;
+  switchView("zarathoustra");
+  await ensureZaraLoadedAndRender();
+  openZaraChapter(a.chapterId, true);
+  setTimeout(() => {
+    const el = $(`#zara-chapter-body .zara-para[data-zpara="${a.paraIndex}"]`);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+      el.classList.remove("anchor-pulse");
+      void el.offsetWidth;
+      el.classList.add("anchor-pulse");
+    }
+  }, 120);
+}
+
+function openZaraChapter(chapterId, switchMobile = false) {
+  const ch = state.zaraData?.chapters.find((c) => c.id === chapterId);
+  if (!ch) return;
+  state.zaraCurrentChapterId = ch.id;
+  state.zaraExpandedPartId = ch.part_id;
+  renderZaraChapterList();
+  renderZaraChapter(true);
+  if (switchMobile) setZaraMobilePanel("reader");
+}
+
+function stepZaraChapter(delta) {
+  const list = state.zaraData?.chapters || [];
+  const idx = list.findIndex((c) => c.id === state.zaraCurrentChapterId);
+  if (idx < 0) return;
+  const next = list[idx + delta];
+  if (next) openZaraChapter(next.id, false);
+}
+
+function updateZaraHeaderButtons() {
+  const list = state.zaraData?.chapters || [];
+  const idx = list.findIndex((c) => c.id === state.zaraCurrentChapterId);
+  const prevBtn = $("#btn-zara-prev");
+  const nextBtn = $("#btn-zara-next");
+  if (prevBtn) prevBtn.disabled = idx <= 0;
+  if (nextBtn) nextBtn.disabled = idx < 0 || idx >= list.length - 1;
+
+  const faved = isFav("zaraChapters", state.zaraCurrentChapterId);
+  const favBtn = $("#btn-zara-fav");
+  if (favBtn) {
+    favBtn.classList.toggle("saved", faved);
+    favBtn.textContent = faved ? "★ Favori" : "☆ Favori";
+  }
+
+  const jumpBtn = $("#btn-zara-jump-anchor");
+  const a = state.anchors?.zarathoustra;
+  if (jumpBtn) {
+    if (!a) {
+      jumpBtn.classList.add("hidden");
+    } else {
+      jumpBtn.classList.remove("hidden");
+      jumpBtn.textContent =
+        a.chapterId === state.zaraCurrentChapterId ? `↵ Reprendre (${a.pct}%)` : `↵ ${a.chapterLabel}`;
+    }
+  }
+}
+
+function renderZaraChapterList() {
+  const listEl = $("#zara-chapter-list");
+  const metaEl = $("#zara-browser-meta");
+  if (!listEl || !state.zaraData) return;
+
+  const q = state.zaraQuery;
+  const chapters = state.zaraData.chapters;
+  const anchor = state.anchors?.zarathoustra;
+
+  if (q) {
+    const hits = chapters.filter((c) => {
+      if (`${c.label} ${c.title}`.toLowerCase().includes(q)) return true;
+      return c.paragraphs.some((p) => p.toLowerCase().includes(q));
+    });
+    if (metaEl) metaEl.textContent = `${hits.length} chapitre${hits.length > 1 ? "s" : ""} correspondant(s)`;
+    if (!hits.length) {
+      listEl.innerHTML = `<p class="muted" style="padding:14px;">Aucun passage trouvé pour « ${esc(q)} ».</p>`;
+      return;
+    }
+    listEl.innerHTML = hits
+      .map((c) => {
+        const isAct = c.id === state.zaraCurrentChapterId;
+        const snippet = c.paragraphs.find((p) => p.toLowerCase().includes(q)) || c.excerpt;
+        return `
+          <button class="ch-item ${isAct ? "active" : ""}" data-open-zch="${c.id}">
+            <div class="ch-item-top">
+              <span class="ch-item-num">${esc(c.label)}</span>
+              <span class="ch-item-meta">~${c.read_min} min</span>
+            </div>
+            <div class="ch-item-title">${esc(c.title)}</div>
+            <div class="ch-item-meta" style="white-space:normal; line-height:1.35;">${esc(snippet.slice(0, 95))}…</div>
+          </button>
+        `;
+      })
+      .join("");
+    listEl.querySelectorAll("[data-open-zch]").forEach((btn) => {
+      btn.addEventListener("click", () => openZaraChapter(btn.dataset.openZch, true));
+    });
+    return;
+  }
+
+  if (metaEl) metaEl.textContent = `${chapters.length} chapitres · ${fmtNum(state.zaraData.book.word_count)} mots`;
+
+  listEl.innerHTML = state.zaraData.parts
+    .map((part) => {
+      const pChaps = chapters.filter((c) => c.part_id === part.id);
+      const isExp = state.zaraExpandedPartId === part.id;
+      const hasPartAnchor = anchor && anchor.partId === part.id;
+      return `
+        <div class="book-acc-item ${isExp ? "expanded" : ""}">
+          <button class="book-acc-header" data-toggle-zpart="${part.id}">
+            <span class="book-acc-dot" style="background:${part.color}"></span>
+            <div class="book-acc-info">
+              <div class="book-acc-title">
+                <span>${esc(part.title)}</span>
+                ${hasPartAnchor ? `<span class="book-anchor-badge">🔖 ${esc(anchor.chapterLabel)}</span>` : ""}
+              </div>
+              <div class="book-acc-sub">${pChaps.length} chapitres</div>
+            </div>
+            <span class="book-acc-chevron">${isExp ? "▾" : "▸"}</span>
+          </button>
+          ${
+            isExp
+              ? `<div class="zara-ch-list">
+                  ${pChaps
+                    .map((c) => {
+                      const isAct = c.id === state.zaraCurrentChapterId;
+                      const isAnch = anchor && anchor.chapterId === c.id;
+                      const faved = isFav("zaraChapters", c.id);
+                      return `
+                        <button class="ch-item ${isAct ? "active" : ""}" data-open-zch="${c.id}">
+                          <div class="ch-item-top">
+                            <span class="ch-item-num">${esc(c.label)}${isAnch ? " 🔖" : ""}${faved ? " ★" : ""}</span>
+                            <span class="ch-item-meta">${fmtNum(c.word_count)} mots · ~${c.read_min} min</span>
+                          </div>
+                          <div class="ch-item-title">${esc(c.title)}</div>
+                        </button>
+                      `;
+                    })
+                    .join("")}
+                </div>`
+              : ""
+          }
+        </div>
+      `;
+    })
+    .join("");
+
+  listEl.querySelectorAll("[data-toggle-zpart]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const pid = btn.dataset.toggleZpart;
+      state.zaraExpandedPartId = state.zaraExpandedPartId === pid ? null : pid;
+      renderZaraChapterList();
+    });
+  });
+  listEl.querySelectorAll("[data-open-zch]").forEach((btn) => {
+    btn.addEventListener("click", () => openZaraChapter(btn.dataset.openZch, true));
+  });
+}
+
+function renderZaraChapter(scrollTop = false) {
+  const topEl = $("#zara-reader-topbar");
+  const bodyEl = $("#zara-chapter-body");
+  if (!topEl || !bodyEl || !state.zaraData) return;
+
+  const ch = state.zaraData.chapters.find((c) => c.id === state.zaraCurrentChapterId) || state.zaraData.chapters[1];
+  const part = state.zaraData.parts.find((p) => p.id === ch.part_id);
+  const idx = state.zaraData.chapters.findIndex((c) => c.id === ch.id);
+  const prevCh = idx > 0 ? state.zaraData.chapters[idx - 1] : null;
+  const nextCh = idx < state.zaraData.chapters.length - 1 ? state.zaraData.chapters[idx + 1] : null;
+  const anchor = state.anchors?.zarathoustra;
+  const isAnchorCh = anchor && anchor.chapterId === ch.id;
+
+  updateZaraHeaderButtons();
+
+  topEl.innerHTML = `
+    <div>
+      <div class="reader-kicker" style="color:${part?.color || "var(--accent)"}">AINSI PARLAIT ZARATHOUSTRA · ${esc(part?.title || "")} · ${esc(ch.label)}</div>
+      <h2>${esc(ch.title)}</h2>
+      <div class="reader-submeta">${fmtNum(ch.word_count)} mots · ~${ch.read_min} min de lecture · Traduction Henri Albert</div>
+    </div>
+    <div class="reader-topbar-actions">
+      <button class="btn-accent" id="btn-zara-gemini-top">✨ Comprendre ce discours</button>
+    </div>
+  `;
+
+  const parasHtml = ch.paragraphs
+    .map((p, i) => {
+      const isSecNum = /^\d+\.$/.test(p.trim());
+      const isMarked = isAnchorCh && anchor.paraIndex === i;
+      return `
+        <div class="zara-para ${isSecNum ? "sec-num" : ""} ${isMarked ? "has-anchor" : ""}" data-zpara="${i}">
+          <button class="para-mark-btn" data-pin-zpara="${i}" title="Poser mon marque-page rouge ici">🔖</button>
+          ${isMarked ? `<div class="anchor-ribbon-tag">🔖 Reprendre ici (${anchor.pct}%)</div>` : ""}
+          <div>${esc(p)}</div>
+        </div>
+      `;
+    })
+    .join("");
+
+  bodyEl.innerHTML = `
+    <div class="reader-inner">
+      ${part?.epigraph && (ch.id === "prologue" || ch.num === 1 || ch.num === 23 || ch.num === 45 || ch.num === 61) ? `<blockquote class="zara-epigraph">${esc(part.epigraph)}</blockquote>` : ""}
+      ${parasHtml}
+      <div class="reader-chapter-footer">
+        <button class="btn-ghost" id="btn-zfoot-prev" ${prevCh ? "" : "disabled"}>← ${prevCh ? esc(prevCh.title) : "Début"}</button>
+        <button class="btn-accent" id="btn-zfoot-gemini">✨ Discuter « ${esc(ch.title)} » avec Gemini →</button>
+        <button class="btn-ghost" id="btn-zfoot-next" ${nextCh ? "" : "disabled"}>${nextCh ? esc(nextCh.title) : "Fin"} →</button>
+        <div id="zara-gemini-status" class="reader-gemini-status"></div>
+      </div>
+    </div>
+  `;
+
+  const askZara = () => {
+    const prompt = `Je viens de lire le chapitre « ${ch.title} » (${part?.title || ""}) d'Ainsi parlait Zarathoustra de Friedrich Nietzsche. Peux-tu m'éclairer sur ses images clés, son sens philosophique profond et ce que Nietzsche cherche à provoquer chez le lecteur ?`;
+    triggerGeminiAsk(prompt, $("#zara-gemini-status"), true);
+  };
+
+  $("#btn-zara-gemini-top")?.addEventListener("click", askZara);
+  $("#btn-zfoot-gemini")?.addEventListener("click", askZara);
+  $("#btn-zfoot-prev")?.addEventListener("click", () => stepZaraChapter(-1));
+  $("#btn-zfoot-next")?.addEventListener("click", () => stepZaraChapter(1));
+
+  bodyEl.querySelectorAll("[data-pin-zpara]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setZaraAnchor(ch.id, Number(btn.dataset.pinZpara));
+    });
+  });
+
+  if (scrollTop) bodyEl.scrollTop = 0;
 }
 
 function renderBibleSectionPills() {
@@ -4038,13 +5509,53 @@ function renderFavoritesView() {
     .map((id) => state.sacredAtlasData?.sites.find((s) => s.id === id) || state.atlas.europe_sites.find((s) => s.id === id))
     .filter(Boolean);
   const figFavs = (state.favs.figures || []).map((id) => getFigure(id)).filter(Boolean);
+  const prayerFavs = (state.favs.prayers || [])
+    .map((id) => state.prayersData?.prayers.find((p) => p.id === id))
+    .filter(Boolean);
+  const bibleFavs = (state.favs.bibleChapters || [])
+    .map((key) => {
+      const [bid, cnum] = String(key).split(":");
+      const meta = getBibleBookMeta(bid);
+      if (!meta) return null;
+      const ch = (meta.chapters || []).find((c) => String(c.num) === String(cnum));
+      return { key, bid, cnum, bookName: meta.name, title: ch?.title || "" };
+    })
+    .filter(Boolean);
+  const zaraFavs = (state.favs.zaraChapters || [])
+    .map((id) => state.zaraData?.chapters.find((c) => c.id === id))
+    .filter(Boolean);
+  const hasAnchors = !!(state.anchors?.bible || state.anchors?.zarathoustra);
 
-  if (!philoFavs.length && !saintFavs.length && !parisFavs.length && !siteFavs.length && !figFavs.length) {
-    el.innerHTML = `<p class="muted">Aucun favori enregistré pour l'instant. Cliquez sur <strong>☆ Favori</strong> sur un philosophe, un saint, une église de Paris ou un lieu d'Europe pour le retrouver ici.</p>`;
+  if (
+    !hasAnchors &&
+    !bibleFavs.length &&
+    !prayerFavs.length &&
+    !zaraFavs.length &&
+    !philoFavs.length &&
+    !saintFavs.length &&
+    !parisFavs.length &&
+    !siteFavs.length &&
+    !figFavs.length
+  ) {
+    el.innerHTML = `<p class="muted">Aucun favori enregistré pour l'instant. Cliquez sur <strong>☆ Favori</strong> ou <strong>🔖 Marquer</strong> dans la Bible, Zarathoustra, les Prières, un philosophe, un saint ou un lieu pour le retrouver ici.</p>`;
     return;
   }
 
+  const anchorsCards = [];
+  if (state.anchors?.bible) {
+    const a = state.anchors.bible;
+    anchorsCards.push(`<div class="sym-card" style="cursor:pointer; border-left:3px solid #ef4444" data-fav-anchor="bible"><div class="sym-num" style="color:#f87171">🔖 MARQUE-PAGE BIBLE</div><h3>${esc(a.bookName)} · Ch. ${esc(a.chapterNum)}</h3><p>Reprendre directement au verset ${esc(a.verse || "1")}</p></div>`);
+  }
+  if (state.anchors?.zarathoustra) {
+    const a = state.anchors.zarathoustra;
+    anchorsCards.push(`<div class="sym-card" style="cursor:pointer; border-left:3px solid #ef4444" data-fav-anchor="zarathoustra"><div class="sym-num" style="color:#f87171">🔖 MARQUE-PAGE ZARATHOUSTRA · ${a.pct || 0}%</div><h3>${esc(a.chapterLabel)} — ${esc(a.chapterTitle)}</h3><p>${esc(a.excerpt || "")}</p></div>`);
+  }
+
   el.innerHTML = `
+    ${anchorsCards.length ? `<h3 class="fav-section-title">🔖 Reprendre ma lecture (${anchorsCards.length})</h3><div class="cards-grid">${anchorsCards.join("")}</div>` : ""}
+    ${bibleFavs.length ? `<h3 class="fav-section-title">📖 Chapitres de la Bible (${bibleFavs.length})</h3><div class="cards-grid">${bibleFavs.map((b) => `<div class="sym-card" style="cursor:pointer" data-fav-bch="${esc(b.bid)}" data-fav-bnum="${esc(b.cnum)}"><div class="sym-num">LA BIBLE · CH. ${esc(b.cnum)}</div><h3>${esc(b.bookName)} ${esc(b.cnum)}</h3><p>${esc(b.title || "Ouvrir le chapitre (NFC & Jérusalem)")}</p></div>`).join("")}</div>` : ""}
+    ${prayerFavs.length ? `<h3 class="fav-section-title">🙏 Prières (${prayerFavs.length})</h3><div class="cards-grid">${prayerFavs.map((p) => `<div class="sym-card" style="cursor:pointer" data-fav-prayer="${esc(p.id)}"><div class="sym-num">${p.icon} ${esc(p.addressed_to)}</div><h3>${esc(p.title)}</h3><p>${esc(p.origin)}</p></div>`).join("")}</div>` : ""}
+    ${zaraFavs.length ? `<h3 class="fav-section-title">🦅 Ainsi parlait Zarathoustra (${zaraFavs.length})</h3><div class="cards-grid">${zaraFavs.map((c) => `<div class="sym-card" style="cursor:pointer" data-fav-zara="${esc(c.id)}"><div class="sym-num">${esc(c.label)} · ~${c.read_min} min</div><h3>${esc(c.title)}</h3><p>${esc(c.excerpt)}</p></div>`).join("")}</div>` : ""}
     ${philoFavs.length ? `<h3 class="fav-section-title">🏛 Philosophes (${philoFavs.length})</h3><div class="cards-grid">${philoFavs.map((p) => `<div class="sym-card" style="cursor:pointer" data-fav-philo="${p.id}"><div class="sym-num">${esc(p.era_label)} · ${esc(p.years)}</div><h3>${esc(p.name)}</h3><p>${esc(p.tagline)}</p></div>`).join("")}</div>` : ""}
     ${saintFavs.length ? `<h3 class="fav-section-title">✨ Saints &amp; Mystiques (${saintFavs.length})</h3><div class="cards-grid">${saintFavs.map((s) => `<div class="sym-card" style="cursor:pointer" data-fav-saint="${s.id}"><div class="sym-num">${esc(s.era_label)} · ${esc(s.years)}</div><h3>${esc(s.name)}</h3><p>${esc(s.tagline)}</p></div>`).join("")}</div>` : ""}
     ${parisFavs.length ? `<h3 class="fav-section-title">⛪ Paris Sacré (${parisFavs.length})</h3><div class="cards-grid">${parisFavs.map((p) => `<div class="sym-card" style="cursor:pointer" data-fav-paris="${p.id}"><div class="sym-num">Paris ${p.arrondissement === 1 ? "1er" : p.arrondissement + "e"} · ★ ${p.rating.toFixed(1)}</div><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p></div>`).join("")}</div>` : ""}
@@ -4052,6 +5563,25 @@ function renderFavoritesView() {
     ${figFavs.length ? `<h3 class="fav-section-title">🌿 Figures &amp; Chronologie (${figFavs.length})</h3><div class="cards-grid">${figFavs.map((f) => `<div class="sym-card" style="cursor:pointer" data-fav-fig="${f.id}"><div class="sym-num">${esc(f.years)}</div><h3>${esc(f.name)}</h3><p>${esc(f.role)}</p></div>`).join("")}</div>` : ""}
   `;
 
+  el.querySelectorAll("[data-fav-anchor]").forEach((c) => c.addEventListener("click", () => {
+    if (c.dataset.favAnchor === "bible") jumpToBibleAnchor();
+    else jumpToZaraAnchor();
+  }));
+  el.querySelectorAll("[data-fav-bch]").forEach((c) => c.addEventListener("click", () => {
+    const num = /^\d+$/.test(c.dataset.favBnum) ? Number(c.dataset.favBnum) : c.dataset.favBnum;
+    switchView("apocrypha");
+    switchBibleSubtab("reader");
+    openBibleChapter(c.dataset.favBch, num, true);
+  }));
+  el.querySelectorAll("[data-fav-prayer]").forEach((c) => c.addEventListener("click", () => {
+    const p = state.prayersData?.prayers.find((x) => x.id === c.dataset.favPrayer);
+    if (p) openPrayerModal(p);
+  }));
+  el.querySelectorAll("[data-fav-zara]").forEach((c) => c.addEventListener("click", async () => {
+    switchView("zarathoustra");
+    await ensureZaraLoadedAndRender();
+    openZaraChapter(c.dataset.favZara, true);
+  }));
   el.querySelectorAll("[data-fav-philo]").forEach((c) => c.addEventListener("click", () => openPhilosopherModal(c.dataset.favPhilo)));
   el.querySelectorAll("[data-fav-saint]").forEach((c) => c.addEventListener("click", () => openSaintModal(c.dataset.favSaint)));
   el.querySelectorAll("[data-fav-paris]").forEach((c) => c.addEventListener("click", () => {
@@ -4120,6 +5650,36 @@ function runGlobalSearch(raw) {
   }
 
   const hits = [];
+  // Bible Books & Chapters (NFC & Jérusalem)
+  (state.bibleIndex?.books || []).forEach((b) => {
+    if (`${b.name} ${b.short_name} ${b.summary} bible`.toLowerCase().includes(q)) {
+      hits.push({ kind: "bible_book", badge: `📖 Bible (${b.chapter_count} ch.)`, title: b.name, sub: b.summary || `${b.chapter_count} chapitres (NFC & Jérusalem)`, obj: { bookId: b.id, chapterNum: b.chapters?.[0]?.num ?? 1 } });
+    }
+    let chMatchCount = 0;
+    (b.chapters || []).forEach((ch) => {
+      if (chMatchCount >= 3) return;
+      const hay = `${b.name} ${ch.num} ${ch.title} ${(ch.all_headings || []).join(" ")}`.toLowerCase();
+      if (hay.includes(q)) {
+        const matchTitle = (ch.all_headings || []).find((h) => h.toLowerCase().includes(q)) || ch.title;
+        if (matchTitle) {
+          chMatchCount++;
+          hits.push({ kind: "bible_book", badge: `📖 ${b.short_name} ${ch.num}`, title: `${b.name} — Ch. ${ch.num}`, sub: matchTitle, obj: { bookId: b.id, chapterNum: ch.num } });
+        }
+      }
+    });
+  });
+  // Prayers
+  (state.prayersData?.prayers || []).forEach((p) => {
+    if (`${p.title} ${p.latin_title || ""} ${p.addressed_to} ${p.origin} ${p.text} priere prière`.toLowerCase().includes(q)) {
+      hits.push({ kind: "prayer", badge: `🙏 ${p.addressed_to}`, title: p.title, sub: p.origin, obj: p });
+    }
+  });
+  // Zarathoustra chapters
+  (state.zaraData?.chapters || []).forEach((c) => {
+    if (`${c.label} ${c.title} ${c.excerpt} zarathoustra nietzsche`.toLowerCase().includes(q)) {
+      hits.push({ kind: "zara_ch", badge: `🦅 Zarathoustra · ${c.label}`, title: c.title, sub: `~${c.read_min} min · ${c.excerpt}`, obj: c });
+    }
+  });
   (state.philosophersData?.philosophers || []).forEach((p) => {
     const ideas = (p.key_ideas || []).map((k) => `${k.title} ${k.desc}`).join(" ");
     if (`${p.name} ${p.era_label} ${p.years} ${p.school} ${p.place} ${p.tagline} ${p.quote} ${ideas}`.toLowerCase().includes(q)) {
@@ -4244,7 +5804,17 @@ function runGlobalSearch(raw) {
     el.addEventListener("click", () => {
       const h = hits[Number(el.dataset.hitIdx)];
       $("#search-modal").classList.add("hidden");
-      if (h.kind === "philosopher") {
+      if (h.kind === "bible_book") {
+        switchView("apocrypha");
+        switchBibleSubtab("reader");
+        openBibleChapter(h.obj.bookId, h.obj.chapterNum, true);
+      } else if (h.kind === "prayer") {
+        switchView("prayers");
+        openPrayerModal(h.obj);
+      } else if (h.kind === "zara_ch") {
+        switchView("zarathoustra");
+        ensureZaraLoadedAndRender().then(() => openZaraChapter(h.obj.id, true));
+      } else if (h.kind === "philosopher") {
         switchView("philosophy");
         switchPhiloTab("tiles");
         openPhilosopherModal(h.obj.id);
@@ -4273,20 +5843,12 @@ function runGlobalSearch(raw) {
         renderSymbolsContent();
         openTarotCardModal(h.obj);
       } else if (h.kind === "bible_story") {
-        state.apoTab = "bible";
         switchView("apocrypha");
-        $$("#apocrypha-tabs .pill").forEach((p) => p.classList.toggle("active", p.dataset.apotab === "bible"));
-        $("#bible-toolbar")?.classList.remove("hidden");
-        $("#bible-section-pills")?.classList.remove("hidden");
-        renderApocryphaView();
+        switchBibleSubtab("bible");
         openBibleStoryModal(h.obj);
       } else if (h.kind === "apo_expanded") {
-        state.apoTab = "cards";
         switchView("apocrypha");
-        $$("#apocrypha-tabs .pill").forEach((p) => p.classList.toggle("active", p.dataset.apotab === "cards"));
-        $("#bible-toolbar")?.classList.remove("hidden");
-        $("#bible-section-pills")?.classList.add("hidden");
-        renderApocryphaView();
+        switchBibleSubtab("cards");
         openApocryphaModal(h.obj);
       } else if (h.kind === "sacred_site") {
         jumpToAtlasSite(h.obj.id);
@@ -4352,7 +5914,7 @@ async function init() {
   loadStore();
   applyTheme(state.theme);
 
-  const [atlas, paris, symbols, discovery, philosophersData, saintsOrdersData, blavatskySpiritismData, tarotData, bibleData, sacredAtlasData] = await Promise.all([
+  const [atlas, paris, symbols, discovery, philosophersData, saintsOrdersData, blavatskySpiritismData, tarotData, bibleData, bibleIndex, prayersData, sacredAtlasData] = await Promise.all([
     fetchJson("./data/atlas_europe.json"),
     fetchJson("./data/paris_sacred_places.json"),
     fetchJson("./data/symbols_orders.json"),
@@ -4362,6 +5924,8 @@ async function init() {
     fetchJson("./data/blavatsky_spiritism.json"),
     fetchJson("./data/tarot_marseille.json"),
     fetchJson("./data/bible_apocrypha.json"),
+    fetchJson("./data/bible_index.json"),
+    fetchJson("./data/prayers.json"),
     fetchJson("./data/sacred_atlas.json"),
   ]);
 
@@ -4374,6 +5938,8 @@ async function init() {
   state.blavatskySpiritismData = blavatskySpiritismData;
   state.tarotData = tarotData;
   state.bibleData = bibleData;
+  state.bibleIndex = bibleIndex;
+  state.prayersData = prayersData;
   state.sacredAtlasData = sacredAtlasData;
 
   $("#badge-europe").textContent = sacredAtlasData.sites.length;
@@ -4381,9 +5947,11 @@ async function init() {
   $("#badge-figures").textContent = philosophersData.philosophers.length;
   if ($("#badge-saints")) $("#badge-saints").textContent = saintsOrdersData.saints.length;
   if ($("#badge-families")) $("#badge-families").textContent = saintsOrdersData.orders_branches.length;
-  if ($("#badge-bible")) $("#badge-bible").textContent = bibleData.bible_stories.length + bibleData.apocrypha_expanded.length;
+  if ($("#badge-bible")) $("#badge-bible").textContent = `${bibleIndex.books.length} livres`;
+  if ($("#badge-prayers")) $("#badge-prayers").textContent = prayersData.prayers.length;
   $("#stat-paris-gems").textContent = paris.meta.hidden_gems_count;
   updateFavBadge();
+  renderSidebarAnchors();
 
   setupNavigation();
   setupDeepDiveModal();
@@ -4396,11 +5964,19 @@ async function init() {
   setupFamiliesView();
   setupOrdersView();
   setupApocryphaView();
+  setupPrayersView();
   setupRitesView();
   setupSymbolsView();
   setupPhilosophyView();
   setupQuizView();
   setupGlobalSearch();
+
+  // Background-prefetch Zarathoustra so ⌘K search and opening Zarathoustra are instant
+  ensureZaraData()
+    .then((z) => {
+      if ($("#badge-zara") && z?.chapters?.length) $("#badge-zara").textContent = `${z.chapters.length} ch.`;
+    })
+    .catch(() => {});
 }
 
 init().catch((err) => {

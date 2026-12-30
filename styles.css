@@ -3095,3 +3095,1231 @@ html, body {
     font-size: 12.5px;
   }
 }
+
+
+/* ============================================================================
+   BIBLE STUDIO, ZARATHOUSTRA STUDIO (TALES OF WISDOM STYLE) & PRIÈRES
+   ============================================================================ */
+
+:root {
+  --bible-size: 18px;
+  --zara-size: 18.5px;
+  --prayer-size: 17.5px;
+}
+
+/* Sidebar collapse / Focus mode support */
+body.hide-sidebar .app-shell {
+  grid-template-columns: 1fr;
+}
+body.hide-sidebar .sidebar {
+  display: none;
+}
+
+/* Sidebar red reading anchors */
+.sidebar-anchors {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.anchor-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 9px;
+  background: rgba(220, 38, 38, 0.09);
+  border: 1px solid rgba(239, 68, 68, 0.34);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.anchor-pill:hover {
+  background: rgba(220, 38, 38, 0.17);
+  border-color: rgba(239, 68, 68, 0.6);
+}
+.anchor-pill-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ef4444;
+  box-shadow: 0 0 8px rgba(239, 68, 68, 0.65);
+  flex-shrink: 0;
+}
+.anchor-pill-info {
+  flex: 1;
+  min-width: 0;
+}
+.anchor-pill-book {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.anchor-pill-sub {
+  font-size: 10.5px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.anchor-pill-remove {
+  background: transparent;
+  border: none;
+  color: var(--text-dim);
+  cursor: pointer;
+  font-size: 11px;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+.anchor-pill-remove:hover {
+  color: #ef4444;
+  background: rgba(239, 68, 68, 0.15);
+}
+
+/* Compact header for Bible view */
+.view-header.compact-header {
+  padding: 13px 22px 11px;
+}
+.view-header.compact-header h2 {
+  font-size: 23px;
+}
+
+/* Studio wrapper (Bible & Zarathoustra) */
+.reader-studio-wrap {
+  display: none;
+  flex: 1;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+}
+.reader-studio-wrap.active {
+  display: flex;
+}
+
+.mobile-subtabs {
+  display: none;
+}
+
+.book-studio {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+.book-studio.hide-browser {
+  grid-template-columns: 1fr;
+}
+.book-studio.hide-browser .studio-browser {
+  display: none;
+}
+
+/* Left Browser Column */
+.studio-browser {
+  background: var(--bg-elev);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+.studio-browser-top {
+  padding: 12px 12px 8px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.zara-book-badge {
+  padding: 4px 2px 6px;
+  border-bottom: 1px dashed var(--border);
+}
+.zara-book-badge h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1.15;
+  color: var(--text);
+  margin-top: 2px;
+}
+.zara-book-badge p {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+.studio-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.studio-search-icon {
+  position: absolute;
+  left: 10px;
+  color: var(--text-dim);
+  pointer-events: none;
+  font-size: 13px;
+}
+.studio-search-input {
+  width: 100%;
+  padding-left: 28px !important;
+  padding-right: 28px !important;
+  font-size: 12.5px !important;
+}
+.studio-search-wrap .icon-btn {
+  position: absolute;
+  right: 4px;
+  width: 24px;
+  height: 24px;
+  font-size: 11px;
+}
+.studio-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.studio-filter-pills .pill {
+  padding: 4px 9px;
+  font-size: 11.5px;
+}
+.studio-browser-meta {
+  padding: 6px 14px;
+  font-size: 11px;
+  color: var(--text-dim);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.studio-chapter-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 8px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Bible Group & Book Accordions */
+.bible-group-block {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 6px;
+}
+.bible-group-hdr {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 8px 4px;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+}
+.bible-group-info-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  border-radius: 99px;
+  padding: 1px 7px;
+  font-size: 10px;
+  cursor: pointer;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.bible-group-info-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.book-acc-item {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--bg-panel);
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+.book-acc-item.expanded {
+  border-color: rgba(217, 155, 67, 0.42);
+}
+.book-acc-header {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 10px;
+  background: transparent;
+  border: none;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.12s;
+}
+.book-acc-header:hover {
+  background: var(--bg-hover);
+}
+.book-acc-item.expanded > .book-acc-header {
+  background: var(--accent-soft);
+}
+.book-acc-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+.book-acc-info {
+  flex: 1;
+  min-width: 0;
+}
+.book-acc-title {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.book-acc-sub {
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 2px;
+}
+.book-acc-chevron {
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.book-deut-tag {
+  font-size: 9.5px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(167, 139, 250, 0.15);
+  color: #a78bfa;
+  font-weight: 600;
+}
+.book-anchor-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 1px 6px;
+  border-radius: 99px;
+  background: rgba(220, 38, 38, 0.16);
+  border: 1px solid rgba(239, 68, 68, 0.45);
+  color: #f87171;
+  font-size: 10px;
+  font-weight: 600;
+}
+[data-theme="light"] .book-anchor-badge {
+  color: #b91c1c;
+}
+
+/* Bible Chapter Grid inside expanded book */
+.bible-ch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+  gap: 4px;
+  padding: 8px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-elev);
+}
+.bible-ch-btn {
+  position: relative;
+  height: 32px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-panel);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: all 0.12s;
+}
+.bible-ch-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.bible-ch-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #111;
+  font-weight: 700;
+}
+.bible-ch-btn.has-anchor::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ef4444;
+}
+.bible-ch-intro-btn {
+  grid-column: 1 / -1;
+  height: 30px;
+  margin-bottom: 2px;
+  font-size: 11.5px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: rgba(217, 155, 67, 0.35);
+}
+
+/* Bible Search Results in Browser */
+.bible-search-hit {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-panel);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.12s;
+}
+.bible-search-hit:hover {
+  border-color: var(--accent);
+  background: var(--bg-hover);
+}
+.bible-search-hit-ref {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.bible-search-hit-title {
+  font-size: 12.5px;
+  font-weight: 500;
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+/* Zarathoustra Chapter List Items */
+.zara-ch-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 6px 8px 10px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-elev);
+}
+.ch-item {
+  width: 100%;
+  padding: 7px 9px;
+  border-radius: 7px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-left: 2.5px solid transparent;
+  text-align: left;
+  cursor: pointer;
+  color: var(--text);
+  transition: all 0.12s;
+}
+.ch-item:hover {
+  background: var(--bg-hover);
+}
+.ch-item.active {
+  background: var(--accent-soft);
+  border-color: rgba(217, 155, 67, 0.32);
+  border-left-color: var(--accent);
+}
+.ch-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.ch-item-num {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.ch-item-title {
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.32;
+  margin-top: 1px;
+}
+.ch-item-meta {
+  font-size: 10.5px;
+  color: var(--text-dim);
+  margin-top: 2px;
+}
+
+/* Right Studio Reader Column */
+.studio-reader {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--bg);
+}
+.reader-sticky-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 8px 18px;
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+  z-index: 20;
+}
+.reader-pane-toggles,
+.reader-nav-btns {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.pane-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 9px;
+  border-radius: 7px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+.pane-toggle-btn:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.pane-toggle-btn.is-hidden-pane {
+  background: var(--accent-soft);
+  border-color: rgba(217, 155, 67, 0.45);
+  color: var(--accent);
+}
+.pane-toggle-btn.focus-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #111;
+  font-weight: 600;
+}
+
+/* Bible Translation Switcher */
+.bible-trans-switch {
+  display: inline-flex;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+  margin-left: 4px;
+}
+.trans-btn {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+.trans-btn:hover {
+  color: var(--text);
+}
+.trans-btn.active {
+  background: var(--accent);
+  color: #111;
+}
+.trans-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Font Controls & Anchor Buttons */
+.font-controls {
+  display: inline-flex;
+  gap: 3px;
+  align-items: center;
+}
+.font-controls button {
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.font-controls button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn-anchor,
+.btn-anchor-jump {
+  padding: 5px 9px;
+  border-radius: 7px;
+  background: rgba(220, 38, 38, 0.11);
+  border: 1px solid rgba(239, 68, 68, 0.38);
+  color: #f87171;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+[data-theme="light"] .btn-anchor,
+[data-theme="light"] .btn-anchor-jump {
+  color: #b91c1c;
+  background: rgba(220, 38, 38, 0.08);
+}
+.btn-anchor:hover,
+.btn-anchor-jump:hover {
+  background: rgba(220, 38, 38, 0.22);
+  border-color: #ef4444;
+}
+.btn-anchor.marked {
+  background: #dc2626;
+  border-color: #ef4444;
+  color: #fff;
+}
+.btn-ghost.compact {
+  padding: 5px 9px;
+  font-size: 11.5px;
+}
+
+/* Reader Topbar & Body */
+.reader-topbar {
+  padding: 16px 34px 13px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elev);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+.reader-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.reader-topbar h2 {
+  font-family: var(--font-display);
+  font-size: 29px;
+  font-weight: 700;
+  line-height: 1.12;
+  margin-top: 2px;
+}
+.reader-submeta {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+.reader-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.reader-article {
+  flex: 1;
+  overflow-y: auto;
+  padding: 26px 42px 84px;
+  min-height: 0;
+}
+.reader-inner {
+  max-width: 76ch;
+  margin: 0 auto;
+}
+.reader-inner.wide {
+  max-width: 1080px;
+}
+.empty-reader {
+  max-width: 560px;
+  margin: 40px auto;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+/* Bible Book Intro Card (Collapsible / Dedicated) */
+.bible-intro-card {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-left: 3.5px solid var(--accent);
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 24px;
+}
+.bible-intro-card h3 {
+  font-family: var(--font-display);
+  font-size: 23px;
+  color: var(--accent);
+  margin: 14px 0 6px;
+}
+.bible-intro-card h3:first-child {
+  margin-top: 0;
+}
+.bible-intro-card p {
+  font-family: var(--font-reading);
+  font-size: 16px;
+  line-height: 1.72;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+.bible-intro-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* Bible Pericope Heading & Verses */
+.bible-pericope {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 24px 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed var(--border);
+  line-height: 1.2;
+}
+.bible-pericope:first-child {
+  margin-top: 4px;
+}
+
+.bible-verse-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 10px;
+  align-items: baseline;
+  padding: 5px 10px 5px 8px;
+  margin-bottom: 4px;
+  border-radius: 8px;
+  border-left: 3px solid transparent;
+  font-family: var(--font-reading);
+  font-size: var(--bible-size);
+  line-height: 1.78;
+  transition: background 0.18s, border-color 0.18s;
+}
+.bible-verse-row:hover {
+  background: var(--bg-elev);
+}
+.bible-verse-row.has-anchor {
+  border-left: 4px solid #dc2626;
+  background: rgba(220, 38, 38, 0.10);
+}
+.bible-verse-num {
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-align: right;
+  user-select: none;
+  cursor: pointer;
+  padding-top: 3px;
+  opacity: 0.85;
+}
+.bible-verse-num:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+.bible-verse-sup {
+  font-style: italic;
+  color: var(--text-muted);
+  font-size: 0.9em;
+}
+
+/* Bible Side-by-Side Comparison Grid */
+.bible-parallel-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  margin-bottom: 14px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
+.bible-parallel-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  border-left: 3px solid transparent;
+  border-radius: 6px;
+  font-family: var(--font-reading);
+  font-size: calc(var(--bible-size) - 1px);
+  line-height: 1.72;
+}
+.bible-parallel-row:hover {
+  background: var(--bg-elev);
+}
+.bible-parallel-row.has-anchor {
+  border-left: 4px solid #dc2626;
+  background: rgba(220, 38, 38, 0.09);
+}
+.bible-parallel-cell {
+  min-width: 0;
+}
+.bible-parallel-v {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+/* Chapter Explanatory Notes (NFC) */
+.bible-notes-box {
+  margin-top: 32px;
+  padding: 20px 22px;
+  border-radius: 12px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gem);
+}
+.bible-notes-box h3 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--text);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.bible-notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.bible-note-item {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 10px;
+  font-size: 13.5px;
+  line-height: 1.58;
+  padding-bottom: 9px;
+  border-bottom: 1px dashed var(--border);
+}
+.bible-note-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.bible-note-ref {
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--gem);
+  padding-top: 1px;
+}
+
+/* Chapter Footer Navigation + Gemini Study */
+.reader-chapter-footer {
+  margin-top: 32px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.reader-gemini-status {
+  width: 100%;
+  font-size: 12px;
+  color: var(--gem);
+  margin-top: 4px;
+}
+
+/* Zarathoustra Literary Paragraphs & Red Reading Anchor */
+.zara-epigraph {
+  font-family: var(--font-reading);
+  font-style: italic;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  border-left: 3px solid var(--accent);
+  padding: 10px 16px;
+  background: var(--bg-elev);
+  border-radius: 0 10px 10px 0;
+  margin-bottom: 24px;
+}
+.zara-para {
+  position: relative;
+  font-family: var(--font-reading);
+  font-size: var(--zara-size);
+  line-height: 1.82;
+  color: var(--text);
+  margin-bottom: 1.15em;
+  padding: 4px 10px 4px 12px;
+  margin-left: -12px;
+  border-left: 3px solid transparent;
+  border-radius: 0 8px 8px 0;
+  transition: background 0.22s, border-color 0.22s;
+}
+.zara-para.sec-num {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-top: 1.4em;
+  margin-bottom: 0.4em;
+}
+.zara-para:hover .para-mark-btn {
+  opacity: 0.85;
+}
+.para-mark-btn {
+  position: absolute;
+  left: -24px;
+  top: 6px;
+  width: 20px;
+  height: 22px;
+  border: none;
+  background: transparent;
+  color: #ef4444;
+  font-size: 13px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s, transform 0.15s;
+  display: grid;
+  place-items: center;
+}
+.para-mark-btn:hover {
+  opacity: 1 !important;
+  transform: scale(1.2);
+}
+.zara-para.has-anchor {
+  border-left: 4px solid #dc2626;
+  background: rgba(220, 38, 38, 0.10);
+  padding: 10px 14px;
+}
+[data-theme="light"] .zara-para.has-anchor {
+  background: rgba(220, 38, 38, 0.08);
+}
+.anchor-ribbon-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  color: #f87171;
+  background: rgba(220, 38, 38, 0.16);
+  border: 1px solid rgba(239, 68, 68, 0.42);
+  padding: 2px 8px;
+  border-radius: 99px;
+  margin-bottom: 6px;
+}
+[data-theme="light"] .anchor-ribbon-tag {
+  color: #b91c1c;
+}
+@keyframes anchorPulse {
+  0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55); }
+  70% { box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+.anchor-pulse {
+  animation: anchorPulse 0.9s ease-out;
+}
+
+/* Bible Glossary Grid */
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 12px;
+}
+.glossary-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-top: 2.5px solid var(--accent);
+  border-radius: 11px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.glossary-term {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.15;
+}
+.glossary-def {
+  font-family: var(--font-reading);
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: var(--text);
+}
+
+/* Prayers View — Unified Serene Collection */
+.prayers-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.prayers-stage {
+  padding: 20px 26px 54px;
+}
+.prayers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+.prayer-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 14px;
+  padding: 20px 22px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.18s, box-shadow 0.18s;
+}
+.prayer-card:hover {
+  border-color: rgba(217, 155, 67, 0.45);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+}
+.prayer-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+.prayer-title-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+.prayer-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(217, 155, 67, 0.35);
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+.prayer-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--text);
+}
+.prayer-latin {
+  font-size: 11.5px;
+  font-style: italic;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+.prayer-to-badge {
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.prayer-body {
+  font-family: var(--font-reading);
+  font-size: var(--prayer-size);
+  line-height: 1.75;
+  color: var(--text);
+  white-space: pre-line;
+  padding: 12px 15px;
+  border-left: 2.5px solid rgba(217, 155, 67, 0.45);
+  background: var(--bg-elev);
+  border-radius: 0 10px 10px 0;
+}
+.prayer-origin {
+  font-size: 11.5px;
+  color: var(--text-dim);
+  line-height: 1.45;
+}
+.prayer-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+  flex-wrap: wrap;
+}
+.prayer-actions-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Mobile Responsive Studio & Prayers */
+@media (max-width: 900px) {
+  .mobile-subtabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    padding: 8px 12px;
+    background: var(--bg-elev);
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+  .mobile-subtabs .subtab {
+    padding: 8px 10px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: var(--bg-panel);
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .mobile-subtabs .subtab.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .book-studio {
+    display: block;
+    overflow: visible;
+  }
+  .book-studio[data-mobile-panel="browser"] .studio-reader {
+    display: none;
+  }
+  .book-studio[data-mobile-panel="reader"] .studio-browser {
+    display: none;
+  }
+  .studio-browser {
+    border-right: none;
+    height: auto;
+    overflow: visible;
+  }
+  .studio-chapter-list {
+    overflow: visible;
+    max-height: none;
+  }
+  .studio-reader {
+    height: auto;
+    overflow: visible;
+  }
+  .reader-sticky-bar {
+    padding: 8px 12px;
+  }
+  .reader-pane-toggles #btn-bible-toggle-sidebar,
+  .reader-pane-toggles #btn-bible-toggle-browser,
+  .reader-pane-toggles #btn-bible-toggle-focus,
+  .reader-pane-toggles #btn-zara-toggle-sidebar,
+  .reader-pane-toggles #btn-zara-toggle-browser,
+  .reader-pane-toggles #btn-zara-toggle-focus {
+    display: none;
+  }
+  .reader-topbar {
+    padding: 14px 14px 12px;
+  }
+  .reader-topbar h2 {
+    font-size: 24px;
+  }
+  .reader-article {
+    overflow: visible;
+    padding: 16px 14px 48px;
+  }
+  .bible-parallel-head,
+  .bible-parallel-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .bible-verse-row {
+    grid-template-columns: 26px 1fr;
+    gap: 8px;
+    padding: 4px 4px;
+  }
+  .para-mark-btn {
+    display: none;
+  }
+  .prayers-stage {
+    padding: 14px 14px 40px;
+  }
+  .prayers-grid,
+  .glossary-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .prayer-card {
+    padding: 16px 14px 14px;
+  }
+}
+
+/* Sidebar sub-menu under La Bible (Psaumes & Cantique de Salomon) */
+.nav-submenu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 2px 0 4px 22px;
+  margin-left: 14px;
+  border-left: 1px solid var(--border-strong);
+}
+.nav-subitem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 9px;
+  border-radius: 7px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  text-align: left;
+  font-size: 12.2px;
+  font-weight: 500;
+  transition: all 0.14s;
+}
+.nav-subitem:hover {
+  background: var(--bg-hover);
+  color: var(--text);
+}
+.nav-subitem.active {
+  background: var(--accent-soft);
+  border-color: rgba(217, 155, 67, 0.35);
+  color: var(--accent);
+}
+.nav-sub-icon {
+  font-size: 13px;
+  width: 16px;
+  text-align: center;
+}

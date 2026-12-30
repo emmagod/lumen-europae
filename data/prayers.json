@@ -1,0 +1,350 @@
+{
+  "meta": {
+    "title": "Recueil de Prières Traditionnelles",
+    "subtitle": "Prières à Dieu, à Jésus, à la Vierge Marie, aux Anges, aux Archanges et aux Saints — rassemblées en un seul espace de lecture simple et recueilli."
+  },
+  "prayers": [
+    {
+      "id": "notre-pere",
+      "title": "Notre Père",
+      "latin_title": "Pater Noster",
+      "addressed_to": "Dieu le Père",
+      "icon": "✝️",
+      "origin": "Évangile selon Matthieu 6, 9-13 · Enseignée par Jésus à ses disciples",
+      "text": "Notre Père, qui es aux cieux,\nque ton nom soit sanctifié,\nque ton règne vienne,\nque ta volonté soit faite sur la terre comme au ciel.\n\nDonne-nous aujourd'hui notre pain de ce jour.\nPardonne-nous nos offenses,\ncomme nous pardonnons aussi à ceux qui nous ont offensés.\nEt ne nous laisse pas entrer en tentation,\nmais délivre-nous du Mal.\n\nAmen."
+    },
+    {
+      "id": "je-vous-salue-marie",
+      "title": "Je vous salue Marie",
+      "latin_title": "Ave Maria",
+      "addressed_to": "Marie",
+      "icon": "🌹",
+      "origin": "Salutation de l'archange Gabriel et d'Élisabeth (Luc 1, 28 & 42), complétée au Moyen Âge",
+      "text": "Je vous salue, Marie, pleine de grâce ;\nle Seigneur est avec vous.\nVous êtes bénie entre toutes les femmes\net Jésus, le fruit de vos entrailles, est béni.\n\nSainte Marie, Mère de Dieu,\npriez pour nous, pauvres pécheurs,\nmaintenant et à l'heure de notre mort.\n\nAmen."
+    },
+    {
+      "id": "gloire-au-pere",
+      "title": "Gloire au Père",
+      "latin_title": "Gloria Patri",
+      "addressed_to": "Sainte Trinité",
+      "icon": "✨",
+      "origin": "Doxologie chrétienne ancienne (IVe siècle)",
+      "text": "Gloire au Père, et au Fils, et au Saint-Esprit,\ncomme il était au commencement,\nmaintenant et toujours,\ndans les siècles des siècles.\n\nAmen."
+    },
+    {
+      "id": "symbole-des-apotres",
+      "title": "Je crois en Dieu",
+      "latin_title": "Symbole des Apôtres (Credo)",
+      "addressed_to": "Sainte Trinité",
+      "icon": "🕊",
+      "origin": "Profession de foi baptismale de l'Église de Rome (IIe–IVe siècles)",
+      "text": "Je crois en Dieu, le Père tout-puissant,\nCréateur du ciel et de la terre ;\net en Jésus-Christ, son Fils unique, notre Seigneur,\nqui a été conçu du Saint-Esprit, est né de la Vierge Marie,\na souffert sous Ponce Pilate, a été crucifié,\nest mort et a été enseveli, est descendu aux enfers ;\nle troisième jour est ressuscité des morts,\nest monté aux cieux, est assis à la droite de Dieu le Père tout-puissant,\nd'où il viendra juger les vivants et les morts.\n\nJe crois en l'Esprit Saint,\nà la sainte Église catholique,\nà la communion des saints,\nà la rémission des péchés,\nà la résurrection de la chair,\nà la vie éternelle.\n\nAmen."
+    },
+    {
+      "id": "saint-michel-archange",
+      "title": "Prière à saint Michel Archange",
+      "latin_title": "Sancte Michael Archangele",
+      "addressed_to": "Saint Michel Archange",
+      "icon": "⚔️",
+      "origin": "Composée par le pape Léon XIII en 1886 pour la protection spirituelle",
+      "text": "Saint Michel Archange,\ndéfendez-nous dans le combat ;\nsoyez notre secours contre la malice et les embûches du démon.\n\nQue Dieu exerce sur lui son empire, nous vous en supplions ;\net vous, Prince de la milice céleste,\npar la puissance divine,\nrepoussez en enfer Satan et les autres esprits mauvais\nqui rôdent dans le monde pour la perte des âmes.\n\nAmen."
+    },
+    {
+      "id": "ange-gardien",
+      "title": "Prière à l'Ange Gardien",
+      "latin_title": "Angele Dei",
+      "addressed_to": "Ange Gardien",
+      "icon": "🪽",
+      "origin": "Prière traditionnelle occidentale attribuée au XIIe siècle (tradition de Réginald de Cantorbéry)",
+      "text": "Ange de Dieu,\nqui êtes mon gardien,\nvous à qui la bonté divine m'a confié,\néclairez-moi, protégez-moi,\nconduisez-moi et gouvernez-moi.\n\nVeillez sur mes pas tout au long de ce jour et de cette nuit,\nécartez de moi tout danger de l'âme et du corps,\net guidez-moi sur le chemin de la paix.\n\nAmen."
+    },
+    {
+      "id": "saint-gabriel-archange",
+      "title": "Prière à saint Gabriel Archange",
+      "latin_title": "Messager de Dieu",
+      "addressed_to": "Saint Gabriel Archange",
+      "icon": "🎺",
+      "origin": "Archange de l'Annonciation (Luc 1, 26) et des visions de Daniel — patron des messagers et du discernement",
+      "text": "Ô saint Gabriel Archange,\nvous dont le nom signifie « Force de Dieu »,\nvous qui vous tenez devant la face du Seigneur\net qui avez porté à la Vierge Marie la plus grande nouvelle de l'histoire,\nvenez éclairer mon esprit et fortifier mon cœur.\n\nAidez-moi à reconnaître la vérité avec clarté,\nà accueillir avec confiance ce que la vie me confie,\net à porter autour de moi des paroles de lumière, de justice et d'espérance.\n\nSaint Gabriel Archange, priez pour nous.\n\nAmen."
+    },
+    {
+      "id": "saint-raphael-archange",
+      "title": "Prière à saint Raphaël Archange",
+      "latin_title": "Dieu guérit",
+      "addressed_to": "Saint Raphaël Archange",
+      "icon": "🌿",
+      "origin": "Archange du Livre de Tobit (Tobie) — guide des voyageurs et protecteur de la guérison",
+      "text": "Glorieux Archange saint Raphaël,\nvous dont le nom signifie « Dieu guérit »,\ncompagnon fidèle du jeune Tobie sur les routes périlleuses,\nsoyez mon guide dans tous mes voyages et mes passages difficiles.\n\nPortez devant Dieu nos prières et nos souffrances,\nveillez sur la santé du corps, la paix de l'esprit et la guérison du cœur,\net conduisez ceux que j'aime sains et saufs sous la protection du Très-Haut.\n\nSaint Raphaël Archange, priez pour nous.\n\nAmen."
+    },
+    {
+      "id": "saints-anges-archanges",
+      "title": "Prière aux saints Anges et Archanges",
+      "latin_title": "Les Neuf Chœurs Angéliques",
+      "addressed_to": "Anges & Archanges",
+      "icon": "🌟",
+      "origin": "Invocation traditionnelle aux esprits célestes (Séraphins, Chérubins, Trônes, Dominations, Vertus, Puissances, Principautés, Archanges et Anges)",
+      "text": "Saints Anges du Ciel, serviteurs et messagers du Dieu vivant,\nArchanges Michel, Gabriel et Raphaël,\net vous tous, esprits bienheureux qui contemplez la face du Père,\nveuillez nous entourer de votre présence lumineuse.\n\nProtégez nos demeures, nos familles et ceux qui traversent l'épreuve ;\ninspirez-nous de bonnes pensées,\npréservez-nous de la peur, du découragement et du mal,\net apprenez-nous à marcher dans la confiance et la gratitude.\n\nAmen."
+    },
+    {
+      "id": "anima-christi",
+      "title": "Âme du Christ",
+      "latin_title": "Anima Christi",
+      "addressed_to": "Jésus",
+      "icon": "🕯",
+      "origin": "Prière médiévale du XIVe siècle, popularisée par saint Ignace de Loyola",
+      "text": "Âme du Christ, sanctifie-moi.\nCorps du Christ, sauve-moi.\nSang du Christ, enivre-moi.\nEau du côté du Christ, lave-moi.\nPassion du Christ, fortifie-moi.\n\nÔ bon Jésus, exauce-moi.\nDans tes blessures, cache-moi.\nNe permets pas que je sois séparé de toi.\nDe l'ennemi, défends-moi.\nÀ l'heure de ma mort, appelle-moi.\n\nOrdonne-moi de venir à toi,\npour qu'avec tes saints je te loue\ndans les siècles des siècles.\n\nAmen."
+    },
+    {
+      "id": "priere-de-jesus",
+      "title": "La Prière de Jésus (Prière du Cœur)",
+      "latin_title": "Tradition hésychaste & orientale",
+      "addressed_to": "Jésus",
+      "icon": "❤️",
+      "origin": "Prière contemplative des Pères du Désert et de la tradition orthodoxe (IVe–XIVe siècles), récitée au rythme du souffle",
+      "text": "Seigneur Jésus-Christ, Fils du Dieu vivant,\nprends pitié de moi, pécheur.\n\n(Forme brève récitée dans le silence du cœur, au rythme de la respiration :\nÀ l'inspiration : « Seigneur Jésus-Christ, Fils de Dieu… »\nÀ l'expiration : « …prends pitié de moi. »)"
+    },
+    {
+      "id": "souvenez-vous",
+      "title": "Souvenez-vous",
+      "latin_title": "Memorare",
+      "addressed_to": "Marie",
+      "icon": "💠",
+      "origin": "Prière du XVe siècle, traditionnellement attribuée à saint Bernard de Clairvaux",
+      "text": "Souvenez-vous, ô très miséricordieuse Vierge Marie,\nqu'on n'a jamais entendu dire qu'aucun de ceux qui ont eu recours à votre protection,\nimploré votre assistance ou réclamé vos suffrages, ait été abandonné.\n\nAnimé d'une pareille confiance, ô Vierge des vierges, ô ma Mère,\nje cours vers vous, et gémissant sous le poids de mes péchés,\nje me prosterne à vos pieds.\n\nÔ Mère du Verbe incarné, ne méprisez pas mes prières,\nmais écoutez-les favorablement et daignez les exaucer.\n\nAmen."
+    },
+    {
+      "id": "sub-tuum",
+      "title": "Sous l'abri de ta miséricorde",
+      "latin_title": "Sub tuum praesidium",
+      "addressed_to": "Marie",
+      "icon": "📜",
+      "origin": "Papyrus égyptien du IIIe siècle (vers 250) — la plus ancienne prière adressée à la Vierge Marie jamais retrouvée",
+      "text": "Sous l'abri de ta miséricorde,\nnous nous réfugions, sainte Mère de Dieu.\n\nNe méprise pas nos prières quand nous sommes dans l'épreuve,\nmais de tous les dangers délivre-nous toujours,\nVierge glorieuse et bénie.\n\nAmen."
+    },
+    {
+      "id": "salve-regina",
+      "title": "Salut, ô Reine",
+      "latin_title": "Salve Regina",
+      "addressed_to": "Marie",
+      "icon": "👑",
+      "origin": "Antienne mariale du XIe siècle (Hermann Contract / Adhémar de Monteil), chantée aux Complies",
+      "text": "Salut, ô Reine, Mère de miséricorde,\nnotre vie, notre douceur et notre espérance, salut !\nEnfants d'Ève, malheureux exilés, nous élevons nos cris vers vous ;\nnous soupirons vers vous, gémissant et pleurant dans cette vallée de larmes.\n\nÔ vous, notre avocate,\ntournez donc vers nous vos regards miséricordieux ;\net, après cet exil, montrez-nous Jésus,\nle fruit béni de vos entrailles.\n\nÔ clémente, ô miséricordieuse, ô douce Vierge Marie !"
+    },
+    {
+      "id": "magnificat",
+      "title": "Le Magnificat (Cantique de Marie)",
+      "latin_title": "Luc 1, 46-55",
+      "addressed_to": "Marie & Dieu",
+      "icon": "🎶",
+      "origin": "Évangile selon Luc 1, 46-55 · Chant de louange prononcé par Marie lors de la Visitation",
+      "text": "Mon âme exalte le Seigneur,\nexulte mon esprit en Dieu, mon Sauveur !\nIl s'est penché sur son humble servante ;\ndésormais, tous les âges me diront bienheureuse.\n\nLe Puissant fit pour moi des merveilles ;\nSaint est son nom !\nSon amour s'étend d'âge en âge\nsur ceux qui le craignent.\n\nDéployant la force de son bras,\nil disperse les superbes.\nIl renverse les puissants de leurs trônes,\nil élève les humbles.\nIl comble de biens les affamés,\nrenvoie les riches les mains vides.\n\nIl relève Israël, son serviteur,\nil se souvient de son amour,\nde la promesse faite à nos pères,\nen faveur d'Abraham et de sa race, à jamais."
+    },
+    {
+      "id": "angelus",
+      "title": "L'Angélus",
+      "latin_title": "Angelus Domini",
+      "addressed_to": "Marie & Jésus",
+      "icon": "🔔",
+      "origin": "Prière traditionnelle récitée matin, midi et soir au son des cloches (méditation de l'Incarnation)",
+      "text": "L'Ange du Seigneur porta l'annonce à Marie,\net elle conçut du Saint-Esprit.\n(Je vous salue, Marie…)\n\nVoici la servante du Seigneur :\nqu'il me soit fait selon ta parole.\n(Je vous salue, Marie…)\n\nEt le Verbe s'est fait chair,\net il a habité parmi nous.\n(Je vous salue, Marie…)\n\nPrie pour nous, sainte Mère de Dieu,\nafin que nous devenions dignes des promesses du Christ.\n\nPrions : Que ta grâce, Seigneur notre Père, se répande en nos cœurs. Par le message de l'Ange, tu nous as fait connaître l'Incarnation de ton Fils bien-aimé ; conduis-nous, par sa Passion et par sa Croix, jusqu'à la gloire de la Résurrection. Par le Christ notre Seigneur. Amen."
+    },
+    {
+      "id": "regina-caeli",
+      "title": "Reine du Ciel",
+      "latin_title": "Regina Caeli",
+      "addressed_to": "Marie",
+      "icon": "🌅",
+      "origin": "Antienne mariale du XIIe siècle, chantée pendant le temps pascal (de Pâques à la Pentecôte)",
+      "text": "Reine du Ciel, réjouis-toi, Alléluia !\nCar Celui que tu as mérité de porter dans ton sein, Alléluia !\nEst ressuscité comme il l'avait dit, Alléluia !\nPrie Dieu pour nous, Alléluia !\n\nSois dans la joie et l'allégresse, Vierge Marie, Alléluia !\nParce que le Seigneur est vraiment ressuscité, Alléluia !\n\nPrions : Dieu qui as bien voulu réjouir le monde par la Résurrection de ton Fils, notre Seigneur Jésus-Christ, fais que, par sa Mère, la Vierge Marie, nous obtenions les joies de la vie éternelle. Par le Christ notre Seigneur. Amen."
+    },
+    {
+      "id": "medaille-miraculeuse",
+      "title": "Prière de la Médaille Miraculeuse",
+      "latin_title": "Chapelle de la Rue du Bac, Paris (1830)",
+      "addressed_to": "Marie",
+      "icon": "🏅",
+      "origin": "Invocation liée aux apparitions de la Vierge Marie à sainte Catherine Labouré, rue du Bac à Paris (1830)",
+      "text": "Ô Marie conçue sans péché,\npriez pour nous qui avons recours à vous.\n\nVierge Immaculée, Mère de Dieu et notre Mère,\nregardez avec bonté ceux qui se tournent vers vous avec confiance.\nObtenez-nous la lumière dans le doute,\nla force dans l'épreuve,\nla paix dans le cœur et la protection pour ceux que nous aimons.\n\nÔ Marie conçue sans péché,\npriez pour nous qui avons recours à vous.\n\nAmen."
+    },
+    {
+      "id": "notre-dame-de-lourdes",
+      "title": "Prière à Notre-Dame de Lourdes",
+      "latin_title": "Sanctuaire de Massabielle (1858)",
+      "addressed_to": "Marie",
+      "icon": "💧",
+      "origin": "Prière mariale pour les malades, les cœurs éprouvés et la consolation",
+      "text": "Ô Vierge Marie, Notre-Dame de Lourdes,\nvous qui êtes apparue à sainte Bernadette dans le creux du rocher,\nvous avez fait jaillir une source d'eau vive pour le soulagement des corps et des âmes.\n\nTournez votre regard maternel vers tous ceux qui souffrent,\nvers les malades, les personnes seules et les cœurs inquiets.\nApprenez-nous la simplicité, l'espérance et la prière fidèle,\net conduisez-nous toujours vers Jésus, votre Fils.\n\nNotre-Dame de Lourdes, priez pour nous.\nSainte Bernadette, priez pour nous.\n\nAmen."
+    },
+    {
+      "id": "francois-crucifix",
+      "title": "Prière devant le Crucifix de Saint-Damien",
+      "latin_title": "Saint François d'Assise (1205)",
+      "addressed_to": "Jésus & Dieu",
+      "icon": "🔥",
+      "origin": "Première prière connue de saint François d'Assise, prononcée dans la petite église en ruine de San Damiano",
+      "text": "Dieu très haut et glorieux,\nviens éclairer les ténèbres de mon cœur.\n\nDonne-moi une foi droite,\nune espérance solide,\net une charité parfaite.\n\nDonne-moi, Seigneur, le sens et la connaissance,\nafin que j'accomplisse ton saint et véritable commandement.\n\nAmen."
+    },
+    {
+      "id": "priere-pour-la-paix",
+      "title": "Prière pour la paix",
+      "latin_title": "Dans l'esprit de saint François d'Assise",
+      "addressed_to": "Dieu & Jésus",
+      "icon": "🕊",
+      "origin": "Publiée en France en 1912 (« La Clochette »), universellement associée à la spiritualité franciscaine",
+      "text": "Seigneur, fais de moi un instrument de ta paix.\nLà où est la haine, que je mette l'amour.\nLà où est l'offense, que je mette le pardon.\nLà où est la discorde, que je mette l'union.\nLà où est l'erreur, que je mette la vérité.\nLà où est le doute, que je mette la foi.\nLà où est le désespoir, que je mette l'espérance.\nLà où sont les ténèbres, que je mette la lumière.\nLà où est la tristesse, que je mette la joie.\n\nÔ Seigneur, que je ne cherche pas tant\nà être consolé qu'à consoler,\nà être compris qu'à comprendre,\nà être aimé qu'à aimer.\n\nCar c'est en se donnant qu'on reçoit,\nc'est en s'oubliant qu'on se retrouve,\nc'est en pardonnant qu'on est pardonné,\nc'est en mourant qu'on ressuscite à l'éternelle vie.\n\nAmen."
+    },
+    {
+      "id": "cantique-des-creatures",
+      "title": "Cantique des Créatures (Frère Soleil)",
+      "latin_title": "Saint François d'Assise (1225)",
+      "addressed_to": "Dieu Créateur",
+      "icon": "☀️",
+      "origin": "Composé par saint François d'Assise presque aveugle à Saint-Damien — un des plus anciens poèmes en langue italienne",
+      "text": "Très-Haut, tout-puissant et bon Seigneur,\nà toi louange, gloire, honneur et toute bénédiction.\n\nLoué sois-tu, mon Seigneur, avec toutes tes créatures,\nspécialement messire frère Soleil,\npar qui tu nous donnes le jour, la lumière :\nil est beau, rayonnant d'une grande splendeur,\net de toi, le Très-Haut, il nous offre le symbole.\n\nLoué sois-tu, mon Seigneur, pour sœur Lune et les étoiles ;\ndans le ciel tu les as formées, claires, précieuses et belles.\n\nLoué sois-tu, mon Seigneur, pour frère Vent,\net pour l'air et pour les nuages, pour l'azur calme et tous les temps.\n\nLoué sois-tu, mon Seigneur, pour sœur Eau,\nqui est très utile et très humble, précieuse et chaste.\n\nLoué sois-tu, mon Seigneur, pour frère Feu,\npar qui tu éclaires la nuit : il est beau et joyeux, indomptable et fort.\n\nLoué sois-tu, mon Seigneur, pour sœur notre mère la Terre,\nqui nous porte et nous nourrit, qui produit la diversité des fruits avec les fleurs diaprées et les herbes.\n\nLoué sois-tu, mon Seigneur, pour ceux qui pardonnent par amour pour toi,\nqui supportent épreuves et maladies : heureux s'ils conservent la paix !\n\nLouez et bénissez mon Seigneur, rendez-lui grâce et servez-le en toute humilité."
+    },
+    {
+      "id": "veni-creator",
+      "title": "Viens, Esprit Créateur",
+      "latin_title": "Veni Creator Spiritus",
+      "addressed_to": "Esprit Saint",
+      "icon": "🌬",
+      "origin": "Hymne liturgique du IXe siècle attribuée à Raban Maur, chantée pour invoquer l'inspiration et la sagesse",
+      "text": "Viens, Esprit Créateur, nous visiter,\nviens éclairer l'âme de tes fils ;\nemplis nos cœurs de grâce et de lumière,\ntoi qui créas toute chose avec amour.\n\nToi le Don, l'envoyé du Dieu Très-Haut,\ntu t'es fait pour nous le Défenseur ;\ntu es l'Amour, le Feu, la source vive,\nforce et douceur de la grâce du Seigneur.\n\nDonne-nous les sept dons de ton amour,\ntoi le doigt qui œuvres au Nom du Père ;\ntoi dont il nous promit le règne et la venue,\ntoi qui inspires nos langues pour chanter.\n\nMets en nous ta clarté, embrase-nous,\nen nos cœurs, répands l'amour du Père ;\nviens fortifier nos corps dans leur faiblesse,\net donne-nous ta vigueur éternelle.\n\nChasse au loin l'ennemi qui nous menace,\nhâte-toi de nous donner la paix ;\nafin que nous marchions sous ta conduite,\net que nos vies soient lavées de tout péché.\n\nAmen."
+    },
+    {
+      "id": "viens-esprit-saint",
+      "title": "Viens, Esprit Saint (Séquence de Pentecôte)",
+      "latin_title": "Veni Sancte Spiritus",
+      "addressed_to": "Esprit Saint",
+      "icon": "🔥",
+      "origin": "Séquence médiévale du XIIe siècle (attribuée à Étienne Langton), dite « Séquence d'or »",
+      "text": "Viens, Esprit Saint, en nos cœurs,\net envoie du haut du ciel un rayon de ta lumière.\nViens en nous, père des pauvres ;\nviens, dispensateur des dons ;\nviens, lumière de nos cœurs.\n\nConsolateur souverain, hôte très doux de nos âmes,\nadoucissante fraîcheur.\nDans le labeur, le repos ;\ndans la fièvre, la fraîcheur ;\ndans les pleurs, le réconfort.\n\nÔ lumière bienheureuse,\nviens remplir jusqu'à l'intime le cœur de tous tes fidèles.\nSans ta puissance divine,\nil n'est rien en aucun homme, rien qui ne soit perverti.\n\nLave ce qui est souillé, baigne ce qui est aride,\nguéris ce qui est blessé.\nAssouplis ce qui est raide, réchauffe ce qui est froid,\nrends droit ce qui est faussé.\n\nÀ tous ceux qui ont la foi et qui en toi se confient,\ndonne tes sept dons sacrés.\nDonne mérite et vertu, donne le salut final,\ndonne la joie éternelle.\n\nAmen."
+    },
+    {
+      "id": "priere-abandon-foucauld",
+      "title": "Prière d'abandon",
+      "latin_title": "Saint Charles de Foucauld (1896)",
+      "addressed_to": "Dieu le Père",
+      "icon": "🏜",
+      "origin": "Méditation écrite par Charles de Foucauld sur les dernières paroles de Jésus sur la Croix (« Père, entre tes mains je remets mon esprit »)",
+      "text": "Mon Père,\nje m'abandonne à toi,\nfais de moi ce qu'il te plaira.\n\nQuoi que tu fasses de moi, je te remercie.\nJe suis prêt à tout, j'accepte tout.\nPourvu que ta volonté se fasse en moi, en toutes tes créatures,\nje ne désire rien d'autre, mon Dieu.\n\nJe remets mon âme entre tes mains.\nJe te la donne, mon Dieu, avec tout l'amour de mon cœur,\nparce que je t'aime,\net que ce m'est un besoin d'amour de me donner,\nde me remettre entre tes mains sans mesure,\navec une infinie confiance,\ncar tu es mon Père.\n\nAmen."
+    },
+    {
+      "id": "suscipe-ignace",
+      "title": "Prends, Seigneur, et reçois",
+      "latin_title": "Suscipe — Saint Ignace de Loyola",
+      "addressed_to": "Jésus & Dieu",
+      "icon": "⚡",
+      "origin": "Exercices spirituels de saint Ignace de Loyola (XVIe siècle), contemplation pour parvenir à l'amour",
+      "text": "Prends, Seigneur, et reçois toute ma liberté,\nma mémoire, mon intelligence et toute ma volonté,\ntout ce que j'ai et tout ce que je possède.\n\nC'est toi qui m'as tout donné ;\nà toi, Seigneur, je le rends.\nTout est à toi : disposes-en selon ton entière volonté.\n\nDonne-moi seulement ton amour et ta grâce,\ncar cela me suffit.\n\nAmen."
+    },
+    {
+      "id": "therese-avila",
+      "title": "Que rien ne te trouble",
+      "latin_title": "Nada te turbe — Sainte Thérèse d'Avila",
+      "addressed_to": "Dieu",
+      "icon": "🪷",
+      "origin": "Poème retrouvé dans le bréviaire de sainte Thérèse d'Avila (XVIe siècle)",
+      "text": "Que rien ne te trouble,\nque rien ne t'épouvante ;\ntout passe,\nDieu ne change pas.\n\nLa patience obtient tout ;\ncelui qui possède Dieu ne manque de rien :\nDieu seul suffit."
+    },
+    {
+      "id": "saint-augustin-beaute",
+      "title": "Tard je t'ai aimée",
+      "latin_title": "Les Confessions, X, 27 — Saint Augustin (vers 398)",
+      "addressed_to": "Dieu",
+      "icon": "🌅",
+      "origin": "Prière célèbre tirée du Livre X des Confessions de saint Augustin d'Hippone",
+      "text": "Tard je t'ai aimée, ô Beauté si ancienne et si nouvelle,\ntard je t'ai aimée !\n\nEt voici que tu étais au-dedans, et moi au-dehors,\net c'est là que je te cherchais ;\net sur la grâce de ces choses que tu as faites,\npauvre laid, je me ruais.\nTu étais avec moi, et je n'étais pas avec toi.\n\nTu as appelé, tu as crié, et tu as brisé ma surdité.\nTu as brillé, tu as resplendi, et tu as dissipé ma cécité.\nTu as exhalé ton parfum, j'ai respiré, et voici que je soupire après toi.\nJ'ai goûté, et j'ai faim et soif.\nTu m'as touché, et j'ai brûlé pour ta paix."
+    },
+    {
+      "id": "sacre-coeur",
+      "title": "Prière au Sacré-Cœur de Jésus",
+      "latin_title": "Cœur de Jésus, source de miséricorde",
+      "addressed_to": "Jésus",
+      "icon": "❤️‍🔥",
+      "origin": "Tradition spirituelle de Paray-le-Monial et de la basilique du Sacré-Cœur de Montmartre",
+      "text": "Cœur de Jésus, brûlant d'amour pour nous,\nembrase nos cœurs de ton amour.\n\nSeigneur Jésus, tu as dit : « Venez à moi, vous tous qui peinez sous le poids du fardeau, et moi je vous procurerai le repos. »\nJe dépose dans ton Cœur mes inquiétudes, mes fatigues, mes proches et mes espérances.\n\nRends mon cœur semblable au tien :\ndoux, humble, courageux et fidèle.\n\nJésus, doux et humble de cœur,\nrends notre cœur semblable au tien.\n\nAmen."
+    },
+    {
+      "id": "priere-serenite",
+      "title": "Prière de la Sérénité",
+      "latin_title": "Sérénité, courage et sagesse",
+      "addressed_to": "Dieu",
+      "icon": "⚖️",
+      "origin": "Formule attribuée au théologien Reinhold Niebuhr (XXe siècle), d'inspiration stoïcienne et chrétienne",
+      "text": "Mon Dieu,\ndonne-moi la sérénité d'accepter les choses que je ne puis changer,\nle courage de changer les choses que je peux,\net la sagesse d'en connaître la différence.\n\nApprends-moi à vivre un jour à la fois,\nà apprécier un instant à la fois,\net à accueillir les épreuves comme un chemin vers la paix.\n\nAmen."
+    },
+    {
+      "id": "saint-joseph",
+      "title": "Prière à saint Joseph",
+      "latin_title": "Ad te, beate Ioseph — Pape Léon XIII (1889)",
+      "addressed_to": "Saint Joseph",
+      "icon": "🪵",
+      "origin": "Encyclique Quamquam Pluries (1889) — saint Joseph, protecteur de la famille, des travailleurs et des artisans",
+      "text": "Nous recourons à vous dans notre tribulation, ô bienheureux Joseph,\net après avoir imploré le secours de votre très sainte Épouse,\nnous sollicitons aussi avec confiance votre patronage.\n\nPar l'affection qui vous a uni à la Vierge Immaculée, Mère de Dieu,\npar l'amour paternel dont vous avez entouré l'Enfant Jésus,\nnous vous supplions de regarder avec bonté l'héritage que Jésus-Christ a conquis au prix de son sang,\net de nous assister de votre puissance et de votre secours dans nos besoins.\n\nProtégez nos familles, veillez sur notre travail,\néloignez de nous toute erreur et toute corruption,\net accompagnez-nous jusqu'au terme de notre chemin.\n\nAmen."
+    },
+    {
+      "id": "sainte-rita",
+      "title": "Prière à sainte Rita de Cascia",
+      "latin_title": "Avocate des causes désespérées",
+      "addressed_to": "Sainte Rita",
+      "icon": "🥀",
+      "origin": "Dévotion populaire italienne et française à sainte Rita de Cascia (1381–1457), religieuse augustine",
+      "text": "Ô sainte Rita, patronne des causes difficiles et désespérées,\nvous qui avez connu les plus grandes douleurs familiales et les épreuves les plus lourdes,\nmais qui n'avez jamais perdu la confiance ni le pardon,\ntournez vers moi votre regard bienveillant.\n\nPrésentez au Seigneur ma détresse et mon espérance ;\nobtenez-moi la force de traverser cette épreuve sans amertume,\nla lumière pour trouver une issue juste,\net, si telle est la volonté de Dieu, la grâce que j'implore aujourd'hui.\n\nSainte Rita, priez pour nous.\n\nAmen."
+    },
+    {
+      "id": "saint-antoine-padoue",
+      "title": "Prière à saint Antoine de Padoue",
+      "latin_title": "Docteur évangélique (1195–1231)",
+      "addressed_to": "Saint Antoine de Padoue",
+      "icon": "🪷",
+      "origin": "Prière franciscaine à saint Antoine, invoqué pour retrouver ce qui est perdu — objets, paix ou chemin intérieur",
+      "text": "Saint Antoine, fidèle disciple de saint François\net ami des pauvres et des cœurs égarés,\nvous qui avez porté l'Enfant Jésus dans vos bras,\nvenez à mon secours dans ce que je cherche aujourd'hui.\n\nAidez-moi à retrouver non seulement ce qui m'échappe matériellement,\nmais surtout la clarté de l'esprit, la paix du cœur et le sens de mon chemin.\n\nSaint Antoine de Padoue, priez pour nous.\n\nAmen."
+    },
+    {
+      "id": "saint-benoit",
+      "title": "Prière de la Médaille de saint Benoît",
+      "latin_title": "Crux Sacra Sit Mihi Lux",
+      "addressed_to": "Jésus & Saint Benoît",
+      "icon": "🛡️",
+      "origin": "Inscriptions latines traditionnelles de la Médaille de saint Benoît (monachisme bénédictin), prière de protection contre le mal",
+      "text": "Que la Croix sainte soit ma lumière !\nQue le dragon ne soit jamais mon guide !\nRetire-toi, Satan !\nNe me conseille jamais tes vanités.\nCe que tu m'offres est mauvais ;\nbois toi-même ton venin.\n\nPaix !\n\n(En latin sur la médaille :\nCrux Sacra Sit Mihi Lux — Non Draco Sit Mihi Dux — Vade Retro Satana — Nunquam Suade Mihi Vana — Sunt Mala Quae Libas — Ipse Venena Bibas — PAX.)"
+    },
+    {
+      "id": "cuirasse-saint-patrick",
+      "title": "La Cuirasse de saint Patrick",
+      "latin_title": "Lorica Sancti Patricii (Ve–VIIIe s.)",
+      "addressed_to": "Jésus & Trinité",
+      "icon": "☘️",
+      "origin": "Célèbre prière celtique de protection attribuée à saint Patrick, apôtre de l'Irlande",
+      "text": "Je m'enveloppe aujourd'hui de la force puissante de l'invocation de la Trinité,\nde la foi en les Trois Personnes,\nde la confession de l'Unité du Créateur du monde.\n\nChrist avec moi, Christ devant moi, Christ derrière moi,\nChrist en moi, Christ au-dessous de moi, Christ au-dessus de moi,\nChrist à ma droite, Christ à ma gauche,\nChrist quand je me couche, Christ quand je m'assieds, Christ quand je me lève.\n\nChrist dans le cœur de tout homme qui pense à moi,\nChrist dans la bouche de tout homme qui parle de moi,\nChrist dans tout œil qui me voit,\nChrist dans toute oreille qui m'entend.\n\nAmen."
+    },
+    {
+      "id": "psaume-23",
+      "title": "Psaume 23 — Le Seigneur est mon berger",
+      "latin_title": "Dominus regit me",
+      "addressed_to": "Dieu (Psaume)",
+      "icon": "🐑",
+      "origin": "Livre des Psaumes, ch. 23 · L'une des prières de confiance les plus récitées de toute la Bible",
+      "text": "Le Seigneur est mon berger :\nje ne manque de rien.\nSur des prés d'herbe fraîche,\nil me fait reposer.\nIl me mène vers les eaux tranquilles\net me fait revivre ;\nil me conduit par le juste chemin\npour l'honneur de son nom.\n\nSi je traverse les ravins de la mort,\nje ne crains aucun mal,\ncar tu es avec moi :\nton bâton me guide et me rassure.\n\nTu prépares la table pour moi\ndevant mes ennemis ;\ntu répands le parfum sur ma tête,\nma coupe est débordante.\n\nGrâce et bonheur m'accompagnent\ntous les jours de ma vie ;\nj'habiterai la maison du Seigneur\npour la durée de mes jours."
+    },
+    {
+      "id": "psaume-91",
+      "title": "Psaume 91 — Sous les ailes du Très-Haut",
+      "latin_title": "Qui habitat in adjutorio Altissimi",
+      "addressed_to": "Dieu & Anges (Psaume)",
+      "icon": "🦅",
+      "origin": "Livre des Psaumes, ch. 91 · Grand psaume de protection nocturne, récitée aux Complies (mentionne les anges gardiens au v. 11)",
+      "text": "Quand je me tiens sous l'abri du Très-Haut\net repose à l'ombre du Puissant,\nje dis au Seigneur : « Mon refuge, mon rempart,\nmon Dieu, dont je suis sûr ! »\n\nC'est lui qui te sauve des filets du chasseur\net de la peste maléfique ;\nil te couvre et te protège.\nTu trouves sous son aile un refuge :\nsa fidélité est une armure, un bouclier.\n\nTu ne craindras ni les terreurs de la nuit,\nni la flèche qui vole au grand jour,\nni la peste qui rôde dans le noir,\nni le fléau qui frappe à midi.\n\nCar il donne mission à ses anges\nde te garder sur tous tes chemins.\nIls te porteront sur leurs mains,\npour que ton pied ne heurte les pierres.\n\n« Puisqu'il s'attache à moi, je le délivre ;\nje le défends, car il connaît mon nom.\nIl m'appelle, et moi, je lui réponds ;\nje suis avec lui dans son épreuve. »"
+    },
+    {
+      "id": "de-profundis",
+      "title": "Psaume 130 — Des profondeurs (De Profundis)",
+      "latin_title": "De profundis clamavi",
+      "addressed_to": "Dieu (Psaume)",
+      "icon": "🕯",
+      "origin": "Livre des Psaumes, ch. 130 · Prière de supplication, de pardon et de mémoire pour les défunts",
+      "text": "Des profondeurs je crie vers toi, Seigneur,\nSeigneur, écoute mon appel !\nQue ton oreille se fasse attentive\nau cri de ma prière !\n\nSi tu retiens les fautes, Seigneur,\nSeigneur, qui subsistera ?\nMais près de toi se trouve le pardon\npour que l'homme te craigne.\n\nJ'espère le Seigneur de toute mon âme ;\nje l'espère, et j'attends sa parole.\nMon âme attend le Seigneur\nplus qu'un veilleur ne guette l'aurore.\n\nOui, près du Seigneur est l'amour ;\nprès de lui, abonde le rachat."
+    }
+  ]
+}

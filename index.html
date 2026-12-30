@@ -56,6 +56,33 @@
           <span class="nav-label">Philosophes</span>
           <span class="nav-badge" id="badge-figures">45</span>
         </button>
+        <button class="nav-item nav-item-featured" data-view="zarathoustra">
+          <span class="nav-icon">🦅</span>
+          <span class="nav-label">Zarathoustra (Intégral)</span>
+          <span class="nav-badge" id="badge-zara">82 ch.</span>
+        </button>
+        <button class="nav-item nav-item-featured" data-view="apocrypha">
+          <span class="nav-icon">📖</span>
+          <span class="nav-label">La Bible &amp; Apocryphes</span>
+          <span class="nav-badge" id="badge-bible">76 livres</span>
+        </button>
+        <div class="nav-submenu">
+          <button class="nav-subitem" data-bible-shortcut="psaumes">
+            <span class="nav-sub-icon">🎵</span>
+            <span>Psaumes</span>
+            <span class="nav-badge">150</span>
+          </button>
+          <button class="nav-subitem" data-bible-shortcut="cantique">
+            <span class="nav-sub-icon">🌹</span>
+            <span>Cantique de Salomon</span>
+            <span class="nav-badge">8 ch.</span>
+          </button>
+        </div>
+        <button class="nav-item nav-item-featured" data-view="prayers">
+          <span class="nav-icon">🙏</span>
+          <span class="nav-label">Prières</span>
+          <span class="nav-badge" id="badge-prayers">38</span>
+        </button>
         <button class="nav-item nav-item-featured" data-view="mystics">
           <span class="nav-icon">✨</span>
           <span class="nav-label">Saints &amp; Mystiques</span>
@@ -75,11 +102,6 @@
           <span class="nav-icon">🃏</span>
           <span class="nav-label">Tarot (1701) &amp; Nombres</span>
           <span class="nav-badge">22</span>
-        </button>
-        <button class="nav-item nav-item-featured" data-view="apocrypha">
-          <span class="nav-icon">📜</span>
-          <span class="nav-label">Bible &amp; Apocryphes</span>
-          <span class="nav-badge" id="badge-bible">32</span>
         </button>
         <button class="nav-item nav-item-featured" data-view="atlas">
           <span class="nav-icon">🗺</span>
@@ -107,6 +129,11 @@
           <span class="nav-badge" id="badge-favorites">0</span>
         </button>
       </nav>
+
+      <div class="sidebar-section hidden" id="sidebar-anchors-section">
+        <div class="section-label">🔖 Reprendre ma lecture</div>
+        <div id="sidebar-anchors" class="sidebar-anchors"></div>
+      </div>
 
       <div class="sidebar-section">
         <div class="section-label">Accès rapide par courant</div>
@@ -331,33 +358,202 @@
         <div id="orders-content" class="scroll-stage"></div>
       </section>
 
-      <!-- VIEW 4: LA BIBLE (ANCIEN & NOUVEAU TESTAMENT) & LES APOCRYPHES -->
+      <!-- VIEW 4: LA BIBLE INTÉGRALE (NFC & BIBLE DE JÉRUSALEM) & LES APOCRYPHES -->
       <section id="view-apocrypha" class="view">
-        <div class="view-header">
+        <div class="view-header compact-header">
           <div>
-            <h2>La Bible &amp; les Textes Apocryphes</h2>
-            <p>22 grandes histoires &amp; acteurs de l'Ancien et du Nouveau Testament (dont l'Apocalypse) + 10 textes apocryphes (Énoch, Thomas, Judas, Éthiopie…)</p>
+            <h2>La Bible Intégrale (NFC &amp; Jérusalem) &amp; Apocryphes</h2>
+            <p>76 livres, 1 348 chapitres, 9 390 notes explicatives &amp; glossaire — lisez le texte authentique, comparez NFC et Bible de Jérusalem, puis explorez les apocryphes</p>
           </div>
           <div class="filter-bar" id="apocrypha-tabs">
-            <button class="pill active" data-apotab="bible">📖 Histoires &amp; Acteurs (22)</button>
-            <button class="pill" data-apotab="cards">📜 Apocryphes &amp; Oubliés (10)</button>
-            <button class="pill" data-apotab="compare">⚖️ Officiel vs Apocryphes</button>
+            <button class="pill active" data-apotab="reader">📖 Lire la Bible (76)</button>
+            <button class="pill" data-apotab="psaumes">🎵 Psaumes (150)</button>
+            <button class="pill" data-apotab="cantique">🌹 Cantique de Salomon</button>
+            <button class="pill" data-apotab="glossary">📚 Glossaire (161)</button>
+            <button class="pill" data-apotab="cards">📜 Apocryphes (10)</button>
+            <button class="pill" data-apotab="compare">⚖️ Canon vs Apocryphes</button>
+            <button class="pill" data-apotab="bible">✨ Repères (22)</button>
           </div>
         </div>
-        <div id="bible-toolbar" class="philo-toolbar">
+
+        <!-- TAB 1: STUDIO DE LECTURE BIBLIQUE (NFC + JÉRUSALEM + NOTES) -->
+        <div id="bible-studio-panel" class="reader-studio-wrap active">
+          <div class="mobile-subtabs" id="bible-mobile-tabs">
+            <button class="subtab active" data-panel="browser">📚 Livres &amp; Chapitres</button>
+            <button class="subtab" data-panel="reader">📖 Lecture du chapitre</button>
+          </div>
+          <div class="book-studio" id="bible-studio" data-mobile-panel="browser">
+            <aside class="studio-browser" id="bible-studio-browser">
+              <div class="studio-browser-top">
+                <div class="studio-search-wrap">
+                  <span class="studio-search-icon">⌕</span>
+                  <input id="bible-nav-search" type="text" class="text-input studio-search-input" placeholder="Livre ou chapitre (ex : Genèse, Béatitudes, Berger, Job, Apocalypse…)" autocomplete="off" />
+                  <button id="bible-nav-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
+                </div>
+                <div class="studio-filter-pills" id="bible-testament-pills">
+                  <button class="pill active" data-btest="all">Tous</button>
+                  <button class="pill" data-btest="at">Ancien Test.</button>
+                  <button class="pill" data-btest="nt">Nouveau Test.</button>
+                  <button class="pill" data-btest="deutero">Deutéro.</button>
+                </div>
+              </div>
+              <div class="studio-browser-meta" id="bible-browser-meta"></div>
+              <div class="studio-chapter-list" id="bible-books-list"></div>
+            </aside>
+
+            <div class="studio-reader" id="bible-studio-reader">
+              <div class="reader-sticky-bar" id="bible-sticky-bar">
+                <div class="reader-pane-toggles">
+                  <button id="btn-bible-toggle-sidebar" class="pane-toggle-btn" title="Masquer / afficher le menu">☰ <span>Menu</span></button>
+                  <button id="btn-bible-toggle-browser" class="pane-toggle-btn" title="Masquer / afficher les livres">📚 <span>Livres</span></button>
+                  <button id="btn-bible-toggle-focus" class="pane-toggle-btn focus-btn" title="Mode lecture plein écran">⤢ <span>Focus</span></button>
+                  <div class="bible-trans-switch" id="bible-trans-switch" role="group" aria-label="Traduction">
+                    <button class="trans-btn active" data-btrans="nfc" title="Nouvelle Français Courant — claire et fluide">NFC</button>
+                    <button class="trans-btn" data-btrans="jer" title="Bible de Jérusalem — classique et littéraire">Jérusalem</button>
+                    <button class="trans-btn" data-btrans="both" title="Comparer NFC et Bible de Jérusalem côte à côte">Côte à côte</button>
+                  </div>
+                </div>
+                <div class="reader-nav-btns">
+                  <button id="btn-bible-anchor" class="btn-anchor" title="Poser un marque-page rouge sur ce chapitre">🔖 Marquer</button>
+                  <button id="btn-bible-jump-anchor" class="btn-anchor-jump hidden" title="Reprendre à votre marque-page rouge">↵ Reprendre</button>
+                  <button id="btn-bible-fav" class="btn-fav" title="Ajouter ce chapitre aux favoris">☆ Favori</button>
+                  <div class="font-controls" aria-label="Taille du texte">
+                    <button id="bible-font-dec" title="Réduire le texte">A−</button>
+                    <button id="bible-font-inc" title="Agrandir le texte">A+</button>
+                  </div>
+                  <button id="btn-bible-copy" class="btn-ghost compact" title="Copier ce chapitre">⧉ Copier</button>
+                  <button id="btn-bible-prev" class="btn-ghost compact" disabled title="Chapitre précédent">←</button>
+                  <button id="btn-bible-next" class="btn-ghost compact" disabled title="Chapitre suivant">→</button>
+                </div>
+              </div>
+              <div class="reader-topbar" id="bible-reader-topbar"></div>
+              <article class="reader-article" id="bible-chapter-body">
+                <div class="empty-reader">
+                  <p>Sélectionnez un livre et un chapitre à gauche pour lire la Bible intégrale (NFC &amp; Bible de Jérusalem).</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: GLOSSAIRE BIBLIQUE -->
+        <div id="bible-glossary-panel" class="philo-panel">
+          <div class="philo-toolbar">
+            <div class="philo-toolbar-top">
+              <div class="philo-search-wrap">
+                <span class="philo-search-icon">⌕</span>
+                <input id="bible-glossary-search" type="text" class="text-input philo-search-input" placeholder="Chercher un terme biblique : Alliance, Abîme, Amen, Apôtre, Esprit, Messie, Pharisien, Sabbat…" />
+                <button id="bible-glossary-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
+              </div>
+              <div class="philo-toolbar-actions">
+                <span class="tag" id="bible-glossary-count">161 termes</span>
+              </div>
+            </div>
+          </div>
+          <div id="bible-glossary-content" class="scroll-stage"></div>
+        </div>
+
+        <!-- TABS 3-5: REPÈRES, APOCRYPHES & COMPARATEUR -->
+        <div id="bible-legacy-panel" class="philo-panel">
+          <div id="bible-toolbar" class="philo-toolbar">
+            <div class="philo-toolbar-top">
+              <div class="philo-search-wrap">
+                <span class="philo-search-icon">⌕</span>
+                <input id="bible-search-input" type="text" class="text-input philo-search-input" placeholder="Chercher : Moïse, David, Salomon, Job, Apocalypse, 666, Pilate, Énoch, Judas, Lilith…" />
+                <button id="bible-search-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
+              </div>
+              <div class="philo-toolbar-actions">
+                <button id="btn-random-bible" class="btn-accent">🎲 Récit au hasard</button>
+              </div>
+            </div>
+            <div id="bible-section-pills" class="philo-era-pills"></div>
+          </div>
+          <div id="apocrypha-content" class="scroll-stage philo-tiles-stage"></div>
+        </div>
+      </section>
+
+      <!-- VIEW 4B: PRIÈRES TRADITIONNELLES (TOUTES ENSEMBLE) -->
+      <section id="view-prayers" class="view">
+        <div class="view-header">
+          <div>
+            <h2>Prières Traditionnelles</h2>
+            <p>À Dieu, à Jésus, à la Vierge Marie, aux Anges, aux Archanges et aux Saints — toutes rassemblées ensemble dans un recueil simple et apaisé</p>
+          </div>
+          <div class="prayers-header-actions">
+            <div class="font-controls" aria-label="Taille des prières">
+              <button id="prayers-font-dec" title="Réduire le texte">A−</button>
+              <button id="prayers-font-inc" title="Agrandir le texte">A+</button>
+            </div>
+            <button id="btn-random-prayer" class="btn-accent">🎲 Prière au hasard</button>
+          </div>
+        </div>
+        <div class="philo-toolbar">
           <div class="philo-toolbar-top">
             <div class="philo-search-wrap">
               <span class="philo-search-icon">⌕</span>
-              <input id="bible-search-input" type="text" class="text-input philo-search-input" placeholder="Chercher : Moïse, David, Salomon, Job, Apocalypse, 666, Pilate, Énoch, Judas, Lilith…" />
-              <button id="bible-search-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
+              <input id="prayers-search-input" type="text" class="text-input philo-search-input" placeholder="Filtrer librement : Jésus, Marie, Michel, Gabriel, Raphaël, ange, paix, François, Joseph, psaume…" />
+              <button id="prayers-search-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
             </div>
             <div class="philo-toolbar-actions">
-              <button id="btn-random-bible" class="btn-accent">🎲 Récit au hasard</button>
+              <span class="tag" id="prayers-count-tag">38 prières</span>
             </div>
           </div>
-          <div id="bible-section-pills" class="philo-era-pills"></div>
         </div>
-        <div id="apocrypha-content" class="scroll-stage philo-tiles-stage"></div>
+        <div id="prayers-content" class="scroll-stage prayers-stage"></div>
+      </section>
+
+      <!-- VIEW 4C: AINSI PARLAIT ZARATHOUSTRA — INTÉGRAL PAR CHAPITRES (STYLE TALES OF WISDOM) -->
+      <section id="view-zarathoustra" class="view">
+        <div class="mobile-subtabs" id="zara-mobile-tabs">
+          <button class="subtab active" data-panel="browser">📚 Chapitres (82)</button>
+          <button class="subtab" data-panel="reader">🦅 Lecture</button>
+        </div>
+        <div class="book-studio" id="zara-studio" data-mobile-panel="browser">
+          <aside class="studio-browser" id="zara-studio-browser">
+            <div class="studio-browser-top">
+              <div class="zara-book-badge">
+                <div class="drawer-kicker">FRIEDRICH NIETZSCHE · 1883–1885</div>
+                <h3>Ainsi parlait Zarathoustra</h3>
+                <p>Texte intégral (trad. Henri Albert) · 80 discours + Prologue &amp; Note</p>
+              </div>
+              <div class="studio-search-wrap">
+                <span class="studio-search-icon">⌕</span>
+                <input id="zara-chapter-search" type="text" class="text-input studio-search-input" placeholder="Chercher un chapitre ou un mot (ex : métamorphoses, danse, nuit, soleil, retour…)" autocomplete="off" />
+                <button id="zara-search-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
+              </div>
+            </div>
+            <div class="studio-browser-meta" id="zara-browser-meta"></div>
+            <div class="studio-chapter-list" id="zara-chapter-list"></div>
+          </aside>
+
+          <div class="studio-reader" id="zara-studio-reader">
+            <div class="reader-sticky-bar" id="zara-sticky-bar">
+              <div class="reader-pane-toggles">
+                <button id="btn-zara-toggle-sidebar" class="pane-toggle-btn" title="Masquer / afficher le menu">☰ <span>Menu</span></button>
+                <button id="btn-zara-toggle-browser" class="pane-toggle-btn" title="Masquer / afficher les chapitres">📚 <span>Chapitres</span></button>
+                <button id="btn-zara-toggle-focus" class="pane-toggle-btn focus-btn" title="Mode lecture plein écran sans distraction">⤢ <span>Focus</span></button>
+              </div>
+              <div class="reader-nav-btns">
+                <button id="btn-zara-anchor" class="btn-anchor" title="Poser un marque-page rouge sur le paragraphe en cours">🔖 Marquer</button>
+                <button id="btn-zara-jump-anchor" class="btn-anchor-jump hidden" title="Reprendre à votre marque-page rouge">↵ Reprendre</button>
+                <button id="btn-zara-fav" class="btn-fav" title="Ajouter ce chapitre aux favoris">☆ Favori</button>
+                <div class="font-controls" aria-label="Taille du texte">
+                  <button id="zara-font-dec" title="Réduire le texte">A−</button>
+                  <button id="zara-font-inc" title="Agrandir le texte">A+</button>
+                </div>
+                <button id="btn-zara-copy" class="btn-ghost compact" title="Copier ce chapitre">⧉ Copier</button>
+                <button id="btn-zara-prev" class="btn-ghost compact" disabled title="Chapitre précédent">←</button>
+                <button id="btn-zara-next" class="btn-ghost compact" disabled title="Chapitre suivant">→</button>
+              </div>
+            </div>
+            <div class="reader-topbar" id="zara-reader-topbar"></div>
+            <article class="reader-article" id="zara-chapter-body">
+              <div class="empty-reader">
+                <p>Choisissez un chapitre à gauche pour lire l'intégralité d'<em>Ainsi parlait Zarathoustra</em>.</p>
+              </div>
+            </article>
+          </div>
+        </div>
       </section>
 
       <!-- VIEW 5: RITES, SYMBOLES & COUTUMES (FLIP CARDS 30 SEC) -->
