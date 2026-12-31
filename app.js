@@ -111,10 +111,12 @@ const state = {
   tarotShuffleCount: 0,
   tarotShuffling: false,
   // Quiz
-  quizMode: "tf",
+  quizMode: "inquisition",
   quizIndex: 0,
   quizScore: 0,
   quizAnswered: null,
+  quizRun: [],
+  curiositiesMenuOpen: false,
   // Favorites
   favs: {
     paris: [],
@@ -239,6 +241,7 @@ function loadStore() {
       if (parsed.zaraSize) state.zaraSize = Number(parsed.zaraSize) || 18.5;
       if (parsed.prayerSize) state.prayerSize = Number(parsed.prayerSize) || 17.5;
       if (parsed.prayerLang) state.prayerLang = parsed.prayerLang;
+      if (typeof parsed.curiositiesMenuOpen === "boolean") state.curiositiesMenuOpen = parsed.curiositiesMenuOpen;
     }
   } catch (e) {
     console.warn("localStorage error", e);
@@ -263,6 +266,7 @@ function saveStore() {
       zaraSize: state.zaraSize,
       prayerSize: state.prayerSize,
       prayerLang: state.prayerLang,
+      curiositiesMenuOpen: state.curiositiesMenuOpen,
     }));
   } catch (e) {
     console.warn("localStorage save error", e);
@@ -440,6 +444,17 @@ function applyTheme(theme) {
 }
 
 /* ================= NAVIGATION ================= */
+const CURIOSITIES_VIEWS = new Set(["mystics", "families", "orders", "epopee", "rites", "quiz"]);
+
+function setCuriositiesMenuOpen(open, persist = false) {
+  state.curiositiesMenuOpen = !!open;
+  const toggle = $("#nav-curiosities-toggle");
+  const items = $("#nav-curiosities-items");
+  if (toggle) toggle.setAttribute("aria-expanded", String(state.curiositiesMenuOpen));
+  if (items) items.classList.toggle("collapsed", !state.curiositiesMenuOpen);
+  if (persist) saveStore();
+}
+
 function switchView(viewId) {
   state.activeView = viewId;
   $$(".view").forEach((v) => {
@@ -447,9 +462,16 @@ function switchView(viewId) {
     v.classList.toggle("active", isTarget);
     if (isTarget) v.scrollTop = 0;
   });
-  $$(".nav-item").forEach((b) => b.classList.toggle("active", b.dataset.view === viewId));
+  $$(".nav-item[data-view], .nav-group-item[data-view]").forEach((b) =>
+    b.classList.toggle("active", b.dataset.view === viewId)
+  );
+  const inCuriosities = CURIOSITIES_VIEWS.has(viewId);
+  $("#nav-curiosities-toggle")?.classList.toggle("has-active", inCuriosities);
+  if (inCuriosities && !state.curiositiesMenuOpen) {
+    setCuriositiesMenuOpen(true, false);
+  }
   if (viewId !== "apocrypha") {
-    $$(".nav-subitem").forEach((b) => b.classList.remove("active"));
+    $$(".nav-subitem[data-bible-shortcut]").forEach((b) => b.classList.remove("active"));
   }
   const viewPill = $("#mobile-view-pill");
   if (viewPill && VIEW_TITLES[viewId]) viewPill.textContent = VIEW_TITLES[viewId];
@@ -496,10 +518,14 @@ function closeMobileSidebar() {
 }
 
 function setupNavigation() {
-  $$(".nav-item").forEach((btn) => {
+  setCuriositiesMenuOpen(state.curiositiesMenuOpen, false);
+  $("#nav-curiosities-toggle")?.addEventListener("click", () => {
+    setCuriositiesMenuOpen(!state.curiositiesMenuOpen, true);
+  });
+  $$(".nav-item[data-view], .nav-group-item[data-view]").forEach((btn) => {
     btn.addEventListener("click", () => {
       if (btn.dataset.view === "apocrypha") {
-        $$(".nav-subitem").forEach((s) => s.classList.remove("active"));
+        $$(".nav-subitem[data-bible-shortcut]").forEach((s) => s.classList.remove("active"));
       }
       switchView(btn.dataset.view);
     });
@@ -5752,94 +5778,261 @@ function renderPhilosophyCurrents() {
 }
 
 /* ================= VIEW 8: QUIZ & DÉFIS ================= */
+const QUIZ_MODE_ORDER = ["inquisition", "folies", "tf", "who", "mix"];
+const QUIZ_MODE_META = {
+  inquisition: {
+    title: "Bûcher ou Résidence Surveillée ?",
+    kicker: "🔥 RH DE L'INQUISITION & BÛCHERS",
+    nextLabel: "Question suivante →",
+    stackChoices: true,
+  },
+  folies: {
+    title: "Folies Humaines : Hier, Aujourd'hui & Demain",
+    kicker: "🎪 CHRONIQUE DES ARCHAÏSMES",
+    nextLabel: "Folies suivantes →",
+    stackChoices: true,
+  },
+  tf: {
+    title: "Vrai ou Mythe ?",
+    kicker: "⚡ VRAI OU MYTHE ?",
+    nextLabel: "Question suivante →",
+    stackChoices: false,
+  },
+  who: {
+    title: "Qui a dit ça ?",
+    kicker: "💬 QUI A DIT ÇA ?",
+    nextLabel: "Citation suivante →",
+    stackChoices: false,
+  },
+  mix: {
+    title: "Roulette Inquisitoriale (Mix Aléatoire)",
+    kicker: "🎲 ROULETTE INQUISITORIALE",
+    nextLabel: "Question suivante →",
+    stackChoices: true,
+  },
+};
+
+const QUIZ_OK_REACTIONS = [
+  "Bien vu, esprit libre !",
+  "L'Inquisition vous a à l'œil !",
+  "Imparable !",
+  "Même Voltaire applaudit !",
+  "Pas tombé dans le piège !",
+  "Hérésie confirmée avec brio !",
+];
+
+const QUIZ_KO_REACTIONS = [
+  "Eh non, joli piège !",
+  "Oups, le dogme vous a eu !",
+  "L'Histoire dépasse la satire !",
+  "Raté — mais c'est tellement absurde qu'on vous pardonne !",
+  "Piège historique réussi !",
+];
+
+function shuffleArray(arr) {
+  const copy = arr.slice();
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function prepareQuizQuestion(raw, kind) {
+  if (kind === "tf") {
+    return {
+      kind: "tf",
+      tag: raw.tag || "",
+      prompt: raw.statement,
+      is_true: raw.is_true,
+      explanation: raw.explanation,
+    };
+  }
+  const indexed = (raw.options || []).map((text, idx) => ({ text, isCorrect: idx === raw.answer }));
+  const shuffled = shuffleArray(indexed);
+  return {
+    kind, // "inquisition" | "folies" | "who"
+    tag: raw.tag || "",
+    prompt: kind === "who" ? raw.quote : raw.question,
+    options: shuffled.map((o) => o.text),
+    answer: shuffled.findIndex((o) => o.isCorrect),
+    explanation: raw.explanation,
+  };
+}
+
+function buildQuizRun(mode, shuffleQuestions = false) {
+  const d = state.discovery || {};
+  if (mode === "mix") {
+    const pool = [
+      ...(d.quiz_inquisition || []).map((q) => prepareQuizQuestion(q, "inquisition")),
+      ...(d.quiz_folies || []).map((q) => prepareQuizQuestion(q, "folies")),
+      ...(d.quiz_true_false || []).map((q) => prepareQuizQuestion(q, "tf")),
+      ...(d.quiz_who_said || []).map((q) => prepareQuizQuestion(q, "who")),
+    ];
+    return shuffleArray(pool).slice(0, 12);
+  }
+  let rawList = [];
+  if (mode === "inquisition") rawList = d.quiz_inquisition || [];
+  else if (mode === "folies") rawList = d.quiz_folies || [];
+  else if (mode === "tf") rawList = d.quiz_true_false || [];
+  else rawList = d.quiz_who_said || [];
+  const prepared = rawList.map((q) => prepareQuizQuestion(q, mode));
+  return shuffleQuestions ? shuffleArray(prepared) : prepared;
+}
+
+function startQuizMode(mode, shuffleQuestions = false) {
+  state.quizMode = mode;
+  state.quizIndex = 0;
+  state.quizScore = 0;
+  state.quizAnswered = null;
+  state.quizRun = buildQuizRun(mode, shuffleQuestions);
+  $$("#quiz-mode-tabs .pill").forEach((p) => p.classList.toggle("active", p.dataset.quizmode === mode));
+  renderQuizView();
+}
+
 function setupQuizView() {
   $$("#quiz-mode-tabs .pill").forEach((btn) => {
     btn.addEventListener("click", () => {
-      state.quizMode = btn.dataset.quizmode;
-      state.quizIndex = 0;
-      state.quizScore = 0;
-      state.quizAnswered = null;
-      $$("#quiz-mode-tabs .pill").forEach((p) => p.classList.toggle("active", p === btn));
-      renderQuizView();
+      startQuizMode(btn.dataset.quizmode, false);
     });
   });
-  renderQuizView();
+  startQuizMode(state.quizMode || "inquisition", false);
 }
 
 function renderQuizView() {
   const el = $("#quiz-content");
   if (!el) return;
-  const list = state.quizMode === "tf" ? state.discovery.quiz_true_false : state.discovery.quiz_who_said;
+  const list = state.quizRun && state.quizRun.length ? state.quizRun : buildQuizRun(state.quizMode, false);
+  state.quizRun = list;
   const total = list.length;
+  const meta = QUIZ_MODE_META[state.quizMode] || QUIZ_MODE_META.inquisition;
+
+  if (!total) {
+    el.innerHTML = `<div class="quiz-box"><p class="muted">Aucune question chargée pour ce mode.</p></div>`;
+    return;
+  }
 
   if (state.quizIndex >= total) {
     const pct = Math.round((state.quizScore / total) * 100);
-    const verdict =
-      pct >= 80
-        ? "Maître des Sagesses Européennes ! 🌟"
-        : pct >= 50
-        ? "Bel esprit curieux — vous déjouez déjà bien des mythes ! ✨"
-        : "Super entraînement ! Rejouez pour retenir toutes les anecdotes en 2 minutes. 🔥";
+    let grade = "";
+    let verdict = "";
+    let note = "";
+    if (pct >= 85) {
+      grade = "GRADE : HÉRÉTIQUE DE LUXE 🔥";
+      verdict = "Direct au bûcher en 1600… ou au Panthéon dans 400 ans !";
+      note = "Vous déjouez les pièges, les dogmes et les légendes avec un calme olympien. Giordano Bruno vous salue depuis le Campo de' Fiori.";
+    } else if (pct >= 65) {
+      grade = "GRADE : SUSPECT TRÈS SÉRIEUX 🍷";
+      verdict = "Assigné à résidence dans une belle villa toscane !";
+      note = "Comme Galilée : trop brillant pour passer inaperçu, mais assez malin pour éviter le barbecue public.";
+    } else if (pct >= 45) {
+      grade = "GRADE : ESPRIT TIÈDE MAIS RÉCUPÉRABLE 📜";
+      verdict = "Trois Ave Maria et un abonnement à l'Index des livres interdits !";
+      note = "Quelques pièges médiévaux vous ont eu — rejouez en mode mélangé pour devenir totalement incollable.";
+    } else {
+      grade = "GRADE : PARFAITEMENT ORTHODOXE 😇";
+      verdict = "Félicitations, vous ne risquez aucune excommunication !";
+      note = "Les inquisiteurs adorent votre profil. Un second tour et vous aurez toutes les anecdotes en poche !";
+    }
+
+    const nextModeIdx = (QUIZ_MODE_ORDER.indexOf(state.quizMode) + 1) % QUIZ_MODE_ORDER.length;
+    const nextMode = QUIZ_MODE_ORDER[nextModeIdx];
+    const nextMeta = QUIZ_MODE_META[nextMode];
 
     el.innerHTML = `
       <div class="quiz-box quiz-done">
+        <div class="quiz-done-badge">${grade}</div>
         <div class="quiz-score-big">${state.quizScore} / ${total}</div>
         <h3>${verdict}</h3>
-        <p class="muted" style="margin:8px 0 18px;">Vous avez complété le mode « ${state.quizMode === "tf" ? "Vrai ou Mythe ?" : "Qui a dit ça ?"} ».</p>
+        <p class="muted" style="margin:10px auto 20px; max-width:540px;">${note}</p>
         <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
-          <button class="btn-accent" id="btn-quiz-replay">↻ Rejouer</button>
-          <button class="btn-ghost" id="btn-quiz-switch">Tester l'autre jeu →</button>
+          <button class="btn-accent" id="btn-quiz-replay">↻ Rejouer (ordre mélangé)</button>
+          <button class="btn-ghost" id="btn-quiz-switch">Essayer « ${esc(nextMeta.title)} » →</button>
         </div>
       </div>
     `;
     $("#btn-quiz-replay").addEventListener("click", () => {
-      state.quizIndex = 0;
-      state.quizScore = 0;
-      state.quizAnswered = null;
-      renderQuizView();
+      startQuizMode(state.quizMode, true);
     });
     $("#btn-quiz-switch").addEventListener("click", () => {
-      state.quizMode = state.quizMode === "tf" ? "who" : "tf";
-      state.quizIndex = 0;
-      state.quizScore = 0;
-      state.quizAnswered = null;
-      $$("#quiz-mode-tabs .pill").forEach((p) => p.classList.toggle("active", p.dataset.quizmode === state.quizMode));
-      renderQuizView();
+      startQuizMode(nextMode, false);
     });
     return;
   }
 
   const item = list[state.quizIndex];
   const pct = Math.round((state.quizIndex / total) * 100);
+  const itemMeta = QUIZ_MODE_META[item.kind] || meta;
+  const answered = state.quizAnswered !== null;
+  const isTf = item.kind === "tf";
+  const correct = answered && (isTf ? state.quizAnswered === item.is_true : state.quizAnswered === item.answer);
+  const okLead = QUIZ_OK_REACTIONS[state.quizIndex % QUIZ_OK_REACTIONS.length];
+  const koLead = QUIZ_KO_REACTIONS[state.quizIndex % QUIZ_KO_REACTIONS.length];
+  const letters = ["A", "B", "C", "D"];
 
-  if (state.quizMode === "tf") {
-    const answered = state.quizAnswered !== null;
-    const correct = answered && state.quizAnswered === item.is_true;
-    el.innerHTML = `
-      <div class="quiz-box">
-        <div class="quiz-progress-head">
-          <span>Question ${state.quizIndex + 1} / ${total}</span>
-          <span>Score : <strong>${state.quizScore}</strong></span>
-        </div>
-        <div class="quiz-progress-bar"><div style="width:${pct}%"></div></div>
-        <div class="drawer-kicker" style="margin-top:14px;">⚡ VRAI OU MYTHE ?</div>
-        <h3 class="quiz-question">${esc(item.statement)}</h3>
-        <div class="quiz-tf-btns">
-          <button class="quiz-opt-btn ${answered ? (item.is_true ? "correct" : state.quizAnswered === true ? "wrong" : "") : ""}" data-tf="true" ${answered ? "disabled" : ""}>✓ Vrai</button>
-          <button class="quiz-opt-btn ${answered ? (!item.is_true ? "correct" : state.quizAnswered === false ? "wrong" : "") : ""}" data-tf="false" ${answered ? "disabled" : ""}>✕ Mythe</button>
-        </div>
-        ${
-          answered
-            ? `<div class="quiz-feedback ${correct ? "ok" : "ko"}">
-                <strong>${correct ? "Bien vu !" : "Eh non !"}</strong> ${esc(item.explanation)}
-              </div>
-              <div style="margin-top:14px; text-align:right;">
-                <button class="btn-accent" id="btn-quiz-next">${state.quizIndex + 1 === total ? "Voir mon score →" : "Question suivante →"}</button>
-              </div>`
-            : ""
-        }
+  let choicesHtml = "";
+  if (isTf) {
+    choicesHtml = `
+      <div class="quiz-tf-btns">
+        <button class="quiz-opt-btn ${answered ? (item.is_true ? "correct" : state.quizAnswered === true ? "wrong" : "") : ""}" data-tf="true" ${answered ? "disabled" : ""}>✓ Vrai (eh oui !)</button>
+        <button class="quiz-opt-btn ${answered ? (!item.is_true ? "correct" : state.quizAnswered === false ? "wrong" : "") : ""}" data-tf="false" ${answered ? "disabled" : ""}>✕ Mythe / Piège</button>
       </div>
     `;
+  } else {
+    const stackClass = itemMeta.stackChoices ? "stack" : "";
+    choicesHtml = `
+      <div class="quiz-choices ${stackClass}">
+        ${item.options
+          .map((opt, idx) => {
+            let cls = "mcq-opt";
+            if (answered) {
+              if (idx === item.answer) cls += " correct";
+              else if (idx === state.quizAnswered) cls += " wrong";
+            }
+            return `<button class="quiz-opt-btn ${cls}" data-opt="${idx}" ${answered ? "disabled" : ""}>
+              <span class="quiz-opt-letter">${letters[idx] || idx + 1}</span>
+              <span>${esc(opt)}</span>
+            </button>`;
+          })
+          .join("")}
+      </div>
+    `;
+  }
+
+  el.innerHTML = `
+    <div class="quiz-box">
+      <div class="quiz-progress-head">
+        <span>Question ${state.quizIndex + 1} / ${total}</span>
+        <div class="quiz-progress-right">
+          <span>Score : <strong>${state.quizScore}</strong></span>
+          <button type="button" class="quiz-shuffle-btn" id="btn-quiz-shuffle" title="Mélanger les questions et recommencer">🔀 Mélanger</button>
+        </div>
+      </div>
+      <div class="quiz-progress-bar"><div style="width:${pct}%"></div></div>
+      <div class="quiz-meta-row">
+        <div class="drawer-kicker" style="margin:0;">${itemMeta.kicker}</div>
+        ${item.tag ? `<span class="quiz-tag-pill">${esc(item.tag)}</span>` : ""}
+      </div>
+      <h3 class="quiz-question ${item.kind === "who" ? "quiz-quote-big" : ""}">${esc(item.prompt)}</h3>
+      ${choicesHtml}
+      ${
+        answered
+          ? `<div class="quiz-feedback ${correct ? "ok" : "ko"}">
+              <strong>${correct ? okLead : koLead}</strong> ${esc(item.explanation)}
+            </div>
+            <div style="margin-top:14px; text-align:right;">
+              <button class="btn-accent" id="btn-quiz-next">${state.quizIndex + 1 === total ? "Voir mon verdict →" : meta.nextLabel}</button>
+            </div>`
+          : ""
+      }
+    </div>
+  `;
+
+  $("#btn-quiz-shuffle")?.addEventListener("click", () => {
+    startQuizMode(state.quizMode, true);
+  });
+
+  if (isTf) {
     el.querySelectorAll("[data-tf]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const pick = btn.dataset.tf === "true";
@@ -5849,41 +6042,6 @@ function renderQuizView() {
       });
     });
   } else {
-    const answered = state.quizAnswered !== null;
-    const correct = answered && state.quizAnswered === item.answer;
-    el.innerHTML = `
-      <div class="quiz-box">
-        <div class="quiz-progress-head">
-          <span>Citation ${state.quizIndex + 1} / ${total}</span>
-          <span>Score : <strong>${state.quizScore}</strong></span>
-        </div>
-        <div class="quiz-progress-bar"><div style="width:${pct}%"></div></div>
-        <div class="drawer-kicker" style="margin-top:14px;">💬 QUI A DIT ÇA ?</div>
-        <h3 class="quiz-question quiz-quote-big">${esc(item.quote)}</h3>
-        <div class="quiz-choices">
-          ${item.options
-            .map((opt, idx) => {
-              let cls = "";
-              if (answered) {
-                if (idx === item.answer) cls = "correct";
-                else if (idx === state.quizAnswered) cls = "wrong";
-              }
-              return `<button class="quiz-opt-btn ${cls}" data-opt="${idx}" ${answered ? "disabled" : ""}>${esc(opt)}</button>`;
-            })
-            .join("")}
-        </div>
-        ${
-          answered
-            ? `<div class="quiz-feedback ${correct ? "ok" : "ko"}">
-                <strong>${correct ? "Exact !" : "Raté !"}</strong> ${esc(item.explanation)}
-              </div>
-              <div style="margin-top:14px; text-align:right;">
-                <button class="btn-accent" id="btn-quiz-next">${state.quizIndex + 1 === total ? "Voir mon score →" : "Citation suivante →"}</button>
-              </div>`
-            : ""
-        }
-      </div>
-    `;
     el.querySelectorAll("[data-opt]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const pick = Number(btn.dataset.opt);

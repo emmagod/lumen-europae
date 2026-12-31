@@ -97,21 +97,6 @@
           <span class="nav-label">Prières</span>
           <span class="nav-badge" id="badge-prayers">38</span>
         </button>
-        <button class="nav-item nav-item-featured" data-view="mystics">
-          <span class="nav-icon">✨</span>
-          <span class="nav-label">Saints &amp; Mystiques</span>
-          <span class="nav-badge" id="badge-saints">24</span>
-        </button>
-        <button class="nav-item nav-item-featured" data-view="families">
-          <span class="nav-icon">⚜️</span>
-          <span class="nav-label">Branches &amp; Ordres</span>
-          <span class="nav-badge" id="badge-families">26</span>
-        </button>
-        <button class="nav-item nav-item-featured" data-view="orders">
-          <span class="nav-icon">🔮</span>
-          <span class="nav-label">Blavatsky, Kardec &amp; Brésil</span>
-          <span class="nav-badge">16+</span>
-        </button>
         <button class="nav-item nav-item-featured" data-view="symbols">
           <span class="nav-icon">🃏</span>
           <span class="nav-label">Tarot (1701) &amp; Nombres</span>
@@ -122,21 +107,54 @@
           <span class="nav-label">Atlas Abbayes &amp; Lieux</span>
           <span class="nav-badge" id="badge-europe">68</span>
         </button>
-        <button class="nav-item" data-view="epopee">
-          <span class="nav-icon">⚡</span>
-          <span class="nav-label">Abbayes, Duels &amp; Histoire</span>
-          <span class="nav-badge">FR·EU</span>
-        </button>
-        <button class="nav-item" data-view="rites">
-          <span class="nav-icon">🕯</span>
-          <span class="nav-label">Rites &amp; Symboles</span>
-          <span class="nav-badge">30 sec</span>
-        </button>
-        <button class="nav-item" data-view="quiz">
-          <span class="nav-icon">🎯</span>
-          <span class="nav-label">Quiz &amp; Défis</span>
-          <span class="nav-badge">2 jeux</span>
-        </button>
+
+        <div class="nav-group" id="nav-curiosities-group">
+          <button
+            type="button"
+            class="nav-group-toggle"
+            id="nav-curiosities-toggle"
+            aria-expanded="false"
+            aria-controls="nav-curiosities-items"
+          >
+            <span class="nav-icon">🗝</span>
+            <span class="nav-label">Cabinet de Curiosités</span>
+            <span class="nav-badge">6</span>
+            <span class="nav-group-chevron" aria-hidden="true">▾</span>
+          </button>
+          <div class="nav-group-items collapsed" id="nav-curiosities-items">
+            <button class="nav-group-item" data-view="mystics">
+              <span class="nav-sub-icon">✨</span>
+              <span class="nav-label">Saints &amp; Mystiques</span>
+              <span class="nav-badge" id="badge-saints">24</span>
+            </button>
+            <button class="nav-group-item" data-view="families">
+              <span class="nav-sub-icon">⚜️</span>
+              <span class="nav-label">Branches &amp; Ordres</span>
+              <span class="nav-badge" id="badge-families">26</span>
+            </button>
+            <button class="nav-group-item" data-view="orders">
+              <span class="nav-sub-icon">🔮</span>
+              <span class="nav-label">Blavatsky, Kardec &amp; Brésil</span>
+              <span class="nav-badge">16+</span>
+            </button>
+            <button class="nav-group-item" data-view="epopee">
+              <span class="nav-sub-icon">⚡</span>
+              <span class="nav-label">Abbayes, Duels &amp; Histoire</span>
+              <span class="nav-badge">FR·EU</span>
+            </button>
+            <button class="nav-group-item" data-view="rites">
+              <span class="nav-sub-icon">🕯</span>
+              <span class="nav-label">Rites &amp; Symboles</span>
+              <span class="nav-badge">30 sec</span>
+            </button>
+            <button class="nav-group-item" data-view="quiz">
+              <span class="nav-sub-icon">🎯</span>
+              <span class="nav-label">Quiz &amp; Défis</span>
+              <span class="nav-badge" id="badge-quiz">5 jeux</span>
+            </button>
+          </div>
+        </div>
+
         <button class="nav-item" data-view="favorites">
           <span class="nav-icon">★</span>
           <span class="nav-label">Favoris</span>
@@ -702,12 +720,15 @@
       <section id="view-quiz" class="view">
         <div class="view-header">
           <div>
-            <h2>Quiz &amp; Défis — Apprendre en jouant</h2>
-            <p>Testez vos intuitions entre histoire vraie, mythes tenaces et citations célèbres</p>
+            <h2>Quiz &amp; Défis — Folies, Bûchers &amp; Esprit Critique</h2>
+            <p>Questions pièges et humour léger sur l'Inquisition, les dogmes et les archaïsmes humains — hier, aujourd'hui et demain</p>
           </div>
           <div class="filter-bar" id="quiz-mode-tabs">
-            <button class="pill active" data-quizmode="tf">⚡ Vrai ou Mythe ? (10)</button>
-            <button class="pill" data-quizmode="who">💬 Qui a dit ça ? (8)</button>
+            <button class="pill active" data-quizmode="inquisition">🔥 Bûcher ou Résidence ? (16)</button>
+            <button class="pill" data-quizmode="folies">🎪 Folies : Hier → Demain (15)</button>
+            <button class="pill" data-quizmode="tf">⚡ Vrai ou Mythe ? (20)</button>
+            <button class="pill" data-quizmode="who">💬 Qui a dit ça ? (16)</button>
+            <button class="pill" data-quizmode="mix">🎲 Roulette Mix (12)</button>
           </div>
         </div>
         <div id="quiz-content" class="scroll-stage"></div>

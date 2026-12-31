@@ -1436,7 +1436,7 @@ html, body {
 
 /* Quiz Arena */
 .quiz-box {
-  max-width: 720px;
+  max-width: 760px;
   margin: 12px auto 0;
   background: var(--bg-panel);
   border: 1px solid var(--border-strong);
@@ -1454,10 +1454,49 @@ html, body {
 }
 .quiz-progress-head {
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: 10px;
   font-size: 12.5px;
   color: var(--text-muted);
   margin-bottom: 8px;
+}
+.quiz-progress-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.quiz-shuffle-btn {
+  padding: 3px 9px;
+  border-radius: 99px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.quiz-shuffle-btn:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.quiz-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.quiz-tag-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(217, 155, 67, 0.35);
+  color: var(--accent);
 }
 .quiz-progress-bar {
   height: 6px;
@@ -1472,9 +1511,9 @@ html, body {
 }
 .quiz-question {
   font-family: var(--font-display);
-  font-size: 26px;
-  line-height: 1.25;
-  margin: 6px 0 20px;
+  font-size: 25px;
+  line-height: 1.28;
+  margin: 8px 0 20px;
   color: var(--text);
 }
 .quiz-quote-big { font-style: italic; }
@@ -1488,6 +1527,10 @@ html, body {
   grid-template-columns: 1fr 1fr;
   gap: 10px;
 }
+.quiz-choices.stack {
+  grid-template-columns: 1fr;
+  gap: 9px;
+}
 .quiz-opt-btn {
   padding: 14px 16px;
   border-radius: 10px;
@@ -1498,6 +1541,40 @@ html, body {
   font-weight: 600;
   cursor: pointer;
   transition: all 0.15s;
+}
+.quiz-opt-btn.mcq-opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  text-align: left;
+  font-weight: 500;
+  font-size: 13.8px;
+  line-height: 1.45;
+  padding: 13px 15px;
+}
+.quiz-opt-letter {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-strong);
+  color: var(--accent);
+  font-size: 11.5px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  margin-top: 1px;
+}
+.quiz-opt-btn.correct .quiz-opt-letter {
+  background: rgba(52, 211, 153, 0.22);
+  border-color: #34d399;
+  color: #34d399;
+}
+.quiz-opt-btn.wrong .quiz-opt-letter {
+  background: rgba(248, 113, 113, 0.22);
+  border-color: #f87171;
+  color: #f87171;
 }
 .quiz-opt-btn:hover:not(:disabled) {
   border-color: var(--accent);
@@ -1515,10 +1592,10 @@ html, body {
 }
 .quiz-feedback {
   margin-top: 16px;
-  padding: 12px 14px;
+  padding: 14px 16px;
   border-radius: 10px;
-  font-size: 13.5px;
-  line-height: 1.5;
+  font-size: 13.8px;
+  line-height: 1.55;
 }
 .quiz-feedback.ok {
   background: rgba(52, 211, 153, 0.12);
@@ -1529,6 +1606,23 @@ html, body {
   background: rgba(248, 113, 113, 0.12);
   border: 1px solid rgba(248, 113, 113, 0.35);
   color: var(--text);
+}
+.quiz-done-badge {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+@media (max-width: 680px) {
+  .quiz-box { padding: 18px 16px; }
+  .quiz-question { font-size: 21px; }
+  .quiz-choices { grid-template-columns: 1fr; }
 }
 
 /* Duels / Schisms, Miracle Criteria & Maison 9 + 11 */
@@ -5042,6 +5136,98 @@ body.hide-sidebar .sidebar {
   font-size: 13px;
   width: 16px;
   text-align: center;
+  flex-shrink: 0;
+}
+
+/* Collapsible Sidebar Group ("Cabinet de Curiosités") */
+.nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 2px 0;
+}
+.nav-group-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  text-align: left;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: all 0.15s;
+}
+.nav-group-toggle:hover {
+  background: var(--bg-hover);
+  color: var(--text);
+}
+.nav-group-toggle.has-active {
+  background: var(--accent-soft);
+  border-color: rgba(217, 155, 67, 0.35);
+  color: var(--text);
+}
+.nav-group-toggle .nav-badge {
+  margin-left: auto;
+}
+.nav-group-chevron {
+  font-size: 11px;
+  color: var(--text-dim);
+  transition: transform 0.2s ease;
+  margin-left: 2px;
+}
+.nav-group-toggle[aria-expanded="false"] .nav-group-chevron {
+  transform: rotate(-90deg);
+}
+.nav-group-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 2px 0 4px 18px;
+  margin-left: 14px;
+  border-left: 1px solid var(--border-strong);
+}
+.nav-group-items.collapsed {
+  display: none;
+}
+.nav-group-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 7px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  text-align: left;
+  font-size: 12.6px;
+  font-weight: 500;
+  transition: all 0.14s;
+}
+.nav-group-item:hover {
+  background: var(--bg-hover);
+  color: var(--text);
+}
+.nav-group-item.active {
+  background: var(--accent-soft);
+  border-color: rgba(217, 155, 67, 0.35);
+  color: var(--text);
+}
+.nav-group-item .nav-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.nav-group-item .nav-badge {
+  margin-left: auto;
+  font-size: 10.5px;
+  padding: 1px 6px;
+  flex-shrink: 0;
 }
 
 /* Per-card Prayer Language Mini Switcher & Trilingual Blocks */
