@@ -2744,7 +2744,7 @@ function syncBibleShortcutNav(activeShortcut) {
 
 function switchBibleSubtab(tab) {
   state.apoTab = tab;
-  const isReaderTab = tab === "reader" || tab === "psaumes" || tab === "cantique";
+  const isReaderTab = tab === "reader" || tab === "psaumes" || tab === "cantique" || tab === "ethiopie" || tab === "apocryphes";
   $$("#apocrypha-tabs .pill").forEach((p) => p.classList.toggle("active", p.dataset.apotab === tab));
   $("#bible-studio-panel")?.classList.toggle("active", isReaderTab);
   $("#bible-glossary-panel")?.classList.toggle("active", tab === "glossary");
@@ -2764,19 +2764,42 @@ function switchBibleSubtab(tab) {
       const targetBtn = $(`#bible-books-list [data-toggle-bbook="${tab}"]`);
       targetBtn?.scrollIntoView({ behavior: "smooth", block: "nearest" });
     });
+  } else if (tab === "ethiopie" || tab === "apocryphes") {
+    state.bibleInitialized = true;
+    state.bibleTestament = tab;
+    state.bibleNavQuery = "";
+    if ($("#bible-nav-search")) $("#bible-nav-search").value = "";
+    $("#bible-nav-clear")?.classList.add("hidden");
+    $$("#bible-testament-pills .pill").forEach((p) => p.classList.toggle("active", p.dataset.btest === tab));
+    syncBibleShortcutNav(tab);
+    const curMeta = getBibleBookMeta(state.bibleCurrentBookId);
+    const defaultBook = tab === "ethiopie" ? "enoch-1" : "protevangile-jacques";
+    const targetBook = curMeta && curMeta.testament === tab ? curMeta.id : defaultBook;
+    const keepCh = curMeta && curMeta.testament === tab ? state.bibleCurrentChapterNum : 1;
+    openBibleChapter(targetBook, keepCh, false);
   } else if (tab === "reader") {
-    syncBibleShortcutNav(state.bibleCurrentBookId === "psaumes" || state.bibleCurrentBookId === "cantique" ? state.bibleCurrentBookId : null);
-    if (!state.bibleInitialized) {
+    if (state.bibleTestament === "ethiopie" || state.bibleTestament === "apocryphes") {
+      state.bibleTestament = "all";
+      $$("#bible-testament-pills .pill").forEach((p) => p.classList.toggle("active", p.dataset.btest === "all"));
+    }
+    const curMeta = getBibleBookMeta(state.bibleCurrentBookId);
+    if (curMeta && curMeta.apocryphal) {
+      openBibleChapter("genese", 1, false);
+    } else if (!state.bibleInitialized) {
       state.bibleInitialized = true;
       openBibleChapter(state.bibleCurrentBookId, state.bibleCurrentChapterNum, false);
+    } else {
+      renderBibleBooksList();
     }
+    syncBibleShortcutNav(state.bibleCurrentBookId === "psaumes" || state.bibleCurrentBookId === "cantique" ? state.bibleCurrentBookId : null);
   } else if (tab === "glossary") {
     syncBibleShortcutNav(null);
     ensureBibleGlossaryAndRender();
   } else {
     syncBibleShortcutNav(null);
     $("#bible-toolbar")?.classList.toggle("hidden", tab === "compare");
-    $("#bible-section-pills")?.classList.toggle("hidden", tab !== "bible");
+    $("#bible-section-pills")?.classList.toggle("hidden", tab !== "bible" && tab !== "cards");
+    renderBibleSectionPills();
     renderApocryphaView();
   }
 }
@@ -3055,6 +3078,8 @@ function renderBibleBooksList() {
     if (state.bibleTestament === "at" && b.testament !== "at") return false;
     if (state.bibleTestament === "nt" && b.testament !== "nt") return false;
     if (state.bibleTestament === "deutero" && !b.deuterocanonical) return false;
+    if (state.bibleTestament === "ethiopie" && b.testament !== "ethiopie") return false;
+    if (state.bibleTestament === "apocryphes" && b.testament !== "apocryphes") return false;
     return true;
   });
 
@@ -3085,7 +3110,7 @@ function renderBibleBooksList() {
         .map(
           (b) => `
         <button class="bible-search-hit" data-jump-bible-book="${b.id}" data-jump-bible-ch="1">
-          <div class="bible-search-hit-ref">${b.testament === "at" ? "Ancien Testament" : "Nouveau Testament"} · ${b.chapter_count} ch.</div>
+          <div class="bible-search-hit-ref">${b.testament === "at" ? "Ancien Testament" : b.testament === "nt" ? "Nouveau Testament" : b.testament === "ethiopie" ? "🇪🇹 Éthiopie" : "📜 Apocryphes"} · ${b.chapter_count} ch.</div>
           <div class="bible-search-hit-title">${esc(b.name)}</div>
         </button>
       `
@@ -3144,16 +3169,19 @@ function renderBibleBooksList() {
                       <div class="book-acc-title">
                         <span>${esc(b.name)}</span>
                         ${b.deuterocanonical ? `<span class="book-deut-tag">Deutéro.</span>` : ""}
+                        ${b.testament === "ethiopie" ? `<span class="book-ethio-tag">Éthiopie</span>` : ""}
+                        ${b.testament === "apocryphes" ? `<span class="book-apo-tag">Apocryphe</span>` : ""}
+                        ${b.lang === "en" ? `<span class="book-lang-tag">EN</span>` : ""}
                         ${hasBookAnchor ? `<span class="book-anchor-badge">🔖 Ch. ${esc(anchor.chapterNum)}</span>` : ""}
                       </div>
-                      <div class="book-acc-sub">${b.chapter_count} chapitre${b.chapter_count > 1 ? "s" : ""}${b.has_jerusalem ? " · NFC & Jérusalem" : " · NFC"}</div>
+                      <div class="book-acc-sub">${b.chapter_count} chapitre${b.chapter_count > 1 ? "s" : ""}${b.apocryphal ? (b.lang === "en" ? " · Texte intégral (EN)" : " · Texte intégral (FR)") : b.has_jerusalem ? " · NFC & Jérusalem" : " · NFC"}</div>
                     </div>
                     <span class="book-acc-chevron">${isExp ? "▾" : "▸"}</span>
                   </button>
                   ${
                     isExp
                       ? `<div class="bible-ch-grid">
-                          <button class="bible-ch-btn bible-ch-intro-btn" data-open-bintro="${b.id}">📘 Présentation du livre (NFC)</button>
+                          <button class="bible-ch-btn bible-ch-intro-btn" data-open-bintro="${b.id}">📘 ${b.apocryphal ? "Présentation & Contexte" : "Présentation du livre (NFC)"}</button>
                           ${(b.chapters || [])
                             .map((ch) => {
                               const isAct = isCurBook && String(state.bibleCurrentChapterNum) === String(ch.num) && !state.bibleShowIntro;
@@ -3232,8 +3260,13 @@ async function openBibleChapter(bookId, chapterNum, switchMobile = false) {
   state.bibleExpandedBookId = book.id;
   state.bibleCurrentChapterNum = found.num;
   state.bibleShowIntro = false;
-  if (state.apoTab === "reader" || state.apoTab === "psaumes" || state.apoTab === "cantique") {
-    const activeTab = book.id === "psaumes" ? "psaumes" : book.id === "cantique" ? "cantique" : "reader";
+  if (state.apoTab === "reader" || state.apoTab === "psaumes" || state.apoTab === "cantique" || state.apoTab === "ethiopie" || state.apoTab === "apocryphes") {
+    const activeTab =
+      book.id === "psaumes" ? "psaumes"
+      : book.id === "cantique" ? "cantique"
+      : book.testament === "ethiopie" ? "ethiopie"
+      : book.testament === "apocryphes" ? "apocryphes"
+      : "reader";
     state.apoTab = activeTab;
     $$("#apocrypha-tabs .pill").forEach((p) => p.classList.toggle("active", p.dataset.apotab === activeTab));
     syncBibleShortcutNav(activeTab === "reader" ? null : activeTab);
@@ -3316,8 +3349,11 @@ function renderBibleChapter(scrollTop = false) {
   const isAnchorCh = anchor && anchor.bookId === book.id && String(anchor.chapterNum) === String(ch.num);
 
   // Sync translation buttons availability
-  const hasJer = ch.jer && ch.jer.length > 0;
-  const effTrans = !hasJer && state.bibleTranslation !== "nfc" ? "nfc" : state.bibleTranslation;
+  const isApo = Boolean(book.apocryphal);
+  const hasJer = !isApo && ch.jer && ch.jer.length > 0;
+  const effTrans = isApo ? "nfc" : (!hasJer && state.bibleTranslation !== "nfc" ? "nfc" : state.bibleTranslation);
+  const transSwitchEl = $("#bible-trans-switch");
+  if (transSwitchEl) transSwitchEl.classList.toggle("hidden", isApo);
 
   updateBibleHeaderButtons();
 
@@ -3331,13 +3367,13 @@ function renderBibleChapter(scrollTop = false) {
 
   topEl.innerHTML = `
     <div>
-      <div class="reader-kicker">${group ? `${group.icon} ${esc(group.label)}` : "LA BIBLE"}${book.deuterocanonical ? " · DEUTÉROCANONIQUE" : ""}</div>
+      <div class="reader-kicker">${group ? `${group.icon} ${esc(group.label)}` : "LA BIBLE"}${book.deuterocanonical ? " · DEUTÉROCANONIQUE" : ""}${isApo ? (book.testament === "ethiopie" ? " · TRADITION D'ÉTHIOPIE" : " · TEXTE APOCRYPHE") : ""}</div>
       <h2>${esc(book.name)}${state.bibleShowIntro ? " — Présentation" : ` · Chapitre ${esc(ch.num)}`}</h2>
       <div class="reader-submeta">
         ${
           state.bibleShowIntro
-            ? "Introduction historique, littéraire et théologique (édition NFC)"
-            : `${ch.title ? `<strong>${esc(ch.title)}</strong> · ` : ""}${effTrans === "nfc" ? "Nouvelle Français Courant (NFC)" : effTrans === "jer" ? "Bible de Jérusalem" : "Comparaison NFC ↔ Bible de Jérusalem"}${ch.notes?.length ? ` · ${ch.notes.length} note${ch.notes.length > 1 ? "s" : ""}` : ""}`
+            ? (isApo ? esc(book.source_label || "Présentation historique et contexte") : "Introduction historique, littéraire et théologique (édition NFC)")
+            : `${ch.title ? `<strong>${esc(ch.title)}</strong> · ` : ""}${isApo ? esc(book.source_label || "Texte intégral") : effTrans === "nfc" ? "Nouvelle Français Courant (NFC)" : effTrans === "jer" ? "Bible de Jérusalem" : "Comparaison NFC ↔ Bible de Jérusalem"}${ch.notes?.length ? ` · ${ch.notes.length} note${ch.notes.length > 1 ? "s" : ""}` : ""}`
         }
       </div>
     </div>
@@ -3399,7 +3435,7 @@ function renderBibleChapter(scrollTop = false) {
   });
 
   let versesHtml = "";
-  if (!hasJer && state.bibleTranslation !== "nfc") {
+  if (!isApo && !hasJer && state.bibleTranslation !== "nfc") {
     versesHtml += `<div class="intro-banner" style="margin-bottom:14px;">Ce texte deutérocanonique grec est issu de l'édition <strong>NFC</strong> (non présent séparément dans la Bible de Jérusalem). Affichage en NFC.</div>`;
   }
 
@@ -3449,6 +3485,7 @@ function renderBibleChapter(scrollTop = false) {
     });
   } else {
     const list = effTrans === "jer" ? ch.jer : ch.nfc;
+    const isProse = isApo && book.format === "prose";
     (list || []).forEach((v, idx) => {
       const vk = String(v.v);
       if (vk === "0" && /^\(\d+\)$/.test(v.t.trim())) return;
@@ -3467,15 +3504,27 @@ function renderBibleChapter(scrollTop = false) {
         delete headingsByV["0"];
       }
       const marked = isAnchorCh && String(anchor.verse) === vk;
-      versesHtml += `
-        <div class="bible-verse-row ${marked ? "has-anchor" : ""}" data-bverse="${esc(vk)}">
-          <span class="bible-verse-num" data-pin-bverse="${esc(vk)}" title="Cliquer pour marquer ce verset (🔖)">${vk === "0" ? "✦" : esc(vk)}</span>
-          <div class="${vk === "0" ? "bible-verse-sup" : ""}">
-            ${marked ? `<div class="anchor-ribbon-tag">🔖 Marque-page</div>` : ""}
-            ${esc(v.t)}
+      if (isProse) {
+        versesHtml += `
+          <div class="apo-prose-row ${marked ? "has-anchor" : ""}" data-bverse="${esc(vk)}">
+            <span class="apo-prose-pin" data-pin-bverse="${esc(vk)}" title="Cliquer pour marquer ce paragraphe (🔖)">¶</span>
+            <div>
+              ${marked ? `<div class="anchor-ribbon-tag">🔖 Marque-page</div>` : ""}
+              ${esc(v.t)}
+            </div>
           </div>
-        </div>
-      `;
+        `;
+      } else {
+        versesHtml += `
+          <div class="bible-verse-row ${marked ? "has-anchor" : ""}" data-bverse="${esc(vk)}">
+            <span class="bible-verse-num" data-pin-bverse="${esc(vk)}" title="Cliquer pour marquer ce verset (🔖)">${vk === "0" ? "✦" : esc(vk)}</span>
+            <div class="${vk === "0" ? "bible-verse-sup" : ""}">
+              ${marked ? `<div class="anchor-ribbon-tag">🔖 Marque-page</div>` : ""}
+              ${esc(v.t)}
+            </div>
+          </div>
+        `;
+      }
     });
   }
 
@@ -3522,7 +3571,9 @@ function renderBibleChapter(scrollTop = false) {
   $("#btn-bfoot-prev")?.addEventListener("click", () => stepBibleChapter(-1));
   $("#btn-bfoot-next")?.addEventListener("click", () => stepBibleChapter(1));
   $("#btn-bfoot-gemini")?.addEventListener("click", () => {
-    const prompt = `Je viens de lire ${book.name}, chapitre ${ch.num}${ch.title ? ` (« ${ch.title} »)` : ""} dans la Bible (NFC et Bible de Jérusalem). Peux-tu m'aider à bien comprendre ce chapitre de manière sérieuse, nuancée et fidèle au texte : contexte historique, sens profond, images ou expressions hébraïques/grecques clés, et ce qu'il faut en retenir ?`;
+    const prompt = isApo
+      ? `Je viens de lire ${book.name}, chapitre ${ch.num}${ch.title ? ` (« ${ch.title} »)` : ""} (${book.source_label || "texte apocryphe"}). Peux-tu m'expliquer ce passage de façon historique, claire et nuancée : contexte d'écriture, liens avec la Bible officielle et la tradition éthiopienne/gnostique, symboles clés et ce qu'il faut en retenir ?`
+      : `Je viens de lire ${book.name}, chapitre ${ch.num}${ch.title ? ` (« ${ch.title} »)` : ""} dans la Bible (NFC et Bible de Jérusalem). Peux-tu m'aider à bien comprendre ce chapitre de manière sérieuse, nuancée et fidèle au texte : contexte historique, sens profond, images ou expressions hébraïques/grecques clés, et ce qu'il faut en retenir ?`;
     triggerGeminiAsk(prompt, $("#bible-gemini-status"), true);
   });
 
@@ -3534,9 +3585,9 @@ function copyCurrentBibleChapter() {
   if (!book) return;
   const ch = book.chapters.find((c) => String(c.num) === String(state.bibleCurrentChapterNum));
   if (!ch) return;
-  const list = state.bibleTranslation === "jer" && ch.jer?.length ? ch.jer : ch.nfc;
-  const label = state.bibleTranslation === "jer" && ch.jer?.length ? "Bible de Jérusalem" : "NFC";
-  const text = `${book.name} — Chapitre ${ch.num} (${label})\n\n` + list.map((v) => `${v.v} ${v.t}`).join("\n");
+  const list = !book.apocryphal && state.bibleTranslation === "jer" && ch.jer?.length ? ch.jer : ch.nfc;
+  const label = book.apocryphal ? (book.source_label || "Texte intégral") : (state.bibleTranslation === "jer" && ch.jer?.length ? "Bible de Jérusalem" : "NFC");
+  const text = `${book.name} — Chapitre ${ch.num} (${label})\n\n` + list.map((v) => book.format === "prose" ? v.t : `${v.v} ${v.t}`).join(book.format === "prose" ? "\n\n" : "\n");
   copyTextSafe(text);
   const btn = $("#btn-bible-copy");
   if (btn) {
@@ -4230,6 +4281,28 @@ function renderZaraChapter(scrollTop = false) {
 function renderBibleSectionPills() {
   const wrap = $("#bible-section-pills");
   if (!wrap || !state.bibleData) return;
+
+  if (state.apoTab === "cards" && state.bibleData.apocrypha_sections?.length) {
+    const total = state.bibleData.apocrypha_expanded.length;
+    const curCat = state.apoCategory || "all";
+    wrap.innerHTML =
+      `<button class="pill ${curCat === "all" ? "active" : ""}" data-apocat="all">🗂 Tous les dossiers <span class="pill-count">${total}</span></button>` +
+      state.bibleData.apocrypha_sections
+        .map((sec) => {
+          const count = state.bibleData.apocrypha_expanded.filter((t) => t.category === sec.id).length;
+          return `<button class="pill ${curCat === sec.id ? "active" : ""}" data-apocat="${sec.id}"><span style="color:${sec.color}">●</span> ${esc(sec.short_label || sec.label)} <span class="pill-count">${count}</span></button>`;
+        })
+        .join("");
+    wrap.querySelectorAll("[data-apocat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.apoCategory = btn.dataset.apocat;
+        renderBibleSectionPills();
+        renderApocryphaView();
+      });
+    });
+    return;
+  }
+
   const total = state.bibleData.bible_stories.length;
   wrap.innerHTML =
     `<button class="pill ${state.bibleSection === "all" ? "active" : ""}" data-bsec="all">📖 Toute la Bible <span class="pill-count">${total}</span></button>` +
@@ -4373,54 +4446,98 @@ function renderApocryphaView() {
     return;
   }
 
-  // Subtab: Apocryphes & Textes Oubliés (10)
+  // Subtab: Dossiers Apocryphes & Textes Oubliés (organisés par grande famille !)
+  const curCat = state.apoCategory || "all";
   const apos = state.bibleData.apocrypha_expanded.filter((t) => {
+    if (curCat !== "all" && t.category !== curCat) return false;
     if (!q) return true;
     return `${t.title} ${t.subtitle || ""} ${t.tagline} ${t.date} ${t.status} ${(t.story_paragraphs || []).join(" ")}`.toLowerCase().includes(q);
   });
 
-  el.innerHTML = `
-    <div class="intro-banner">
-      <strong>Les 10 grands textes « hors-cadre » (Apocryphes, Nag Hammadi, Qumrân, Éthiopie &amp; Lilith) :</strong> ce qu'ils racontent vraiment, pourquoi ils ont été écartés et ce qui en reste dans notre culture ! Cliquez sur une carte pour ouvrir tout le dossier.
-    </div>
-    <div class="apo-grid">
-      ${apos
-        .map(
-          (t) => `
-        <article class="apo-card clickable-card" style="border-top: 3px solid ${t.color}" data-open-apo="${t.id}">
-          <div class="apo-head">
-            <div class="sym-badge" style="border-color:${t.color}66">${t.icon}</div>
-            <div>
-              <div class="sym-num" style="color:${t.color}">${esc(t.date)} · ${esc(t.status)}</div>
-              <h3>${esc(t.title)}</h3>
-              ${t.subtitle ? `<div class="apo-sub">${esc(t.subtitle)}</div>` : ""}
-            </div>
-          </div>
-          <p class="apo-tldr">${esc(t.tagline)}</p>
-          <div class="apo-vs">
-            <div class="apo-vs-col">
-              <div class="apo-vs-label">⛪ Version officielle</div>
-              <div>${esc(t.compare_official)}</div>
-            </div>
-            <div class="apo-vs-col highlight">
-              <div class="apo-vs-label">📜 Dans ce texte</div>
-              <div>${esc(t.compare_apocrypha)}</div>
-            </div>
-          </div>
-          <div class="card-cta-row">
-            <button class="btn-accent" data-open-apo="${t.id}">📖 Lire le dossier &amp; poser une question →</button>
-          </div>
-        </article>
-      `
-        )
-        .join("")}
-    </div>
+  const renderApoCard = (t) => `
+    <article class="apo-card clickable-card" style="border-top: 3px solid ${t.color}" data-open-apo="${t.id}">
+      <div class="apo-head">
+        <div class="sym-badge" style="border-color:${t.color}66">${t.icon}</div>
+        <div>
+          <div class="sym-num" style="color:${t.color}">${esc(t.date)} · ${esc(t.status)}</div>
+          <h3>${esc(t.title)}</h3>
+          ${t.subtitle ? `<div class="apo-sub">${esc(t.subtitle)}</div>` : ""}
+        </div>
+      </div>
+      <p class="apo-tldr">${esc(t.tagline)}</p>
+      <div class="apo-vs">
+        <div class="apo-vs-col">
+          <div class="apo-vs-label">⛪ Version officielle</div>
+          <div>${esc(t.compare_official)}</div>
+        </div>
+        <div class="apo-vs-col highlight">
+          <div class="apo-vs-label">📜 Dans ce texte</div>
+          <div>${esc(t.compare_apocrypha)}</div>
+        </div>
+      </div>
+      <div class="apo-card-actions">
+        <button class="btn-ghost" data-open-apo="${t.id}">🗂 Lire le dossier</button>
+        ${
+          t.reader_book_id
+            ? `<button class="btn-accent" data-jump-apo-book="${esc(t.reader_book_id)}">📖 Lire le texte intégral →</button>`
+            : ""
+        }
+      </div>
+    </article>
   `;
+
+  const sections = state.bibleData.apocrypha_sections || [];
+  if (sections.length) {
+    el.innerHTML = `
+      <div class="intro-banner">
+        <strong>Dossiers Apocryphes classés par tradition (Éthiopie, Nag Hammadi : Thomas · Philippe · Marie · Judas, Enfance &amp; Passion, Manuscrits) :</strong> cliquez sur <em>Lire le texte intégral</em> pour ouvrir directement les textes complets de votre bibliothèque dans le Studio !
+      </div>
+      ${sections
+        .map((sec) => {
+          const items = apos.filter((t) => t.category === sec.id);
+          if (!items.length) return "";
+          return `
+            <section class="philo-era-section" style="--era-color:${sec.color}">
+              <div class="philo-era-header">
+                <div class="philo-era-num">${esc(sec.num)}</div>
+                <div class="philo-era-titles">
+                  <div class="philo-era-title-row">
+                    <h3>${esc(sec.label)}</h3>
+                    <span class="philo-era-badge">${items.length} dossier${items.length > 1 ? "s" : ""}</span>
+                  </div>
+                  <p class="philo-era-sub">${esc(sec.subtitle)}</p>
+                </div>
+              </div>
+              <div class="apo-grid">
+                ${items.map(renderApoCard).join("")}
+              </div>
+            </section>
+          `;
+        })
+        .join("")}
+    `;
+  } else {
+    el.innerHTML = `<div class="apo-grid">${apos.map(renderApoCard).join("")}</div>`;
+  }
+
   el.querySelectorAll("[data-open-apo]").forEach((btn) => {
     btn.addEventListener("click", (e) => {
       e.stopPropagation();
       const t = state.bibleData.apocrypha_expanded.find((x) => x.id === btn.dataset.openApo);
       if (t) openApocryphaModal(t);
+    });
+  });
+  el.querySelectorAll("[data-jump-apo-book]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const bid = btn.dataset.jumpApoBook;
+      const meta = getBibleBookMeta(bid);
+      if (!meta) return;
+      const targetTab = meta.testament === "ethiopie" ? "ethiopie" : meta.testament === "apocryphes" ? "apocryphes" : "reader";
+      state.bibleTestament = targetTab === "reader" ? "all" : targetTab;
+      $$("#bible-testament-pills .pill").forEach((p) => p.classList.toggle("active", p.dataset.btest === state.bibleTestament));
+      switchBibleSubtab(targetTab);
+      openBibleChapter(bid, meta.chapters?.[0]?.num ?? 1, true);
     });
   });
 }
@@ -5934,10 +6051,12 @@ function runGlobalSearch(raw) {
   }
 
   const hits = [];
-  // Bible Books & Chapters (NFC & Jérusalem)
+  // Bible, Éthiopie & Apocryphes Books & Chapters
   (state.bibleIndex?.books || []).forEach((b) => {
-    if (`${b.name} ${b.short_name} ${b.summary} bible`.toLowerCase().includes(q)) {
-      hits.push({ kind: "bible_book", badge: `📖 Bible (${b.chapter_count} ch.)`, title: b.name, sub: b.summary || `${b.chapter_count} chapitres (NFC & Jérusalem)`, obj: { bookId: b.id, chapterNum: b.chapters?.[0]?.num ?? 1 } });
+    const extraKw = b.testament === "ethiopie" ? "ethiopie éthiopie apocryphe enoch kebra" : b.testament === "apocryphes" ? "apocryphe evangile évangile gnose" : "bible";
+    const badgePrefix = b.testament === "ethiopie" ? "🇪🇹 Éthiopie" : b.testament === "apocryphes" ? "📜 Apocryphe" : "📖 Bible";
+    if (`${b.name} ${b.short_name} ${b.summary} ${extraKw}`.toLowerCase().includes(q)) {
+      hits.push({ kind: "bible_book", badge: `${badgePrefix} (${b.chapter_count} ch.)`, title: b.name, sub: b.summary || `${b.chapter_count} chapitres`, obj: { bookId: b.id, chapterNum: b.chapters?.[0]?.num ?? 1 } });
     }
     let chMatchCount = 0;
     (b.chapters || []).forEach((ch) => {
@@ -5947,7 +6066,7 @@ function runGlobalSearch(raw) {
         const matchTitle = (ch.all_headings || []).find((h) => h.toLowerCase().includes(q)) || ch.title;
         if (matchTitle) {
           chMatchCount++;
-          hits.push({ kind: "bible_book", badge: `📖 ${b.short_name} ${ch.num}`, title: `${b.name} — Ch. ${ch.num}`, sub: matchTitle, obj: { bookId: b.id, chapterNum: ch.num } });
+          hits.push({ kind: "bible_book", badge: `${b.testament === "ethiopie" ? "🇪🇹" : b.testament === "apocryphes" ? "📜" : "📖"} ${b.short_name} ${ch.num}`, title: `${b.name} — Ch. ${ch.num}`, sub: matchTitle, obj: { bookId: b.id, chapterNum: ch.num } });
         }
       }
     });
@@ -6089,8 +6208,10 @@ function runGlobalSearch(raw) {
       const h = hits[Number(el.dataset.hitIdx)];
       $("#search-modal").classList.add("hidden");
       if (h.kind === "bible_book") {
+        const bmeta = getBibleBookMeta(h.obj.bookId);
+        const ttab = bmeta?.testament === "ethiopie" ? "ethiopie" : bmeta?.testament === "apocryphes" ? "apocryphes" : "reader";
         switchView("apocrypha");
-        switchBibleSubtab("reader");
+        switchBibleSubtab(ttab);
         openBibleChapter(h.obj.bookId, h.obj.chapterNum, true);
       } else if (h.kind === "prayer") {
         switchView("prayers");

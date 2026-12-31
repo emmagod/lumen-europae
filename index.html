@@ -81,6 +81,16 @@
             <span>Cantique de Salomon</span>
             <span class="nav-badge">8 ch.</span>
           </button>
+          <button class="nav-subitem" data-bible-shortcut="ethiopie">
+            <span class="nav-sub-icon">🇪🇹</span>
+            <span>Éthiopie : Énoch &amp; Kebra</span>
+            <span class="nav-badge">5</span>
+          </button>
+          <button class="nav-subitem" data-bible-shortcut="apocryphes">
+            <span class="nav-sub-icon">📜</span>
+            <span>Évangiles Apocryphes</span>
+            <span class="nav-badge">11</span>
+          </button>
         </div>
         <button class="nav-item nav-item-featured" data-view="prayers">
           <span class="nav-icon">🙏</span>
@@ -379,25 +389,27 @@
         <div id="orders-content" class="scroll-stage"></div>
       </section>
 
-      <!-- VIEW 4: LA BIBLE INTÉGRALE (NFC & BIBLE DE JÉRUSALEM) & LES APOCRYPHES -->
+      <!-- VIEW 4: LA BIBLE INTÉGRALE (NFC & BIBLE DE JÉRUSALEM), ÉTHIOPIE & APOCRYPHES -->
       <section id="view-apocrypha" class="view">
         <div class="view-header compact-header">
           <div>
-            <h2>La Bible Intégrale (NFC &amp; Jérusalem) &amp; Apocryphes</h2>
-            <p>76 livres, 1 348 chapitres, 9 390 notes explicatives &amp; glossaire — lisez le texte authentique, comparez NFC et Bible de Jérusalem, puis explorez les apocryphes</p>
+            <h2>La Bible Intégrale, Éthiopie &amp; Apocryphes</h2>
+            <p>76 livres bibliques (NFC &amp; Jérusalem) + 5 textes d'Éthiopie (Énoch, Kebra Nagast, Esdras…) + 11 Évangiles Apocryphes &amp; Gnose (Enfance, Nicodème, Pistis Sophia) + Dossiers Thomas &amp; Philippe</p>
           </div>
           <div class="filter-bar" id="apocrypha-tabs">
-            <button class="pill active" data-apotab="reader">📖 Lire la Bible (76)</button>
+            <button class="pill active" data-apotab="reader">📖 Bible (76)</button>
+            <button class="pill" data-apotab="ethiopie">🇪🇹 Éthiopie &amp; Énoch (5)</button>
+            <button class="pill" data-apotab="apocryphes">📜 Évangiles Apocryphes (11)</button>
             <button class="pill" data-apotab="psaumes">🎵 Psaumes (150)</button>
-            <button class="pill" data-apotab="cantique">🌹 Cantique de Salomon</button>
+            <button class="pill" data-apotab="cantique">🌹 Cantique</button>
+            <button class="pill" data-apotab="cards">🗂 Dossiers (Thomas, Philippe…)</button>
             <button class="pill" data-apotab="glossary">📚 Glossaire (161)</button>
-            <button class="pill" data-apotab="cards">📜 Apocryphes (10)</button>
             <button class="pill" data-apotab="compare">⚖️ Canon vs Apocryphes</button>
             <button class="pill" data-apotab="bible">✨ Repères (22)</button>
           </div>
         </div>
 
-        <!-- TAB 1: STUDIO DE LECTURE BIBLIQUE (NFC + JÉRUSALEM + NOTES) -->
+        <!-- TAB 1: STUDIO DE LECTURE BIBLIQUE & APOCRYPHES -->
         <div id="bible-studio-panel" class="reader-studio-wrap active">
           <div class="mobile-subtabs" id="bible-mobile-tabs">
             <button class="subtab active" data-panel="browser">📚 Livres &amp; Chapitres</button>
@@ -407,12 +419,12 @@
             <aside class="studio-browser" id="bible-studio-browser">
               <div class="studio-browser-top">
                 <div class="tablet-drawer-head">
-                  <span class="drawer-kicker" style="margin:0;">📚 LIVRES &amp; CHAPITRES (76)</span>
+                  <span class="drawer-kicker" style="margin:0;">📚 LIVRES &amp; APOCRYPHES (92)</span>
                   <button id="close-bible-browser-btn" class="icon-btn" aria-label="Fermer">✕</button>
                 </div>
                 <div class="studio-search-wrap">
                   <span class="studio-search-icon">⌕</span>
-                  <input id="bible-nav-search" type="text" class="text-input studio-search-input" placeholder="Livre ou chapitre (ex : Genèse, Béatitudes, Berger, Job, Apocalypse…)" autocomplete="off" />
+                  <input id="bible-nav-search" type="text" class="text-input studio-search-input" placeholder="Livre ou chapitre (ex : Genèse, Énoch, Kebra, Thomas, Nicodème, Pistis Sophia…)" autocomplete="off" />
                   <button id="bible-nav-clear" class="icon-btn hidden" aria-label="Effacer">✕</button>
                 </div>
                 <div class="studio-filter-pills" id="bible-testament-pills">
@@ -420,6 +432,8 @@
                   <button class="pill" data-btest="at">Ancien Test.</button>
                   <button class="pill" data-btest="nt">Nouveau Test.</button>
                   <button class="pill" data-btest="deutero">Deutéro.</button>
+                  <button class="pill" data-btest="ethiopie">🇪🇹 Éthiopie</button>
+                  <button class="pill" data-btest="apocryphes">📜 Apocryphes</button>
                 </div>
               </div>
               <div class="studio-browser-meta" id="bible-browser-meta"></div>

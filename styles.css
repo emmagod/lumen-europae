@@ -3941,6 +3941,33 @@ body.hide-sidebar .sidebar {
   color: #a78bfa;
   font-weight: 600;
 }
+.book-ethio-tag {
+  font-size: 9.5px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(16, 185, 129, 0.16);
+  color: #34d399;
+  font-weight: 600;
+}
+.book-apo-tag {
+  font-size: 9.5px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: rgba(245, 158, 11, 0.16);
+  color: #f59e0b;
+  font-weight: 600;
+}
+.book-lang-tag {
+  font-size: 9px;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: rgba(148, 163, 184, 0.18);
+  color: var(--text-muted);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+[data-theme="light"] .book-ethio-tag { color: #047857; }
+[data-theme="light"] .book-apo-tag { color: #b45309; }
 .book-anchor-badge {
   display: inline-flex;
   align-items: center;
@@ -4387,6 +4414,64 @@ body.hide-sidebar .sidebar {
   font-style: italic;
   color: var(--text-muted);
   font-size: 0.9em;
+}
+
+/* Literary Prose Paragraphs (Apocrypha & Kebra Nagast) */
+.apo-prose-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  gap: 8px;
+  align-items: baseline;
+  padding: 6px 10px 6px 4px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border-left: 3px solid transparent;
+  font-family: var(--font-reading);
+  font-size: var(--bible-size);
+  line-height: 1.82;
+  transition: background 0.18s, border-color 0.18s;
+}
+.apo-prose-row:hover {
+  background: var(--bg-elev);
+}
+.apo-prose-row.has-anchor {
+  border-left: 4px solid #dc2626;
+  background: rgba(220, 38, 38, 0.10);
+}
+.apo-prose-pin {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  color: var(--text-dim);
+  text-align: right;
+  user-select: none;
+  cursor: pointer;
+  opacity: 0.35;
+  transition: opacity 0.15s, color 0.15s;
+}
+.apo-prose-row:hover .apo-prose-pin,
+.apo-prose-row.has-anchor .apo-prose-pin {
+  opacity: 1;
+  color: var(--accent);
+}
+.apo-source-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 500;
+}
+.apo-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 10px;
 }
 
 /* Bible Side-by-Side Comparison Grid */

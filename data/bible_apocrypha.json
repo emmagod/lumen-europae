@@ -688,14 +688,50 @@
       ]
     }
   ],
+  "apocrypha_sections": [
+    {
+      "id": "ethiopie",
+      "num": "I",
+      "short_label": "🇪🇹 Éthiopie",
+      "label": "Tradition & Apocryphes d'Éthiopie",
+      "color": "#10b981",
+      "subtitle": "Le coffre-fort vivant des premiers siècles : Livre d'Énoch (105 ch.), Kebra Nagast (Reine de Saba & Arche d'Alliance), Apocalypse d'Esdras et Canon des 81 livres"
+    },
+    {
+      "id": "gnose",
+      "num": "II",
+      "short_label": "🔮 Thomas, Philippe & Gnose",
+      "label": "Évangiles de Nag Hammadi & Gnose (Thomas, Philippe, Marie, Judas, Pistis Sophia)",
+      "color": "#a78bfa",
+      "subtitle": "Les manuscrits coptes redécouverts en Égypte : les 114 paroles de Thomas, le baiser symbolique de Philippe, Marie Madeleine, Judas et la Pistis Sophia en texte intégral"
+    },
+    {
+      "id": "enfance-passion",
+      "num": "III",
+      "short_label": "⭐ Enfance, Passion & Visions",
+      "label": "Évangiles de l'Enfance, Actes de Pilate & Visions de l'Au-delà",
+      "color": "#f59e0b",
+      "subtitle": "Protévangile de Jacques, Thomas l'Israélite, Pseudo-Matthieu, Évangile de Nicodème (Descente aux Enfers) et Apocalypse de Pierre — tous les récits qui ont façonné l'art européen"
+    },
+    {
+      "id": "manuscrits",
+      "num": "IV",
+      "short_label": "🏺 Qumrân & Légendes",
+      "label": "Manuscrits de la Mer Morte & Légendes Midrashiques",
+      "color": "#38bdf8",
+      "subtitle": "Les rouleaux cachés de Qumrân (1947) et les grandes figures parallèles comme Lilith"
+    }
+  ],
   "apocrypha_expanded": [
     {
       "id": "enoch",
+      "category": "ethiopie",
+      "reader_book_id": "enoch-1",
       "monogram": "🪽",
       "icon": "🪽",
       "color": "#a78bfa",
       "date": "IIIe – Ier siècle av. J.-C.",
-      "status": "Canonique en Éthiopie · Écarté en Europe",
+      "status": "Canonique en Éthiopie · Texte intégral (105 ch. FR)",
       "title": "Le Livre d'Énoch (1 Énoch)",
       "subtitle": "Les 200 Anges Veilleurs, les Géants Nephilim & les Voyages Célestes",
       "tagline": "Un récit cosmique hallucinant attribué à l'arrière-grand-père de Noé : anges rebelles, savoirs interdits et géants dévorant la Terre !",
@@ -718,7 +754,39 @@
       ]
     },
     {
+      "id": "kebra-nagast",
+      "category": "ethiopie",
+      "reader_book_id": "kebra-nagast",
+      "monogram": "👑",
+      "icon": "🦁",
+      "color": "#10b981",
+      "date": "XIVe siècle (traditions antiques guèzes)",
+      "status": "Épopée sacrée d'Éthiopie · Texte intégral (104 ch.)",
+      "title": "Le Kebra Nagast (« La Gloire des Rois »)",
+      "subtitle": "Salomon, la Reine Makeda de Saba, Ménélik Ier & le transfert de l'Arche d'Alliance en Éthiopie",
+      "tagline": "Le livre national et sacré de l'Éthiopie : comment l'Arche d'Alliance aurait quitté Jérusalem pour Aksoum — et la lignée du Lion de Juda jusqu'à Haïlé Sélassié !",
+      "quote": "« La Reine du Midi se lèvera lors du jugement… car elle vint des extrémités de la terre pour entendre la sagesse de Salomon. » (Matthieu 12,42)",
+      "story_paragraphs": [
+        "Compilé en langue guèze au XIVe siècle à partir de traditions coptes, arabes et juives beaucoup plus anciennes, le Kebra Nagast (« La Gloire des Rois ») est le grand récit fondateur de l'Éthiopie chrétienne. Il reprend le bref épisode biblique de la visite de la Reine de Saba au roi Salomon (1 Rois 10) pour en faire une fresque cosmique en 104 chapitres !",
+        "La Reine Makeda d'Éthiopie se rend à Jérusalem, découvre la sagesse de Salomon, se convertit au Dieu unique… et donne naissance à un fils, Bayna-Lehkem (futur empereur Ménélik Ier). Vingt ans plus tard, Ménélik revient voir son père Salomon : les fils aînés des prêtres d'Israël qui l'accompagnent décident alors secrètement d'emporter avec eux la véritable Arche d'Alliance (le Tabernacle de Sion) jusqu'à Aksoum en Éthiopie !",
+        "Guide de vos 3 éditions : parmi vos trois fichiers, Miguel F. Brooks est la seule édition intégrale (104 chapitres complets + appendices, idéale comme référence), Simon Webb (An African Testament, 2018) est une version courte très fluide en anglais moderne centrée sur le cœur narratif Salomon–Makeda–Arche (16 chapitres, également intégrée au Studio !), tandis que Gerald Hausman (préface de Ziggy Marley) est une réécriture poétique abrégée d'inspiration rastafarienne."
+      ],
+      "compare_official": "Dans 1 Rois 10, la Reine de Saba rend une brève visite diplomatique à Salomon, échange des présents et repart chez elle — sans enfant ni mention de l'Arche.",
+      "compare_apocrypha": "L'Éthiopie devient la « Nouvelle Sion » : Ménélik fonde la dynastie salomonienne (qui régnera jusqu'en 1974 !) et l'Arche d'Alliance repose à Aksoum.",
+      "juicy_facts": [
+        "En 1872, l'empereur éthiopien Yohannes IV écrivit officiellement à la reine Victoria pour récupérer un manuscrit du Kebra Nagast pris par les Britanniques à Magdala en 1868 : « Mon peuple n'obéira pas à mes ordres sans ce livre ! » — et le British Museum le lui renvoya !",
+        "Le Kebra Nagast est aussi l'un des textes sacrés majeurs du mouvement rastafari (en Jamaïque), qui voit dans l'empereur Haïlé Sélassié Ier le descendant direct de Salomon et de la Reine de Saba.",
+        "Aujourd'hui encore, l'Église orthodoxe éthiopienne affirme garder la véritable Arche d'Alliance dans une chapelle secrète d'Aksoum, sous la garde d'un unique moine gardien nommé à vie."
+      ],
+      "sample_questions": [
+        "Comment Ménélik Ier et les fils des nobles d'Israël ont-ils emporté l'Arche d'Alliance dans le Kebra Nagast ?",
+        "Quelles sont les différences entre les 3 éditions du Kebra Nagast (Miguel F. Brooks, Simon Webb, Gerald Hausman) ?",
+        "Pourquoi le Kebra Nagast est-il si important pour l'Éthiopie et le mouvement rastafari ?"
+      ]
+    },
+    {
       "id": "thomas",
+      "category": "gnose",
       "monogram": "📜",
       "icon": "📜",
       "color": "#2dd4bf",
@@ -747,6 +815,7 @@
     },
     {
       "id": "judas",
+      "category": "gnose",
       "monogram": "💋",
       "icon": "🌒",
       "color": "#f472b6",
@@ -774,6 +843,7 @@
     },
     {
       "id": "evangile-marie",
+      "category": "gnose",
       "monogram": "🌹",
       "icon": "👑",
       "color": "#fb923c",
@@ -801,12 +871,14 @@
     },
     {
       "id": "evangiles-enfance",
+      "category": "enfance-passion",
+      "reader_book_id": "protevangile-jacques",
       "monogram": "🐂",
       "icon": "⭐",
       "book_ref": "IIe siècle",
       "color": "#d99b43",
       "date": "IIe siècle",
-      "status": "Apocryphes ultra-populaires (crèches de Noël !)",
+      "status": "Textes intégraux FR dans le Studio (6 livres !)",
       "title": "Les Évangiles de l'Enfance (Jacques & Pseudo-Thomas)",
       "subtitle": "C'est de LÀ que viennent le bœuf, l'âne, la grotte de Noël… et un petit Jésus un peu turbulent !",
       "tagline": "Deux best-sellers médiévaux écartés de la Bible… mais qui ont pourtant inventé presque tout notre décor de Noël !",
@@ -829,7 +901,38 @@
       ]
     },
     {
+      "id": "evangile-nicodeme",
+      "category": "enfance-passion",
+      "reader_book_id": "evangile-nicodeme",
+      "monogram": "⛓️",
+      "icon": "✝️",
+      "color": "#ec4899",
+      "date": "IVe – Ve siècle",
+      "status": "Texte intégral FR (29 ch.) + Acta Pilati coptes",
+      "title": "L'Évangile de Nicodème (Actes de Pilate & Descente aux Enfers)",
+      "subtitle": "Le procès détaillé devant Pilate, Véronique… et l'assaut spectaculaire du Christ aux Enfers !",
+      "tagline": "C'est dans ce best-seller antique qu'apparaissent les noms du Bon Larron (Dismas), de Longin le centurion et le grand duel du Christ contre Satan et l'Enfer !",
+      "quote": "« Ouvrez vos portes, princes des ténèbres, afin qu'entre le Roi de Gloire ! »",
+      "story_paragraphs": [
+        "Divisé en deux grandes parties (les Actes de Pilate puis la Descente aux Enfers), l'Évangile de Nicodème est l'un des apocryphes les plus lus du Moyen Âge européen ! Dans la première partie, lorsque Jésus entre au prétoire, les étendards impériaux romains s'inclinent tout seuls devant lui, et les personnes guéries par Jésus (le paralytique, l'aveugle, la femme hémorroïsse nommée Véronique) viennent témoigner à la barre en sa faveur.",
+        "La seconde partie est d'une puissance dramatique incroyable : deux hommes ressuscités (Karinus et Leucius) écrivent en secret ce qui s'est passé dans le séjour des morts pendant les trois jours entre la Croix et Pâques ! Satan et l'Enfer (personnifié !) se disputent de terreur quand une lumière aveuglante brise les portes de bronze et que le Christ vient délivrer Adam, Ève, David et tous les justes de l'Ancien Testament.",
+        "Même écarté du canon biblique, ce texte a directement inspiré l'icône orientale traditionnelle de la Résurrection (l'Anastasis, où le Christ tire Adam et Ève de leurs tombeaux) et les grands mystères théâtraux joués sur le parvis des cathédrales médiévales !"
+      ],
+      "compare_official": "Les Évangiles canoniques ne racontent rien de ce qui se passe entre la mort de Jésus le vendredi et le matin de Pâques.",
+      "compare_apocrypha": "L'Évangile de Nicodème déploie toute l'épopée de la Descente aux Enfers, qui entrera même dans le Credo chrétien (« Il est descendu aux enfers ») !",
+      "juicy_facts": [
+        "Les prénoms traditionnels des deux larrons crucifiés avec Jésus (Dismas et Gestas) et du soldat romain à la lance (Longin) viennent de l'Évangile de Nicodème, pas de la Bible !",
+        "Votre bibliothèque contient à la fois la grande version classique de l'Évangile de Nicodème (29 chapitres) ET la version copte antique des Acta Pilati traduite par Eugène Revillout."
+      ],
+      "sample_questions": [
+        "Que raconte la célèbre scène de la Descente aux Enfers dans l'Évangile de Nicodème ?",
+        "Comment l'Évangile de Nicodème a-t-il inspiré les icônes orthodoxes de Pâques et Dante ?",
+        "Quelles différences y a-t-il entre l'Évangile de Nicodème et les Acta Pilati coptes ?"
+      ]
+    },
+    {
       "id": "apocalypse-pierre",
+      "category": "enfance-passion",
       "monogram": "🔥",
       "icon": "🌋",
       "color": "#ef4444",
@@ -857,6 +960,7 @@
     },
     {
       "id": "evangile-philippe",
+      "category": "gnose",
       "monogram": "🕯",
       "icon": "💎",
       "color": "#c084fc",
@@ -883,12 +987,44 @@
       ]
     },
     {
+      "id": "pistis-sophia",
+      "category": "gnose",
+      "reader_book_id": "pistis-sophia",
+      "monogram": "✨",
+      "icon": "🔮",
+      "color": "#8b5cf6",
+      "date": "IIIe siècle (Codex Askew, copte)",
+      "status": "Texte intégral FR dans le Studio (12 sections)",
+      "title": "Pistis Sophia — Le Livre de la Fidèle Sagesse",
+      "subtitle": "Les grands dialogues secrets de Jésus ressuscité avec Marie Madeleine, Thomas, Philippe & Matthieu",
+      "tagline": "Un monument gnostique de plus de 50 000 mots : pendant 11 ans après Pâques, Jésus révèle les mystères de la Lumière et l'odyssée cosmique de la Sagesse déchue !",
+      "quote": "« Marie, tu es la bienheureuse entre toutes les femmes de la terre, car ton cœur tend vers le Royaume des Cieux plus que tous tes frères ! »",
+      "story_paragraphs": [
+        "Conservé dans un manuscrit sur parchemin copte acheté à Londres en 1773 (le Codex Askew, British Library), Pistis Sophia (« Foi-Sagesse ») est l'un des plus vastes textes gnostiques chrétiens parvenus intacts jusqu'à nous — et il est présent en texte intégral français dans votre Studio !",
+        "Le cadre est vertigineux : après sa Résurrection, Jésus reste onze années sur Terre pour enseigner à ses disciples les mystères suprêmes des sphères célestes (les Éons). Il raconte l'histoire bouleversante de Pistis Sophia, une entité lumineuse tombée dans les ténèbres du Chaos pour avoir voulu atteindre la Lumière suprême, qui adresse treize chants de repentance avant d'être délivrée par le Sauveur.",
+        "Fait fascinant : qui pose la majorité des questions profondes et comprend le mieux les mystères ? Marie Madeleine (39 interventions !), suscitant même la mauvaise humeur de Pierre — tandis que Philippe, Thomas et Matthieu sont désignés par Jésus comme les trois scribes officiels chargés de consigner ses paroles secrètes !"
+      ],
+      "compare_official": "Dans les Actes des Apôtres, Jésus monte au ciel 40 jours après Pâques et confie la mission aux Douze.",
+      "compare_apocrypha": "Jésus enseigne pendant 11 ans des mystères cosmiques de lumière ; Marie Madeleine domine le dialogue et Philippe, Thomas et Matthieu sont les garants des écrits secrets.",
+      "juicy_facts": [
+        "Helena Blavatsky (très présente dans votre bibliothèque !) a longuement commenté Pistis Sophia, qu'elle considérait comme l'un des plus précieux documents de l'ésotérisme chrétien antique.",
+        "Dans le texte, Philippe se plaint même avec humour à Jésus : « Seigneur, tu m'as ordonné d'écrire tout ce que tu dis, mais laisse-moi aussi parler et interpréter les chants de Sophia ! »"
+      ],
+      "sample_questions": [
+        "Qui est Pistis Sophia et que symbolisent sa chute dans le Chaos et ses 13 repentances ?",
+        "Quel rôle jouent Marie Madeleine, Philippe et Thomas dans Pistis Sophia ?",
+        "Quel est le lien entre Pistis Sophia, les manuscrits de Nag Hammadi et la théosophie de Blavatsky ?"
+      ]
+    },
+    {
       "id": "ethiopie-canon",
+      "category": "ethiopie",
+      "reader_book_id": "apocalypse-esdras",
       "monogram": "81",
       "icon": "🌍",
       "color": "#34d399",
       "date": "IVe – Ve siècle (langue guèze)",
-      "status": "Toujours officiel en Éthiopie !",
+      "status": "Toujours officiel en Éthiopie · Énoch & Esdras en intégral",
       "title": "La Bible d'Éthiopie : la Plus Vaste du Monde (81 livres !)",
       "subtitle": "Énoch, les Jubilés, le Livre de la Vache… le coffre-fort vivant des premiers siècles",
       "tagline": "Alors que l'Europe a fermé le canon à 66 ou 73 livres, les hauts plateaux d'Éthiopie ont gardé intacte une bibliothèque antique unique !",
@@ -911,6 +1047,7 @@
     },
     {
       "id": "qumran",
+      "category": "manuscrits",
       "monogram": "🏺",
       "icon": "🏜",
       "color": "#38bdf8",
@@ -938,6 +1075,7 @@
     },
     {
       "id": "lilith",
+      "category": "manuscrits",
       "monogram": "🌙",
       "icon": "🦉",
       "color": "#e879f9",
@@ -999,6 +1137,11 @@
       "theme": "Le rôle de Judas Iscariote",
       "official": "Traître qui vend Jésus pour 30 pièces d'argent.",
       "apocrypha": "Évangile de Judas (IIe s., publié en 2006) : figure tragique initiée à part par Jésus pour accomplir la libération de son esprit."
+    },
+    {
+      "theme": "La Reine de Saba & l'Arche d'Alliance",
+      "official": "1 Rois 10 : brève visite diplomatique de la Reine de Saba à Salomon ; l'Arche disparaît mystérieusement lors de la chute de Jérusalem (587 av. J.-C.).",
+      "apocrypha": "Kebra Nagast (Éthiopie) : union de Salomon et de la reine Makeda, naissance de Ménélik Ier et transfert sacré de l'Arche d'Alliance jusqu'à Aksoum !"
     }
   ]
 }
