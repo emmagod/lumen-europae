@@ -41,7 +41,7 @@
     },
     {
       "id": "France",
-      "label": "🇫🇷 France (34)",
+      "label": "🇫🇷 France (35)",
       "center": [
         46.6,
         2.5
@@ -940,6 +940,33 @@
         "Qui a vraiment construit le mystérieux « Mur Païen » de 10 km autour du Mont Sainte-Odile ?",
         "Raconte-moi l'incroyable affaire du passage secret et des livres volés au Mont Sainte-Odile !",
         "Qu'était l'encyclopédie Hortus Deliciarum écrite par l'abbesse Herrade au XIIe siècle ?"
+      ]
+    },
+    {
+      "id": "saint-bertrand-de-comminges",
+      "name": "Cathédrale Sainte-Marie de Saint-Bertrand-de-Comminges",
+      "country": "France",
+      "region": "Occitanie (Haute-Garonne · Piémont pyrénéen, UNESCO)",
+      "lat": 43.0267,
+      "lng": 0.5711,
+      "type": "cathedral",
+      "era": "72 av. J.-C. (cité antique) · 1100 – XVIe s.",
+      "key_date": "v. 1100 (Saint Bertrand) · 1304 (Pape Clément V) · Chef-d'œuvre sur la Garonne",
+      "tagline": "Une cathédrale géante posée sur une colline en pleine campagne au bord de la Garonne — avec un vrai crocodile pendu dans la nef et les ruines romaines à ses pieds !",
+      "story_paragraphs": [
+        "C'est l'une des visions les plus saisissantes de France : au débouché des Pyrénées, dominant la vallée de la Garonne dans un village de seulement 240 habitants entouré de prairies, surgit une immense cathédrale romane, gothique et Renaissance ! À ses pieds dorment les ruines de Lugdunum Convenarum, grande cité romaine fondée par Pompée en 72 av. J.-C. (qui aurait même servi de lieu d'exil à Hérode Antipas et Hérodiade !).",
+        "Bâtie vers 1100 par l'évêque Bertrand de l'Isle-Jourdain sur cet éperon rocheux, la cathédrale est ensuite agrandie en gothique méridional grâce à un autre évêque local devenu célèbre : Bertrand de Got… futur pape Clément V (1305), celui-là même qui transféra la Papauté en Avignon et supprima l'Ordre des Templiers !",
+        "À l'intérieur, surprise totale : un cloître roman ouvert à plein ciel sur les sommets pyrénéens, un orgue monumental suspendu, et 66 stalles de chœur en bois sculpté de la Renaissance (1535) où sibylles antiques, prophètes et vertus dialoguent dans un écrin d'une finesse inouïe. Juste en bas, au milieu des champs, veille aussi la splendide basilique romane Saint-Just de Valcabrère, bâtie avec les marbres récupérés des temples romains !"
+      ],
+      "juicy_facts": [
+        "Un vrai crocodile du Nil naturalisé est suspendu à la verticale contre un pilier de la nef ! La légende raconte que saint Bertrand a terrassé ce « dragon » avec sa crosse (plus probablement un ex-voto rapporté de croisade ou d'Égypte par un pèlerin).",
+        "Avant de devenir le pape Clément V et d'orchestrer la chute des Templiers, Bertrand de Got fut évêque de Saint-Bertrand-de-Comminges et finança la grande nef gothique !",
+        "Inscrite à l'UNESCO sur la voie du Piémont pyrénéen vers Compostelle, la colline forme avec la basilique Saint-Just de Valcabrère (posée seule au milieu des prés à 1 km) l'un des plus beaux ensembles sacrés de toute l'Occitanie."
+      ],
+      "sample_questions": [
+        "Pourquoi y a-t-il un vrai crocodile naturalisé suspendu dans la cathédrale de Saint-Bertrand-de-Comminges ?",
+        "Quel est le lien entre Saint-Bertrand-de-Comminges, le pape Clément V et les Templiers ?",
+        "Hérode Antipas et Hérodiade ont-ils vraiment été exilés dans la cité romaine de Lugdunum Convenarum ?"
       ]
     },
     {
