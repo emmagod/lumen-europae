@@ -2773,9 +2773,10 @@ function switchBibleSubtab(tab) {
     $$("#bible-testament-pills .pill").forEach((p) => p.classList.toggle("active", p.dataset.btest === tab));
     syncBibleShortcutNav(tab);
     const curMeta = getBibleBookMeta(state.bibleCurrentBookId);
-    const defaultBook = tab === "ethiopie" ? "enoch-1" : "protevangile-jacques";
+    const defaultBook = tab === "ethiopie" ? "enoch-1" : "evangile-marie";
     const targetBook = curMeta && curMeta.testament === tab ? curMeta.id : defaultBook;
-    const keepCh = curMeta && curMeta.testament === tab ? state.bibleCurrentChapterNum : 1;
+    const defaultCh = getBibleBookMeta(targetBook)?.chapters?.[0]?.num ?? 1;
+    const keepCh = curMeta && curMeta.testament === tab ? state.bibleCurrentChapterNum : defaultCh;
     openBibleChapter(targetBook, keepCh, false);
   } else if (tab === "reader") {
     if (state.bibleTestament === "ethiopie" || state.bibleTestament === "apocryphes") {

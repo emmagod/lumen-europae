@@ -1,16 +1,80 @@
 {
   "types": [
-    { "id": "abbey", "label": "Abbayes, Monastères & Couvents", "short": "Abbayes & Monastères", "icon": "🏰", "color": "#d99b43" },
-    { "id": "cathedral", "label": "Cathédrales Majeures", "short": "Cathédrales", "icon": "⛪", "color": "#60a5fa" },
-    { "id": "sanctuary", "label": "Sanctuaires & Lieux de Foi", "short": "Sanctuaires", "icon": "✨", "color": "#f472b6" },
-    { "id": "historic", "label": "Hauts Lieux & Dates de l'Histoire", "short": "Histoire & Idées", "icon": "🏛", "color": "#2dd4bf" }
+    {
+      "id": "abbey",
+      "label": "Abbayes, Monastères & Couvents",
+      "short": "Abbayes & Monastères",
+      "icon": "🏰",
+      "color": "#d99b43"
+    },
+    {
+      "id": "cathedral",
+      "label": "Cathédrales Majeures",
+      "short": "Cathédrales",
+      "icon": "⛪",
+      "color": "#60a5fa"
+    },
+    {
+      "id": "sanctuary",
+      "label": "Sanctuaires & Lieux de Foi",
+      "short": "Sanctuaires",
+      "icon": "✨",
+      "color": "#f472b6"
+    },
+    {
+      "id": "historic",
+      "label": "Hauts Lieux & Dates de l'Histoire",
+      "short": "Histoire & Idées",
+      "icon": "🏛",
+      "color": "#2dd4bf"
+    }
   ],
   "zones": [
-    { "id": "all", "label": "🇪🇺 Toute l'Europe", "center": [46.5, 8.5], "zoom": 5 },
-    { "id": "France", "label": "🇫🇷 France (28)", "center": [46.6, 2.5], "zoom": 6 },
-    { "id": "Italie", "label": "🇮🇹 Italie", "center": [43.2, 12.6], "zoom": 6 },
-    { "id": "Espagne", "label": "🇪🇸 Espagne", "center": [40.7, -3.5], "zoom": 6 },
-    { "id": "Europe", "label": "🌍 Nord, Est & Grèce", "center": [47.5, 14.5], "zoom": 5 }
+    {
+      "id": "all",
+      "label": "🇪🇺 Toute l'Europe",
+      "center": [
+        46.5,
+        8.5
+      ],
+      "zoom": 5
+    },
+    {
+      "id": "France",
+      "label": "🇫🇷 France (34)",
+      "center": [
+        46.6,
+        2.5
+      ],
+      "zoom": 6
+    },
+    {
+      "id": "Italie",
+      "label": "🇮🇹 Italie (7)",
+      "center": [
+        43.2,
+        12.6
+      ],
+      "zoom": 6
+    },
+    {
+      "id": "Espagne",
+      "label": "🇪🇸 Espagne (11)",
+      "center": [
+        40.7,
+        -3.5
+      ],
+      "zoom": 6
+    },
+    {
+      "id": "Europe",
+      "label": "🌍 Nord, Est & Grèce",
+      "center": [
+        47.5,
+        14.5
+      ],
+      "zoom": 5
+    }
   ],
   "sites": [
     {
@@ -717,6 +781,168 @@
       ]
     },
     {
+      "id": "sainte-baume",
+      "name": "La Sainte-Baume · Grotte de Marie-Madeleine",
+      "country": "France",
+      "region": "Provence (Var)",
+      "lat": 43.3267,
+      "lng": 5.7644,
+      "type": "sanctuary",
+      "era": "Ve siècle – Aujourd'hui",
+      "key_date": "Légende des 30 ans d'ermitage · Pèlerinage des rois & Compagnons",
+      "tagline": "Une grotte vertigineuse au-dessus d'une forêt primaire millénaire où, selon la légende, Marie-Madeleine vécut 30 ans en ermite !",
+      "story_paragraphs": [
+        "Perchée à près de 1 000 mètres dans une falaise calcaire monumentale qui domine une forêt relique de hêtres et d'ifs jamais coupée depuis le Moyen Âge, la grotte de la Sainte-Baume (« baumo » = grotte en provençal) est l'un des plus anciens lieux de pèlerinage d'Europe, occupé dès le Ve siècle par des moines venus de Saint-Victor de Marseille (fondée par saint Jean Cassien).",
+        "Selon la célèbre tradition provençale (immortalisée par La Légende dorée de Jacques de Voragine au XIIIe siècle), après avoir débarqué aux Saintes-Maries-de-la-Mer et évangélisé Marseille, Marie-Madeleine se serait retirée dans cette caverne pendant trente ans de contemplation silencieuse : chaque jour, sept fois, des anges l'auraient élevée jusqu'au sommet de la crête (le Saint-Pilon) pour lui faire entendre les chants célestes !",
+        "En 1279, Charles II d'Anjou découvre un tombeau attribué à la sainte dans la crypte voisine de Saint-Maximin-la-Sainte-Baume (où l'on vénère encore son crâne-reliquaire) : dès lors, papes, rois de France (Saint Louis, François Ier, Louis XIV) et surtout les Compagnons du Devoir (charpentiers, tailleurs de pierre, menuisiers) y montent en pèlerinage initiatique."
+      ],
+      "juicy_facts": [
+        "Pour les Compagnons du Devoir, monter à la grotte de la Sainte-Baume et repartir avec les « couleurs » (les rubans bénis de la Sainte-Baume) est depuis des siècles l'une des grandes étapes symboliques du Tour de France !",
+        "La forêt domaniale au pied de la falaise est un miracle écologique protégé depuis l'époque romaine (forêt sacrée dédiée à Diane/Artémis avant d'être protégée par les rois de France) : on y trouve des arbres centenaires rarissimes en Provence.",
+        "En 1337, le poète italien Pétrarque y a fait une retraite de trois jours et y a composé un poème latin inspiré par la grotte !"
+      ],
+      "sample_questions": [
+        "Que dit l'histoire face à la légende de la venue de Marie-Madeleine en Provence et à la Sainte-Baume ?",
+        "Pourquoi la Sainte-Baume est-elle un lieu initiatique majeur pour les Compagnons du Devoir ?",
+        "Quel est le lien entre la grotte de la Sainte-Baume et la basilique de Saint-Maximin-la-Sainte-Baume ?"
+      ]
+    },
+    {
+      "id": "saintes-maries-de-la-mer",
+      "name": "Les Saintes-Maries-de-la-Mer (Camargue)",
+      "country": "France",
+      "region": "Provence · Camargue (Bouches-du-Rhône)",
+      "lat": 43.4519,
+      "lng": 4.4281,
+      "type": "sanctuary",
+      "era": "IXe–XIIe siècle (Église forteresse)",
+      "key_date": "Légende de la barque de Palestine · Pèlerinage de Sainte Sara (24–25 mai)",
+      "tagline": "Le rivage camarguais où une barque sans voile aurait déposé les saintes Maries, Marie-Madeleine et Sara la Noire !",
+      "story_paragraphs": [
+        "Au bout des marais de Camargue, face à la Méditerranée, se dresse une étonnante église-forteresse romane crénelée du XIIe siècle (bâtie pour résister aux raids de pirates !). Selon la légende provençale, vers l'an 45, fuyant les persécutions de Judée, Marie Jacobé (sœur de la Vierge), Marie Salomé (mère des apôtres Jacques et Jean), Marie-Madeleine, Marthe, Lazare et leur servante égyptienne Sara auraient été abandonnés sur une barque sans voile ni rames qui accosta miraculeusement ici !",
+        "Tandis que Marie-Madeleine partait vers la Sainte-Baume, Marthe vers Tarascon (où elle apprivoisa le dragon de la Tarasque !) et Lazare vers Marseille, les deux autres Maries restèrent sur place jusqu'à leur mort : en 1448, le roi René d'Anjou fit fouiller le sol de l'église et y découvrit d'anciens ossements vénérés depuis dans les châsses hautes.",
+        "Dans la crypte sombre et vibrante de centaines de cierges repose la statue de Sainte Sara (« Sara la Kali », la Noire), patronne des Gitans, Roms et Manouches venus de toute l'Europe chaque 24 et 25 mai pour la porter en procession jusqu'au cœur des vagues !"
+      ],
+      "juicy_facts": [
+        "Sainte Sara n'a jamais été officiellement canonisée par le Vatican — c'est un culte populaire libre et vibrant transmis depuis le Moyen Âge par les communautés gitanes !",
+        "L'église possède un vrai puits d'eau douce creusé à l'intérieur même de la nef pour survivre aux sièges des pirates sarrasins !",
+        "Vincent van Gogh y a séjourné en juin 1888 et y a peint ses célèbres barques colorées sur la plage des Saintes-Maries."
+      ],
+      "sample_questions": [
+        "Raconte-moi la légende de la barque des Saintes-Maries-de-la-Mer et de Sainte Sara la Noire",
+        "Comment se déroule le grand pèlerinage gitan des 24 et 25 mai en Camargue ?",
+        "Pourquoi l'église des Saintes-Maries-de-la-Mer ressemble-t-elle à un château fort ?"
+      ]
+    },
+    {
+      "id": "rennes-le-chateau",
+      "name": "Rennes-le-Château (L'Abbé Saunière & le Mystère)",
+      "country": "France",
+      "region": "Occitanie · Pays Cathare (Aude)",
+      "lat": 42.9278,
+      "lng": 2.2636,
+      "type": "historic",
+      "era": "1885 – 1917 (Affaire Saunière)",
+      "key_date": "1885 · L'abbé Saunière, le démon Asmodée & la Tour Magdala",
+      "tagline": "Un village perché de 80 habitants devenu l'épicentre mondial des légendes de trésors, Templiers et Marie-Madeleine !",
+      "story_paragraphs": [
+        "En 1885, le jeune abbé Bérenger Saunière est nommé dans la paroisse misérable de Rennes-le-Château, dans les Corbières. Quelques années plus tard, cet humble curé de campagne dépense soudain des sommes folles pour redécorer son église dédiée à Marie-Madeleine, bâtir une villa néo-Renaissance (Villa Béthanie) et une tour-bibliothèque spectaculaire sur la falaise : la Tour Magdala !",
+        "Son église regorge de détails étranges qui ont rendu fous des générations de chercheurs de trésors : l'inscription gravée au portail « Terribilis est locus iste » (« Ce lieu est terrible », tirée de la Genèse !), un bénitier porté par un démon grimaçant (Asmodée) et un Chemin de Croix aux couleurs surprenantes.",
+        "À partir des années 1950–1960, le mythe explose : trésor des Wisigoths, or des Templiers, « Prieuré de Sion » (un canular génial monté par Pierre Plantard !), lignée secrète de Marie-Madeleine — jusqu'au best-seller Da Vinci Code ! Les historiens ont depuis retrouvé les carnets de comptes de Saunière montrant un trafic massif de messes payées par correspondance… ce qui n'enlève rien au charme magnétique du village !"
+      ],
+      "juicy_facts": [
+        "La célèbre phrase « Terribilis est locus iste » au-dessus de la porte n'est en fait pas secrète du tout : c'est la prière latine officielle de la dédicace des églises (Genèse 28,17 : l'Échelle de Jacob) !",
+        "Le « Prieuré de Sion » qui a inspiré le Da Vinci Code a été créé en 1956 en Haute-Savoie par Pierre Plantard, qui a déposé de faux parchemins généalogiques à la BnF à Paris !",
+        "Le panorama à 360° depuis la Tour Magdala sur les Pyrénées, le mont Bugarach et les anciens châteaux cathares reste l'un des plus beaux du sud de la France."
+      ],
+      "sample_questions": [
+        "D'où venait vraiment la fortune de l'abbé Bérenger Saunière à Rennes-le-Château ?",
+        "Comment la légende de Rennes-le-Château et du Prieuré de Sion a-t-elle inspiré le Da Vinci Code ?",
+        "Que symbolisent le démon Asmodée et la Tour Magdala dans l'église de Rennes-le-Château ?"
+      ]
+    },
+    {
+      "id": "broceliande",
+      "name": "Forêt de Brocéliande (Paimpont · Merlin & Graal)",
+      "country": "France",
+      "region": "Bretagne (Ille-et-Vilaine & Morbihan)",
+      "lat": 48.0197,
+      "lng": -2.1714,
+      "type": "historic",
+      "era": "Néolithique · XIIe s. (Chrétien de Troyes) – Aujourd'hui",
+      "key_date": "1170 · Chrétien de Troyes · Église du Graal de Tréhorenteuc (1945)",
+      "tagline": "Le grand sanctuaire des légendes arthuriennes : Fontaine de Barenton, Val sans Retour de Morgane et Église du Graal !",
+      "story_paragraphs": [
+        "Connue sur les cartes modernes sous le nom de forêt de Paimpont, Brocéliande est depuis le XIIe siècle (avec le poète Wace puis Chrétien de Troyes) le cœur mythique du cycle du roi Arthur en France ! Entre dolmens néolithiques vieux de 5 000 ans et landes pourpres, chaque clairière porte un récit : le Val sans Retour où la fée Morgane retenait les chevaliers infidèles, le Tombeau de Merlin, le Miroir aux Fées et l'Arbre d'Or.",
+        "Au cœur des bois se cache la Fontaine de Barenton, une source naturellement bouillonnante (remontées de bulles d'azote !) : au Moyen Âge, la légende affirmait qu'il suffisait de verser de son eau sur la dalle voisine (le Perron de Merlin) pour déclencher instantanément un orage — et jusqu'au XIXe siècle, les prêtres locaux y venaient en procession en cas de sécheresse !",
+        "À l'orée du Val sans Retour, ne manquez surtout pas la minuscule église Sainte-Onenne de Tréhorenteuc : dans les années 1940–1960, un curé génial, l'abbé Henri Gillard, l'a transformée en « Église du Graal » mêlant tables de la Chevalerie, Cerf blanc, Morgane et mystique chrétienne, avec cette devise gravée au seuil : « La porte est en dedans » !"
+      ],
+      "juicy_facts": [
+        "À l'église du Graal de Tréhorenteuc, les fresques et vitraux ont été peints par deux prisonniers de guerre allemands accueillis et protégés par l'abbé Gillard en 1945 !",
+        "Le poète normand Wace racontait dès 1160 être allé lui-même à Brocéliande voir les fées : « Fol y allai, fol m'en revins, folie y quis, pour fol me tins ! »",
+        "La forêt abrite aussi une abbaye médiévale réelle fondée au XIIIe siècle (l'abbaye de Paimpont), qui conserve une statue de la Vierge et un reliquaire de saint Judicaël."
+      ],
+      "sample_questions": [
+        "Pourquoi l'abbé Gillard a-t-il créé « l'Église du Graal » à Tréhorenteuc en Brocéliande ?",
+        "Quelle est la légende de la Fontaine de Barenton et du Val sans Retour de la fée Morgane ?",
+        "Quel est le lien entre la forêt de Brocéliande, les Celtes et les romans de Chrétien de Troyes ?"
+      ]
+    },
+    {
+      "id": "saint-guilhem-le-desert",
+      "name": "Abbaye de Gellone (Saint-Guilhem-le-Désert)",
+      "country": "France",
+      "region": "Occitanie (Hérault · UNESCO)",
+      "lat": 43.7336,
+      "lng": 3.5494,
+      "type": "abbey",
+      "era": "804 – Aujourd'hui",
+      "key_date": "804 · Guillaume d'Orange (Paladin de Charlemagne) & Pont du Diable",
+      "tagline": "Fondée par le héros des chansons de geste Guillaume d'Orange, gardienne de la Vraie Croix… et du légendaire Pont du Diable !",
+      "story_paragraphs": [
+        "Blottie au fond d'un canyon sauvage des gorges de l'Hérault, l'abbaye de Gellone fut fondée en 804 par Guillaume d'Orange — cousin de Charlemagne, vainqueur des batailles du Midi et héros immortel des grandes chansons de geste médiévales — qui déposa son épée pour devenir simple moine ! Charlemagne lui offrit un fragment précieux de la Vraie Croix, faisant du vallon une étape incontournable sur le chemin de Saint-Jacques-de-Compostelle.",
+        "À l'entrée des gorges se dresse le plus ancien pont médiéval de France (XIe s.), surnommé le Pont du Diable : selon la légende, le Diable détruisait chaque nuit ce que les moines bâtissaient le jour, jusqu'à ce que saint Guilhem signe un pacte avec lui — le Diable construirait le pont en une nuit contre la première âme qui le traverserait… et au matin, Guilhem fit traverser un chien en premier !",
+        "Tragédie patrimoniale au début du XXe siècle : le cloître sculpté de l'abbaye, démonté après la Révolution, a été acheté par un sculpteur américain et remonté pierre par pierre au musée The Cloisters du Metropolitan Museum de New York !"
+      ],
+      "juicy_facts": [
+        "Si vous visitez le musée The Cloisters à Manhattan (New York), la superbe galerie romane au cœur du musée est littéralement le cloître de Saint-Guilhem-le-Désert !",
+        "Saint Guilhem (Guillaume de Gellone) est le modèle historique direct du héros épique « Guillaume au Court Nez » (car un géant lui aurait tranché le bout du nez en duel dans la légende !).",
+        "L'autel roman en marbre noir et blanc incrusté de verres colorés (dit « Autel de saint Guilhem », XIIe s.) est un chef-d'œuvre absolu."
+      ],
+      "sample_questions": [
+        "Raconte-moi la légende du Pont du Diable à Saint-Guilhem-le-Désert",
+        "Comment le cloître médiéval de Saint-Guilhem-le-Désert a-t-il fini au musée The Cloisters à New York ?",
+        "Qui était Guillaume d'Orange, le chevalier de Charlemagne devenu moine ?"
+      ]
+    },
+    {
+      "id": "sainte-odile",
+      "name": "Mont Sainte-Odile & le Mur Païen",
+      "country": "France",
+      "region": "Alsace (Bas-Rhin)",
+      "lat": 48.4375,
+      "lng": 7.4047,
+      "type": "sanctuary",
+      "era": "Antiquité (Mur Païen) · v. 690 (Abbaye)",
+      "key_date": "690 · Monastère de sainte Odile · 10 km de muraille mégalithique",
+      "tagline": "Le sanctuaire sacré de l'Alsace perché sur un éperon de grès rose, ceinturé par une énigmatique muraille cyclopéenne de 10 km !",
+      "story_paragraphs": [
+        "Dominant toute la plaine d'Alsace depuis 764 mètres d'altitude, le Mont Sainte-Odile est à la fois le haut lieu spirituel des Alsaciens et l'une des plus fascinantes énigmes archéologiques d'Europe. Vers 690, Odile — fille du duc d'Alsace Adalric, née aveugle selon la légende et miraculeusement guérie lors de son baptême — y fonde l'abbaye féminine de Hohenbourg, haut lieu de culture qui produisit au XIIe siècle l'encyclopédie enluminée Hortus Deliciarum.",
+        "Tout autour du sommet serpente sur plus de 10 kilomètres le mystérieux « Mur Païen » : 300 000 blocs géants de grès rose pouvant peser plusieurs tonnes, assemblés sans mortier grâce à des tenons de chêne en queue d'aronde ! Longtemps attribué aux Celtes ou aux druides, il fut en réalité érigé ou remanié autour du VIIe–VIIIe siècle, mais sa fonction exacte (forteresse royale, enceinte sacrée ?) continue de fasciner.",
+        "La source de sainte Odile, jaillie du rocher à mi-pente, attire encore aujourd'hui les pèlerins venus s'y laver les yeux."
+      ],
+      "juicy_facts": [
+        "Au XIIe siècle, l'abbesse Herrade de Landsberg y a composé l'Hortus Deliciarum (« Le Jardin des Délices »), la toute première encyclopédie illustrée jamais écrite par une femme !",
+        "En 2000–2002, un bibliophile passionné mais voleur a dérobé plus de 1 100 livres anciens de la bibliothèque du Mont Sainte-Odile en passant par un passage secret oublié dans un placard — une vraie histoire digne d'Umberto Eco !",
+        "Le mont est aligné sur d'anciennes voies romaines et celtiques qui convergeaient vers le massif vosgien."
+      ],
+      "sample_questions": [
+        "Qui a vraiment construit le mystérieux « Mur Païen » de 10 km autour du Mont Sainte-Odile ?",
+        "Raconte-moi l'incroyable affaire du passage secret et des livres volés au Mont Sainte-Odile !",
+        "Qu'était l'encyclopédie Hortus Deliciarum écrite par l'abbesse Herrade au XIIe siècle ?"
+      ]
+    },
+    {
       "id": "rome-vatican",
       "name": "Rome · Basilique Saint-Pierre & Vatican",
       "country": "Italie",
@@ -1032,6 +1258,141 @@
       "sample_questions": [
         "Que cache le « carré magique » de la façade de la Passion de la Sagrada Família ?",
         "Comment Gaudí a-t-il utilisé la géométrie de la nature (chaînettes suspendues, arbres) pour bâtir la Sagrada Família ?"
+      ]
+    },
+    {
+      "id": "alhambra-grenade",
+      "name": "L'Alhambra de Grenade (Palais Nasrides & Géométrie Sacrée)",
+      "country": "Espagne",
+      "region": "Andalousie (Grenade · UNESCO)",
+      "lat": 37.1761,
+      "lng": -3.5881,
+      "type": "historic",
+      "era": "1238 – 1492 (Dynastie Nasride)",
+      "key_date": "1492 · Dernier royaume d'Al-Andalus, Cour des Lions & Christophe Colomb",
+      "tagline": "La citadelle rouge de la géométrie sacrée et de l'eau chantante — où s'acheva Al-Andalus et où naquit le voyage de Colomb !",
+      "story_paragraphs": [
+        "Surnommée « Al-Hamra » (« La Rouge » pour la couleur ocrée de ses remparts au coucher du soleil), l'Alhambra est le chant du cygne sublime de la civilisation musulmane en Europe (Al-Andalus), bâtie par les sultans nasrides entre le XIIIe et le XVe siècle face aux sommets enneigés de la Sierra Nevada.",
+        "Loin d'être un simple palais d'apparat, chaque salle est une méditation cosmologique et poétique : les 17 groupes de symétrie mathématique de la géométrie plane y sont représentés dans les azulejos, la coupole de la salle des Deux Sœurs reproduit le ciel tournant en plus de 5 000 stalactites (muqarnas), et la Cour des Lions fait couler quatre canaux évoquant les quatre fleuves du Paradis coranique ! Partout sur les murs revient en calligraphie la devise : « Wa la ghaliba illa Allah » (« Il n'y a de vainqueur que Dieu »).",
+        "Le 2 janvier 1492, le dernier sultan Boabdil remet les clés de l'Alhambra aux Rois Catholiques Isabelle et Ferdinand — l'année même où, dans ces mêmes murs, ils signent les capitulations finançant le voyage de Christophe Colomb vers l'Amérique !"
+      ],
+      "juicy_facts": [
+        "Selon la légende du « Soupir du Maure » (El Suspiro del Moro), lorsque le dernier sultan Boabdil se retourna en pleurant sur un col pour regarder Grenade une dernière fois, sa mère Aïcha lui aurait lancé : « Pleure comme une femme ce que tu n'as pas su défendre comme un homme ! »",
+        "L'artiste néerlandais M. C. Escher a eu la révélation de toute son œuvre de pavages impossibles et d'illusions mathématiques en recopiant pendant des jours les mosaïques de l'Alhambra en 1922 et 1936 !",
+        "Dans la légende populaire, les 12 lions de marbre blanc de la Cour des Lions évoqueraient aussi les 12 tribus d'Israël et la célèbre « Mer d'airain » du Temple de Salomon !"
+      ],
+      "sample_questions": [
+        "Comment la géométrie sacrée et la lumière fonctionnent-elles dans les Palais Nasrides de l'Alhambra ?",
+        "Pourquoi l'année 1492 à Grenade est-elle l'un des plus grands tournants de l'histoire européenne ?",
+        "Quel lien y a-t-il entre les mosaïques de l'Alhambra et les œuvres mathématiques de M. C. Escher ?"
+      ]
+    },
+    {
+      "id": "san-juan-de-la-pena",
+      "name": "Monastère de San Juan de la Peña (Le Graal d'Aragon)",
+      "country": "Espagne",
+      "region": "Aragon · Pyrénées (Huesca)",
+      "lat": 42.5082,
+      "lng": -0.6731,
+      "type": "abbey",
+      "era": "Xe – XIIe siècle",
+      "key_date": "1071 · Monastère rupestre & cachette légendaire du Saint Graal",
+      "tagline": "Un monastère roman littéralement encastré sous une falaise géante des Pyrénées — qui abrita pendant des siècles le Saint Graal d'Espagne !",
+      "story_paragraphs": [
+        "C'est l'une des visions les plus saisissantes d'Espagne : le vieux monastère bénédictin de San Juan de la Peña est blotti à même la roche sous un gigantesque surplomb de conglomérat rouge qui lui sert littéralement de toit ! Son cloître roman du XIIe siècle, ouvert sur la falaise et le ciel, possède des chapiteaux sculptés parmi les plus expressifs de tout l'art roman européen.",
+        "Berceau spirituel et panthéon des premiers rois d'Aragon (où fut célébrée pour la toute première fois en Espagne la liturgie romaine en 1071), le monastère doit sa renommée mythique à un trésor stupéfiant : c'est ici qu'aurait été mis à l'abri pendant plus de trois siècles (du XIe au XIVe siècle) le « Santo Cáliz » — la coupe en agate vénérée comme le Saint Graal de la Cène !",
+        "Pour de nombreux spécialistes des légendes arthuriennes, San Juan de la Peña (avec Montserrat) est l'une des vraies sources géographiques pyrénéennes qui ont nourri les récits du Graal de Wolfram von Eschenbach (Parzival) !"
+      ],
+      "juicy_facts": [
+        "La légende fondatrice raconte qu'un jeune noble nommé Voto, poursuivant un cerf à cheval, faillit tomber dans le précipice, fut sauvé miraculeusement… et découvrit sous le rocher la grotte de l'ermite Jean de Atarés !",
+        "En 1399, le roi Martin Ier d'Aragon récupéra le Saint Calice à San Juan de la Peña pour son palais de Saragosse, avant que son successeur ne le dépose à la cathédrale de Valence en 1437.",
+        "Après un incendie en 1675, les moines construisirent un immense « Monastère Nouveau » baroque sur la prairie juste au-dessus de la falaise."
+      ],
+      "sample_questions": [
+        "Comment le Saint Calice (le Graal d'Espagne) est-il arrivé au monastère rupestre de San Juan de la Peña ?",
+        "Quel est le lien entre les Pyrénées aragonaises et les légendes médiévales du Saint Graal ?",
+        "Pourquoi San Juan de la Peña a-t-il été construit littéralement sous un rocher surplombant ?"
+      ]
+    },
+    {
+      "id": "valence-saint-graal",
+      "name": "Cathédrale de Valence · Chapelle du Saint Graal",
+      "country": "Espagne",
+      "region": "Communauté valencienne",
+      "lat": 39.4756,
+      "lng": -0.3752,
+      "type": "cathedral",
+      "era": "1262 · Relique déposée en 1437",
+      "key_date": "1437 · Le Santo Cáliz (coupe du Ier s.) & le Tribunal des Eaux",
+      "tagline": "C'est ici que repose le candidat archéologique le plus sérieux au titre de véritable Saint Graal — une coupe d'agate du Ier siècle !",
+      "story_paragraphs": [
+        "Oubliez Indiana Jones : si un objet réel dans toute l'Europe correspond matériellement à l'époque de Jésus, c'est le « Santo Cáliz » exposé dans la sublime chapelle gothique de la Cathédrale de Valence ! Des études archéologiques sérieuses (notamment Antonio Beltrán en 1960) ont daté la coupe supérieure — taillée dans une agate orientale couleur miel-sang — entre le IIe siècle av. J.-C. et le Ier siècle apr. J.-C., exactement dans l'aire syro-palestinienne !",
+        "Selon la tradition documentée depuis le Moyen Âge, saint Pierre aurait emporté la coupe de la Cène à Rome ; en 258, lors des persécutions de l'empereur Valérien, le diacre saint Laurent (originaire de Huesca en Espagne !) l'aurait envoyée secrètement dans ses Pyrénées natales, d'où elle passa par San Juan de la Peña jusqu'à Valence en 1437 (montée sur un pied médiéval d'or et de perles).",
+        "Papes (Jean-Paul II en 1982, Benoît XVI en 2006) ont célébré la messe avec ce calice — et la cathédrale réserve une autre merveille : chaque jeudi à midi devant sa Porte des Apôtres siège le Tribunal des Eaux de Valence, la plus vieille institution judiciaire d'Europe (héritée d'Al-Andalus, classée UNESCO) !"
+      ],
+      "juicy_facts": [
+        "La partie inférieure en or, émeraudes et rubis est un ajout médiéval (XIVe s.) — la vraie relique antique est uniquement le bol d'agate poli du haut !",
+        "Le pape François a instauré une « Année Jubilaire du Saint Calice » tous les 5 ans à Valence (comme à Compostelle).",
+        "Le Tribunal des Eaux devant la cathédrale juge oralement et sans appel les conflits d'irrigation des paysans depuis plus de 1 000 ans, en quelques minutes chrono !"
+      ],
+      "sample_questions": [
+        "Que disent les archéologues modernes sur l'authenticité du Saint Calice de Valence ?",
+        "Quel incroyable voyage le Saint Calice aurait-il fait de Jérusalem à Rome puis aux Pyrénées et à Valence ?",
+        "Comment fonctionne le millénaire Tribunal des Eaux devant la cathédrale de Valence ?"
+      ]
+    },
+    {
+      "id": "santo-toribio-liebana",
+      "name": "Monastère de Santo Toribio de Liébana (Beatus & Vraie Croix)",
+      "country": "Espagne",
+      "region": "Cantabrie · Picos de Europa",
+      "lat": 43.1503,
+      "lng": -4.6542,
+      "type": "abbey",
+      "era": "VIe – VIIIe siècle – Aujourd'hui",
+      "key_date": "776 (Beatus de Liébana) · L'une des 5 villes saintes de la chrétienté",
+      "tagline": "Caché dans les Picos de Europa : le plus grand morceau de la Vraie Croix au monde… et le moine visionnaire qui a inspiré Guernica !",
+      "story_paragraphs": [
+        "Blotti dans une vallée verte au pied des pics vertigineux des Picos de Europa (Cantabrie), Santo Toribio de Liébana est l'un des cinq lieux saints majeurs de la chrétienté autorisés par le Pape à célébrer une Année Sainte jubilaire (avec Jérusalem, Rome, Saint-Jacques-de-Compostelle et Caravaca de la Cruz) !",
+        "On y vénère depuis le VIIIe siècle le « Lignum Crucis » — le plus grand fragment conservé au monde de la Croix du Christ (en cyprès méditerranéen ancien, ramené de Terre Sainte par l'évêque Turibius d'Astorga dès le Ve siècle et mis à l'abri dans ces montagnes lors de la conquête de 711).",
+        "Mais pour les amateurs d'art et d'apocalypse, ce monastère est surtout célèbre pour le moine visionnaire Beatus de Liébana (v. 776), qui y rédigea son célèbre Commentaire sur l'Apocalypse : les copies médiévales (« les Beatus »), illustrées de cavaliers hallucinants aux couleurs fluorescentes (jaune, rouge, bleu nuit), sont les plus beaux manuscrits psychédéliques du Moyen Âge !"
+      ],
+      "juicy_facts": [
+        "Les célèbres enluminures mozarabes du Beatus de Liébana (notamment le Beatus de Saint-Sever conservé à la BnF à Paris !) ont directement influencé Pablo Picasso lorsqu'il a peint Guernica !",
+        "C'est aussi Beatus de Liébana qui composa le tout premier hymne proclamant saint Jacques patron de l'Espagne — préparant la naissance du pèlerinage de Compostelle !",
+        "La Porte du Pardon du monastère ne s'ouvre que lorsque le 16 avril (fête de saint Toribio) tombe un dimanche."
+      ],
+      "sample_questions": [
+        "Pourquoi les manuscrits de l'Apocalypse de Beatus de Liébana ont-ils tellement fasciné Picasso et Umberto Eco ?",
+        "Quelles sont les 5 villes saintes de la chrétienté et pourquoi Santo Toribio en fait-il partie ?",
+        "Quelle est l'histoire du Lignum Crucis conservé à Santo Toribio de Liébana ?"
+      ]
+    },
+    {
+      "id": "finisterre",
+      "name": "Cap Finisterre (Fisterra · « Le Bout du Monde »)",
+      "country": "Espagne",
+      "region": "Galice (Costa da Morte)",
+      "lat": 42.8825,
+      "lng": -9.2719,
+      "type": "sanctuary",
+      "era": "Antiquité celtique & romaine – Aujourd'hui",
+      "key_date": "Finis Terrae · Ara Solis (Autel du Soleil) · Kilomètre 0 de Compostelle",
+      "tagline": "Au-delà de Compostelle, la falaise mythique où les Romains croyaient voir le Soleil plonger en grésillant dans l'Océan !",
+      "story_paragraphs": [
+        "Pour beaucoup de pèlerins, le vrai chemin de Saint-Jacques ne s'arrête pas devant la cathédrale de Compostelle : ils marchent encore trois jours vers l'ouest jusqu'au Cap Finisterre (Fisterra en galicien) — littéralement « la Fin de la Terre » !",
+        "Bien avant le christianisme, ce promontoire dramatique battu par les vagues de l'Atlantique était un sanctuaire solaire sacré des peuples celtes (les Nerii), où les légions romaines effrayées (menées par Décimus Junius Brutus en 137 av. J.-C.) découvrirent l'« Ara Solis » (l'Autel du Soleil) et jurèrent avoir entendu l'astre du jour grésiller en s'éteignant dans l'océan !",
+        "Dans la tradition médiévale du pèlerinage, les marcheurs arrivaient au « Kilomètre 0 » pour se purifier dans l'océan, ramasser sur la plage la véritable coquille Saint-Jacques (preuve qu'ils avaient atteint le bout du monde) et brûler symboliquement leurs vieux vêtements pour renaître à une nouvelle vie !"
+      ],
+      "juicy_facts": [
+        "La fameuse coquille Saint-Jacques (Vieira) symbole de tous les pèlerins d'Europe venait à l'origine des plages de Finisterre et de la côte galicienne !",
+        "Dans le village de Fisterra, l'église romane Santa María das Areas (XIIe s.) abrite le « Santo Cristo de Fisterra » à la barbe d'argent — selon la légende, un navire pris dans la tempête l'aurait jeté à la mer et les vagues l'auraient déposé intact sur la plage.",
+        "À cause des risques d'incendie, il est aujourd'hui interdit de brûler ses chaussures au pied du phare — mais regarder le soleil plonger dans l'Atlantique au km 0 reste un moment inoubliable !"
+      ],
+      "sample_questions": [
+        "Pourquoi les pèlerins de Saint-Jacques continuent-ils souvent à pied jusqu'au Cap Finisterre ?",
+        "Qu'était l'Ara Solis (l'Autel du Soleil) mentionné par les Romains au Cap Finisterre ?",
+        "D'où vient la tradition de la coquille Saint-Jacques comme symbole des pèlerins ?"
       ]
     },
     {
