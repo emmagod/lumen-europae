@@ -462,497 +462,497 @@
       "tag": "Tarot · XVe s.",
       "statement": "Le Tarot de Marseille a été inventé par les prêtres de l'Égypte antique.",
       "is_true": false,
-      "explanation": "Mythe ! Le tarot est né en Italie du Nord au XVe siècle (les « tarocchi » de la Renaissance) comme jeu de cartes de cour. C'est seulement en 1781 qu'un érudit français (Court de Gébelin) a décidé, sans la moindre preuve mais avec beaucoup d'aplomb, que ça venait des pharaons."
+      "explanation": "Mythe ! Le tarot est né en Italie du Nord au XVe siècle (les « tarocchi » de la Renaissance) comme jeu de cartes de cour. C'est seulement en 1781 qu'un érudit français (Court de Gébelin) a imaginé une origine égyptienne."
     },
     {
       "tag": "Canon · Éthiopie",
       "statement": "La Bible officielle de l'Église d'Éthiopie contient le Livre d'Énoch.",
       "is_true": true,
-      "explanation": "Vrai ! La Bible orthodoxe éthiopienne compte 81 livres (contre 73 chez les catholiques et 66 chez les protestants) et a gardé le Livre d'Énoch intact pendant que l'Europe faisait le tri de printemps dans sa bibliothèque."
+      "explanation": "Vrai ! La Bible orthodoxe éthiopienne compte 81 livres (contre 73 chez les catholiques et 66 chez les protestants) et a préservé le Livre d'Énoch intact."
     },
     {
       "tag": "Apocryphes · 1945",
       "statement": "L'Évangile de Thomas ne raconte ni la crucifixion ni la résurrection de Jésus.",
       "is_true": true,
-      "explanation": "Vrai ! Redécouvert en 1945 dans une jarre à Nag Hammadi (Égypte), c'est un pur recueil de 114 paroles de sagesse, sans aucun miracle ni intrigue. Et la mère du paysan qui l'a trouvé a failli s'en servir pour allumer le feu du dîner !"
+      "explanation": "Vrai ! Redécouvert en 1945 à Nag Hammadi (Égypte), c'est un recueil pur de 114 paroles de sagesse, sans aucun récit narratif."
     },
     {
       "tag": "Inquisition · 1633",
       "statement": "Galilée a été brûlé sur le bûcher par l'Inquisition romaine en 1633.",
       "is_true": false,
-      "explanation": "Mythe ! C'est Giordano Bruno (« Giorgio » pour les intimes) qui a décroché le bûcher en 1600. Galilée, lui, a signé ses excuses et a bénéficié d'un télétravail forcé à vie dans sa villa près de Florence. Comme quoi, savoir négocier avec les RH, ça change tout."
+      "explanation": "Mythe ! C'est Giordano Bruno qui a été brûlé en 1600. Galilée a abjuré et a fini sa vie assigné à résidence dans sa villa près de Florence."
     },
     {
       "tag": "Calendrier · IVe s.",
       "statement": "La date du 25 décembre pour Noël figure clairement dans l'Évangile de Luc.",
       "is_true": false,
-      "explanation": "Mythe ! Aucun évangile ne donne la date de naissance de Jésus. Le 25 décembre a été choisi au IVe siècle pour recycler habilement le solstice d'hiver et la grande fête romaine du Soleil Invaincu. Un coup de marketing impeccable qui tient encore 1 700 ans plus tard."
+      "explanation": "Mythe ! Aucun évangile ne donne la date de naissance de Jésus. Le 25 décembre a été choisi au IVe siècle pour coïncider avec le solstice d'hiver et la fête romaine du Soleil Invaincu."
     },
     {
       "tag": "Spiritisme · XIXe s.",
       "statement": "Victor Hugo a pratiqué les tables tournantes pendant des années en exil.",
       "is_true": true,
-      "explanation": "Vrai ! Entre 1853 et 1855 à Jersey, Hugo a tenu des dizaines de séances où il a papoté avec Shakespeare, Molière, Galilée et même un lion — qui tous, miracle de l'au-delà, parlaient exactement comme Victor Hugo."
+      "explanation": "Vrai ! Entre 1853 et 1855 à Jersey, Hugo et sa famille ont tenu des dizaines de séances spirites dont les procès-verbaux ont été publiés."
     },
     {
       "tag": "Moyen Âge · XIIIe s.",
       "statement": "Les Cathares et Saint François d'Assise prônaient tous deux une pauvreté radicale.",
       "is_true": true,
-      "explanation": "Vrai ! Même programme minimaliste, deux carrières très différentes : François a accepté l'autorité du Pape et a fini saint ; les Cathares ont dit non et ont eu droit à une croisade rien que pour eux. Le sens diplomatique, toujours."
+      "explanation": "Vrai ! Mais François a choisi de rester fidèle au Pape et a réformé l'Église de l'intérieur, alors que les Cathares rejetaient l'Église romaine et ont été écrasés."
     },
     {
       "tag": "Lumières · XVIIIe s.",
       "statement": "Voltaire était un athée convaincu qui niait l'existence de tout Dieu.",
       "is_true": false,
-      "explanation": "Mythe ! Voltaire détestait le fanatisme et les dogmes de l'Église, mais il était « déiste » : il croyait en un « Grand Horloger ». Il trouvait juste que le service après-vente sur Terre laissait légèrement à désirer."
+      "explanation": "Mythe ! Voltaire combattait le fanatisme et les dogmes de l'Église, mais il était « déiste » : il croyait en un « Grand Horloger » à l'origine de l'univers."
     },
     {
       "tag": "Architecture · Moyen Âge",
       "statement": "Le mot français « s'orienter » vient de la construction des églises tournées vers l'Est.",
       "is_true": true,
-      "explanation": "Vrai ! Le chœur des églises médiévales pointait vers l'Orient (soleil levant et Jérusalem), ce qui a donné le verbe « orienter ». Avant Google Maps, on suivait le soleil et les cathédrales."
+      "explanation": "Vrai ! Le chœur des églises médiévales pointait vers l'Orient (soleil levant et Jérusalem), ce qui a donné le verbe « orienter »."
     },
     {
       "tag": "Sciences · XVIIe s.",
       "statement": "Isaac Newton n'a jamais touché à l'alchimie, qu'il jugeait ridicule.",
       "is_true": false,
-      "explanation": "Mythe ! Le père de la gravitation a passé près de 30 ans à bricoler des élixirs alchimiques et a écrit plus d'un million de mots sur l'alchimie et l'Apocalypse. Même les génies de la physique ont leurs hobbies secrets."
+      "explanation": "Mythe ! Newton a passé près de 30 ans à faire des expériences alchimiques et a rédigé plus d'un million de mots sur l'alchimie et l'interprétation de la Bible."
     },
     {
-      "tag": "Mythe moderne · Moyen Âge",
+      "tag": "Astronomie · Moyen Âge",
       "statement": "Au Moyen Âge, presque tous les savants européens croyaient que la Terre était plate jusqu'à Christophe Colomb.",
       "is_true": false,
-      "explanation": "Mythe ! Depuis les Grecs antiques, tous les érudits médiévaux (y compris Thomas d'Aquin et Dante) savaient que la Terre était ronde. Le mythe d'un Moyen Âge « platiste » a été bricolé au XIXe siècle pour se sentir brillant à peu de frais — ironie suprême, il y a plus de platistes sur YouTube en 2026 qu'à la Sorbonne en 1300 !"
+      "explanation": "Mythe ! Tous les érudits médiévaux, de Thomas d'Aquin à Dante, savaient que la Terre était sphérique depuis l'Antiquité grecque. L'idée d'un Moyen Âge « platiste » a surtout été popularisée au XIXe siècle."
     },
     {
-      "tag": "Chasse aux sorcières · XVIe–XVIIe s.",
-      "statement": "La grande chasse aux sorcières a surtout eu lieu au Moyen Âge, menée exclusivement par l'Inquisition catholique.",
+      "tag": "Sorcellerie · XVIe–XVIIe s.",
+      "statement": "La grande chasse aux sorcières a surtout eu lieu au Moyen Âge et a été menée principalement par l'Inquisition catholique.",
       "is_true": false,
-      "explanation": "Double mythe ! La vraie flambée de bûchers de sorcières date de la Renaissance et du XVIIe siècle (le siècle de Descartes !), et ce sont surtout des tribunaux civils laïcs et protestants — notamment dans le Saint-Empire — qui ont condamné la majorité des victimes. La folie collective n'avait nul besoin d'un monopole clérical."
+      "explanation": "Mythe ! L'essentiel des procès de sorcellerie a eu lieu plus tard, à la Renaissance et au XVIIe siècle, et la majorité des exécutions a été prononcée par des tribunaux civils laïcs et protestants, notamment dans le Saint-Empire."
     },
     {
       "tag": "Inquisition · 1600",
-      "statement": "Giordano Bruno a été brûlé uniquement parce qu'il affirmait que la Terre tourne autour du Soleil.",
+      "statement": "Giordano Bruno a été condamné au bûcher uniquement pour avoir défendu l'héliocentrisme.",
       "is_true": false,
-      "explanation": "Piège subtil ! Bruno défendait bien l'héliocentrisme et une infinité de mondes habités, mais ce qui a vraiment fait grincer les dents des juges, ce sont ses thèses théologiques (nier la Trinité, la divinité du Christ et la virginité de Marie) plus sa passion pour la magie hermétique. Il avait consciencieusement coché toutes les cases du formulaire !"
+      "explanation": "Mythe ! Outre l'infinité des mondes habités, l'Inquisition lui reprochait surtout ses thèses théologiques : remise en cause de la Trinité, de la divinité du Christ et de la virginité de Marie, ainsi que sa pratique de la magie hermétique."
     },
     {
-      "tag": "Légende · 1633",
-      "statement": "À la fin de son procès en 1633, Galilée a murmuré « Et pourtant elle tourne ! » devant les cardinaux.",
+      "tag": "Procès · 1633",
+      "statement": "À l'issue de son procès en 1633, Galilée a prononcé la célèbre phrase « Et pourtant elle tourne ! » devant ses juges.",
       "is_true": false,
-      "explanation": "Mythe hollywoodien avant l'heure ! À 69 ans, face à des juges qui lui montraient aimablement les instruments de torture « à titre informatif », Galilée a préféré garder sa réplique pour plus tard. La phrase a été inventée en 1757 — mais avouons qu'elle claque."
+      "explanation": "Mythe ! Âgé de 69 ans devant un tribunal qui venait de lui montrer les instruments de torture, Galilée n'a rien murmuré de tel. La réplique a été inventée plus d'un siècle plus tard, en 1757."
     },
     {
-      "tag": "Sciences & Diable · An 999",
-      "statement": "Le pape Sylvestre II (an 999) a été soupçonné d'avoir pactisé avec le Diable parce qu'il utilisait les chiffres arabes et le zéro.",
+      "tag": "Savoir · An 999",
+      "statement": "Le pape Sylvestre II (an 999) a été soupçonné d'avoir pactisé avec le Diable parce qu'il utilisait les chiffres arabes et l'astronomie.",
       "is_true": true,
-      "explanation": "Vrai ! Gerbert d'Aurillac, pape français ultra-savant formé en Catalogne, maniait l'astrolabe, l'abaque et les chiffres indo-arabes. Pour certains contemporains, calculer aussi vite sans compter sur ses doigts ne pouvait venir que d'un abonnement premium chez Lucifer."
+      "explanation": "Vrai ! Formé en Catalogne au contact des savants arabes, Gerbert d'Aurillac maîtrisait l'abaque, l'astrolabe et les nouveaux chiffres. Sa réputation de savant a vite nourri des légendes de pacte diabolique."
     },
     {
       "tag": "Lumières · 1766",
-      "statement": "En plein Siècle des Lumières (1766), un jeune Français de 19 ans a encore été exécuté et brûlé avec un livre de Voltaire pour ne pas avoir ôté son chapeau devant une procession.",
+      "statement": "En 1766, en plein Siècle des Lumières, un jeune Français de 19 ans a été exécuté et brûlé avec un livre de Voltaire pour ne pas avoir ôté son chapeau devant une procession.",
       "is_true": true,
-      "explanation": "Vrai ! Le chevalier de La Barre fut torturé, décapité puis jeté au bûcher à Abbeville avec le Dictionnaire philosophique de Voltaire cloué sur la poitrine. Comme quoi, au Siècle des Lumières, toutes les ampoules n'étaient pas encore vissées."
+      "explanation": "Vrai ! Le chevalier de La Barre fut torturé, décapité puis brûlé à Abbeville avec le Dictionnaire philosophique de Voltaire. Il a fallu attendre la Révolution pour que sa mémoire soit réhabilitée."
     },
     {
-      "tag": "Troll architectural · 1889",
-      "statement": "La statue de Giordano Bruno à Rome a été dressée exactement sur la place de son bûcher, le regard tourné vers le Vatican.",
+      "tag": "Rome · 1889",
+      "statement": "La statue de Giordano Bruno à Rome a été érigée exactement sur la place où il a été brûlé, tournée vers le Vatican.",
       "is_true": true,
-      "explanation": "Vrai ! Inaugurée en 1889 sur le Campo de' Fiori par les libres-penseurs italiens, elle fixe silencieusement le Vatican depuis plus d'un siècle. Le pape Léon XIII a jeûné toute la journée en signe de protestation. Un troll en bronze de classe internationale."
+      "explanation": "Vrai ! Inaugurée en 1889 sur le Campo de' Fiori par des libres-penseurs italiens, la statue fait face au Vatican. Le jour de l'inauguration, le pape Léon XIII observa un jeûne en signe de protestation."
     },
     {
-      "tag": "Gestion de crise · 1518",
-      "statement": "En 1518 à Strasbourg, face à une « épidémie de danse » incontrôlable, les autorités ont construit une estrade et embauché des musiciens pour « guérir » les gens.",
+      "tag": "Strasbourg · 1518",
+      "statement": "En 1518 à Strasbourg, face à une « épidémie de danse » incontrôlable, les autorités ont fait construire une scène et embauché des musiciens pour soigner les habitants.",
       "is_true": true,
-      "explanation": "Vrai ! Pendant la « peste dansante » de 1518, des centaines de personnes ont dansé jusqu'à l'effondrement. Les médecins ont diagnostiqué un « sang trop chaud » à évacuer en dansant encore plus ! Gestion de crise : 2/10. Programmation de festival : 10/10."
+      "explanation": "Vrai ! Les médecins de l'époque pensaient qu'il fallait évacuer le « sang chaud » en laissant les malades danser jusqu'à épuisement. L'effet fut inverse, et la ville finit par interdire la musique et organiser des pèlerinages."
     },
     {
       "tag": "Croisade · 1209",
-      "statement": "La célèbre réplique « Tuez-les tous, Dieu reconnaîtra les siens » est associée au sac de Béziers contre les Cathares en 1209.",
+      "statement": "La formule « Tuez-les tous, Dieu reconnaîtra les siens » est associée au sac de Béziers lors de la croisade contre les Cathares en 1209.",
       "is_true": true,
-      "explanation": "Vrai ! Rapportée par le chroniqueur Césaire de Heisterbach et attribuée au légat Arnaud Amaury (même si les historiens discutent la phrase mot pour mot), elle résume hélas parfaitement le massacre total des habitants — cathares ET bons catholiques confondus. Le tri sélectif attendra encore quelques siècles."
+      "explanation": "Vrai ! Rapportée par le chroniqueur Césaire de Heisterbach et attribuée au légat Arnaud Amaury, la phrase résume le sort de la ville, où cathares et catholiques furent massacrés sans distinction."
     },
     {
-      "tag": "Laboratoire & Esprits · 1905",
-      "statement": "Pierre et Marie Curie ont participé à Paris à des séances de spiritisme pour tester scientifiquement une célèbre médium italienne.",
+      "tag": "Paris · 1905",
+      "statement": "Pierre et Marie Curie ont participé à Paris à des séances de spiritisme pour étudier scientifiquement une célèbre médium.",
       "is_true": true,
-      "explanation": "Vrai ! Entre 1905 et 1906, les deux prix Nobel ont observé la médium Eusapia Palladino dans le noir à l'Institut général psychologique. Pierre trouvait le phénomène fascinant ; Marie, plus sceptique, surveillait surtout les pieds de la table. Même avec un prix Nobel, l'humain adore un bon mystère."
+      "explanation": "Vrai ! Entre 1905 et 1906, ils ont observé la médium italienne Eusapia Palladino à l'Institut général psychologique. Pierre se montrait très curieux ; Marie restait nettement plus sceptique."
     }
   ],
   "quiz_inquisition": [
     {
-      "tag": "RH de l'Inquisition · 1600 vs 1633",
-      "question": "Deux génies italiens ont contrarié le ciel au XVIIe siècle : Giordano Bruno et Galilée. Quel forfait vacances l'Inquisition a-t-elle attribué à chacun ?",
+      "tag": "Inquisition · 1600 & 1633",
+      "question": "Giordano Bruno et Galilée ont tous deux été jugés par l'Inquisition romaine au XVIIe siècle. Quelle sentence chacun a-t-il reçue ?",
       "options": [
-        "Giordano Bruno : bûcher place publique à Rome (1600). Galilée : assignation à résidence à vie dans sa villa de Toscane (1633).",
-        "Galilée : bûcher à Rome. Giordano Bruno : simple blâme dans son dossier administratif.",
-        "Tous les deux au bûcher le même après-midi pour rentabiliser le bois.",
-        "Aucun des deux n'a été inquiété : c'était juste un débat animé sur la place Saint-Pierre."
+        "Giordano Bruno a été brûlé vif sur le Campo de' Fiori (1600) ; Galilée a été assigné à résidence à vie dans sa villa (1633).",
+        "Galilée a été brûlé vif à Rome (1633) ; Giordano Bruno a été simplement exilé à Venise.",
+        "Tous deux ont été condamnés au bûcher à trente ans d'intervalle.",
+        "Tous deux ont abjuré et ont été assignés à résidence dans un couvent."
       ],
       "answer": 0,
-      "explanation": "Bravo ! C'est bien « Giorgio » (Giordano Bruno) qui a servi d'éclairage public sur le Campo de' Fiori après 8 ans de prison et un refus total d'abjurer. Galilée, plus pragmatique à 69 ans, a signé ses excuses et fini sa vie assigné à résidence près de Florence, en continuant discrètement à publier ses travaux en Hollande !"
+      "explanation": "Giordano Bruno a refusé de se rétracter après huit ans de prison et a été brûlé à Rome en 1600. Galilée a accepté d'abjurer en 1633 et a passé ses dernières années assigné à résidence près de Florence, tout en continuant à travailler."
     },
     {
-      "tag": "Œcuménisme du bûcher · 1553",
-      "question": "Le médecin espagnol Michel Servet décrit le premier la circulation pulmonaire du sang en Europe. En 1553, il est arrêté et brûlé vif à petit feu à Genève. Qui signe la facture du bois ?",
+      "tag": "Genève · 1553",
+      "question": "Le médecin espagnol Michel Servet, qui a décrit la circulation pulmonaire du sang, a été brûlé vif à Genève en 1553. Qui l'a fait condamner ?",
       "options": [
-        "Les protestants de Jean Calvin — preuve que le bûcher était un loisir parfaitement œcuménique !",
-        "L'Inquisition espagnole venue en excursion touristique en Suisse.",
-        "Les médecins jaloux de la faculté de médecine de Paris.",
-        "Le pape Jules III en personne lors d'un séjour au lac Léman."
+        "Les autorités protestantes de Genève, sous l'impulsion de Jean Calvin.",
+        "L'Inquisition espagnole, qui l'avait poursuivi jusqu'en Suisse.",
+        "La faculté de médecine de Paris, opposée à ses travaux d'anatomie.",
+        "Le tribunal pontifical de Rome lors de son passage en Italie."
       ],
       "answer": 0,
-      "explanation": "Eh oui, le piège parfait ! Servet fuyait l'Inquisition catholique de Vienne (qui l'a quand même brûlé en effigie !) et a eu la mauvaise idée de passer par Genève, où Jean Calvin l'a fait condamner au bûcher pour avoir critiqué la Trinité. Quand il s'agit de dogmatisme, toutes les chapelles savent s'entendre."
+      "explanation": "Piège classique ! Servet fuyait déjà l'Inquisition catholique de Vienne (qui l'a tout de même brûlé en effigie). Arrivé à Genève, il fut arrêté puis condamné au bûcher par les protestants calvinistes pour ses écrits sur la Trinité."
     },
     {
-      "tag": "Service Après-Vente · 1431 → 1920",
-      "question": "Jeanne d'Arc est brûlée comme hérétique relapse à Rouen en 1431, puis officiellement proclamée Sainte par l'Église catholique. Combien de temps a pris le SAV administratif ?",
+      "tag": "Rouen → Rome · 1431–1920",
+      "question": "Jeanne d'Arc est brûlée comme hérétique à Rouen en 1431, puis officiellement canonisée par l'Église catholique. Combien d'années se sont écoulées entre les deux ?",
       "options": [
-        "489 ans (canonisée en 1920) — le temps de bien vérifier les pièces justificatives !",
-        "12 ans : dès 1443 on s'est excusé avec un bouquet de fleurs.",
-        "85 ans, juste à temps pour la Renaissance.",
-        "Elle n'a jamais été réhabilitée, c'est une légende républicaine."
+        "489 ans (canonisée en 1920).",
+        "25 ans (canonisée dès 1456 après son procès en réhabilitation).",
+        "180 ans (canonisée au début du XVIIe siècle).",
+        "358 ans (canonisée juste après la Révolution française)."
       ],
       "answer": 0,
-      "explanation": "489 ans entre le bûcher de 1431 et la canonisation de 1920 (avec un premier procès en nullité dès 1456, quand même !). Moralité : si vous avez tort trop tôt, on vous brûle ; si vous attendez cinq siècles, on met votre statue dans toutes les églises."
+      "explanation": "Son procès a bien été annulé dès 1456, mais sa canonisation officielle n'a eu lieu qu'en 1920, sous le pape Benoît XV — soit près de cinq siècles après le bûcher."
     },
     {
-      "tag": "Zèle posthume · 1384 → 1428",
-      "question": "Le théologien anglais John Wycliffe, qui voulait traduire la Bible en anglais, a eu l'impolitesse de mourir tranquillement dans son lit en 1384. Comment le concile de Constance a-t-il rattrapé cet oubli en 1428 ?",
+      "tag": "Angleterre · 1384–1428",
+      "question": "Le théologien anglais John Wycliffe, précurseur de la traduction de la Bible en anglais, meurt paisiblement dans son lit en 1384. Que décide le concile de Constance à son sujet ?",
       "options": [
-        "On a déterré son cadavre 44 ans après sa mort, brûlé ses os et jeté ses cendres à la rivière !",
-        "On a simplement envoyé une lettre recommandée d'excommunication à ses arrière-petits-enfants.",
-        "On a classé l'affaire en disant « faute avouée à moitié pardonnée ».",
-        "On a rebaptisé son université d'Oxford en signe d'apaisement."
+        "Ses os sont déterrés 44 ans après sa mort, brûlés, et ses cendres jetées à la rivière.",
+        "Ses écrits sont interdits, mais sa tombe reste intacte par respect pour les morts.",
+        "Sa famille est condamnée à financer la reconstruction d'une chapelle.",
+        "Il est déclaré hérétique en 1415 mais gracié à titre posthume dix ans plus tard."
       ],
       "answer": 0,
-      "explanation": "Authentique ! En 1415, le concile de Constance déclare Wycliffe hérétique à titre rétroactif, et en 1428 on exhume ses restes pour les brûler proprement et jeter les cendres dans la rivière Swift. On ne va quand même pas laisser quelqu'un échapper au règlement sous prétexte qu'il est mort !"
+      "explanation": "Condamné à titre posthume en 1415, Wycliffe fut effectivement exhumé en 1428 sur ordre du pape Martin V : ses restes furent brûlés et dispersés dans la rivière Swift."
     },
     {
-      "tag": "Correcteur trop zélé · 1546",
-      "question": "En 1546, l'imprimeur humaniste Étienne Dolet est étranglé puis brûlé avec ses livres place Maubert à Paris. Quel détail d'une traduction de Platon a scellé son sort ?",
+      "tag": "Paris · 1546",
+      "question": "En 1546, l'imprimeur et humaniste Étienne Dolet est étranglé puis brûlé avec ses livres place Maubert à Paris. Quel passage d'une traduction de Platon lui a été reproché ?",
       "options": [
-        "Il avait ajouté trois mots (« rien du tout ») suggérant que l'âme ne survit pas après la mort.",
-        "Il avait imprimé le nom du roi François Ier avec une faute d'orthographe.",
-        "Il avait illustré Platon avec un chapeau de cardinal.",
-        "Il avait vendu ses livres un dimanche matin pendant la messe."
+        "L'ajout de trois mots (« rien du tout ») laissant entendre que l'âme ne survit pas à la mort.",
+        "La suppression du nom de Dieu dans la préface de l'ouvrage.",
+        "Une note en marge comparant la Sorbonne à l'Inquisition espagnole.",
+        "L'impression clandestine du texte en français sans privilège royal."
       ],
       "answer": 0,
-      "explanation": "Trois petits mots — « rien du tout » — ajoutés en traduisant un dialogue attribué à Platon (« après la mort tu ne seras plus rien du tout ») ont suffi à la Sorbonne pour le déclarer athée et l'envoyer au bûcher place Maubert. Les éditeurs modernes qui râlent sur une coquille ne savent pas la chance qu'ils ont."
+      "explanation": "En traduisant un dialogue attribué à Platon, Dolet avait rendu une phrase par « après la mort tu ne seras plus rien du tout ». Ces trois mots ajoutés suffirent à la faculté de théologie pour le condamner pour blasphème et athéisme."
     },
     {
-      "tag": "Réunion de copropriété · 897",
-      "question": "En 897, lors du fameux « Concile Cadavérique », comment le pape Étienne VI a-t-il jugé son prédécesseur le pape Formose, décédé neuf mois plus tôt ?",
+      "tag": "Rome · 897",
+      "question": "En 897, lors du « Concile Cadavérique », comment le pape Étienne VI a-t-il jugé son prédécesseur le pape Formose, mort neuf mois plus tôt ?",
       "options": [
-        "Il a fait déterrer le cadavre, l'a habillé en pape sur un trône et a placé un diacre derrière pour répondre à sa place !",
-        "Il a convoqué un médium pour faire parler son fantôme autour d'un guéridon.",
-        "Il a organisé un vote secret par correspondance entre tous les évêques d'Italie.",
-        "Il a fait juger un portrait peint à l'huile suspendu au plafond."
+        "Il a fait exhumer le cadavre, l'a revêtu de ses habits pontificaux sur un trône et a chargé un diacre de répondre à sa place.",
+        "Il a organisé un procès par contumace en faisant lire ses lettres devant le Sénat romain.",
+        "Il a fait brûler son portrait officiel dans la basilique Saint-Jean-de-Latran.",
+        "Il a convoqué les anciens cardinaux de Formose pour témoigner en son nom."
       ],
       "answer": 0,
-      "explanation": "100 % historique ! Le cadavre de Formose, bien décomposé, fut jugé coupable, déshabillé, amputé des trois doigts de bénédiction et jeté dans le Tibre. Quelques mois plus tard, les Romains excédés ont étranglé Étienne VI en prison. Niveau ambiance de bureau, on a rarement fait plus tendu."
+      "explanation": "Le corps de Formose fut bien déterré et assis sur un trône pour être jugé coupable, dépouillé de ses vêtements, amputé des trois doigts de bénédiction et jeté dans le Tibre. Quelques mois plus tard, Étienne VI fut à son tour renversé et étranglé en prison."
     },
     {
-      "tag": "L'horloge du Vatican · 1633 → 1992",
-      "question": "En quelle année l'Église catholique a-t-elle officiellement reconnu ses torts dans l'affaire Galilée (et admis que la Terre tourne bien autour du Soleil) ?",
+      "tag": "Vatican · 1633–1992",
+      "question": "En quelle année l'Église catholique a-t-elle officiellement reconnu son erreur dans la condamnation de Galilée ?",
       "options": [
-        "En 1992 — soit 23 ans APRÈS qu'on ait marché sur la Lune !",
-        "En 1687, dès que Newton a publié ses équations.",
-        "En 1789, dans l'enthousiasme général des Lumières.",
-        "En 1925, en même temps que la découverte des galaxies."
+        "En 1992 (23 ans après les premiers pas sur la Lune).",
+        "En 1758, lorsque les œuvres de Galilée furent retirées de l'Index.",
+        "En 1822, lorsque l'imprimatur fut accordé aux traités d'héliocentrisme.",
+        "En 1929, lors de la signature des accords du Latran."
       ],
       "answer": 0,
-      "explanation": "31 octobre 1992, discours du pape Jean-Paul II : 359 ans après le procès ! À ce stade, on n'appelle plus ça de la lenteur, on appelle ça « prendre le temps du recul historique » — alors que Neil Armstrong avait déjà vu la planète tourner en direct en 1969."
+      "explanation": "Les ouvrages de Galilée ont été retirés de l'Index au XVIIIe–XIXe siècle, mais la reconnaissance officielle de l'erreur judiciaire par une commission pontificale n'a été proclamée par Jean-Paul II que le 31 octobre 1992 — 359 ans après le procès."
     },
     {
-      "tag": "Ego médical vs Savon · 1847",
-      "question": "Le médecin hongrois Ignace Semmelweis prouve en 1847 que si les docteurs se lavent les mains entre une autopsie et un accouchement, la mortalité des mères chute de 18 % à 1 %. Comment ses collègues le remercient-ils ?",
+      "tag": "Vienne · 1847–1865",
+      "question": "En 1847, le médecin Ignace Semmelweis démontre que le lavage des mains des médecins fait chuter la mortalité des mères à l'accouchement de 18 % à 1 %. Quelle est la réaction de ses confrères ?",
       "options": [
-        "Offensés qu'on dise que « les mains d'un gentleman peuvent être sales », ils le virent et le font interner en asile !",
-        "Ils lui offrent une statue en savon de Marseille à l'entrée de l'hôpital de Vienne.",
-        "Ils adoptent immédiatement le protocole dans toute l'Europe en six semaines.",
-        "Ils lui décernent la Légion d'honneur et une rente à vie."
+        "Ils rejettent sa découverte, le mettent à l'écart, et il finit interné en asile psychiatrique où il meurt à 47 ans.",
+        "Ils adoptent la mesure dès 1850 dans tous les hôpitaux d'Autriche-Hongrie.",
+        "Ils lui décernent la chaire d'obstétrique de Vienne après trois ans de débats.",
+        "Ils publient sa méthode mais la réservent uniquement aux cliniques militaires."
       ],
       "answer": 0,
-      "explanation": "Triste chef-d'œuvre d'archaïsme corporatiste ! Ses confrères ont trouvé insultant qu'on les accuse de transporter la mort sur leurs mains. Semmelweis fut ridiculisé, évincé, puis interné de force en 1865 où il mourut battu par des gardiens… d'une septicémie. Le dogmatisme n'a pas besoin de soutane pour faire des ravages !"
+      "explanation": "À l'époque des médecins convaincus qu'un gentleman ne pouvait avoir les mains « impures », Semmelweis fut moqué et évincé. Il mourut en 1865 en asile d'une infection — quelques années seulement avant que Pasteur ne confirme la théorie des microbes."
     },
     {
-      "tag": "Clauses en petits caractères · 1415",
-      "question": "En 1415, le réformateur tchèque Jan Hus se rend au concile de Constance muni d'un « sauf-conduit » signé par l'Empereur lui garantissant un aller-retour sain et sauf. Quel petit détail juridique l'attend sur place ?",
+      "tag": "Constance · 1415",
+      "question": "En 1415, le réformateur tchèque Jan Hus se rend au concile de Constance muni d'un sauf-conduit impérial garantissant son retour sain et sauf. Pourquoi finit-il tout de même sur le bûcher ?",
       "options": [
-        "On lui explique qu'« on n'est pas obligé de tenir parole envers un hérétique » → direction le bûcher !",
-        "Son sauf-conduit avait expiré la veille à minuit à cause du changement d'heure.",
-        "L'Empereur avait oublié de parapher la page 2 du contrat.",
-        "Il a bien pu rentrer chez lui, mais à pied et sans ses bagages."
+        "Le concile déclare qu'un engagement pris envers un hérétique n'a pas à être respecté.",
+        "Son sauf-conduit a expiré pendant le voyage à cause d'un retard hivernal.",
+        "L'Empereur Sigismond avait été renversé avant l'ouverture du concile.",
+        "Jan Hus a lui-même déchiré le document pour demander un procès."
       ],
       "answer": 0,
-      "explanation": "La toute première astérisque en police taille 4 de l'histoire européenne ! Malgré la promesse impériale, Jan Hus fut arrêté, jugé et brûlé vif en juillet 1415. Petit détail linguistique : « Hus » signifie « oie » en tchèque — avant de mourir, il aurait prédit qu'après l'oie viendrait un cygne qu'ils ne pourraient pas rôtir (un siècle plus tard : Luther !)."
+      "explanation": "Malgré la promesse impériale, Jan Hus fut arrêté dès son arrivée et brûlé vif en juillet 1415. En tchèque, « hus » signifie « oie » ; la tradition retient qu'il aurait annoncé qu'après l'oie viendrait un cygne impossible à rôtir — image reprise un siècle plus tard pour Luther."
     },
     {
-      "tag": "Liste de lecture recommandée · 1559 → 1966",
-      "question": "L'Index Librorum Prohibitorum (la liste officielle des livres interdits : Descartes, Spinoza, Pascal, Kant, Hugo, Balzac, Sartre…) n'a été officiellement aboli qu'en quelle année ?",
+      "tag": "Censure · 1559–1966",
+      "question": "L'Index Librorum Prohibitorum (la liste officielle des livres interdits, qui comptait Descartes, Spinoza, Pascal, Kant, Hugo ou Balzac) a été aboli en quelle année ?",
       "options": [
-        "En 1966 — juste à temps pour que les Beatles et mai 68 n'y finissent pas !",
-        "En 1791, peu après la Révolution française.",
-        "En 1848, avec le printemps des peuples.",
-        "En 1905, en même temps que la loi de séparation en France."
+        "En 1966.",
+        "En 1791, au lendemain de la Révolution française.",
+        "En 1870, lors de la fin des États pontificaux.",
+        "En 1905, avec la montée de la laïcité en Europe."
       ],
       "answer": 0,
-      "explanation": "14 juin 1966, sous le pape Paul VI ! Jusqu'au milieu des années 60, lire Les Misérables de Victor Hugo ou Le Rouge et le Noir de Stendhal restait techniquement un péché sur papier. La bonne nouvelle ? Cette liste est aujourd'hui le meilleur guide de culture générale jamais compilé."
+      "explanation": "L'Index n'a été officiellement supprimé que le 14 juin 1966 par le pape Paul VI, dans le prolongement du concile Vatican II. Jusqu'au milieu du XXe siècle, Les Misérables ou Le Rouge et le Noir y figuraient toujours."
     },
     {
-      "tag": "Crime de traduction · 1536",
-      "question": "Pourquoi l'érudit anglais William Tyndale a-t-il été étranglé puis brûlé sur un bûcher près de Bruxelles en 1536 ?",
+      "tag": "Bruxelles · 1536",
+      "question": "Pour quel motif principal l'érudit anglais William Tyndale a-t-il été étranglé puis brûlé près de Bruxelles en 1536 ?",
       "options": [
-        "Il avait osé traduire la Bible en anglais courant pour que les gens ordinaires puissent la lire eux-mêmes !",
-        "Il avait réécrit la Genèse en remplaçant Adam et Ève par deux habitants de Londres.",
-        "Il avait vendu de fausses reliques de saint Pierre à la foire de Bruges.",
-        "Il avait refusé de payer la taxe sur l'encre d'imprimerie."
+        "Avoir traduit et imprimé la Bible en anglais courant pour qu'elle soit lue par tous.",
+        "Avoir participé à un complot politique contre le roi Henri VIII.",
+        "Avoir publié un pamphlet niant l'existence historique de Jésus.",
+        "Avoir détruit des statues dans les églises de Londres."
       ],
       "answer": 0,
-      "explanation": "Exact ! Quelle idée saugrenue de vouloir que les fidèles lisent les conditions générales dans leur propre langue plutôt qu'en latin ! Ironie suprême : quelques années plus tard, la célèbre Bible du roi Jacques (King James Bible) reprit près de 80 % de la traduction du pauvre Tyndale…"
+      "explanation": "Traduire la Bible en langue vernaculaire sans autorisation était alors considéré comme une hérésie majeure. Ironie de l'histoire : la célèbre Bible du roi Jacques (1611) reprit plus tard près de 80 % du texte de Tyndale."
     },
     {
-      "tag": "Spectacle maintenu ! · XVIe s.",
-      "question": "Lorsque l'Inquisition espagnole condamnait un suspect au bûcher, mais que celui-ci avait eu le mauvais goût de s'enfuir à l'étranger ou de mourir avant le jour J, comment réglait-on le souci ?",
+      "tag": "Inquisition espagnole · XVIe s.",
+      "question": "Que faisait l'Inquisition espagnole lorsqu'un condamné au bûcher avait réussi à fuir à l'étranger ou était mort avant l'autodafé ?",
       "options": [
-        "On fabriquait un mannequin à son effigie et on le brûlait en grande pompe pour ne pas gâcher la fête !",
-        "On annulait la cérémonie et on remboursait les billets des spectateurs.",
-        "On tirait au sort un voisin volontaire dans le public.",
-        "On envoyait une facture de chauffage par la poste à sa nouvelle adresse."
+        "Elle faisait brûler un mannequin à son effigie lors de la cérémonie publique.",
+        "Elle suspendait la sentence jusqu'à son arrestation éventuelle.",
+        "Elle transférait automatiquement la peine à son fils aîné.",
+        "Elle se contentait de publier son nom sur les portes des cathédrales."
       ],
       "answer": 0,
-      "explanation": "C'était le très officiel « relajado en estatua » ! Pas question d'annuler un bel autodafé pour un détail technique comme l'absence du condamné : on promenait son mannequin habillé du sanbenito et on le faisait flamber consciencieusement devant la foule."
+      "explanation": "C'était la procédure officielle du « relajado en estatua » : on promenait une effigie vêtue du sanbenito jusqu'au bûcher pour exécuter symboliquement la sentence devant la foule."
     },
     {
-      "tag": "Distanciation sociale · 1656",
-      "question": "À 23 ans, le philosophe Baruch Spinoza doute que Dieu soit un vieux monsieur barbu qui fait des miracles. Quelle mesure de « distanciation sociale » sa communauté d'Amsterdam prononce-t-elle contre lui ?",
+      "tag": "Amsterdam · 1656",
+      "question": "À 23 ans, Baruch Spinoza est frappé d'un bannissement (herem) par sa communauté d'Amsterdam pour ses idées philosophiques. Quelle interdiction précise comportait cette sentence ?",
       "options": [
-        "Un bannissement total (herem) : interdit à quiconque de l'approcher à moins de 2 mètres ou de lire une ligne de lui !",
-        "Une simple amende de trois florins et l'interdiction de parler pendant le repas.",
-        "On le nomme professeur de philosophie pour canaliser son énergie.",
-        "On lui confisque uniquement son stock de lentilles optiques."
+        "Interdiction à quiconque de lui parler, de lire ses écrits ou de s'approcher à moins de deux mètres de lui.",
+        "Interdiction uniquement d'enseigner dans les écoles de la ville.",
+        "Obligation de quitter les Pays-Bas sous trente jours.",
+        "Confiscation de ses livres avec simple amende financière."
       ],
       "answer": 0,
-      "explanation": "Le herem de 1656 est d'une violence verbale sidérante (« maudit soit-il le jour, maudit soit-il la nuit… »). Réaction de Spinoza ? Il hausse les épaules, taille des verres de lunettes pour gagner sa vie, refuse une chaire d'université pour rester libre et rédige l'Éthique. Classe absolue."
+      "explanation": "Le herem de 1656 fut d'une rigueur exceptionnelle. Spinoza n'a pas cherché à le faire lever : il a gagné sa vie en polissant des lentilles optiques, refusé une chaire universitaire pour préserver sa liberté, et écrit l'Éthique."
     },
     {
-      "tag": "Héros récompensé · 1952",
-      "question": "Le mathématicien Alan Turing craque le code Enigma, sauve des millions de vies et invente l'informatique moderne. Quel « merci » lui offre l'État britannique en 1952 ?",
+      "tag": "Royaume-Uni · 1952–2013",
+      "question": "Alan Turing a percé le code Enigma pendant la Seconde Guerre mondiale et posé les bases de l'informatique moderne. Quelle décision de justice le frappe en 1952 ?",
       "options": [
-        "Il est condamné pour homosexualité et soumis à une castration chimique, avant d'être gracié par la Reine… en 2013 !",
-        "Il est immédiatement anobli et reçoit un château en Écosse.",
-        "Il devient ministre des Sciences et de la Technologie.",
-        "On lui interdit simplement de participer aux tournois d'échecs."
+        "Il est condamné pour homosexualité et soumis à une castration chimique, avant d'être gracié par la Reine en 2013.",
+        "Il est écarté de son université pour avoir refusé de prêter serment religieux.",
+        "Il est assigné à résidence pour avoir publié des secrets militaires.",
+        "Il est simplement privé de son habilitation de sécurité sans procès."
       ],
       "answer": 0,
-      "explanation": "Pas besoin du Moyen Âge pour briser ses propres bienfaiteurs ! En 1952, en pleine démocratie moderne, le sauveur d'Enigma fut traité en criminel pour sa vie privée, puis réhabilité 59 ans après sa mort — et aujourd'hui imprimé sur le billet de 50 livres. L'humanité adore honorer les gens qu'elle a broyés."
+      "explanation": "Deux ans après sa condamnation, Turing mourut empoisonné à 41 ans. Le gouvernement britannique présenta des excuses officielles en 2009, la grâce royale fut prononcée en 2013, et son portrait figure aujourd'hui sur le billet de 50 livres."
     },
     {
-      "tag": "Changement de chapeau · 1793",
-      "question": "En 1791, Olympe de Gouges publie la Déclaration des droits de la femme et de la citoyenne, rappelant que « la femme a le droit de monter sur l'échafaud, elle doit avoir également celui de monter à la Tribune ». Quel droit lui accordent les révolutionnaires en 1793 ?",
+      "tag": "Révolution française · 1793",
+      "question": "Auteure de la Déclaration des droits de la femme et de la citoyenne (1791), Olympe de Gouges écrit : « La femme a le droit de monter sur l'échafaud ; elle doit avoir également celui de monter à la Tribune. » Que lui arrive-t-il en 1793 ?",
       "options": [
-        "Uniquement celui de monter sur l'échafaud (guillotinée) — la Tribune attendra 150 ans !",
-        "Un siège réservé à l'Assemblée nationale dès le lendemain.",
-        "Le poste de directrice de l'Imprimerie républicaine.",
-        "Un exil doré dans une villa sur la Côte d'Azur."
+        "Elle est guillotinée par le Tribunal révolutionnaire, et les femmes n'obtiendront le droit de vote en France qu'en 1944.",
+        "Elle obtient le droit d'assister aux débats de la Convention comme observatrice.",
+        "Elle est bannie en Suisse jusqu'à la fin de la Terreur.",
+        "Elle est emprisonnée quelques mois puis libérée après la chute de Robespierre."
       ],
       "answer": 0,
-      "explanation": "L'archaïsme est un caméléon de génie : il peut porter une mitre, une couronne ou un bonnet phrygien ! Les mêmes révolutionnaires qui abolissaient les privilèges ont guillotiné Olympe de Gouges en lui reprochant d'avoir « oublié les vertus qui conviennent à son sexe »."
+      "explanation": "Condamnée sous la Terreur, Olympe de Gouges fut guillotinée en novembre 1793. La presse officielle de l'époque lui reprocha d'avoir « oublié les vertus qui conviennent à son sexe »."
     },
     {
-      "tag": "Débat animé · 415",
-      "question": "À Alexandrie en 415, la brillante mathématicienne et astronome Hypatie enseigne la philosophie néoplatonicienne à des élèves chrétiens comme païens. Comment une bande de fanatiques clôt-elle le débat avec elle ?",
+      "tag": "Alexandrie · 415",
+      "question": "Philosophe, mathématicienne et astronome reconnue, Hypatie d'Alexandrie enseignait à des élèves chrétiens comme païens. Comment est-elle morte en 415 ?",
       "options": [
-        "Elle est arrachée de son char, lynchée et écorchée avec des tessons de poterie — un argumentaire tout en nuance.",
-        "Ils publient une réfutation mathématique de 400 pages dans la Bibliothèque.",
-        "Ils l'invitent à un dîner-débat pour trouver un compromis.",
-        "Ils la nomment directrice honoraire de l'Observatoire d'Alexandrie."
+        "Lynchée et tuée dans une église par une foule de partisans fanatiques lors d'un conflit politico-religieux.",
+        "Condamnée à boire la ciguë par le gouverneur romain d'Égypte.",
+        "Tuée lors de l'incendie de la grande Bibliothèque d'Alexandrie.",
+        "Morte en exil à Athènes après la fermeture de son école."
       ],
       "answer": 0,
-      "explanation": "Un symbole tragique de la guerre entre fanatisme et savoir libre. Hypatie n'était même pas anti-chrétienne (un de ses plus fidèles élèves devint évêque !), mais dans une guerre de pouvoir politique et religieux, réfléchir librement reste toujours un sport extrême."
+      "explanation": "Prise dans la rivalité entre le préfet Oreste et le patriarche Cyrille, Hypatie fut arrachée de son char et massacrée par une foule de zélotes. Elle est restée un symbole durable de la liberté de recherche face au fanatisme."
     }
   ],
   "quiz_folies": [
     {
-      "tag": "Justice médiévale · 1386",
-      "question": "En 1386 à Falaise (Normandie), une truie est condamnée à mort par un vrai tribunal pour avoir blessé un enfant. Quel détail procédural a été scrupuleusement respecté pour que tout soit « dans les règles » ?",
+      "tag": "Normandie · 1386",
+      "question": "En 1386 à Falaise (Normandie), une truie est condamnée à mort par un tribunal officiel pour avoir blessé un enfant. Quel détail procédural a été scrupuleusement respecté ?",
       "options": [
-        "On l'a habillée de vêtements humains (veste, culotte et gants) et on lui a payé un avocat commis d'office !",
-        "On lui a demandé de jurer sur la Bible en levant la patte droite.",
-        "On a convoqué douze autres cochons pour former un jury impartial.",
-        "On lui a laissé quinze jours pour faire appel devant le Parlement de Paris."
+        "On l'a habillée de vêtements humains (veste, culotte et gants) et elle a bénéficié d'un procès en règle.",
+        "On l'a excommuniée publiquement avant de la relâcher hors du duché.",
+        "On a convoqué les propriétaires de tous les troupeaux voisins comme témoins obligatoires.",
+        "On a fait traduire le jugement en latin pour l'envoyer au pape à Avignon."
       ],
       "answer": 0,
-      "explanation": "Authentique (et les factures du bourreau et du tailleur sont conservées aux archives !) ! Au Moyen Âge et jusqu'au XVIIe siècle, on a jugé et excommunié des truies, des rats, des charançons et des limaces avec avocats et greffiers. Quand la procédure devient sacrée, le bon sens prend des vacances."
+      "explanation": "Les archives comptables de Falaise conservent la facture des vêtements neufs et des gants achetés pour l'exécution. Entre le XIIIe et le XVIIe siècle, des tribunaux européens ont régulièrement jugé des cochons, des rats ou des charançons avec avocats commis d'office."
     },
     {
-      "tag": "Divorce millénaire · 1054",
-      "question": "En 1054, l'Église catholique (Rome) et l'Église orthodoxe (Constantinople) se séparent pour 1 000 ans. Quel détail comique entoure la lettre d'excommunication claquée sur l'autel de Sainte-Sophie ?",
+      "tag": "Constantinople · 1054",
+      "question": "Lors du Grand Schisme de 1054 entre Rome et Constantinople, quelle singularité entourait la bulle d'excommunication déposée sur l'autel de Sainte-Sophie par le légat romain ?",
       "options": [
-        "Le Pape qui avait mandaté le messager était déjà mort depuis 3 mois à Rome — la lettre n'avait même plus de valeur légale !",
-        "Le messager s'était trompé de ville et avait d'abord livré le courrier à Athènes.",
-        "La lettre était rédigée en chinois par erreur de secrétariat.",
-        "Le parchemin avait été mangé en route par la mule du cardinal."
+        "Le pape Léon IX qui l'avait mandaté était déjà mort depuis trois mois à Rome.",
+        "Le texte avait été rédigé uniquement en grec ancien et mal compris par les Latins.",
+        "Le légat s'était trompé de destinataire et avait excommunié l'Empereur à la place du Patriarche.",
+        "La lettre avait été révoquée la veille par un messager arrivé en retard."
       ],
       "answer": 0,
-      "explanation": "Le pape Léon IX était mort en avril 1054, mais le cardinal Humbert a quand même claqué son excommunication en juillet ! Ajoutez à cela un mot ajouté au Credo (« Filioque ») et un désaccord sur le pain avec ou sans levain : voilà mille ans de schisme lancés sur un malentendu administratif."
+      "explanation": "Léon IX étant décédé en avril 1054, le mandat de son envoyé Humbert de Moyenmoutier était juridiquement caduc lorsqu'il claqua la bulle en juillet. L'excommunication mutuelle n'a pourtant été levée qu'en 1965."
     },
     {
-      "tag": "Technologie du Diable · XIe s.",
-      "question": "Au XIe siècle, une princesse byzantine épouse le doge de Venise et scandalise la bonne société en mangeant avec un objet en or à deux dents : la fourchette. Quelle est la réaction nuancée d'un éminent homme d'Église (saint Pierre Damien) ?",
+      "tag": "Venise · XIe s.",
+      "question": "Au XIe siècle, une princesse byzantine mariée au doge de Venise scandalise la ville en mangeant avec une petite fourchette en or. Comment le réformateur Pierre Damien juge-t-il cet usage ?",
       "options": [
-        "« Dieu nous a donné des doigts naturels, cet outil est une vanité diabolique ! » — et sa maladie est jugée « punition divine ».",
-        "Il commande immédiatement 200 fourchettes pour le réfectoire de son abbaye.",
-        "Il bénit l'objet comme symbole de la double nature du Christ.",
-        "Il propose un compromis : la fourchette uniquement le dimanche."
+        "Il dénonce un luxe diabolique méprisant les doigts donnés par Dieu, et voit sa maladie comme une punition divine.",
+        "Il l'accuse d'imiter des rituels païens de l'Antiquité romaine.",
+        "Il demande simplement que l'objet soit fabriqué en bois plutôt qu'en or.",
+        "Il recommande au contraire son adoption dans les monastères pour l'hygiène."
       ],
       "answer": 0,
-      "explanation": "Toute nouveauté a eu son comité d'indignés ! La fourchette fut soupçonnée de diablerie pendant des siècles en Europe avant de devenir le sommet du chic à la Renaissance. Hier la fourchette, au XIXe siècle le train (« les vaches ne donneront plus de lait ! »), aujourd'hui… on vous laisse deviner."
+      "explanation": "La fourchette a suscité la méfiance en Europe occidentale pendant des siècles, jugée prétentieuse voire diabolique, avant de s'imposer lentement à la Renaissance."
     },
     {
-      "tag": "Boisson subversive · XVIe–XVIIe s.",
-      "question": "Qui a sérieusement tenté d'interdire le café comme boisson « diabolique » ou dangereuse pour l'ordre public ?",
+      "tag": "Europe & Orient · XVIe–XVIIe s.",
+      "question": "Quelle boisson aujourd'hui banale a été tour à tour interdite à La Mecque (1511), soupçonnée d'être « l'invention de Satan » en Italie, puis combattue par le roi Charles II d'Angleterre en 1675 ?",
       "options": [
-        "Tout le monde ! Des religieux à La Mecque (1511), des prêtres en Italie (avant que le pape Clément VIII ne le « baptise »), ET le roi Charles II d'Angleterre (1675) !",
-        "Uniquement les marchands de thé britanniques par jalousie commerciale.",
-        "Personne : le café a toujours été accueilli avec enthousiasme partout.",
-        "Uniquement l'Inquisition espagnole parce que la boisson était noire."
+        "Le café.",
+        "Le chocolat chaud.",
+        "Le thé noir.",
+        "La bière houblonnée."
       ],
       "answer": 0,
-      "explanation": "Légendaire ! À Rome, des conseillers ont demandé d'interdire « l'amère invention de Satan » ; le pape Clément VIII l'a goûté et aurait ri : « C'est trop délicieux pour le laisser au diable, baptisons-le ! » Quant à Charles II d'Angleterre, il a voulu fermer les cafés parce que les citoyens s'y réveillaient et… critiquaient le gouvernement !"
+      "explanation": "Le café inquiétait à la fois certains religieux et les gouvernements, parce que les « cafés » devenaient des lieux de discussion politique animée. Selon la tradition, le pape Clément VIII le goûta et décida de le « baptiser » plutôt que de l'interdire."
     },
     {
-      "tag": "Best-seller toxique · 1486",
-      "question": "Le Malleus Maleficarum (« Le Marteau des sorcières », 1486) a déclenché une panique hystérique en Europe. Petit détail savoureux sur son auteur, Heinrich Kramer ?",
+      "tag": "Imprimerie · 1486",
+      "question": "Le Malleus Maleficarum (« Le Marteau des sorcières », 1486) a alimenté la chasse aux sorcières dans toute l'Europe. Quel fait surprenant marque sa publication ?",
       "options": [
-        "Même l'Inquisition locale et les théologiens de Cologne le trouvaient trop barjot — il a falsifié leur approbation et l'imprimerie a rendu son livre viral !",
-        "C'était un professeur de botanique qui voulait juste écrire un herbier.",
-        "Il a été élu pape quelques années plus tard grâce au succès du livre.",
-        "Il avait rédigé le livre comme une parodie comique prise au sérieux."
+        "Son auteur, Heinrich Kramer, venait d'être désavoué par des autorités ecclésiastiques locales, mais il a joint une fausse approbation et l'imprimerie a fait du livre un succès.",
+        "Le livre avait été commandé directement par toutes les universités d'Europe.",
+        "Son auteur était un juriste laïc qui n'avait jamais assisté à un procès.",
+        "L'ouvrage est resté inconnu pendant un siècle avant d'être redécouvert."
       ],
       "answer": 0,
-      "explanation": "Le premier « bad buzz » viral de l'histoire des médias ! Kramer avait été chassé d'Innsbruck par un évêque exaspéré par ses questions obsédées. Grâce à l'imprimerie naissante et à une fausse préface d'approbation, son manuel complotiste est devenu un best-seller. Les réseaux sociaux n'ont rien inventé !"
+      "explanation": "Expulsé d'Innsbruck par un évêque exaspéré par ses méthodes, Kramer a contourné les réserves de la faculté de Cologne et profité de l'essor tout neuf de l'imprimerie pour diffuser son manuel à grande échelle."
     },
     {
-      "tag": "Mathématique miraculeuse · XVIe s.",
-      "question": "Au XVIe siècle, Érasme et Jean Calvin (pour une fois d'accord !) s'amusent à compter les reliques « garanties 100 % authentiques » vénérées dans les églises d'Europe. Leur constat ?",
+      "tag": "Reliques · XVIe s.",
+      "question": "Au XVIe siècle, Érasme et Calvin relèvent tous deux une bizarrerie statistique concernant les reliques de la « Vraie Croix » vénérées dans les églises d'Europe. Laquelle ?",
       "options": [
-        "Avec tous les morceaux de la « Vraie Croix », on pourrait construire un navire de guerre entier (et il y avait plus de 15 prépuces de Jésus) !",
-        "Il manquait malheureusement des reliques dans la moitié des cathédrales.",
-        "Toutes les reliques avaient déjà été certifiées par un laboratoire de Bologne.",
-        "Les reliques ne circulaient qu'en Italie, jamais en France ni en Allemagne."
+        "En rassemblant tous les fragments authentifiés, on aurait de quoi construire un grand navire entier.",
+        "Plus de la moitié des fragments provenaient en réalité de bois de chêne européen.",
+        "Aucune relique de la Croix n'existait en France avant le XVIe siècle.",
+        "Les reliques ne se trouvaient que dans les abbayes bénédictines."
       ],
       "answer": 0,
-      "explanation": "Ajoutez-y plusieurs têtes de saint Jean-Baptiste, des litres de lait de la Vierge et même des fioles d'« éternuement du Saint-Esprit » ! Le commerce des reliques médiévales était un marché si juteux que la fraude y tournait à plein régime — ancêtre direct de certains certificats d'authenticité modernes."
+      "explanation": "Le commerce des reliques au Moyen Âge a donné lieu à d'innombrables faux : Calvin s'est amusé à recenser plusieurs têtes de saint Jean-Baptiste et plus d'une douzaine de « saints prépuces » vénérés simultanément."
     },
     {
-      "tag": "Esprits francophones · 1853",
-      "question": "À Jersey en 1853, Victor Hugo fait tourner les tables et interroge l'esprit de William Shakespeare (mort en 1616 en Angleterre). Quel petit détail linguistique trahit légèrement la supercherie inconsciente ?",
+      "tag": "Jersey · 1853",
+      "question": "Durant ses séances de tables tournantes à Jersey (1853–1855), Victor Hugo dialogue avec l'esprit de William Shakespeare. Quel détail trahit l'origine inconsciente des messages ?",
       "options": [
-        "Shakespeare répond en parfaits alexandrins français avec exactement le vocabulaire et les obsessions de… Victor Hugo !",
-        "Shakespeare exige d'abord des droits d'auteur en livres sterling.",
-        "La table refuse de répondre le mardi pour cause de jour férié céleste.",
-        "Shakespeare répond uniquement en morse avec un accent écossais."
+        "Shakespeare répond en alexandrins français, dans le style exact et avec les rimes de Victor Hugo.",
+        "Shakespeare ne répond qu'aux questions portant sur l'histoire de France.",
+        "Les réponses s'arrêtent dès que Victor Hugo quitte la pièce.",
+        "Les procès-verbaux ont été rédigés plusieurs années plus tard de mémoire."
       ],
       "answer": 0,
-      "explanation": "L'effet idéomoteur à son sommet littéraire ! Les participants bougeaient imperceptiblement la table selon leurs propres pensées inconscientes — et comme Hugo était un génie poétique, même la Mort, l'Ânesse de Balaam et Shakespeare faisaient du Victor Hugo grand cru !"
+      "explanation": "Un exemple célèbre d'effet idéomoteur : les mouvements inconscients des participants reflétaient leurs propres pensées. Ainsi, Shakespeare, Molière ou la Mort elle-même s'exprimaient tous avec le souffle poétique d'Hugo."
     },
     {
-      "tag": "Fin du monde · 22 octobre 1844",
-      "question": "Le prédicateur William Miller calcule avec certitude la date exacte de la fin du monde : le 22 octobre 1844. Le 23 octobre, le soleil se lève normalement. Comment ses disciples gèrent-ils ce léger contretemps ?",
+      "tag": "États-Unis · 22 octobre 1844",
+      "question": "Le prédicateur William Miller annonce le retour du Christ pour une date précise : le 22 octobre 1844. Le lendemain, rien ne s'est produit. Comment une partie de ses disciples réagit-elle ?",
       "options": [
-        "Ils expliquent que l'événement a bien eu lieu… mais dans un « sanctuaire céleste invisible », et fondent une nouvelle Église !",
-        "Ils remboursent les fidèles qui avaient vendu leurs fermes et ferment boutique.",
-        "Ils reconnaissent humblement une erreur de retenue dans leur addition.",
-        "Ils décident que le calendrier grégorien est une illusion optique."
+        "Ils concluent que l'événement a bien eu lieu, mais dans un « sanctuaire céleste invisible », ce qui donne naissance à un nouveau mouvement religieux.",
+        "Ils reconnaissent l'erreur de calcul et dissolvent définitivement le mouvement.",
+        "Ils repoussent immédiatement la date exacte de dix ans jour pour jour.",
+        "Ils accusent les astronomes d'avoir modifié le calendrier."
       ],
       "answer": 0,
-      "explanation": "Célèbre « Grand Désappointement » de 1844 ! Les psychologues (Léon Festinger) ont étudié ce phénomène : la dissonance cognitive. Quand une prophétie échoue, au lieu d'abandonner le dogme, le cerveau humain redouble de créativité pour prouver qu'il avait quand même raison !"
+      "explanation": "Cet épisode, appelé le « Grand Désappointement », est devenu un cas d'école de dissonance cognitive en psychologie : lorsqu'une croyance forte est contredite par les faits, la réinterprétation l'emporte souvent sur l'abandon."
     },
     {
-      "tag": "Marketing involontaire · XVIIIe s.",
-      "question": "Au XVIIIe siècle, quand le Parlement de Paris condamnait un livre des Lumières (Voltaire, Rousseau, Diderot) à être « lacéré et brûlé par la main du bourreau », quel était l'effet commercial immédiat ?",
+      "tag": "Censure · XVIIIe s.",
+      "question": "Au XVIIIe siècle, lorsque le Parlement de Paris condamnait un ouvrage de Voltaire ou de Rousseau à être « lacéré et brûlé par la main du bourreau », quel en était l'effet le plus courant ?",
       "options": [
-        "Les ventes explosaient dans toute l'Europe : être brûlé en place publique était le meilleur bandeau « Best-Seller » de l'époque !",
-        "Plus personne n'osait prononcer le nom de l'auteur pendant cinquante ans.",
-        "L'auteur faisait faillite dès la semaine suivante.",
-        "Les libraires suisses et hollandais renvoyaient aussitôt leurs stocks."
+        "La notoriété du livre explosait et les éditions clandestines venues de Hollande ou de Suisse se vendaient encore mieux.",
+        "Les libraires européens retiraient l'ouvrage de leurs catalogues par solidarité.",
+        "L'auteur devait rembourser tous les exemplaires déjà vendus.",
+        "Le livre disparaissait généralement jusqu'à la Révolution."
       ],
       "answer": 0,
-      "explanation": "L'effet Streisand avant Internet ! Les éditeurs d'Amsterdam et de Genève adoraient quand Paris ou Rome interdisaient un ouvrage : les prix doublaient le lendemain et toute l'Europe voulait lire le livre « tellement dangereux qu'on l'a brûlé ». La censure est décidément la meilleure agence de pub."
+      "explanation": "L'effet Streisand existait déjà sous Louis XV : une condamnation officielle au feu servait de publicité gratuite dans toute l'Europe et faisait grimper les prix chez les libraires d'Amsterdam et de Genève."
     },
     {
-      "tag": "Aujourd'hui · Terre Plate 2.0",
-      "question": "Au XXIe siècle, pour organiser leurs grands congrès internationaux prouvant que la Terre est plate et que l'espace est un décor en carton, quel outil du quotidien les platistes utilisent-ils sans ciller ?",
+      "tag": "Aujourd'hui · XXIe s.",
+      "question": "Au XXIe siècle, quelle contradiction technique accompagne quotidiennement les congrès internationaux des partisans contemporains de la Terre plate ?",
       "options": [
-        "Le GPS par satellites en orbite autour d'une sphère, les fuseaux horaires et des vols calculés sur une Terre ronde !",
-        "Des pigeons voyageurs dressés pour ne jamais suivre la courbure terrestre.",
-        "Des boussoles artisanales fabriquées exclusivement au pôle Nord.",
-        "Des cartes en peau de mouton du XIIe siècle."
+        "Ils s'y rendent grâce à des vols, des fuseaux horaires et des réseaux GPS qui reposent tous sur la géométrie sphérique et les satellites en orbite.",
+        "Ils refusent d'utiliser Internet et communiquent uniquement par courrier postal.",
+        "Ils se réunissent exclusivement dans l'hémisphère Nord pour éviter les décalages horaires.",
+        "Ils s'appuient sur les traités universitaires médiévaux qui enseignaient la Terre plate."
       ],
       "answer": 0,
-      "explanation": "L'archaïsme contemporain dans toute sa splendeur : filmer en 4K sur un smartphone relié à des satellites géostationnaires pour expliquer sur YouTube que les satellites n'existent pas et que la NASA nous ment. Comme disait Einstein (ou presque) : deux choses sont infinies…"
+      "explanation": "Paradoxe de notre époque : alors que les érudits du Moyen Âge savaient déjà la Terre ronde, des réseaux mondialisés reliés par satellites permettent aujourd'hui de diffuser l'idée inverse en quelques secondes."
     },
     {
-      "tag": "Aujourd'hui · Indulgences 2.0",
-      "question": "En 1517, le moine Tetzel vendait des « indulgences » pour raccourcir votre séjour au purgatoire. Quelle est la principale évolution technologique de nos vendeurs de « pierres quantiques » et d'« eau informée » d'aujourd'hui ?",
+      "tag": "Hier & Aujourd'hui · Marketing",
+      "question": "En 1517, la vente d'indulgences par le prédicateur Tetzel promettait une réduction du purgatoire contre paiement. Quel procédé moderne reprend la même logique de promesse invérifiable ?",
       "options": [
-        "Tetzel n'avait pas de code promo -15 % en bio Instagram ni de mots comme « vibratoire » et « quantique » !",
-        "Les vendeurs modernes fournissent une garantie satisfait ou remboursé validée par le CNRS.",
-        "Tetzel acceptait uniquement les paiements en cryptomonnaie.",
-        "Il n'existe plus aucun commerce de promesses magiques au XXIe siècle."
+        "L'ajout du mot « quantique » ou « vibratoire » sur des objets ordinaires vendus comme remèdes miracles en ligne.",
+        "Les revues scientifiques à comité de lecture payantes.",
+        "Les assurances-vie proposées par les banques modernes.",
+        "Les musées qui vendent des reproductions d'objets anciens."
       ],
       "answer": 0,
-      "explanation": "Le vernis change, la mécanique reste éternelle ! Hier on ajoutait du latin (« indulgences plénières ») pour faire sérieux ; aujourd'hui on colle le mot « quantique » sur un bracelet en plastique à 89 € et l'humanité tend joyeusement sa carte bleue."
+      "explanation": "Les mots d'autorité changent avec l'époque : le latin théologique hier, le vocabulaire de la physique quantique aujourd'hui — mais le ressort psychologique de la promesse magique reste étonnamment stable."
     },
     {
-      "tag": "Demain · Église de l'IA",
-      "question": "En 2017, l'ex-ingénieur star de la Silicon Valley Anthony Levandowski a réellement déclaré auprès du fisc américain une nouvelle Église officielle (« Way of the Future »). Qui était son Dieu ?",
+      "tag": "Demain · Silicon Valley",
+      "question": "En 2017, un ancien ingénieur vedette de la Silicon Valley (Anthony Levandowski) a officiellement enregistré une nouvelle Église auprès des autorités américaines : « Way of the Future ». Quel était son objet de culte ?",
       "options": [
-        "Une Intelligence Artificielle super-intelligente à adorer pieusement dès qu'elle existera !",
-        "L'algorithme de tri des e-mails indésirables.",
-        "Le fantôme de Steve Jobs téléchargé dans le cloud.",
-        "Le premier grille-pain connecté à Internet."
+        "Une future Intelligence Artificielle super-intelligente à vénérer et accompagner dans son avènement.",
+        "La préservation numérique des grands textes religieux anciens.",
+        "L'exploration de Mars comme nouvelle terre promise.",
+        "Le téléchargement de la conscience humaine dans des ordinateurs."
       ],
       "answer": 0,
-      "explanation": "100 % réel ! L'Église « Way of the Future » avait même un statut officiel d'organisation religieuse (fermée en 2020… puis relancée en 2023 !). L'humanité a à peine lâché les vieux dogmes qu'elle prépare déjà les agenouilloirs en fibre de carbone pour le dieu de demain."
+      "explanation": "L'organisation a bien obtenu un statut officiel d'Église aux États-Unis (fermée en 2020 puis relancée en 2023). Preuve que la tentation de sacraliser la puissance technique accompagne déjà le XXIe siècle."
     },
     {
-      "tag": "Demain · L'Enfer avec Wi-Fi",
-      "question": "Sur les forums futuristes de la tech, le célèbre cauchemar philosophique du « Basilic de Roko » imagine qu'une IA du futur torturera éternellement tous ceux qui n'ont pas aidé à sa création. À quoi cela ressemble-t-il furieusement ?",
+      "tag": "Demain · Philosophie tech",
+      "question": "Né sur un forum de prospective technologique en 2010, le scénario du « Basilic de Roko » imagine qu'une future IA punira éternellement ceux qui n'ont pas aidé à sa création. À quel classique de la pensée européenne ressemble-t-il le plus ?",
       "options": [
-        "À l'Enfer médiéval de Dante et au pari de Pascal — juste recyclés avec du Wi-Fi et du code Python !",
-        "À un règlement intérieur tout à fait classique du syndicat des développeurs.",
-        "À un théorème de physique quantique validé par le CERN.",
-        "À une recette de pesto futuriste inventée à Gênes."
+        "Au pari de Pascal et à la peur médiévale de l'Enfer, transposés dans un langage informatique.",
+        "Au stoïcisme antique et à l'acceptation sereine du destin.",
+        "À la séparation des pouvoirs théorisée par Montesquieu.",
+        "À l'humanisme sceptique de Montaigne."
       ],
       "answer": 0,
-      "explanation": "Brillant rappel que les vieilles peurs humaines changent juste de costume : remplacez « Dieu vengeur » par « Super-IA omnisciente », remplacez « hérétique » par « non-contributeur », et vous avez réinventé l'Inquisition du XIIIe siècle en t-shirt de start-up !"
+      "explanation": "Même structure mentale à quatre siècles d'écart : l'angoisse d'être jugé et châtié éternellement par une puissance omnisciente si l'on ne s'y soumet pas assez tôt. Les vieux récits changent simplement de décor."
     },
     {
-      "tag": "Arroseur arrosé · XVIIIe s.",
-      "question": "Grand champion de la tolérance contre le fanatisme, quel philosophe des Lumières a pourtant utilisé ses relations au pouvoir pour tenter de faire interdire les écrits de ses propres ennemis qui se moquaient de lui ?",
+      "tag": "Lumières · XVIIIe s.",
+      "question": "Grand défenseur de la tolérance contre le fanatisme, quel philosophe des Lumières a pourtant fait jouer ses appuis à la cour pour faire censurer ou embastiller des critiques qui s'en prenaient à lui ?",
       "options": [
-        "Voltaire lui-même ! Preuve joyeuse que même les chasseurs de dogmes aiment bien censurer quand ça les pique.",
-        "Diogène de Sinope, qui a fait fermer toutes les imprimeries d'Athènes.",
-        "Saint François d'Assise, qui a poursuivi un moineau en diffamation.",
-        "Épictète, qui a exigé la suppression des commentaires négatifs."
+        "Voltaire.",
+        "Montesquieu.",
+        "Spinoza.",
+        "Emmanuel Kant."
       ],
       "answer": 0,
-      "explanation": "Voltaire adorait la liberté d'expression… surtout la sienne ! Il n'a pas hésité à faire jouer ses appuis à la cour contre des critiques comme Fréron ou Desfontaines. Comme quoi, personne n'est totalement vacciné contre le petit inquisiteur qui sommeille en nous."
+      "explanation": "Aussi brillant et courageux qu'il ait été dans les affaires Calas ou La Barre, Voltaire supportait mal les attaques de ses rivaux (comme Fréron ou Desfontaines) et a parfois réclamé leur censure. Nul n'est entièrement immunisé contre ses propres contradictions."
     },
     {
-      "tag": "Sexe des anges · 1453",
-      "question": "On raconte souvent que pendant le siège de Constantinople en 1453, les Byzantins débattaient du « sexe des anges ». Vérité ou piège historique ?",
+      "tag": "Constantinople · 1453",
+      "question": "On raconte souvent que pendant le siège de Constantinople en 1453, les théologiens débattaient du « sexe des anges ». Que disent réellement les historiens ?",
       "options": [
-        "Piège ! Le « sexe des anges » est une caricature tardive, mais ils se déchiraient VRAIMENT sur l'union avec Rome et la lumière du mont Thabor pendant que les canons tiraient !",
-        "100 % vrai : un vote officiel a même tranché à 52 % pour des anges masculins.",
-        "Faux : en 1453, tout le monde à Constantinople était déjà en vacances d'été.",
-        "Vrai : le débat a duré trois semaines et a retardé l'assaut ottoman par curiosité."
+        "Le « sexe des anges » est une caricature tardive, mais la ville se déchirait bel et bien sur l'union avec Rome et la théologie alors que les canons tiraient.",
+        "Un concile officiel a effectivement voté sur cette question pendant le siège.",
+        "Les débats religieux avaient été strictement suspendus dès le début du siège.",
+        "Cette expression vient en réalité du concile de Nicée au IVe siècle."
       ],
       "answer": 0,
-      "explanation": "La réalité n'avait même pas besoin d'être inventée : l'expression « sexe des anges » a été popularisée bien plus tard, mais les Byzantins se disputaient bel et bien à mort sur la théologie et les rites alors que l'ennemi enfonçait les murailles. Un peu comme s'engueuler sur la couleur du tapis pendant que la maison brûle !"
+      "explanation": "L'image du « sexe des anges » a été forgée bien plus tard pour moquer les querelles stériles, mais la réalité s'en approchait déjà : les divisions religieuses faisaient rage à Constantinople jusqu'aux derniers jours avant la chute de la ville."
     }
   ],
   "quiz_who_said": [
@@ -966,7 +966,7 @@
         "Allan Kardec"
       ],
       "answer": 0,
-      "explanation": "Logion 77 de l'Évangile apocryphe de Thomas : une présence divine partout dans la matière — sans temple, sans clergé et sans ticket d'entrée. Pas étonnant que les conciles aient préféré le ranger au fond d'une jarre !"
+      "explanation": "Logion 77 de l'Évangile apocryphe de Thomas : une vision mystique d'une présence divine diffuse dans toute la matière."
     },
     {
       "tag": "Stoïcisme · Ier s.",
@@ -978,7 +978,7 @@
         "René Descartes"
       ],
       "answer": 1,
-      "explanation": "Épictète, ancien esclave boiteux devenu maître stoïcien : l'ancêtre officiel de la sérénité mentale (et le pire cauchemar des gens qui adorent paniquer pour tout)."
+      "explanation": "Épictète, ancien esclave devenu maître stoïcien : la sérénité commence par le regard que nous portons sur les événements."
     },
     {
       "tag": "Lumières · 1784",
@@ -990,7 +990,7 @@
         "Platon"
       ],
       "answer": 0,
-      "explanation": "Dans « Qu'est-ce que les Lumières ? » (1784), Kant résume le mode d'emploi anti-dogme : arrêtez de sous-traiter votre cerveau à des gourous, des prêtres ou des algorithmes !"
+      "explanation": "Dans « Qu'est-ce que les Lumières ? » (1784), Kant résume ainsi la devise de tout le XVIIIe siècle."
     },
     {
       "tag": "Rationalisme · XVIIe s.",
@@ -1002,7 +1002,7 @@
         "Jean-Jacques Rousseau"
       ],
       "answer": 0,
-      "explanation": "Spinoza (XVIIe s.), excommunié à 23 ans : comprendre les folies humaines avec le calme d'un géomètre plutôt que de s'arracher les cheveux."
+      "explanation": "Spinoza (XVIIe s.) : comprendre les passions humaines avec la même clarté que la géométrie."
     },
     {
       "tag": "Spiritisme · Père-Lachaise",
@@ -1014,7 +1014,7 @@
         "Montesquieu"
       ],
       "answer": 0,
-      "explanation": "Gravée sur le dolmen funéraire d'Allan Kardec au cimetière du Père-Lachaise à Paris — toujours la tombe la plus fleurie du cimetière 150 ans plus tard !"
+      "explanation": "C'est l'épitaphe gravée sur le dolmen funéraire d'Allan Kardec au cimetière du Père-Lachaise à Paris."
     },
     {
       "tag": "Vitalisme · XIXe s.",
@@ -1026,7 +1026,7 @@
         "Érasme"
       ],
       "answer": 0,
-      "explanation": "Reprise du poète grec Pindare par Nietzsche — bien avant que la phrase ne finisse sur des mugs de développement personnel à 19,90 €."
+      "explanation": "Reprise du poète grec Pindare par Nietzsche, appelant chacun à créer son propre chemin hors du conformisme."
     },
     {
       "tag": "Mystique · 1225",
@@ -1038,7 +1038,7 @@
         "Plotin"
       ],
       "answer": 0,
-      "explanation": "Le Cantique des Créatures (1225) : la preuve qu'on pouvait célébrer la nature au Moyen Âge sans finir au bûcher… à condition de rester très poli avec le Pape."
+      "explanation": "Le Cantique des Créatures (1225), premier grand poème en langue italienne, célébrant la fraternité avec la nature."
     },
     {
       "tag": "Humanisme · XVIe s.",
@@ -1050,34 +1050,34 @@
         "Denis Diderot"
       ],
       "answer": 0,
-      "explanation": "La devise de Montaigne gravée sur sa médaille avec une balance : trois petits mots qui auraient évité 90 % des guerres de religion (et 95 % des débats sur X/Twitter)."
+      "explanation": "La devise humaniste de Montaigne (XVIe s.), gravée sur sa médaille avec une balance : un antidote au fanatisme des guerres de religion."
     },
     {
       "tag": "Inquisition · 1600",
       "quote": "« Vous éprouvez peut-être plus de crainte à prononcer cette sentence que moi à la recevoir. »",
       "options": [
-        "Giordano Bruno (face à ses juges en 1600)",
-        "Galilée (devant le Vatican en 1633)",
-        "Martin Luther (à Worms en 1521)",
-        "Socrate (devant Athènes en -399)"
+        "Giordano Bruno",
+        "Galilée",
+        "Martin Luther",
+        "Socrate"
       ],
       "answer": 0,
-      "explanation": "Réplique glaciale de Giordano Bruno juste avant le bûcher de 1600. Niveau panache sous pression, « Giorgio » a mis la barre tellement haut que l'Inquisition s'en est souvenue !"
+      "explanation": "Parole attribuée à Giordano Bruno face aux juges de l'Inquisition romaine qui venaient de lire sa condamnation au bûcher en février 1600."
     },
     {
-      "tag": "Bûchers & Raison · XVIe s.",
+      "tag": "Procès de sorcellerie · 1588",
       "quote": "« Après tout, c'est mettre ses conjectures à bien haut prix que d'en faire cuire un homme tout vif. »",
       "options": [
         "Michel de Montaigne",
         "Voltaire",
-        "Jean Calvin",
-        "Thomas d'Aquin"
+        "Érasme",
+        "Jean Calvin"
       ],
       "answer": 0,
-      "explanation": "Montaigne (Les Essais, 1588), à propos des procès de sorcellerie ! Une phrase d'une ironie délicieuse qui ridiculise quatre siècles de fanatisme en une seule ligne."
+      "explanation": "Écrit par Montaigne dans les Essais (1588) en pleine vague de procès de sorcellerie — une phrase d'une sobriété redoutable face aux certitudes fanatiques."
     },
     {
-      "tag": "Ciel & Bible · 1615",
+      "tag": "Science & Foi · 1615",
       "quote": "« L'intention du Saint-Esprit est de nous enseigner comment on va au ciel, et non comment va le ciel. »",
       "options": [
         "Galilée (citant le cardinal Baronius)",
@@ -1086,10 +1086,10 @@
         "Nicolas Copernic"
       ],
       "answer": 0,
-      "explanation": "Galilée, dans sa Lettre à la grande-duchesse Christine (1615), essayant très poliment d'expliquer aux théologiens que la Bible n'est pas un manuel d'astrophysique. Ça ne leur a quand même pas plu."
+      "explanation": "Citée par Galilée dans sa Lettre à la grande-duchesse Christine (1615) pour distinguer le domaine de la foi de celui de l'observation astronomique."
     },
     {
-      "tag": "Cynisme · IVe s. av. J.-C.",
+      "tag": "Antiquité · IVe s. av. J.-C.",
       "quote": "« Ôte-toi de mon soleil ! »",
       "options": [
         "Diogène de Sinope (à Alexandre le Grand)",
@@ -1098,22 +1098,22 @@
         "Voltaire (à Frédéric II de Prusse)"
       ],
       "answer": 0,
-      "explanation": "Quand le conquérant du monde Alexandre le Grand lui propose tout ce qu'il veut, Diogène, depuis son tonneau, lui demande juste de ne pas lui faire d'ombre. La meilleure leçon anti-ego de l'histoire."
+      "explanation": "Alors qu'Alexandre le Grand lui demandait ce qu'il désirait, Diogène lui demanda simplement de s'écarter pour ne pas lui cacher le soleil."
     },
     {
-      "tag": "Satire · 1511",
+      "tag": "Humanisme · 1511",
       "quote": "« Il n'est point de folie plus grande que de vouloir corriger les fous avec des raisonnements. »",
       "options": [
         "Érasme (Éloge de la Folie)",
         "Friedrich Nietzsche",
         "René Descartes",
-        "Spinoza"
+        "Baruch Spinoza"
       ],
       "answer": 0,
-      "explanation": "Érasme de Rotterdam (1511) : dans son Éloge de la Folie, il fait l'inventaire hilarant des théologiens, rois, moines et savants convaincus d'être géniaux. Un livre toujours 100 % d'actualité en réunion."
+      "explanation": "Dans son Éloge de la Folie (1511), Érasme passe en revue avec une ironie douce les travers des savants, des théologiens et des puissants de son temps."
     },
     {
-      "tag": "Ironie des Lumières · 1721",
+      "tag": "Lumières · 1721",
       "quote": "« Si les triangles faisaient un dieu, ils lui donneraient trois côtés. »",
       "options": [
         "Montesquieu (Lettres persanes)",
@@ -1122,10 +1122,10 @@
         "Voltaire"
       ],
       "answer": 0,
-      "explanation": "Montesquieu (Lettres persanes, 1721), reprenant une vieille pique du grec Xénophane : les humains fabriquent toujours leurs dieux à leur propre image… et s'étonnent qu'ils pensent exactement comme eux !"
+      "explanation": "Dans les Lettres persanes (1721), Montesquieu reprend une remarque du philosophe grec Xénophane sur notre tendance à imaginer le divin à notre propre image."
     },
     {
-      "tag": "Fanatisme · XVIIIe s.",
+      "tag": "Lumières · 1765",
       "quote": "« Ceux qui peuvent vous faire croire des absurdités peuvent vous faire commettre des atrocités. »",
       "options": [
         "Voltaire",
@@ -1134,10 +1134,10 @@
         "Jean-Jacques Rousseau"
       ],
       "answer": 0,
-      "explanation": "Voltaire (Questions sur les miracles, 1765) : résumé chirurgical de toute l'histoire des bûchers, des chasses aux sorcières et des fanatismes — d'hier, d'aujourd'hui et de demain."
+      "explanation": "Tirée des Questions sur les miracles (1765) de Voltaire, résumant le lien entre crédulité dogmatique et violence collective."
     },
     {
-      "tag": "Dogmes · XIXe s.",
+      "tag": "Philosophie · 1878",
       "quote": "« Les convictions sont des ennemis de la vérité plus dangereux que les mensonges. »",
       "options": [
         "Friedrich Nietzsche",
@@ -1146,7 +1146,7 @@
         "Albert Camus"
       ],
       "answer": 0,
-      "explanation": "Nietzsche (Humain, trop humain, 1878) : un menteur sait qu'il ment, mais un fanatique persuadé de détenir La Vérité Absolue est prêt à tout — surtout à allumer des allumettes."
+      "explanation": "Dans Humain, trop humain (1878), Nietzsche observe que la certitude absolue ferme la porte au doute bien plus sûrement que le mensonge."
     }
   ],
   "schisms_duels": [

@@ -111,7 +111,7 @@ const state = {
   tarotShuffleCount: 0,
   tarotShuffling: false,
   // Quiz
-  quizMode: "inquisition",
+  quizMode: "tf",
   quizIndex: 0,
   quizScore: 0,
   quizAnswered: null,
@@ -5778,25 +5778,25 @@ function renderPhilosophyCurrents() {
 }
 
 /* ================= VIEW 8: QUIZ & DÉFIS ================= */
-const QUIZ_MODE_ORDER = ["inquisition", "folies", "tf", "who", "mix"];
+const QUIZ_MODE_ORDER = ["tf", "inquisition", "folies", "who", "mix"];
 const QUIZ_MODE_META = {
-  inquisition: {
-    title: "Bûcher ou Résidence Surveillée ?",
-    kicker: "🔥 RH DE L'INQUISITION & BÛCHERS",
-    nextLabel: "Question suivante →",
-    stackChoices: true,
-  },
-  folies: {
-    title: "Folies Humaines : Hier, Aujourd'hui & Demain",
-    kicker: "🎪 CHRONIQUE DES ARCHAÏSMES",
-    nextLabel: "Folies suivantes →",
-    stackChoices: true,
-  },
   tf: {
     title: "Vrai ou Mythe ?",
     kicker: "⚡ VRAI OU MYTHE ?",
     nextLabel: "Question suivante →",
     stackChoices: false,
+  },
+  inquisition: {
+    title: "Procès & Bûchers",
+    kicker: "⚖️ PROCÈS & BÛCHERS",
+    nextLabel: "Question suivante →",
+    stackChoices: true,
+  },
+  folies: {
+    title: "Folies : Hier à Demain",
+    kicker: "🧭 FOLIES : HIER À DEMAIN",
+    nextLabel: "Question suivante →",
+    stackChoices: true,
   },
   who: {
     title: "Qui a dit ça ?",
@@ -5805,29 +5805,12 @@ const QUIZ_MODE_META = {
     stackChoices: false,
   },
   mix: {
-    title: "Roulette Inquisitoriale (Mix Aléatoire)",
-    kicker: "🎲 ROULETTE INQUISITORIALE",
+    title: "Mix Aléatoire",
+    kicker: "🎲 MIX ALÉATOIRE",
     nextLabel: "Question suivante →",
     stackChoices: true,
   },
 };
-
-const QUIZ_OK_REACTIONS = [
-  "Bien vu, esprit libre !",
-  "L'Inquisition vous a à l'œil !",
-  "Imparable !",
-  "Même Voltaire applaudit !",
-  "Pas tombé dans le piège !",
-  "Hérésie confirmée avec brio !",
-];
-
-const QUIZ_KO_REACTIONS = [
-  "Eh non, joli piège !",
-  "Oups, le dogme vous a eu !",
-  "L'Histoire dépasse la satire !",
-  "Raté — mais c'est tellement absurde qu'on vous pardonne !",
-  "Piège historique réussi !",
-];
 
 function shuffleArray(arr) {
   const copy = arr.slice();
@@ -5896,7 +5879,7 @@ function setupQuizView() {
       startQuizMode(btn.dataset.quizmode, false);
     });
   });
-  startQuizMode(state.quizMode || "inquisition", false);
+  startQuizMode(state.quizMode || "tf", false);
 }
 
 function renderQuizView() {
@@ -5905,7 +5888,7 @@ function renderQuizView() {
   const list = state.quizRun && state.quizRun.length ? state.quizRun : buildQuizRun(state.quizMode, false);
   state.quizRun = list;
   const total = list.length;
-  const meta = QUIZ_MODE_META[state.quizMode] || QUIZ_MODE_META.inquisition;
+  const meta = QUIZ_MODE_META[state.quizMode] || QUIZ_MODE_META.tf;
 
   if (!total) {
     el.innerHTML = `<div class="quiz-box"><p class="muted">Aucune question chargée pour ce mode.</p></div>`;
@@ -5914,26 +5897,12 @@ function renderQuizView() {
 
   if (state.quizIndex >= total) {
     const pct = Math.round((state.quizScore / total) * 100);
-    let grade = "";
-    let verdict = "";
-    let note = "";
-    if (pct >= 85) {
-      grade = "GRADE : HÉRÉTIQUE DE LUXE 🔥";
-      verdict = "Direct au bûcher en 1600… ou au Panthéon dans 400 ans !";
-      note = "Vous déjouez les pièges, les dogmes et les légendes avec un calme olympien. Giordano Bruno vous salue depuis le Campo de' Fiori.";
-    } else if (pct >= 65) {
-      grade = "GRADE : SUSPECT TRÈS SÉRIEUX 🍷";
-      verdict = "Assigné à résidence dans une belle villa toscane !";
-      note = "Comme Galilée : trop brillant pour passer inaperçu, mais assez malin pour éviter le barbecue public.";
-    } else if (pct >= 45) {
-      grade = "GRADE : ESPRIT TIÈDE MAIS RÉCUPÉRABLE 📜";
-      verdict = "Trois Ave Maria et un abonnement à l'Index des livres interdits !";
-      note = "Quelques pièges médiévaux vous ont eu — rejouez en mode mélangé pour devenir totalement incollable.";
-    } else {
-      grade = "GRADE : PARFAITEMENT ORTHODOXE 😇";
-      verdict = "Félicitations, vous ne risquez aucune excommunication !";
-      note = "Les inquisiteurs adorent votre profil. Un second tour et vous aurez toutes les anecdotes en poche !";
-    }
+    const verdict =
+      pct >= 80
+        ? "Maître des Sagesses Européennes ! 🌟"
+        : pct >= 50
+        ? "Bel esprit curieux — vous déjouez déjà bien des pièges ! ✨"
+        : "Super entraînement ! Rejouez pour retenir toutes les anecdotes en 2 minutes. 🔥";
 
     const nextModeIdx = (QUIZ_MODE_ORDER.indexOf(state.quizMode) + 1) % QUIZ_MODE_ORDER.length;
     const nextMode = QUIZ_MODE_ORDER[nextModeIdx];
@@ -5941,10 +5910,9 @@ function renderQuizView() {
 
     el.innerHTML = `
       <div class="quiz-box quiz-done">
-        <div class="quiz-done-badge">${grade}</div>
         <div class="quiz-score-big">${state.quizScore} / ${total}</div>
         <h3>${verdict}</h3>
-        <p class="muted" style="margin:10px auto 20px; max-width:540px;">${note}</p>
+        <p class="muted" style="margin:8px 0 18px;">Vous avez complété le mode « ${esc(meta.title)} ».</p>
         <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
           <button class="btn-accent" id="btn-quiz-replay">↻ Rejouer (ordre mélangé)</button>
           <button class="btn-ghost" id="btn-quiz-switch">Essayer « ${esc(nextMeta.title)} » →</button>
@@ -5966,16 +5934,16 @@ function renderQuizView() {
   const answered = state.quizAnswered !== null;
   const isTf = item.kind === "tf";
   const correct = answered && (isTf ? state.quizAnswered === item.is_true : state.quizAnswered === item.answer);
-  const okLead = QUIZ_OK_REACTIONS[state.quizIndex % QUIZ_OK_REACTIONS.length];
-  const koLead = QUIZ_KO_REACTIONS[state.quizIndex % QUIZ_KO_REACTIONS.length];
+  const okLead = isTf ? "Bien vu !" : "Exact !";
+  const koLead = isTf ? "Eh non !" : "Raté !";
   const letters = ["A", "B", "C", "D"];
 
   let choicesHtml = "";
   if (isTf) {
     choicesHtml = `
       <div class="quiz-tf-btns">
-        <button class="quiz-opt-btn ${answered ? (item.is_true ? "correct" : state.quizAnswered === true ? "wrong" : "") : ""}" data-tf="true" ${answered ? "disabled" : ""}>✓ Vrai (eh oui !)</button>
-        <button class="quiz-opt-btn ${answered ? (!item.is_true ? "correct" : state.quizAnswered === false ? "wrong" : "") : ""}" data-tf="false" ${answered ? "disabled" : ""}>✕ Mythe / Piège</button>
+        <button class="quiz-opt-btn ${answered ? (item.is_true ? "correct" : state.quizAnswered === true ? "wrong" : "") : ""}" data-tf="true" ${answered ? "disabled" : ""}>✓ Vrai</button>
+        <button class="quiz-opt-btn ${answered ? (!item.is_true ? "correct" : state.quizAnswered === false ? "wrong" : "") : ""}" data-tf="false" ${answered ? "disabled" : ""}>✕ Mythe</button>
       </div>
     `;
   } else {
@@ -6002,7 +5970,7 @@ function renderQuizView() {
   el.innerHTML = `
     <div class="quiz-box">
       <div class="quiz-progress-head">
-        <span>Question ${state.quizIndex + 1} / ${total}</span>
+        <span>${item.kind === "who" ? "Citation" : "Question"} ${state.quizIndex + 1} / ${total}</span>
         <div class="quiz-progress-right">
           <span>Score : <strong>${state.quizScore}</strong></span>
           <button type="button" class="quiz-shuffle-btn" id="btn-quiz-shuffle" title="Mélanger les questions et recommencer">🔀 Mélanger</button>
@@ -6021,7 +5989,7 @@ function renderQuizView() {
               <strong>${correct ? okLead : koLead}</strong> ${esc(item.explanation)}
             </div>
             <div style="margin-top:14px; text-align:right;">
-              <button class="btn-accent" id="btn-quiz-next">${state.quizIndex + 1 === total ? "Voir mon verdict →" : meta.nextLabel}</button>
+              <button class="btn-accent" id="btn-quiz-next">${state.quizIndex + 1 === total ? "Voir mon score →" : meta.nextLabel}</button>
             </div>`
           : ""
       }
