@@ -771,6 +771,248 @@
       ],
       "answer": 0,
       "explanation": "Prise dans la rivalité entre le préfet Oreste et le patriarche Cyrille, Hypatie fut arrachée de son char et massacrée par une foule de zélotes. Elle est restée un symbole durable de la liberté de recherche face au fanatisme."
+    },
+    {
+      "tag": "Paris · 1307–1314",
+      "question": "Le vendredi 13 octobre 1307, Philippe le Bel fait arrêter tous les Templiers de France en une seule matinée pour hérésie. Quel autre motif pesait lourdement dans cette décision ?",
+      "options": [
+        "La Couronne était lourdement endettée envers l'Ordre, qui faisait office de banquier du royaume.",
+        "Les Templiers avaient refusé de participer à la défense de Paris.",
+        "Le pape Clément V avait exigé l'arrestation pour reprendre leurs forteresses d'Orient.",
+        "L'Ordre avait secrètement signé une alliance militaire avec l'Angleterre."
+      ],
+      "answer": 0,
+      "explanation": "Le procès des Templiers mêlait accusations d'hérésie arrachées sous la torture et raisons financières très concrètes. En 1314, le grand maître Jacques de Molay fut brûlé sur l'île aux Juifs à Paris ; le pape et le roi moururent tous deux dans l'année qui suivit."
+    },
+    {
+      "tag": "Florence · 1498",
+      "question": "Le moine dominicain Jérôme Savonarole avait organisé à Florence le célèbre « Bûcher des Vanités » (tableaux, livres, instruments de musique). Comment sa propre histoire s'est-elle achevée en 1498 ?",
+      "options": [
+        "Excommunié et lâché par les Florentins, il a été pendu puis brûlé sur la même place où il faisait allumer ses bûchers.",
+        "Il a été nommé cardinal à Rome pour calmer les tensions politiques.",
+        "Il s'est retiré dans un monastère des Alpes jusqu'à la fin de sa vie.",
+        "Il a été assassiné par des partisans de la famille Médicis dans sa cellule."
+      ],
+      "answer": 0,
+      "explanation": "Après avoir gouverné moralement Florence pendant quatre ans, Savonarole fut excommunié par le pape Alexandre VI, jugé pour hérésie et exécuté piazza della Signoria — exactement là où brûlaient auparavant les œuvres qu'il condamnait."
+    },
+    {
+      "tag": "Toulouse · 1762–1765",
+      "question": "En 1762 à Toulouse, le commerçant protestant Jean Calas est roué vif et étranglé, accusé sans preuve d'avoir tué son fils pour l'empêcher de se convertir au catholicisme. Qui obtient la révision de son procès ?",
+      "options": [
+        "Voltaire, qui mène campagne dans toute l'Europe et publie le Traité sur la tolérance.",
+        "Jean-Jacques Rousseau, par une lettre ouverte au Parlement de Toulouse.",
+        "Le roi Louis XV, qui suspend spontanément le jugement dès le lendemain.",
+        "L'évêque de Toulouse, qui découvre les aveux du véritable coupable."
+      ],
+      "answer": 0,
+      "explanation": "Convaincu d'une erreur judiciaire nourrie par le fanatisme religieux, Voltaire mobilisa l'opinion européenne pendant trois ans et obtint la réhabilitation posthume de Jean Calas en 1765."
+    },
+    {
+      "tag": "Occitanie · 1244",
+      "question": "Lors de la chute de la forteresse cathare de Montségur en mars 1244, combien de « Parfaits » cathares refusent d'abjurer et montent ensemble sur le bûcher au pied du château ?",
+      "options": [
+        "Environ 200 à 225 hommes et femmes.",
+        "Une douzaine de chefs religieux seulement.",
+        "Aucun : la garnison a obtenu la grâce en échange de la reddition.",
+        "Plus de 2 000 habitants de toute la vallée."
+      ],
+      "answer": 0,
+      "explanation": "Le 16 mars 1244, plus de deux cents Parfaits cathares — hommes et femmes — choisirent le bûcher dans le « Prat dels Cremats » plutôt que d'abjurer leur foi. Certains défenseurs de la forteresse demandèrent même le baptême cathare la veille pour mourir avec eux."
+    }
+  ],
+  "quiz_bible": [
+    {
+      "tag": "Genèse · Traduction",
+      "question": "Dans le récit d'Adam et Ève (Genèse 3), quel fruit exact Ève cueille-t-elle sur l'arbre de la connaissance ?",
+      "options": [
+        "La Bible ne précise jamais l'espèce : elle parle seulement d'un « fruit » ; la « pomme » vient d'un jeu de mots latin.",
+        "Une pomme rouge, nommée explicitement dès la version hébraïque.",
+        "Une figue, remplacée plus tard par une pomme au Moyen Âge.",
+        "Une grenade, devenue pomme dans la traduction grecque des Septante."
+      ],
+      "answer": 0,
+      "explanation": "En hébreu, il n'est question que d'un simple « fruit ». En latin, le mot « malum » signifie à la fois « le mal » et « la pomme » — un glissement qui a inspiré des siècles de peintres."
+    },
+    {
+      "tag": "Évangile de Matthieu",
+      "question": "Que dit exactement l'Évangile de Matthieu au sujet des « Rois mages » venus à Bethléem ?",
+      "options": [
+        "Il évoque seulement « des mages venus d'Orient » offrant trois cadeaux — sans jamais dire qu'ils étaient trois, ni rois, ni leurs noms.",
+        "Il cite trois rois nommés Gaspar, Melchior et Balthazar.",
+        "Il mentionne douze mages venus de Perse et d'Éthiopie.",
+        "Il ne parle que d'un seul astronome venu de Babylone."
+      ],
+      "answer": 0,
+      "explanation": "Le chiffre trois a été déduit des trois présents (or, encens, myrrhe), le titre de « rois » vient d'un psaume de l'Ancien Testament, et leurs noms n'apparaissent que plusieurs siècles plus tard dans la tradition."
+    },
+    {
+      "tag": "Exode · Sculpture",
+      "question": "Pourquoi le célèbre Moïse sculpté par Michel-Ange à Rome porte-t-il deux petites cornes sur le front ?",
+      "options": [
+        "À cause d'une traduction latine littérale : le mot hébreu « qaran » signifie à la fois « rayonner de lumière » et « avoir des cornes ».",
+        "En souvenir du Veau d'or adoré par les Hébreux au pied du Sinaï.",
+        "Parce que Michel-Ange a voulu l'assimiler au dieu antique Pan.",
+        "Pour symboliser les deux Tables de la Loi reçues sur la montagne."
+      ],
+      "answer": 0,
+      "explanation": "Dans l'Exode, le visage de Moïse « rayonnait » en descendant du Sinaï. Saint Jérôme traduisit le terme hébreu par « cornu » dans la Vulgate latine, créant l'une des erreurs d'iconographie les plus célèbres de l'histoire de l'art."
+    },
+    {
+      "tag": "Apocalypse · Manuscrits",
+      "question": "Dans certains des plus anciens papyrus de l'Apocalypse retrouvés en Égypte (Oxyrhynque), quel est le « nombre de la Bête » ?",
+      "options": [
+        "616, et non 666.",
+        "777, inversé par des copistes médiévaux.",
+        "333, doublé lors du concile de Nicée.",
+        "999, lu à l'envers dans les manuscrits grecs."
+      ],
+      "answer": 0,
+      "explanation": "Les historiens y voient un code numérique désignant l'empereur Néron (Neron César). Selon qu'on transcrivait son nom depuis le grec ou le latin en valeur numérique hébraïque, la somme donnait 666 ou 616."
+    },
+    {
+      "tag": "Évangiles · 591–1969",
+      "question": "Dans les quatre Évangiles canoniques, Marie Madeleine est-elle décrite comme une prostituée repentie ?",
+      "options": [
+        "Non : cette image vient d'un sermon du pape Grégoire le Grand en 591 qui a fusionné trois femmes différentes.",
+        "Oui, dans l'Évangile de Jean au moment de la rencontre au puits.",
+        "Oui, dans l'Évangile de Matthieu lors de l'entrée à Jérusalem.",
+        "Non : c'est une invention littéraire du XIXe siècle."
+      ],
+      "answer": 0,
+      "explanation": "Aucun Évangile ne présente Marie de Magdala comme prostituée. La confusion de 591 a fusionné Marie Madeleine avec la pécheresse anonyme de Luc et Marie de Béthanie — une erreur officiellement rectifiée par l'Église catholique en 1969."
+    },
+    {
+      "tag": "Ancien Testament · Jonas",
+      "question": "Dans le livre de Jonas, quel animal avale le prophète pendant trois jours et trois nuits ?",
+      "options": [
+        "Un « grand poisson » — le texte hébreu ne parle jamais d'une baleine.",
+        "Une baleine blanche, nommée explicitement dans le texte.",
+        "Le Léviathan, monstre marin de la Genèse.",
+        "Un crocodile du Nil envoyé par Dieu."
+      ],
+      "answer": 0,
+      "explanation": "Le texte hébreu emploie simplement l'expression « dag gadol » (« un grand poisson »). L'image de la baleine vient de traductions ultérieures en grec puis en langues modernes."
+    },
+    {
+      "tag": "Théologie · Péchés",
+      "question": "Dans quel livre de la Bible trouve-t-on la liste des « sept péchés capitaux » (orgueil, avarice, envie, colère, luxure, gourmandise, paresse) ?",
+      "options": [
+        "Dans aucun : cette liste a été élaborée au IVe siècle par un moine (Évagre le Pontique), puis fixée à sept par le pape Grégoire le Grand.",
+        "Dans le livre des Proverbes attribué à Salomon.",
+        "Dans l'Épître de Paul aux Romains.",
+        "Dans le Deutéronome, juste après les Dix Commandements."
+      ],
+      "answer": 0,
+      "explanation": "Évagre le Pontique avait d'abord recensé huit « mauvaises pensées » pour guider les moines du désert (incluant la tristesse et l'acédie), avant que Grégoire le Grand ne les synthétise en sept péchés capitaux au VIe siècle."
+    },
+    {
+      "tag": "Isaïe · Étymologie",
+      "question": "Dans la Bible latine (la Vulgate), à qui s'applique à l'origine le mot « Lucifer » (« porteur de lumière », étoile du matin) ?",
+      "options": [
+        "Au roi de Babylone dans un poème ironique d'Isaïe — et le même mot latin est ailleurs appliqué au Christ.",
+        "Exclusivement à Satan dès le premier chapitre de la Genèse.",
+        "À l'ange gardien des portes de l'Éden.",
+        "Au serpent qui parle à Ève dans le jardin."
+      ],
+      "answer": 0,
+      "explanation": "Dans Isaïe 14, 12, « étoile du matin » (traduit en latin par Lucifer) raille la chute orgueilleuse du roi de Babylone. L'identification complète de Lucifer au Diable s'est imposée plus tard chez les Pères de l'Église et dans la littérature."
+    },
+    {
+      "tag": "Canon biblique · Monde",
+      "question": "La Bible protestante compte 66 livres et la Bible catholique 73. Combien de livres comprend le canon officiel de l'Église orthodoxe d'Éthiopie ?",
+      "options": [
+        "81 livres (incluant le Livre d'Énoch et le Livre des Jubilés).",
+        "73 livres également, identiques au canon catholique.",
+        "60 livres, car elle exclut l'Apocalypse.",
+        "99 livres, incluant l'ensemble des Évangiles gnostiques."
+      ],
+      "answer": 0,
+      "explanation": "Isolée très tôt des conciles méditerranéens, l'Église d'Éthiopie a conservé le canon le plus vaste du christianisme, sauvant ainsi intégralement le Livre d'Énoch en langue guèze."
+    },
+    {
+      "tag": "Nouveau Testament & Énoch",
+      "question": "Bien que le Livre d'Énoch ait été écarté de la Bible catholique et protestante, quelle trace directe en reste-t-il dans le Nouveau Testament ?",
+      "options": [
+        "L'Épître de Jude (versets 14-15) le cite explicitement comme une prophétie.",
+        "Il est mentionné uniquement dans une note ajoutée au Moyen Âge.",
+        "Aucune : les auteurs du Nouveau Testament ne connaissaient pas ce texte.",
+        "Il est cité mot pour mot dans le Sermon sur la montagne."
+      ],
+      "answer": 0,
+      "explanation": "L'Épître de Jude cite directement le premier chapitre du Livre d'Énoch — preuve que ce texte aujourd'hui « apocryphe » en Europe était lu avec respect par les premiers chrétiens."
+    },
+    {
+      "tag": "Apocryphes · Codex Tchacos",
+      "question": "Dans l'Évangile apocryphe de Judas (publié en 2006 à partir d'un manuscrit copte du IIIe–IVe siècle), quel rôle inattendu joue Judas ?",
+      "options": [
+        "Il est le seul disciple à comprendre Jésus et le livre à sa propre demande pour libérer son esprit du corps matériel.",
+        "Il refuse de trahir Jésus et tente de le faire évader de Jérusalem.",
+        "Il est décrit comme un espion romain infiltré parmi les douze apôtres.",
+        "Il se repent et part fonder une communauté chrétienne en Égypte."
+      ],
+      "answer": 0,
+      "explanation": "Issu d'un courant gnostique, cet évangile renverse complètement le récit classique : pour ses auteurs, livrer l'enveloppe charnelle de Jésus était un acte d'obéissance spirituelle demandé par Jésus lui-même."
+    },
+    {
+      "tag": "Apocryphes · IIe siècle",
+      "question": "Dans l'Évangile de l'Enfance de Thomas (un texte apocryphe très populaire au Moyen Âge), quel portrait surprenant dresse-t-on de Jésus enfant ?",
+      "options": [
+        "Un enfant vif et parfois colérique qui donne vie à des oiseaux d'argile, mais punit sévèrement les camarades qui le bousculent avant de les guérir.",
+        "Un enfant silencieux qui passe toute son enfance dans le Temple de Jérusalem.",
+        "Un jeune voyageur qui part étudier la philosophie en Grèce et en Inde.",
+        "Un apprenti charpentier qui n'accomplit aucun miracle avant ses 30 ans."
+      ],
+      "answer": 0,
+      "explanation": "Écarté du canon, ce texte fascinait le public antique curieux des « années manquantes » de Jésus — avec des scènes où Joseph doit lui-même recadrer les colères miraculeuses de l'enfant !"
+    },
+    {
+      "tag": "Ancien Testament · Poésie",
+      "question": "Quelle particularité étonnante distingue le Cantique des Cantiques (Cantique de Salomon) au sein de la Bible ?",
+      "options": [
+        "C'est un poème d'amour très sensuel entre deux amants où le nom de Dieu n'apparaît pas une seule fois.",
+        "C'est le seul livre de l'Ancien Testament rédigé à l'origine en grec.",
+        "Il a été interdit de lecture publique jusqu'au XVIIIe siècle.",
+        "Il a été découvert seulement en 1947 dans les grottes de Qumrân."
+      ],
+      "answer": 0,
+      "explanation": "Longtemps interprété comme une allégorie de l'amour entre Dieu et son peuple (ou l'Église), le Cantique reste dans sa lettre l'un des plus beaux chants d'amour charnel de l'Antiquité."
+    },
+    {
+      "tag": "Nativité · Crèche",
+      "question": "Dans quel Évangile canonique trouve-t-on le bœuf et l'âne réchauffant Jésus dans la crèche de Bethléem ?",
+      "options": [
+        "Dans aucun des quatre : ils proviennent d'un évangile apocryphe plus tardif (le Pseudo-Matthieu).",
+        "Dans l'Évangile de Luc, juste après l'annonce aux bergers.",
+        "Dans l'Évangile de Matthieu, lors de l'arrivée des mages.",
+        "Dans l'Évangile de Marc, au tout premier chapitre."
+      ],
+      "answer": 0,
+      "explanation": "Luc mentionne une mangeoire, mais ni bœuf ni âne. C'est l'Évangile apocryphe du Pseudo-Matthieu (VIe–VIIe s.) qui les a ajoutés en écho à un verset du prophète Isaïe, avant que François d'Assise ne popularise la crèche vivante en 1223."
+    },
+    {
+      "tag": "Apocryphes · Le Caire 1896",
+      "question": "Dans l'Évangile apocryphe de Marie (Madeleine), comment l'apôtre Pierre réagit-il lorsque Marie transmet aux disciples un enseignement reçu en privé de Jésus ?",
+      "options": [
+        "Il proteste, s'étonnant que Jésus ait parlé secrètement à une femme plutôt qu'aux apôtres — avant que Lévi ne défende Marie.",
+        "Il la désigne immédiatement pour diriger la communauté de Jérusalem.",
+        "Il demande à Jean de mettre par écrit ses paroles sur-le-champ.",
+        "Il quitte la pièce sans un mot pour partir prêcher à Rome."
+      ],
+      "answer": 0,
+      "explanation": "Ce dialogue reflète les débats très réels des IIe et IIIe siècles sur la place des femmes et l'autorité spirituelle dans les premières communautés chrétiennes."
+    },
+    {
+      "tag": "Histoire du livre · 1205 & 1551",
+      "question": "Le découpage actuel de la Bible en chapitres et en versets numérotés figurait-il déjà dans les textes d'origine ?",
+      "options": [
+        "Non : les chapitres ont été ajoutés vers 1205 (Stephen Langton) et les versets seulement en 1551 (l'imprimeur parisien Robert Estienne).",
+        "Oui pour les chapitres, mais les versets datent du concile de Nicée (325).",
+        "Oui : ils ont été fixés dès le IIe siècle à Alexandrie.",
+        "Non : ils ont été inventés ensemble en 1455 par Gutenberg."
+      ],
+      "answer": 0,
+      "explanation": "Les manuscrits antiques étaient écrits en continu, souvent sans ponctuation ni espaces. La tradition rapporte que Robert Estienne a numéroté les versets du Nouveau Testament en 1551 au fil d'un voyage à cheval entre Paris et Lyon."
     }
   ],
   "quiz_folies": [

@@ -111,7 +111,7 @@ const state = {
   tarotShuffleCount: 0,
   tarotShuffling: false,
   // Quiz
-  quizMode: "tf",
+  quizMode: "inquisition",
   quizIndex: 0,
   quizScore: 0,
   quizAnswered: null,
@@ -501,6 +501,9 @@ function switchView(viewId) {
   }
   if (viewId === "favorites") {
     renderFavoritesView();
+  }
+  if (viewId === "quiz" && state.quizIndex === 0 && state.quizAnswered === null) {
+    startQuizMode(state.quizMode || "inquisition", true);
   }
   // Exit sidebar-hidden focus mode when leaving reader views
   if (viewId !== "apocrypha" && viewId !== "zarathoustra" && state.hideSidebar) {
@@ -5778,17 +5781,17 @@ function renderPhilosophyCurrents() {
 }
 
 /* ================= VIEW 8: QUIZ & DÉFIS ================= */
-const QUIZ_MODE_ORDER = ["tf", "inquisition", "folies", "who", "mix"];
+const QUIZ_MODE_ORDER = ["inquisition", "bible", "folies", "tf", "who", "mix"];
 const QUIZ_MODE_META = {
-  tf: {
-    title: "Vrai ou Mythe ?",
-    kicker: "⚡ VRAI OU MYTHE ?",
-    nextLabel: "Question suivante →",
-    stackChoices: false,
-  },
   inquisition: {
-    title: "Procès & Bûchers",
-    kicker: "⚖️ PROCÈS & BÛCHERS",
+    title: "Inquisition & Procès",
+    kicker: "⚖️ INQUISITION & PROCÈS",
+    nextLabel: "Question suivante →",
+    stackChoices: true,
+  },
+  bible: {
+    title: "Bible & Apocryphes",
+    kicker: "📖 BIBLE & APOCRYPHES",
     nextLabel: "Question suivante →",
     stackChoices: true,
   },
@@ -5797,6 +5800,12 @@ const QUIZ_MODE_META = {
     kicker: "🧭 FOLIES : HIER À DEMAIN",
     nextLabel: "Question suivante →",
     stackChoices: true,
+  },
+  tf: {
+    title: "Vrai ou Mythe ?",
+    kicker: "⚡ VRAI OU MYTHE ?",
+    nextLabel: "Question suivante →",
+    stackChoices: false,
   },
   who: {
     title: "Qui a dit ça ?",
@@ -5843,19 +5852,21 @@ function prepareQuizQuestion(raw, kind) {
   };
 }
 
-function buildQuizRun(mode, shuffleQuestions = false) {
+function buildQuizRun(mode, shuffleQuestions = true) {
   const d = state.discovery || {};
   if (mode === "mix") {
     const pool = [
       ...(d.quiz_inquisition || []).map((q) => prepareQuizQuestion(q, "inquisition")),
+      ...(d.quiz_bible || []).map((q) => prepareQuizQuestion(q, "bible")),
       ...(d.quiz_folies || []).map((q) => prepareQuizQuestion(q, "folies")),
       ...(d.quiz_true_false || []).map((q) => prepareQuizQuestion(q, "tf")),
       ...(d.quiz_who_said || []).map((q) => prepareQuizQuestion(q, "who")),
     ];
-    return shuffleArray(pool).slice(0, 12);
+    return shuffleArray(pool).slice(0, 15);
   }
   let rawList = [];
   if (mode === "inquisition") rawList = d.quiz_inquisition || [];
+  else if (mode === "bible") rawList = d.quiz_bible || [];
   else if (mode === "folies") rawList = d.quiz_folies || [];
   else if (mode === "tf") rawList = d.quiz_true_false || [];
   else rawList = d.quiz_who_said || [];
@@ -5863,7 +5874,7 @@ function buildQuizRun(mode, shuffleQuestions = false) {
   return shuffleQuestions ? shuffleArray(prepared) : prepared;
 }
 
-function startQuizMode(mode, shuffleQuestions = false) {
+function startQuizMode(mode, shuffleQuestions = true) {
   state.quizMode = mode;
   state.quizIndex = 0;
   state.quizScore = 0;
@@ -5876,16 +5887,16 @@ function startQuizMode(mode, shuffleQuestions = false) {
 function setupQuizView() {
   $$("#quiz-mode-tabs .pill").forEach((btn) => {
     btn.addEventListener("click", () => {
-      startQuizMode(btn.dataset.quizmode, false);
+      startQuizMode(btn.dataset.quizmode, true);
     });
   });
-  startQuizMode(state.quizMode || "tf", false);
+  startQuizMode(state.quizMode || "inquisition", true);
 }
 
 function renderQuizView() {
   const el = $("#quiz-content");
   if (!el) return;
-  const list = state.quizRun && state.quizRun.length ? state.quizRun : buildQuizRun(state.quizMode, false);
+  const list = state.quizRun && state.quizRun.length ? state.quizRun : buildQuizRun(state.quizMode, true);
   state.quizRun = list;
   const total = list.length;
   const meta = QUIZ_MODE_META[state.quizMode] || QUIZ_MODE_META.tf;
@@ -5923,7 +5934,7 @@ function renderQuizView() {
       startQuizMode(state.quizMode, true);
     });
     $("#btn-quiz-switch").addEventListener("click", () => {
-      startQuizMode(nextMode, false);
+      startQuizMode(nextMode, true);
     });
     return;
   }
@@ -6489,7 +6500,7 @@ async function init() {
     fetchJson("./data/atlas_europe.json"),
     fetchJson("./data/paris_sacred_places.json"),
     fetchJson("./data/symbols_orders.json"),
-    fetchJson("./data/discovery_content.json"),
+    fetchJson("./data/discovery_content.json?v=3"),
     fetchJson("./data/philosophers.json"),
     fetchJson("./data/saints_orders.json"),
     fetchJson("./data/blavatsky_spiritism.json"),

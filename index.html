@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=2" />
 </head>
 <body>
   <!-- Mobile Top Bar -->
@@ -150,7 +150,7 @@
             <button class="nav-group-item" data-view="quiz">
               <span class="nav-sub-icon">🎯</span>
               <span class="nav-label">Quiz &amp; Défis</span>
-              <span class="nav-badge" id="badge-quiz">5 jeux</span>
+              <span class="nav-badge" id="badge-quiz">6 jeux</span>
             </button>
           </div>
         </div>
@@ -721,14 +721,15 @@
         <div class="view-header">
           <div>
             <h2>Quiz &amp; Défis — Apprendre en jouant</h2>
-            <p>Testez vos intuitions entre vérités surprenantes, procès célèbres, mythes tenaces et grandes citations</p>
+            <p>87 questions pièges entre Inquisition, Bible &amp; Apocryphes, folies d'hier à demain, mythes tenaces et grandes citations</p>
           </div>
           <div class="filter-bar" id="quiz-mode-tabs">
-            <button class="pill active" data-quizmode="tf">⚡ Vrai ou Mythe ? (20)</button>
-            <button class="pill" data-quizmode="inquisition">⚖️ Procès &amp; Bûchers (16)</button>
+            <button class="pill active" data-quizmode="inquisition">⚖️ Inquisition &amp; Procès (20)</button>
+            <button class="pill" data-quizmode="bible">📖 Bible &amp; Apocryphes (16)</button>
             <button class="pill" data-quizmode="folies">🧭 Folies : Hier à Demain (15)</button>
+            <button class="pill" data-quizmode="tf">⚡ Vrai ou Mythe ? (20)</button>
             <button class="pill" data-quizmode="who">💬 Qui a dit ça ? (16)</button>
-            <button class="pill" data-quizmode="mix">🎲 Mix Aléatoire (12)</button>
+            <button class="pill" data-quizmode="mix">🎲 Mix Aléatoire (15)</button>
           </div>
         </div>
         <div id="quiz-content" class="scroll-stage"></div>
@@ -780,6 +781,6 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="./app.js"></script>
+  <script src="./app.js?v=3"></script>
 </body>
 </html>
