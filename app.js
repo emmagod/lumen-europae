@@ -394,9 +394,44 @@ function updateParisTiles() {
   ).addTo(state.parisMap);
 }
 
+const VIEW_TITLES = {
+  paris: "Paris Sacré",
+  atlas: "Atlas & Abbayes",
+  philosophy: "Philosophes",
+  zarathoustra: "Zarathoustra",
+  apocrypha: "La Bible & Apocryphes",
+  prayers: "Prières",
+  mystics: "Saints & Mystiques",
+  families: "Branches & Ordres",
+  orders: "Blavatsky & Brésil",
+  symbols: "Tarot (1701) & Nombres",
+  epopee: "Abbayes & Histoire",
+  rites: "Rites & Symboles",
+  quiz: "Quiz & Défis",
+  favorites: "Favoris",
+};
+
+function isCompactViewport() {
+  return window.matchMedia("(max-width: 1180px), (max-width: 1420px) and (any-pointer: coarse)").matches;
+}
+
+function isTabletDrawerViewport() {
+  return window.matchMedia("(min-width: 700px) and (max-width: 1180px), (min-width: 700px) and (max-width: 1420px) and (any-pointer: coarse)").matches;
+}
+
+function closeStudioBrowserDrawers() {
+  $("#bible-studio-browser")?.classList.remove("drawer-open");
+  $("#zara-studio-browser")?.classList.remove("drawer-open");
+  $("#studio-drawer-backdrop")?.classList.add("hidden");
+  $("#btn-bible-toggle-browser")?.classList.remove("active");
+  $("#btn-zara-toggle-browser")?.classList.remove("active");
+}
+
 function applyTheme(theme) {
   state.theme = theme;
   document.documentElement.setAttribute("data-theme", theme);
+  const metaTheme = $("#meta-theme-color");
+  if (metaTheme) metaTheme.setAttribute("content", theme === "dark" ? "#0e0f12" : "#f6f1e7");
   const btn = $("#theme-toggle");
   if (btn) btn.textContent = theme === "dark" ? "☀ Mode Parchemin" : "☾ Mode Nuit d'Encre";
   updateEuropeTiles();
@@ -416,9 +451,16 @@ function switchView(viewId) {
   if (viewId !== "apocrypha") {
     $$(".nav-subitem").forEach((b) => b.classList.remove("active"));
   }
+  const viewPill = $("#mobile-view-pill");
+  if (viewPill && VIEW_TITLES[viewId]) viewPill.textContent = VIEW_TITLES[viewId];
+
   closeMobileSidebar();
+  closeStudioBrowserDrawers();
   $("#paris-controls-panel")?.classList.remove("sheet-open");
   $("#atlas-drawer")?.classList.remove("sheet-open");
+  $("#atlas-floating-filters")?.classList.add("hidden");
+  $("#mobile-atlas-filters-pill")?.classList.remove("active");
+  $("#mobile-atlas-filters-pill")?.setAttribute("aria-expanded", "false");
 
   if (viewId === "atlas") {
     initEuropeMapIfNeeded();
@@ -444,6 +486,7 @@ function switchView(viewId) {
     state.bibleFocus = false;
     state.zaraFocus = false;
     document.body.classList.remove("hide-sidebar");
+    $("#view-apocrypha")?.classList.remove("header-collapsed");
   }
 }
 
@@ -471,10 +514,14 @@ function setupNavigation() {
   $("#theme-toggle").addEventListener("click", () => applyTheme(state.theme === "dark" ? "light" : "dark"));
   $("#mobile-theme-btn")?.addEventListener("click", () => applyTheme(state.theme === "dark" ? "light" : "dark"));
   $("#mobile-menu-btn")?.addEventListener("click", () => {
+    closeStudioBrowserDrawers();
+    $("#paris-controls-panel")?.classList.remove("sheet-open");
+    $("#atlas-drawer")?.classList.remove("sheet-open");
     $("#sidebar").classList.toggle("open");
     $("#mobile-sidebar-backdrop").classList.toggle("hidden");
   });
   $("#mobile-sidebar-backdrop")?.addEventListener("click", closeMobileSidebar);
+  $("#studio-drawer-backdrop")?.addEventListener("click", closeStudioBrowserDrawers);
 }
 
 function renderSidebarTraditions() {
@@ -557,9 +604,15 @@ function initEuropeMap() {
 
   state.europeMap.on("click", () => {
     $("#atlas-drawer")?.classList.remove("sheet-open");
+    $("#atlas-floating-filters")?.classList.add("hidden");
+    $("#mobile-atlas-filters-pill")?.classList.remove("active");
+    $("#mobile-atlas-filters-pill")?.setAttribute("aria-expanded", "false");
   });
 
   $("#mobile-atlas-search-pill")?.addEventListener("click", () => {
+    $("#atlas-floating-filters")?.classList.add("hidden");
+    $("#mobile-atlas-filters-pill")?.classList.remove("active");
+    $("#mobile-atlas-filters-pill")?.setAttribute("aria-expanded", "false");
     state.atlasSelectedId = null;
     renderEuropeDrawerDefault();
     $("#atlas-drawer")?.classList.add("sheet-open");
@@ -578,6 +631,39 @@ function initEuropeMap() {
     renderAtlasMarkers();
     renderEuropeDrawerDefault();
   });
+  $("#mobile-atlas-filters-pill")?.addEventListener("click", () => {
+    const box = $("#atlas-floating-filters");
+    const btn = $("#mobile-atlas-filters-pill");
+    if (!box || !btn) return;
+    const willOpen = box.classList.contains("hidden");
+    box.classList.toggle("hidden", !willOpen);
+    btn.classList.toggle("active", willOpen);
+    btn.setAttribute("aria-expanded", String(willOpen));
+    if (willOpen) $("#atlas-drawer")?.classList.remove("sheet-open");
+  });
+
+  // Desktop collapsible toolbar & drawer toggles
+  $("#atlas-toolbar-collapse-btn")?.addEventListener("click", () => {
+    const tb = $("#atlas-map-toolbar");
+    const btn = $("#atlas-toolbar-collapse-btn");
+    if (!tb || !btn) return;
+    const collapsed = tb.classList.toggle("toolbar-collapsed");
+    btn.textContent = collapsed ? "▸ Filtres" : "▾ Filtres";
+    btn.classList.toggle("active", collapsed);
+    setTimeout(() => state.europeMap?.invalidateSize(), 60);
+  });
+  const setAtlasDrawerCollapsed = (collapsed) => {
+    $(".atlas-layout")?.classList.toggle("drawer-collapsed", collapsed);
+    $("#desktop-atlas-open-drawer")?.classList.toggle("hidden", !collapsed);
+    const btn = $("#atlas-drawer-toggle-btn");
+    if (btn) btn.textContent = collapsed ? "◂ Afficher liste" : "▸ Masquer liste";
+    setTimeout(() => state.europeMap?.invalidateSize(), 60);
+  };
+  $("#atlas-drawer-toggle-btn")?.addEventListener("click", () => {
+    const collapsed = !$(".atlas-layout")?.classList.contains("drawer-collapsed");
+    setAtlasDrawerCollapsed(collapsed);
+  });
+  $("#desktop-atlas-open-drawer")?.addEventListener("click", () => setAtlasDrawerCollapsed(false));
 
   renderAtlasFilters();
   renderAtlasMarkers();
@@ -589,7 +675,7 @@ function renderAtlasFilters() {
   const typeEl = $("#atlas-type-pills");
   if (!zoneEl || !typeEl || !state.sacredAtlasData) return;
 
-  zoneEl.innerHTML = state.sacredAtlasData.zones
+  const zoneHtml = state.sacredAtlasData.zones
     .map(
       (z) =>
         `<button class="pill ${state.atlasZone === z.id ? "active" : ""}" data-azone="${z.id}">${esc(z.label)}</button>`
@@ -597,7 +683,7 @@ function renderAtlasFilters() {
     .join("");
 
   const totalTypeCount = getFilteredAtlasSites().length;
-  typeEl.innerHTML =
+  const typeHtml =
     `<button class="pill ${state.atlasType === "all" ? "active" : ""}" data-atype="all">✦ Tous les lieux <span class="pill-count">${totalTypeCount}</span></button>` +
     state.sacredAtlasData.types
       .map(
@@ -606,29 +692,52 @@ function renderAtlasFilters() {
       )
       .join("");
 
-  zoneEl.querySelectorAll("[data-azone]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.atlasZone = btn.dataset.azone;
-      state.atlasSelectedId = null;
-      const zObj = state.sacredAtlasData.zones.find((z) => z.id === state.atlasZone);
-      if (zObj && state.europeMap) {
-        state.europeMap.flyTo(zObj.center, zObj.zoom, { duration: 0.65 });
-      }
-      renderAtlasFilters();
-      renderAtlasMarkers();
-      renderEuropeDrawerDefault();
-    });
-  });
+  zoneEl.innerHTML = zoneHtml;
+  typeEl.innerHTML = typeHtml;
 
-  typeEl.querySelectorAll("[data-atype]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.atlasType = btn.dataset.atype;
-      state.atlasSelectedId = null;
-      renderAtlasFilters();
-      renderAtlasMarkers();
-      renderEuropeDrawerDefault();
+  // Sync compact floating filter pill bar & label for iPad / iPhone
+  const zObjCur = state.sacredAtlasData.zones.find((z) => z.id === state.atlasZone);
+  const atlasLabel = $("#mobile-atlas-search-label");
+  if (atlasLabel) {
+    const zShort = state.atlasZone === "all" ? "Abbayes & Lieux" : (zObjCur?.label || state.atlasZone).replace(/^[^\p{L}]+/u, "").replace(/\s*\(\d+\)$/, "");
+    atlasLabel.textContent = `${zShort} (${totalTypeCount})`;
+  }
+  $("#mobile-atlas-france-pill")?.classList.toggle("active", state.atlasZone === "France");
+
+  const floatBox = $("#atlas-floating-filters");
+  if (floatBox) {
+    floatBox.innerHTML = `<div class="route-toggles">${zoneHtml}</div><div class="route-toggles">${typeHtml}</div>`;
+  }
+
+  const bindFilterClicks = (root) => {
+    if (!root) return;
+    root.querySelectorAll("[data-azone]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.atlasZone = btn.dataset.azone;
+        state.atlasSelectedId = null;
+        const zObj = state.sacredAtlasData.zones.find((z) => z.id === state.atlasZone);
+        if (zObj && state.europeMap) {
+          state.europeMap.flyTo(zObj.center, zObj.zoom, { duration: 0.65 });
+        }
+        renderAtlasFilters();
+        renderAtlasMarkers();
+        renderEuropeDrawerDefault();
+      });
     });
-  });
+    root.querySelectorAll("[data-atype]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.atlasType = btn.dataset.atype;
+        state.atlasSelectedId = null;
+        renderAtlasFilters();
+        renderAtlasMarkers();
+        renderEuropeDrawerDefault();
+      });
+    });
+  };
+
+  bindFilterClicks(zoneEl);
+  bindFilterClicks(typeEl);
+  bindFilterClicks(floatBox);
 }
 
 function renderAtlasMarkers() {
@@ -870,7 +979,30 @@ function setupParisControls() {
     renderParisView();
   });
 
-  // Mobile floating map controls (Google Maps style)
+  // Collapsible Paris filters section (starts minimized on iPad/iPhone so place list has maximum space!)
+  const parisFiltersBtn = $("#paris-filters-toggle");
+  const parisFiltersBox = $("#paris-filters-box");
+  if (parisFiltersBtn && parisFiltersBox) {
+    const setParisFiltersCollapsed = (collapsed) => {
+      parisFiltersBox.classList.toggle("collapsed", collapsed);
+      parisFiltersBtn.setAttribute("aria-expanded", String(!collapsed));
+    };
+    if (isCompactViewport()) setParisFiltersCollapsed(true);
+    parisFiltersBtn.addEventListener("click", () => {
+      setParisFiltersCollapsed(!parisFiltersBox.classList.contains("collapsed"));
+    });
+  }
+
+  // Desktop collapsible Paris panel
+  const setParisPanelCollapsed = (collapsed) => {
+    $(".paris-layout")?.classList.toggle("panel-collapsed", collapsed);
+    $("#desktop-paris-open-panel")?.classList.toggle("hidden", !collapsed);
+    setTimeout(() => state.parisMap?.invalidateSize(), 60);
+  };
+  $("#paris-panel-collapse-btn")?.addEventListener("click", () => setParisPanelCollapsed(true));
+  $("#desktop-paris-open-panel")?.addEventListener("click", () => setParisPanelCollapsed(false));
+
+  // Mobile & iPad floating map controls (Google Maps style)
   $("#mobile-paris-search-pill")?.addEventListener("click", () => {
     $("#paris-detail-card")?.classList.add("hidden");
     $("#paris-controls-panel")?.classList.add("sheet-open");
@@ -901,6 +1033,7 @@ function initParisMapIfNeeded() {
   });
   state.parisMap.on("click", () => {
     $("#paris-detail-card")?.classList.add("hidden");
+    $("#paris-controls-panel")?.classList.remove("sheet-open");
   });
   updateParisTiles();
   renderParisView();
@@ -946,6 +1079,20 @@ function renderParisView() {
   const mLabel = $("#mobile-paris-search-label");
   if (mLabel) mLabel.textContent = state.parisFilters.gemsOnly ? `Pépites (${list.length})` : `Rechercher (${list.length} lieux)`;
   $("#mobile-paris-gems-pill")?.classList.toggle("active", state.parisFilters.gemsOnly);
+
+  // Update active filter count badge on collapsible filters bar
+  const f = state.parisFilters;
+  const activeCount =
+    (f.query ? 1 : 0) +
+    (f.gemsOnly ? 1 : 0) +
+    (f.category !== "all" ? 1 : 0) +
+    (f.arr !== "all" ? 1 : 0) +
+    (f.minRating !== 4.5 ? 1 : 0);
+  const badge = $("#paris-active-filters-badge");
+  if (badge) {
+    badge.textContent = activeCount ? `${activeCount} actif${activeCount > 1 ? "s" : ""}` : `${list.length} lieux`;
+    badge.classList.remove("hidden");
+  }
 
   const listEl = $("#paris-list");
   if (!list.length) {
@@ -2688,6 +2835,7 @@ function setBibleMobilePanel(panel) {
   if (!studio) return;
   studio.dataset.mobilePanel = panel;
   $$("#bible-mobile-tabs .subtab").forEach((b) => b.classList.toggle("active", b.dataset.panel === panel));
+  if (panel === "reader") closeStudioBrowserDrawers();
 }
 
 function syncBiblePaneClasses() {
@@ -2747,21 +2895,39 @@ function setupBibleStudio() {
     });
   });
 
-  // Pane & Focus toggles
+  // Pane & Focus toggles (Desktop side-by-side OR iPad slide-in drawer)
   $("#btn-bible-toggle-sidebar")?.addEventListener("click", () => {
     state.hideSidebar = !state.hideSidebar;
     state.bibleFocus = state.hideSidebar && state.bibleHideBrowser;
     syncBiblePaneClasses();
   });
   $("#btn-bible-toggle-browser")?.addEventListener("click", () => {
+    if (isTabletDrawerViewport()) {
+      const browser = $("#bible-studio-browser");
+      const open = !browser?.classList.contains("drawer-open");
+      closeMobileSidebar();
+      browser?.classList.toggle("drawer-open", open);
+      $("#studio-drawer-backdrop")?.classList.toggle("hidden", !open);
+      $("#btn-bible-toggle-browser")?.classList.toggle("active", open);
+      return;
+    }
     state.bibleHideBrowser = !state.bibleHideBrowser;
     state.bibleFocus = state.hideSidebar && state.bibleHideBrowser;
     syncBiblePaneClasses();
   });
+  $("#close-bible-browser-btn")?.addEventListener("click", closeStudioBrowserDrawers);
   $("#btn-bible-toggle-focus")?.addEventListener("click", () => {
+    if (isTabletDrawerViewport()) {
+      closeStudioBrowserDrawers();
+      const collapsed = $("#view-apocrypha")?.classList.toggle("header-collapsed");
+      state.bibleFocus = Boolean(collapsed);
+      $("#btn-bible-toggle-focus")?.classList.toggle("active", state.bibleFocus);
+      return;
+    }
     state.bibleFocus = !state.bibleFocus;
     state.hideSidebar = state.bibleFocus;
     state.bibleHideBrowser = state.bibleFocus;
+    $("#view-apocrypha")?.classList.toggle("header-collapsed", state.bibleFocus);
     syncBiblePaneClasses();
   });
 
@@ -3652,6 +3818,7 @@ function setZaraMobilePanel(panel) {
   if (!studio) return;
   studio.dataset.mobilePanel = panel;
   $$("#zara-mobile-tabs .subtab").forEach((b) => b.classList.toggle("active", b.dataset.panel === panel));
+  if (panel === "reader") closeStudioBrowserDrawers();
 }
 
 function syncZaraPaneClasses() {
@@ -3709,11 +3876,28 @@ function setupZaraStudioControls() {
     syncZaraPaneClasses();
   });
   $("#btn-zara-toggle-browser")?.addEventListener("click", () => {
+    if (isTabletDrawerViewport()) {
+      const browser = $("#zara-studio-browser");
+      const open = !browser?.classList.contains("drawer-open");
+      closeMobileSidebar();
+      browser?.classList.toggle("drawer-open", open);
+      $("#studio-drawer-backdrop")?.classList.toggle("hidden", !open);
+      $("#btn-zara-toggle-browser")?.classList.toggle("active", open);
+      return;
+    }
     state.zaraHideBrowser = !state.zaraHideBrowser;
     state.zaraFocus = state.hideSidebar && state.zaraHideBrowser;
     syncZaraPaneClasses();
   });
+  $("#close-zara-browser-btn")?.addEventListener("click", closeStudioBrowserDrawers);
   $("#btn-zara-toggle-focus")?.addEventListener("click", () => {
+    if (isTabletDrawerViewport()) {
+      closeStudioBrowserDrawers();
+      state.zaraFocus = !state.zaraFocus;
+      $("#zara-reader-topbar")?.classList.toggle("hidden", state.zaraFocus);
+      $("#btn-zara-toggle-focus")?.classList.toggle("active", state.zaraFocus);
+      return;
+    }
     state.zaraFocus = !state.zaraFocus;
     state.hideSidebar = state.zaraFocus;
     state.zaraHideBrowser = state.zaraFocus;
@@ -5993,8 +6177,11 @@ function runGlobalSearch(raw) {
         setTimeout(() => selectParisPlace(h.obj, true), 120);
       } else if (h.kind === "site") {
         switchView("atlas");
-        state.europeMap.flyTo([h.obj.lat, h.obj.lng], 7);
-        renderEuropeSiteDrawer(h.obj);
+        setTimeout(() => {
+          state.europeMap?.flyTo([h.obj.lat, h.obj.lng], 7);
+          renderEuropeSiteDrawer(h.obj);
+          $("#atlas-drawer")?.classList.add("sheet-open");
+        }, 120);
       } else if (h.kind === "figure") {
         switchView("philosophy");
         switchPhiloTab("timeline");
@@ -6007,6 +6194,42 @@ function runGlobalSearch(raw) {
       }
     });
   });
+}
+
+function setupCollapsibleToolbars() {
+  $$(".philo-toolbar").forEach((tb) => {
+    if (tb.previousElementSibling?.classList.contains("toolbar-collapse-bar")) return;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "toolbar-collapse-bar";
+    btn.setAttribute("aria-expanded", "false");
+    btn.innerHTML = `<span>🎛 Rechercher &amp; Filtrer</span><span class="collapsible-chevron">▾</span>`;
+    tb.classList.add("compact-collapsed");
+    tb.parentNode.insertBefore(btn, tb);
+    btn.addEventListener("click", () => {
+      const collapsed = tb.classList.toggle("compact-collapsed");
+      btn.setAttribute("aria-expanded", String(!collapsed));
+    });
+  });
+}
+
+function setupViewportListeners() {
+  let resizeTimer = null;
+  const handleResize = () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      state.parisMap?.invalidateSize();
+      state.europeMap?.invalidateSize();
+      if (!isTabletDrawerViewport()) {
+        closeStudioBrowserDrawers();
+      }
+      if (!isCompactViewport()) {
+        closeMobileSidebar();
+      }
+    }, 140);
+  };
+  window.addEventListener("resize", handleResize);
+  window.addEventListener("orientationchange", () => setTimeout(handleResize, 220));
 }
 
 /* ================= INIT ================= */
@@ -6070,6 +6293,8 @@ async function init() {
   setupPhilosophyView();
   setupQuizView();
   setupGlobalSearch();
+  setupCollapsibleToolbars();
+  setupViewportListeners();
 
   // Background-prefetch Zarathoustra so ⌘K search and opening Zarathoustra are instant
   ensureZaraData()
