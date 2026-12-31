@@ -41,12 +41,21 @@
     },
     {
       "id": "France",
-      "label": "🇫🇷 France (35)",
+      "label": "🇫🇷 France (44)",
       "center": [
         46.6,
         2.5
       ],
       "zoom": 6
+    },
+    {
+      "id": "Bretagne",
+      "label": "⚓ Bretagne (10)",
+      "center": [
+        48.18,
+        -3.15
+      ],
+      "zoom": 8
     },
     {
       "id": "Italie",
@@ -967,6 +976,249 @@
         "Pourquoi y a-t-il un vrai crocodile naturalisé suspendu dans la cathédrale de Saint-Bertrand-de-Comminges ?",
         "Quel est le lien entre Saint-Bertrand-de-Comminges, le pape Clément V et les Templiers ?",
         "Hérode Antipas et Hérodiade ont-ils vraiment été exilés dans la cité romaine de Lugdunum Convenarum ?"
+      ]
+    },
+    {
+      "id": "sainte-anne-dauray",
+      "name": "Basilique & Sanctuaire de Sainte-Anne-d'Auray",
+      "country": "France",
+      "region": "Bretagne (Morbihan)",
+      "lat": 47.7042,
+      "lng": -2.9533,
+      "type": "sanctuary",
+      "era": "1623 – Aujourd'hui (Basilique 1866–1872)",
+      "key_date": "7 mars 1625 (Statue découverte par Yves Nicolazic) · 20 sept. 1996 (Jean-Paul II)",
+      "tagline": "Le plus grand pèlerinage de Bretagne (3e de France !) — né de la découverte d'une statue dans un champ par le paysan Yves Nicolazic !",
+      "story_paragraphs": [
+        "C'est le cœur spirituel de toute la Bretagne ! Entre 1623 et 1625, dans le petit village de Ker Anna (près d'Auray), un humble laboureur bretonnant nommé Yves Nicolazic affirme voir apparaître sainte Anne — la mère de la Vierge Marie et grand-mère de Jésus, vénérée en Bretagne comme « Mamm Gozh ar Vretoned » (la Grand-Mère des Bretons). Elle lui confie une mission précise : rebâtir une antique chapelle oubliée depuis plus de 900 ans dans son champ du Bocenno !",
+        "La nuit du 7 mars 1625, guidé selon son récit par un flambeau mystérieux, Nicolazic creuse avec ses voisins et déterre une vieille statue en bois mutilée de sainte Anne. Dès le 26 juillet suivant, les foules bretonnes affluent pour le premier « Grand Pardon » — un engouement qui ne s'est jamais éteint depuis quatre siècles, faisant de Sainte-Anne-d'Auray le troisième lieu de pèlerinage de France après Lourdes et Lisieux !",
+        "Pour accueillir des centaines de milliers de fidèles, une majestueuse basilique néo-Renaissance surmontée d'une flèche de 75 mètres (portant une statue géante dorée de sainte Anne !) est bâtie entre 1866 et 1872. Face à elle se dresse la célèbre Scala Sancta (l'Escalier Saint du XVIIe siècle, que les pèlerins gravissaient jadis à genoux) et, non loin, le bouleversant Mémorial de la Grande Guerre dédié aux 240 000 soldats bretons morts en 1914–1918."
+      ],
+      "juicy_facts": [
+        "Le 20 septembre 1996, Jean-Paul II y a célébré une messe historique devant près de 150 000 pèlerins — c'était la toute première fois dans l'Histoire qu'un pape posait le pied en Bretagne !",
+        "Avant 1625, les bœufs d'Yves Nicolazic refusaient systématiquement de tirer la charrue sur le champ du Bocenno — c'est ce comportement obstiné des animaux qui avait intrigué le village avant la découverte de la statue !",
+        "Le cloître des Carmes (XVIIe s.) et les murs du sanctuaire regorgent d'ex-voto maritimes émouvants (maquettes de bateaux, tableaux de naufrages évités) offerts par des marins bretons revenus sains et saufs."
+      ],
+      "sample_questions": [
+        "Raconte-moi l'histoire d'Yves Nicolazic et de la découverte de la statue de sainte Anne dans le champ du Bocenno en 1625",
+        "Pourquoi sainte Anne est-elle devenue la patronne de la Bretagne (« Mamm Gozh ar Vretoned ») ?",
+        "Qu'est-ce que la Scala Sancta de Sainte-Anne-d'Auray et comment s'est déroulée la visite de Jean-Paul II en 1996 ?"
+      ]
+    },
+    {
+      "id": "kerizinen",
+      "name": "Sanctuaire de Kerizinen (Plounévez-Lochrist)",
+      "country": "France",
+      "region": "Bretagne (Finistère · Léon)",
+      "lat": 48.6018,
+      "lng": -4.1899,
+      "type": "sanctuary",
+      "era": "1938 – Aujourd'hui",
+      "key_date": "1938–1965 · 71 apparitions rapportées par Jeanne-Louise Ramonet",
+      "tagline": "Un discret hameau du Léon marqué par 71 visions rapportées au XXe siècle — un lieu de ferveur populaire resté non reconnu par l'Église",
+      "story_paragraphs": [
+        "Au cœur du Léon, dans le paisible hameau rural de Kerizinen sur la commune de Plounévez-Lochrist, une humble agricultrice bretonne nommée Jeanne-Louise Ramonet (1910–1995) affirme avoir été témoin de 71 apparitions de la Vierge Marie et du Christ entre le 15 septembre 1938 et le 1er octobre 1965.",
+        "Ses messages, consignés dans des cahiers, appellent inlassablement à la prière du Rosaire, à la conversion et à la dévotion aux « Cœurs Unis de Jésus et de Marie ». Au début des années 1950, une source jaillit sur le terrain, puis un premier oratoire (1956) et un grand oratoire de prière sont édifiés par les fidèles qui viennent s'y recueillir de toute la Bretagne et bien au-delà.",
+        "Kerizinen occupe une place tout à fait singulière dans la géographie spirituelle bretonne : malgré la persistance d'une fervente dévotion populaire, l'Église catholique n'a jamais reconnu le caractère surnaturel de ces faits. Les évêques successifs de Quimper et Léon (dès 1956, puis après l'enquête approfondie de 1974 approuvée par Rome en 1975) n'y autorisent pas la messe ni le culte public — laissant la prière du Rosaire s'y poursuivre à titre strictement privé."
+      ],
+      "juicy_facts": [
+        "Les faits rapportés s'étendent sur 27 ans (1938–1965), traversant toute la Seconde Guerre mondiale puis le concile Vatican II — l'un des cycles d'apparitions présumées les plus longs du XXe siècle en France.",
+        "Pour guider les fidèles attachés à la dévotion mariale dans le Léon, le diocèse de Quimper renvoie officiellement vers la basilique toute proche de Notre-Dame du Folgoët, à une douzaine de kilomètres seulement !",
+        "Jeanne-Louise Ramonet a vécu toute sa vie très modestement dans son hameau jusqu'à sa mort en 1995, à 84 ans, et le site reste aujourd'hui entretenu par des bénévoles dans un grand silence champêtre."
+      ],
+      "sample_questions": [
+        "Qui était Jeanne-Louise Ramonet et que racontent les apparitions présumées de Kerizinen à Plounévez-Lochrist ?",
+        "Pourquoi l'Église catholique et les évêques de Quimper n'ont-ils pas reconnu les événements de Kerizinen ?",
+        "Que peut-on voir aujourd'hui au hameau de Kerizinen dans le Finistère ?"
+      ]
+    },
+    {
+      "id": "le-folgoet",
+      "name": "Basilique Notre-Dame du Folgoët",
+      "country": "France",
+      "region": "Bretagne (Finistère · Léon)",
+      "lat": 48.561,
+      "lng": -4.335,
+      "type": "sanctuary",
+      "era": "1365 – XVe siècle",
+      "key_date": "v. 1358 (Miracle du lys de Salaün ar Foll) · 1427 (Basilique)",
+      "tagline": "Un chef-d'œuvre gothique en pierre bleue bâti sur la tombe d'un pauvre « fou du bois » dont la bouche aurait fait fleurir un lys d'or !",
+      "story_paragraphs": [
+        "À deux pas de Lesneven (et tout près de Kerizinen !), la basilique du Folgoët tire son nom et son origine d'une des plus belles légendes médiévales de Bretagne : celle de Salaün ar Foll (« Salaün le Fou » ou le « Fou du Bois », Fol ar C'hoad). Au XIVe siècle, cet ermite simple d'esprit vivait dans un chêne près d'une fontaine, mendiant son pain en ne répétant qu'une seule prière : « Ave Maria, Salaün a zebrfe bara » (« Ave Maria, Salaün mangerait bien du pain »).",
+        "À sa mort vers 1358, on l'enterre humblement près de sa source. Quelques jours plus tard, stupeur dans tout le Léon : un lys blanc d'une beauté surnaturelle fleurit sur sa tombe, portant « Ave Maria » inscrit en lettres d'or sur ses pétales — et en creusant, on découvre que la tige plonge directement dans la bouche de Salaün !",
+        "Vainqueur de la bataille d'Auray en 1364, le duc Jean IV de Bretagne fait le vœu d'élever ici un sanctuaire digne d'un roi. Achevé par son fils Jean V au début du XVe siècle et promu basilique dès 1427, l'édifice devient la rampe de lancement de la sculpture bretonne en pierre de kersantite — une roche sombre bleutée d'une finesse inouïe."
+      ],
+      "juicy_facts": [
+        "La basilique conserve le SEUL jubé en pierre intact de toute la Bretagne : une dentelle sculptée en kersantite du XVe siècle séparant la nef du chœur, miraculeusement rescapée des réaménagements et de la Révolution !",
+        "Derrière le chevet, la fontaine de Salaün coule toujours juste sous le maître-autel — son eau provenait autrefois directement de la source où le « fou du bois » se plongeait en plein hiver !",
+        "Classée parmi les tout premiers Monuments historiques de France dès 1840 par Prosper Mérimée, après que les habitants du village se furent cotisés en 1810 pour la racheter et la sauver de la ruine."
+      ],
+      "sample_questions": [
+        "Raconte-moi la légende médiévale de Salaün ar Foll et du lys d'or du Folgoët",
+        "Pourquoi le jubé en kersantite de la basilique du Folgoët est-il unique en Bretagne ?",
+        "Qu'est-ce que la pierre de kersantite utilisée par les sculpteurs bretons du XVe siècle ?"
+      ]
+    },
+    {
+      "id": "landevennec",
+      "name": "Abbaye Saint-Guénolé de Landévennec",
+      "country": "France",
+      "region": "Bretagne (Finistère · Presqu'île de Crozon)",
+      "lat": 48.2876,
+      "lng": -4.2698,
+      "type": "abbey",
+      "era": "485 – Aujourd'hui",
+      "key_date": "485 (Fondation par saint Guénolé) · 913 (Raid viking & exil des reliques)",
+      "tagline": "L'une des plus anciennes abbayes de Bretagne — berceau du monachisme celtique, rasée par les Vikings en 913 et toujours vivante face à la mer !",
+      "story_paragraphs": [
+        "Blottie dans un méandre paradisiaque de l'estuaire de l'Aulne, au bord de la presqu'île de Crozon, Landévennec fut fondée vers 485 par saint Guénolé — ce qui en fait l'un des tout premiers monastères de Bretagne, né à l'époque des grands saints fondateurs celtiques venus d'outre-Manche ! Pendant trois siècles, les moines y suivent la règle celtique (avant d'adopter la règle bénédictine sur ordre de Louis le Pieux en 818).",
+        "Au IXe siècle, son scriptorium rayonne sur tout l'Ouest grâce à des manuscrits enluminés somptueux (les Évangiles et le fameux Cartulaire de Landévennec, l'une des plus précieuses sources sur la Bretagne médiévale !). Mais en 913, catastrophe : les Vikings remontent l'estuaire et incendient l'abbaye. Les moines s'enfuient à pied sur 600 kilomètres jusqu'à Montreuil-sur-Mer en emportant dans leurs bras les reliques de saint Guénolé et leurs manuscrits !",
+        "Rebâtie au XIe siècle puis ruinée après la Révolution, l'ancienne abbaye offre aujourd'hui des ruines romanes d'une poésie saisissante au bord de l'eau (et un passionnant musée archéologique), tandis que juste au-dessus, sur la colline, des moines bénédictins ont rebâti en 1958 un monastère toujours actif !"
+      ],
+      "juicy_facts": [
+        "L'abbaye abrite la légende de la cité engloutie d'Ys : selon le récit médiéval, c'est saint Guénolé lui-même qui conseilla au roi Gradlon de fuir la ville maudite à cheval — et le tombeau légendaire du roi Gradlon se trouverait jadis à Landévennec !",
+        "À quelques centaines de mètres des ruines monastiques, dans un méandre silencieux de l'Aulne, dort le célèbre « cimetière de bateaux » de la Marine nationale : des coques de navires de guerre gris flottant dans la brume sous les arbres !",
+        "Les moines d'aujourd'hui fabriquent sur place des pâtes de fruits renommées (les « Pâtes de fruits de Landévennec ») pour financer la vie de l'abbaye."
+      ],
+      "sample_questions": [
+        "Comment les moines de Landévennec ont-ils sauvé leurs manuscrits et les reliques de saint Guénolé lors du raid viking de 913 ?",
+        "Quel est le lien entre saint Guénolé de Landévennec, le roi Gradlon et la légende de la ville d'Ys ?",
+        "Quelle différence y avait-il entre le monachisme celtique des origines et la règle bénédictine imposée en 818 ?"
+      ]
+    },
+    {
+      "id": "quimper-cathedrale",
+      "name": "Cathédrale Saint-Corentin de Quimper",
+      "country": "France",
+      "region": "Bretagne (Finistère · Cornouaille)",
+      "lat": 47.9956,
+      "lng": -4.1023,
+      "type": "cathedral",
+      "era": "1239 – 1515 (Flèches 1856)",
+      "key_date": "1239 · Chœur désaxé, Sou de Saint-Corentin & statue du Roi Gradlon d'Ys",
+      "tagline": "Un joyau gothique breton au chœur mystérieusement tordu — surmonté entre ses deux flèches par le roi légendaire de la cité engloutie d'Ys !",
+      "story_paragraphs": [
+        "Érigée au cœur de la capitale de la Cornouaille entre 1239 et 1515, la cathédrale Saint-Corentin est l'un des chefs-d'œuvre absolus du gothique en Bretagne. Dès qu'on entre dans la nef, un détail saute immédiatement aux yeux : le chœur part nettement de travers vers la gauche ! La tradition poétique y voit le symbole de la tête inclinée du Christ sur la croix ; les architectes y lisent aussi la ruse géniale des bâtisseurs contournant un sol marécageux et une chapelle plus ancienne.",
+        "Pendant plus de trois siècles, ses deux tours sont restées plates et sans flèches. En 1854, l'évêque Mgr Graveran lance un appel fou : le « Sou de Saint-Corentin » — chaque catholique du diocèse donne un sou par an pendant cinq ans. L'élan populaire est tel que les deux vertigineuses flèches dentelées de 76 mètres jaillissent dès 1856 !",
+        "Et tout en haut de la façade, entre les deux flèches, qui contemple la ville à cheval ? Pas un roi de France, mais le légendaire roi Gradlon de Cornouaille, souverain mythique de la cité engloutie d'Ys, qui selon la légende céda son propre palais à saint Corentin pour fonder Quimper !"
+      ],
+      "juicy_facts": [
+        "La légende de saint Corentin est délicieuse : ermite pauvre, il possédait un unique poisson miraculeux dans sa fontaine — chaque jour il en coupait un filet pour manger, remettait le poisson à l'eau, et le lendemain le poisson était redevenu entier !",
+        "Sous la Révolution (1793), l'ancienne statue du roi Gradlon fut abattue par les sans-culottes… et la nouvelle statue équestre en granit de 1858 domine aujourd'hui la place Saint-Corentin.",
+        "Quimper est l'une des sept cités épiscopales historiques du « Tro Breizh », le grand pèlerinage circulaire des sept saints fondateurs de Bretagne."
+      ],
+      "sample_questions": [
+        "Pourquoi le chœur de la cathédrale Saint-Corentin de Quimper est-il nettement désaxé vers la gauche ?",
+        "Comment le « Sou de Saint-Corentin » a-t-il financé les deux grandes flèches de Quimper au XIXe siècle ?",
+        "Pourquoi trouve-t-on la statue équestre du roi Gradlon d'Ys au sommet de la cathédrale de Quimper ?"
+      ]
+    },
+    {
+      "id": "treguier-saint-yves",
+      "name": "Cathédrale Saint-Tugdual de Tréguier & Tombeau de Saint Yves",
+      "country": "France",
+      "region": "Bretagne (Côtes-d'Armor · Trégor)",
+      "lat": 48.7878,
+      "lng": -3.2307,
+      "type": "cathedral",
+      "era": "XIVe – XVe siècle",
+      "key_date": "1347 (Canonisation de saint Yves) · Haut lieu du Tro Breizh",
+      "tagline": "Le tombeau du patron de la Bretagne et des avocats du monde entier — célèbre pour la blague latine la plus drôle du Moyen Âge !",
+      "story_paragraphs": [
+        "Joyau du Trégor et étape incontournable du Tro Breizh (le pèlerinage millénaire reliant les sept évêchés fondateurs de Bretagne), la cathédrale Saint-Tugdual de Tréguier surprend par sa silhouette asymétrique aux trois tours — dont la vertigineuse flèche ajourée du XVIIIe siècle — et par son cloître gothique flamboyant (1468), l'un des rares cloîtres cathédraux conservés en Bretagne.",
+        "Mais les pèlerins et les juristes du monde entier y viennent surtout pour s'incliner devant le mausolée néo-gothique (et la relique du crâne) de saint Yves (Yves Hélory de Kermartin, 1253–1303). Juge ecclésiastique intègre, curé et « avocat des pauvres », il défendait gratuitement les paysans, les veuves et les orphelins face aux seigneurs — devenant à la fois le saint patron des Bretons et celui de tous les avocats !",
+        "Chaque 19 mai, lors du grand Pardon de Saint-Yves à Tréguier, des bâtonniers et avocats en robe venus de France, de Belgique, d'Amérique ou du Japon défilent en procession dans les ruelles médiévales à pans de bois !"
+      ],
+      "juicy_facts": [
+        "Le Moyen Âge lui a dédié un vers latin délicieusement sarcastique, encore cité dans les facultés de droit : « Sanctus Ivo erat Brito, advocatus et non latro, res miranda populo ! » (« Saint Yves était Breton, avocat et pourtant pas voleur — chose merveilleuse pour le peuple ! »).",
+        "Un vieux dicton breton affirmait que quiconque ne faisait pas le Tro Breizh (tour des 7 saints de Bretagne) de son vivant devrait l'accomplir après sa mort… en avançant seulement de la longueur de son cercueil chaque année !",
+        "Savoureuse ironie de l'histoire : à quelques pas de la cathédrale se trouve la maison natale d'Ernest Renan (1823–1892), l'ex-séminariste devenu auteur de la célèbre et sulfureuse « Vie de Jésus » !"
+      ],
+      "sample_questions": [
+        "Pourquoi saint Yves de Tréguier est-il devenu le saint patron des avocats du monde entier ?",
+        "C'est quoi exactement le « Tro Breizh », le pèlerinage des sept saints fondateurs de Bretagne ?",
+        "Quel est le lien entre la cathédrale de Tréguier et l'écrivain Ernest Renan ?"
+      ]
+    },
+    {
+      "id": "mont-saint-michel-brasparts",
+      "name": "Mont Saint-Michel de Brasparts & Marais du Yeun Elez",
+      "country": "France",
+      "region": "Bretagne (Finistère · Monts d'Arrée)",
+      "lat": 48.3504,
+      "lng": -3.9456,
+      "type": "sanctuary",
+      "era": "XVIIe s. (1672) · Haut lieu sacré celtique",
+      "key_date": "1672 (Chapelle solitaire à 381 m) · Légendes du Yeun Elez & de l'Ankou",
+      "tagline": "Une petite chapelle de granit solitaire battue par les vents à 381 m d'altitude, veillant au-dessus de la « Porte des Enfers » bretonne !",
+      "story_paragraphs": [
+        "Perdue au cœur sauvage des Monts d'Arrée (sur la commune de Saint-Rivoal), la minuscule chapelle Saint-Michel de Brasparts couronne un sommet nu et venteux de 381 mètres — l'un des toits de la Bretagne ! Construite en 1672 en granit brut à l'emplacement présumé d'un très ancien lieu de culte solaire celtique (christianisé comme tant de sommets sous le patronage de l'archange Michel), elle offre un panorama mystique à 360° sur les landes d'ajoncs et de bruyères.",
+        "Juste à ses pieds s'étend l'immense cuvette brumeuse et tourbeuse du Yeun Elez (aujourd'hui en partie noyée par le lac de Brennilis) : dans les contes d'Anatole Le Braz et le folklore breton, cette tourbière noire renfermait le « Youdig », une véritable Porte des Enfers ! C'est là que l'Ankou (l'ouvrier de la Mort) et le passeur Tadig Kozh conduisaient les âmes égarées ou tourmentées (les Anaon).",
+        "Ce contraste vertigineux entre l'abîme sombre du marais en bas et la chapelle lumineuse de l'archange peseur d'âmes tout en haut fait du Mont Saint-Michel de Brasparts l'un des paysages les plus envoûtants et profondément celtiques d'Europe."
+      ],
+      "juicy_facts": [
+        "À l'été 2022, de terribles incendies ont ravagé les landes des Monts d'Arrée autour de la montagne, encerclant la crête — les pompiers ont réussi à sauver in extremis la petite chapelle de 1672, intacte au milieu des cendres !",
+        "La tradition racontait qu'un chien noir possédé par une âme damnée devait être mené par un prêtre jusqu'au fond du Yeun Elez : une fois le chien jeté dans le bourbier du Youdig, la malédiction était levée !",
+        "Par temps clair depuis la chapelle, le regard embrasse à la fois la baie de Morlaix au nord et la rade de Brest à l'ouest."
+      ],
+      "sample_questions": [
+        "Quelle est la légende du Yeun Elez, du Youdig (« Porte des Enfers ») et de l'Ankou dans les Monts d'Arrée ?",
+        "Pourquoi a-t-on dédié tant de sommets et d'îlots d'Europe de l'Ouest à l'archange saint Michel ?",
+        "Comment la chapelle du Mont Saint-Michel de Brasparts a-t-elle échappé aux incendies des Monts d'Arrée en 2022 ?"
+      ]
+    },
+    {
+      "id": "enclos-guimiliau",
+      "name": "Enclos Paroissiaux du Léon (Guimiliau & Saint-Thégonnec)",
+      "country": "France",
+      "region": "Bretagne (Finistère · Léon)",
+      "lat": 48.4883,
+      "lng": -3.9978,
+      "type": "historic",
+      "era": "XVIe – XVIIe siècle",
+      "key_date": "1581–1588 · Calvaire aux 200 statues & Âge d'or des marchands de lin (Juloded)",
+      "tagline": "Un phénomène architectural unique au monde : des villages bretons rivaux sculptant des théâtres sacrés de pierre peuplés de 200 personnages… et de démons !",
+      "story_paragraphs": [
+        "On ne trouve cela nulle part ailleurs sur Terre : entre le XVIe et le XVIIe siècle, enrichies par le commerce européen des toiles de lin (les « crées » du Léon exportées jusqu'en Espagne et en Amérique !), les paroisses rurales du Finistère se lancent dans une surenchère artistique folle. Guimiliau, Saint-Thégonnec, Lampaul-Guimiliau et Pleyben rivalisent pour bâtir le plus somptueux « enclos paroissial » !",
+        "Un enclos paroissial est une véritable mise en scène sacrée du passage entre la vie et la mort, ceinturée d'un mur de granit : on franchit d'abord une Porte Triomphale (avec une dalle verticale, l'échalier, empêchant les bêtes d'entrer et obligeant les vivants à lever le pied !), puis on découvre le cimetière, l'ossuaire sculpté, le calvaire monumental et l'église baroque flamboyante.",
+        "Le calvaire de Guimiliau (1581–1588) est une bande dessinée biblique géante en pierre de kersantite de plus de 200 personnages — avec, en plus de la Passion du Christ, l'épisode breton le plus célèbre et le plus terrifiant de la sculpture populaire : la damnation de Katell Gollet !"
+      ],
+      "juicy_facts": [
+        "Sur le calvaire de Guimiliau, on voit une servante bretonne (Katell Gollet, « Catherine la Perdue ») nue et précipitée dans la gueule monstrueuse de l'Enfer par des démons ricanants — punie dans la légende pour avoir volé une hostie consacrée afin de l'offrir à son amoureux qui était en fait le Diable déguisé !",
+        "L'ossuaire de l'enclos servait à recueillir les ossements retirés du petit cimetière au bout de quelques années : les têtes des notables étaient conservées individuellement dans des petites « boîtes à crâne » en bois percées d'un cœur !",
+        "Cette fièvre bâtisseuse a été financée par les « juloded », une aristocratie paysanne bretonne devenue richissime grâce à l'exportation mondiale des toiles de lin."
+      ],
+      "sample_questions": [
+        "Qui était Katell Gollet (« Catherine la Perdue ») sculptée sur le calvaire de Guimiliau ?",
+        "Comment fonctionnait un enclos paroissial breton (porte triomphale, échalier, ossuaire, calvaire) ?",
+        "Qui étaient les « juloded », ces riches paysans-marchands qui ont financé les chefs-d'œuvre du Léon ?"
+      ]
+    },
+    {
+      "id": "carnac-gavrinis",
+      "name": "Alignements de Carnac & Cairn de Gavrinis",
+      "country": "France",
+      "region": "Bretagne (Morbihan)",
+      "lat": 47.5915,
+      "lng": -3.0827,
+      "type": "historic",
+      "era": "v. 4500 – 3500 av. J.-C. (Néolithique)",
+      "key_date": "v. 4500 av. J.-C. · Plus anciens que les Pyramides & « Chapelle Sixtine du Néolithique »",
+      "tagline": "Près de 3 000 menhirs dressés 2 000 ans avant les Pyramides — et sur une île voisine, un temple souterrain couvert de spirales hypnotiques !",
+      "story_paragraphs": [
+        "À deux pas de Sainte-Anne-d'Auray, le sud du Morbihan concentre la plus extraordinaire architecture sacrée préhistorique d'Europe ! Sur près de 4 kilomètres (Le Ménec, Kermario, Kerlescan), environ 3 000 menhirs de granit s'alignent en rangées parallèles depuis 4500 av. J.-C. — soit près de 2 000 ans AVANT la grande pyramide de Khéops et bien avant Stonehenge !",
+        "Longtemps avant l'archéologie moderne, le folklore chrétien breton a livré une explication savoureuse : poursuivi par des soldats romains et bloqué face à l'océan, saint Cornély (patron des bêtes à cornes !) se serait retourné pour transformer toute la légion en pierres dressées. Quant aux archéologues, ils y voient un gigantesque paysage cérémoniel et astronomique marquant le passage vers des enceintes sacrées.",
+        "Ne manquez surtout pas son voisin insulaire dans le golfe du Morbihan : le Cairn de Gavrinis (v. 3500 av. J.-C.), un couloir funéraire dont 23 des 29 dalles de granit sont intégralement gravées de spirales, d'ondes et d'arceaux concentriques — surnommé à juste titre la « Chapelle Sixtine du Néolithique » !"
+      ],
+      "juicy_facts": [
+        "Découverte archéologique ahurissante en 1984 : l'immense dalle de plafond du cairn de Gavrinis (17 tonnes !) s'emboîte comme une pièce de puzzle avec le plafond de la Table des Marchand à Locmariaquer, à 4 km par-delà la mer — les deux proviennent d'un même menhir géant brisé volontairement au Néolithique !",
+        "Contrairement au cliché tenace (merci Astérix !), les alignements de Carnac n'ont pas été dressés par les Celtes ni les druides : quand les premiers Gaulois sont arrivés en Armorique, ces pierres avaient déjà plus de 3 500 ans !",
+        "À Locmariaquer tout près, le Grand Menhir Brisé mesurait plus de 20 mètres de haut pour 280 tonnes — la plus lourde pierre jamais déplacée et dressée par l'humanité néolithique !"
+      ],
+      "sample_questions": [
+        "Comment les archéologues ont-ils découvert que la dalle de Gavrinis et celle de Locmariaquer venaient du même menhir géant ?",
+        "Pourquoi les alignements de Carnac ne sont-ils PAS l'œuvre des Celtes ni des druides ?",
+        "Quelle est la légende de saint Cornély et des soldats romains changés en menhirs à Carnac ?"
       ]
     },
     {

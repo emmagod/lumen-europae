@@ -605,6 +605,7 @@ function getFilteredAtlasSites() {
   return all.filter((s) => {
     if (state.atlasType !== "all" && s.type !== state.atlasType) return false;
     if (state.atlasZone === "France" && s.country !== "France") return false;
+    if (state.atlasZone === "Bretagne" && !(s.region || "").toLowerCase().includes("bretagne")) return false;
     if (state.atlasZone === "Italie" && s.country !== "Italie") return false;
     if (state.atlasZone === "Espagne" && s.country !== "Espagne") return false;
     if (state.atlasZone === "Europe" && ["France", "Italie", "Espagne"].includes(s.country)) return false;
@@ -840,6 +841,8 @@ function renderEuropeDrawerDefault() {
   if (!drawer || !state.sacredAtlasData) return;
   const sites = getFilteredAtlasSites();
   const zObj = state.sacredAtlasData.zones.find((z) => z.id === state.atlasZone);
+  const franceCount = (state.sacredAtlasData.sites || []).filter((s) => s.country === "France").length;
+  const bretagneCount = (state.sacredAtlasData.sites || []).filter((s) => (s.region || "").toLowerCase().includes("bretagne")).length;
 
   drawer.innerHTML = `
     <div class="drawer-kicker">CARTE DES ABBAYES, MONASTÈRES &amp; CATHÉDRALES</div>
@@ -860,7 +863,8 @@ function renderEuropeDrawerDefault() {
     <p>Cliquez sur un <strong>point de la carte</strong> ou choisissez un monastère, une abbaye ou une cathédrale ci-dessous pour découvrir son histoire.</p>
     <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px;">
       <button class="btn-accent" id="btn-jump-paris">⛪ Paris Sacré (89 lieux)</button>
-      ${state.atlasZone !== "France" ? `<button class="btn-ghost" id="btn-quick-france">🇫🇷 Zoomer sur la France (28)</button>` : ""}
+      ${state.atlasZone !== "France" ? `<button class="btn-ghost" id="btn-quick-france">🇫🇷 France (${franceCount})</button>` : ""}
+      ${state.atlasZone !== "Bretagne" ? `<button class="btn-ghost" id="btn-quick-bretagne">⚓ Bretagne (${bretagneCount})</button>` : ""}
     </div>
     <div class="routes-cards">
       ${sites
@@ -902,6 +906,13 @@ function renderEuropeDrawerDefault() {
     renderAtlasFilters();
     renderAtlasMarkers();
     state.europeMap?.flyTo([46.6, 2.5], 6, { duration: 0.65 });
+    renderEuropeDrawerDefault();
+  });
+  $("#btn-quick-bretagne")?.addEventListener("click", () => {
+    state.atlasZone = "Bretagne";
+    renderAtlasFilters();
+    renderAtlasMarkers();
+    state.europeMap?.flyTo([48.18, -3.15], 8, { duration: 0.65 });
     renderEuropeDrawerDefault();
   });
   drawer.querySelectorAll("[data-pick-site]").forEach((el) => {
