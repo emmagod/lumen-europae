@@ -4641,22 +4641,58 @@ body.hide-sidebar .sidebar {
 }
 .bible-note-item {
   display: grid;
-  grid-template-columns: 58px 1fr;
+  grid-template-columns: 68px 1fr;
   gap: 10px;
   font-size: 13.5px;
   line-height: 1.58;
-  padding-bottom: 9px;
+  padding: 4px 6px 9px;
+  border-radius: 6px;
   border-bottom: 1px dashed var(--border);
+  transition: background 0.25s;
 }
 .bible-note-item:last-child {
   border-bottom: none;
-  padding-bottom: 0;
+  padding-bottom: 4px;
 }
 .bible-note-ref {
   font-weight: 700;
   font-size: 12px;
   color: var(--gem);
   padding-top: 1px;
+}
+.fn-note-ref {
+  cursor: pointer;
+  white-space: nowrap;
+}
+.fn-note-ref:hover {
+  text-decoration: underline;
+}
+/* Raised superscript footnote callout (like x², x³) */
+.fn-ref {
+  font-family: var(--font-sans);
+  font-size: 0.66em;
+  font-weight: 700;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+  top: -0.45em;
+  margin-left: 1px;
+  padding: 0 2px;
+  color: var(--gem);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.fn-ref:hover {
+  background: var(--gem);
+  color: #fff;
+}
+@keyframes fnPulse {
+  0% { background: rgba(16, 152, 134, 0.28); }
+  100% { background: transparent; }
+}
+.fn-pulse {
+  animation: fnPulse 1.4s ease-out;
 }
 
 /* Chapter Footer Navigation + Gemini Study */

@@ -3378,6 +3378,13 @@ function updateBibleHeaderButtons() {
   }
 }
 
+function formatBibleText(str) {
+  return esc(str).replace(
+    /\{\{fn:(\d+)\}\}/g,
+    (_, n) => `<sup class="fn-ref" id="fn-call-${n}" data-jump-fn="${n}" title="Voir la note ${n}">${n}</sup>`
+  );
+}
+
 function renderBibleChapter(scrollTop = false) {
   const book = state.bibleBookCache[state.bibleCurrentBookId];
   const topEl = $("#bible-reader-topbar");
@@ -3399,12 +3406,17 @@ function renderBibleChapter(scrollTop = false) {
   updateBibleHeaderButtons();
 
   // Topbar with chapter dropdown & Book Intro toggle
-  const chOptions = book.chapters
-    .map(
-      (c) =>
-        `<option value="${esc(c.num)}" ${String(c.num) === String(ch.num) ? "selected" : ""}>Ch. ${esc(c.num)}${c.title ? ` — ${esc(c.title.slice(0, 42))}` : ""}</option>`
-    )
-    .join("");
+  const introOption = book.intro?.length
+    ? `<option value="__intro__" ${state.bibleShowIntro ? "selected" : ""}>📘 Introduction du livre</option>`
+    : "";
+  const chOptions =
+    introOption +
+    book.chapters
+      .map(
+        (c) =>
+          `<option value="${esc(c.num)}" ${!state.bibleShowIntro && String(c.num) === String(ch.num) ? "selected" : ""}>Ch. ${esc(c.num)}${c.title ? ` — ${esc(c.title.slice(0, 42))}` : ""}</option>`
+      )
+      .join("");
 
   topEl.innerHTML = `
     <div>
@@ -3430,6 +3442,12 @@ function renderBibleChapter(scrollTop = false) {
 
   $("#bible-ch-select")?.addEventListener("change", (e) => {
     const v = e.target.value;
+    if (v === "__intro__") {
+      state.bibleShowIntro = true;
+      renderBibleBooksList();
+      renderBibleChapter(true);
+      return;
+    }
     state.bibleShowIntro = false;
     openBibleChapter(book.id, /^\d+$/.test(v) ? Number(v) : v, false);
   });
@@ -3507,7 +3525,7 @@ function renderBibleChapter(scrollTop = false) {
     order.forEach((vk) => {
       if (headingsByV[vk]) {
         headingsByV[vk].forEach((ht) => {
-          versesHtml += `<h3 class="bible-pericope">${esc(ht)}</h3>`;
+          versesHtml += `<h3 class="bible-pericope">${formatBibleText(ht)}</h3>`;
         });
       }
       const marked = isAnchorCh && String(anchor.verse) === vk;
@@ -3515,11 +3533,11 @@ function renderBibleChapter(scrollTop = false) {
         <div class="bible-parallel-row ${marked ? "has-anchor" : ""}" data-bverse="${esc(vk)}">
           <div class="bible-parallel-cell">
             <span class="bible-parallel-v" data-pin-bverse="${esc(vk)}" title="Marquer le verset ${esc(vk)}">${vk === "0" ? "✦" : esc(vk)}</span>
-            <span>${nfcMap[vk] ? esc(nfcMap[vk]) : `<span class="muted">—</span>`}</span>
+            <span>${nfcMap[vk] ? formatBibleText(nfcMap[vk]) : `<span class="muted">—</span>`}</span>
           </div>
           <div class="bible-parallel-cell">
             <span class="bible-parallel-v" data-pin-bverse="${esc(vk)}" title="Marquer le verset ${esc(vk)}">${vk === "0" ? "✦" : esc(vk)}</span>
-            <span>${jerMap[vk] ? esc(jerMap[vk]) : `<span class="muted">—</span>`}</span>
+            <span>${jerMap[vk] ? formatBibleText(jerMap[vk]) : `<span class="muted">—</span>`}</span>
           </div>
         </div>
       `;
@@ -3532,7 +3550,7 @@ function renderBibleChapter(scrollTop = false) {
       if (vk === "0" && /^\(\d+\)$/.test(v.t.trim())) return;
       if (headingsByV[vk]) {
         headingsByV[vk].forEach((ht) => {
-          versesHtml += `<h3 class="bible-pericope">${esc(ht)}</h3>`;
+          versesHtml += `<h3 class="bible-pericope">${formatBibleText(ht)}</h3>`;
         });
         // Prevent duplicate printing if two verses share key
         delete headingsByV[vk];
@@ -3540,7 +3558,7 @@ function renderBibleChapter(scrollTop = false) {
       // Also attach any heading placed before "0" onto verse 1 if no verse 0 exists
       if (idx === 0 && headingsByV["0"]) {
         headingsByV["0"].forEach((ht) => {
-          versesHtml += `<h3 class="bible-pericope">${esc(ht)}</h3>`;
+          versesHtml += `<h3 class="bible-pericope">${formatBibleText(ht)}</h3>`;
         });
         delete headingsByV["0"];
       }
@@ -3551,7 +3569,7 @@ function renderBibleChapter(scrollTop = false) {
             <span class="apo-prose-pin" data-pin-bverse="${esc(vk)}" title="Cliquer pour marquer ce paragraphe (🔖)">¶</span>
             <div>
               ${marked ? `<div class="anchor-ribbon-tag">🔖 Marque-page</div>` : ""}
-              ${esc(v.t)}
+              ${formatBibleText(v.t)}
             </div>
           </div>
         `;
@@ -3561,7 +3579,7 @@ function renderBibleChapter(scrollTop = false) {
             <span class="bible-verse-num" data-pin-bverse="${esc(vk)}" title="Cliquer pour marquer ce verset (🔖)">${vk === "0" ? "✦" : esc(vk)}</span>
             <div class="${vk === "0" ? "bible-verse-sup" : ""}">
               ${marked ? `<div class="anchor-ribbon-tag">🔖 Marque-page</div>` : ""}
-              ${esc(v.t)}
+              ${formatBibleText(v.t)}
             </div>
           </div>
         `;
@@ -3569,21 +3587,22 @@ function renderBibleChapter(scrollTop = false) {
     });
   }
 
-  // Explanatory notes attached to this chapter (NFC)
+  // Explanatory notes attached to this chapter (NFC / Apocrypha footnotes)
   const notesHtml = ch.notes?.length
     ? `
       <section class="bible-notes-box">
         <h3>📝 Notes explicatives &amp; contexte (${ch.notes.length})</h3>
         <div class="bible-notes-list">
           ${ch.notes
-            .map(
-              (n) => `
-            <div class="bible-note-item">
-              <div class="bible-note-ref">v. ${esc(n.ref)}</div>
+            .map((n) => {
+              const isFn = n.kind === "fn";
+              return `
+            <div class="bible-note-item" ${isFn ? `id="bible-note-${esc(n.ref)}"` : ""}>
+              <div class="bible-note-ref ${isFn ? "fn-note-ref" : ""}" ${isFn ? `data-jump-fn-back="${esc(n.ref)}" title="Revenir à l'appel de note ${esc(n.ref)} dans le texte"` : ""}>${isFn ? `Note ${esc(n.ref)} ↑` : `v. ${esc(n.ref)}`}</div>
               <div>${esc(n.text)}</div>
             </div>
-          `
-            )
+          `;
+            })
             .join("")}
         </div>
       </section>
@@ -3608,6 +3627,29 @@ function renderBibleChapter(scrollTop = false) {
 
   bodyEl.querySelectorAll("[data-pin-bverse]").forEach((el) => {
     el.addEventListener("click", () => setBibleAnchor(book.id, ch.num, el.dataset.pinBverse));
+  });
+  bodyEl.querySelectorAll("[data-jump-fn]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const target = $(`#bible-note-${CSS.escape(el.dataset.jumpFn)}`);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "center" });
+        target.classList.remove("fn-pulse");
+        void target.offsetWidth;
+        target.classList.add("fn-pulse");
+      }
+    });
+  });
+  bodyEl.querySelectorAll("[data-jump-fn-back]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const target = $(`#fn-call-${CSS.escape(el.dataset.jumpFnBack)}`);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "center" });
+        target.classList.remove("fn-pulse");
+        void target.offsetWidth;
+        target.classList.add("fn-pulse");
+      }
+    });
   });
   $("#btn-bfoot-prev")?.addEventListener("click", () => stepBibleChapter(-1));
   $("#btn-bfoot-next")?.addEventListener("click", () => stepBibleChapter(1));
